@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "original_run": 53205759817,
+  "original_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+  "batch": "00",
+  "artifacts": {
+    "cache": {
+      "id": 18428802051,
+      "name": "natural-voice-v3-cache-00",
+      "bytes": 11353897,
+      "digest": "sha256:0b08ce9d9ae9de6ec1786f3402d10e2151f7eb503208a87a62dce75a7a0ef6f9"
+    },
+    "debug": {
+      "id": 18427884114,
+      "name": "natural-voice-v3-debug-00",
+      "bytes": 32669446,
+      "digest": "sha256:073c2bad11a2d2e708eaa85aab6bce7dec7bd9c1268698c007ec5271d386e52e"
+    }
+  },
+  "variants": [
+    {
+      "lesson": "ch01-methodology",
+      "cues": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "seed": 20270102,
+      "prior_pcm_sha256": "b81c965975fe62f4ffc9d5a0d2cdb0e7e493b5fa91e7b2f8c6754ec272917287",
+      "text_sha256": "e23cbfc31436dd4bce4e4734054c98a16df978e1fce7ccfb1581974906f77bda",
+      "reason": "The original 25.375 s group stops at cue 53 after one million requests: full large Paraformer, independent small Paraformer and unprompted Whisper all lack complete cues 54/55/56, including 86400 seconds and 12 requests per second. Generate only this same source group with alternate stock seed, then enforce content, cadence and all word anchors.",
+      "settings_sha256": "dede6f96f30199059129995588172c3422f40e7d2dbe6367036f00e3ad74a72e"
+    }
+  ],
+  "diagnosis": "Reuse all verified original PCM/media; retry only failed contextual paragraphs with fixed user-approved same stock voice, enforce actual acoustic time, independent content and pace checks."
+}
