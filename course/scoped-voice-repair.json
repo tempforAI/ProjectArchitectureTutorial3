@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "original_run": 53205759817,
+  "original_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+  "batch": "19",
+  "artifacts": {
+    "cache": {
+      "id": 18428123172,
+      "name": "natural-voice-v3-cache-19",
+      "bytes": 12176963,
+      "digest": "sha256:59ca68664480bb7586f0ffa9959d56f0f2f940c5a6ac06c13ce2522bae8889ab"
+    },
+    "debug": {
+      "id": 18427943530,
+      "name": "natural-voice-v3-debug-19",
+      "bytes": 35860270,
+      "digest": "sha256:aee2cb7c872f7ace30d80586ecc99d9d7e88d4e1044f6ded53d5aec4fd46ae16"
+    }
+  },
+  "variants": [
+    {
+      "lesson": "ch06-03-add-kafka",
+      "cues": [
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "seed": 20270102,
+      "prior_pcm_sha256": "8f2578e4b7ad950dfb0cca43564fef697e56baea21b6b6bab71b7af8d8836408",
+      "text_sha256": "cfe338c851d2d342428253d974d2d7b7603e1d8c705dee591f3f5bbb6706b0f5",
+      "reason": "Three independent recognition families confirm native audio stops after 证明主流程隔开了 and omits the remaining cue 58 clause plus all of cue 59; preserve all other paragraphs and retry the same voice with seed 20270102.",
+      "settings_sha256": "eb1771084780f30cb23e4b8008ddca09f8bec54e2f3ccc8ec8023e723cecf8d6"
+    }
+  ],
+  "diagnosis": "Three independent actual PCM recognizers confirm missing remainder of cue 58 and complete cue 59."
+}
