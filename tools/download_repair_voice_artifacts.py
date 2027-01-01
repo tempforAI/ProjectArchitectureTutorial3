@@ -25,6 +25,14 @@ def download(cfg,out):
  m=api('runs/'+str(run)+'/artifacts?per_page=100');req(len(m['artifacts'])==m['total_count'],'partial official list')
  locks=p['artifacts'];req(set(locks)=={'cache','debug'},'both exact preimages are required')
  out.mkdir(parents=True,exist_ok=False);(out/'previous-request.json').write_bytes(raw)
+ extra=p.get('strict_source_files',{})
+ if extra:
+  req(set(extra)=={'tools/natural_voice_batch.py','tools/strict_group_recovery.py'},'this is not the fixed public strict selector source set')
+  for rel,vh in extra.items():
+   u='https://raw.githubusercontent.com/'+REPO+'/'+src+'/'+rel
+   with request.build_opener(NoRedirect).open(request.Request(u,headers={'User-Agent':'v3-actual-prior-selector-source'}),timeout=45) as f:b=f.read(220001)
+   req(len(b)<=220000 and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==vh['git_blob'] and hashlib.sha256(b).hexdigest()==vh['sha256'],'fixed prior selector source differs')
+   op=out/rel;op.parent.mkdir(exist_ok=True);op.write_bytes(b)
  for kind,lock in locks.items():
   req(lock['name']=='natural-voice-v3-repair-'+kind,'different scoped artifact class')
   chosen=[a for a in m['artifacts'] if a['id']==lock['id']];req(len(chosen)==1,'missing exact official artifact id')

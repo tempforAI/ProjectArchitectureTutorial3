@@ -28,34 +28,37 @@ def join(g):
  p=[r['speech'].strip() for r in g]
  return ''.join(s if j==len(p)-1 or re.search(r'[，。！？；：,.!?;:…][”’」』]*$',s) else s+'。' for j,s in enumerate(p))
 class HistoricalCourseMap(dict):
- """Each accepted course-group geometry can carry different historical ordinals.
- Raw identity is bound to cue IDs/scene/actual text, while the candidate-cache
- context additionally binds the exact stored group ordinal."""
- def __init__(self):super().__init__();self.contexts={}
-def maps(course,lids,approved_erp=False):
+ """Stable source group + alternate immutable cue/word versions."""
+ def __init__(self):super().__init__();self.contexts={};self.versions={}
+ def get_version(self,lid,ids,sha=None,cue_sha=None):
+  vv=self.versions.get((lid,ids),[]);m=[q for q in vv if (sha is None or q[0]['capture_text_sha256']==sha) and (cue_sha is None or q[2]==cue_sha)]
+  need(m and len({(q[1],q[2]) for q in m})==1,'unknown or ambiguous text/caption version');return m[0]
+def maps(course,lids,approved_erp=False,speech_overrides=()):
  b=course.read_bytes();need(gitblob(b)=='eacdab96ae2583a4872f309f9b49fe6729fe13d7','wrong original public lesson text')
  ret=HistoricalCourseMap();cand={}
  for l in json.loads(b):
   lid=l['id']
   if lid not in lids:continue
-  rows=cue_rows(l,exactpairs);original=group_plan(rows);plans=[original]
-  if approved_erp and lid=='ch02-05-soa-esb':
-   # Only the user-selected immutable pilot's original samples may actually
-   # populate 2..5 and 6..9. Preserving this known geometry for resume is not
-   # permission to synthesize arbitrary replacements in their place.
-   need([[r['cue'] for r in gg] for gg in original[:2]]==[list(range(1,6)),list(range(6,11))],'unexpected ERP source layout')
-   plans.append([[rows[0]],rows[1:5],rows[5:9],[rows[9]]]+original[2:])
-  for plan in plans:
-   for n,g in enumerate(plan):
-    text=join(g);th=h(text.encode());ids=tuple(r['cue'] for r in g)
-    ctx={'id':lid,'group':n,'cues':list(ids),'scene':g[0]['scene'],'capture_text_sha256':th}
-    cue_src=key([{'cue':r['cue'],'text':r['speech'],'caption':r['caption']} for r in g])
-    if (lid,ids) in ret:need(ret[lid,ids][1:]==(text,cue_src),'conflicting source words across approved production plans')
-    else:ret[lid,ids]=(ctx,text,cue_src)
-    vv=ret.contexts.setdefault((lid,ids),[])
-    if ctx not in vv:vv.append(ctx)
-    for seed in (20270101,20270102):
-     ck=key([VOICE,text,{**ctx,'seed':seed}]);cand[ck]=(lid,ids,None,seed)
+  rows=cue_rows(l,exactpairs);versions=[rows];v=[x for x in speech_overrides if x['lesson']==lid]
+  if v:
+   copyrows=[dict(q) for q in rows];seen={}
+   for o in v:
+    ix=o['cue'];need(type(ix)is int and 1<=ix<=len(rows) and ix not in seen and rows[ix-1]['caption']==o['caption'] and rows[ix-1]['speech']==o['old_speech'] and isinstance(o['new_speech'],str) and 0<len(o['new_speech'].strip())<=512,'unverified original or duplicated historical pronunciation override')
+    seen[ix]=True;copyrows[ix-1]['speech']=o['new_speech']
+   versions.append(copyrows)
+  for vv in versions:
+   original=group_plan(vv);plans=[original]
+   if approved_erp and lid=='ch02-05-soa-esb':
+    need([[r['cue'] for r in gg] for gg in original[:2]]==[list(range(1,6)),list(range(6,11))],'unexpected ERP source layout')
+    plans.append([[vv[0]],vv[1:5],vv[5:9],[vv[9]]]+original[2:])
+   for plan in plans:
+    for n,g in enumerate(plan):
+     text=join(g);th=h(text.encode());ids=tuple(r['cue'] for r in g);ctx={'id':lid,'group':n,'cues':list(ids),'scene':g[0]['scene'],'capture_text_sha256':th}
+     cue_src=key([{'cue':r['cue'],'text':r['speech'],'caption':r['caption']} for r in g]);rr=(ctx,text,cue_src);k=(lid,ids)
+     if k not in ret:ret[k]=rr
+     if rr not in ret.versions.setdefault(k,[]):ret.versions[k].append(rr)
+     if ctx not in ret.contexts.setdefault(k,[]):ret.contexts[k].append(ctx)
+     for seed in (20270101,20270102):cand[key([VOICE,text,{**ctx,'seed':seed}])]=(lid,ids,None,seed)
  return ret,cand
 def pinned_plan(request,prior_bytes,official,paths):
  p=request.get('resume_from',{});batch=request['batch']
@@ -80,8 +83,9 @@ def allowed_variants(prev,lids,groups,cand):
  for v in old:
   lid=v['lesson'];ids=tuple(v['cues']);vs=v['settings_sha256'];k=(lid,ids,vs)
   need(lid in lids and (lid,ids) in groups and re.fullmatch(HEX,vs) and re.fullmatch(HEX,v['prior_pcm_sha256']) and v['seed'] in (20270101,20270102,20270103) and isinstance(v.get('reason'),str) and bool(v['reason']),'invalid recorded historical variant')
-  ctx,text,_=groups[lid,ids];need(ctx['capture_text_sha256']==v['text_sha256'] and (k not in out or out[k]==v),'variant text/duplicate differs');out[k]=v
+  ctx,text,_=groups.get_version(lid,ids,sha=v['text_sha256']);need(ctx['capture_text_sha256']==v['text_sha256'] and (k not in out or out[k]==v),'variant text/duplicate differs');out[k]=v
   for cc in groups.contexts[lid,ids]:
+   if cc['capture_text_sha256']!=v['text_sha256']:continue
    ck=key([VOICE,text,{**cc,'seed':v['seed'],'recovery_variant':vs}]);cand[ck]=(lid,ids,vs,v['seed'])
  return out
 def unpack_raw(b,name,lid,groups,permitted):
@@ -89,7 +93,7 @@ def unpack_raw(b,name,lid,groups,permitted):
   fs=z.infolist();need(sorted(p.filename for p in fs)==['meta.npy','pcm.npy'] and sum(p.file_size for p in fs)<50_000_000,'bad nested raw members')
  with np.load(io.BytesIO(b),allow_pickle=False) as z:
   m=json.loads(str(z['meta']));i=m['identity'];x=z['pcm'];ids=tuple(i['cues']);v=i['variant'];sig=None if v is None else v.get('settings_sha256')
-  need((lid,ids) in groups,'raw cue range not in original group plan');ctx,text,_=groups[lid,ids]
+  need((lid,ids) in groups,'raw cue range not in original group plan');ctx,text,_=groups.get_version(lid,ids,sha=i['text_sha256'])
   need(m['key']==name.split('.')[0]==key(i) and i['schema']=='raw-paragraph-pcm/1' and i['lesson']==lid and i['voice_lock']==VOICE and i['text_sha256']==ctx['capture_text_sha256'] and i['scene']==ctx['scene'],'raw not bound to exact voice/original group')
   controls=i['generation_controls'];need(set(controls)=={'seed'},'unrecognized provider controls')
   if v is None:need(controls['seed'] in (20270101,20270102),'unscoped alternative seed')
@@ -101,11 +105,15 @@ def unpack_raw(b,name,lid,groups,permitted):
   if lid=='ch02-05-soa-esb' and ids in ERP_SELECTED:
    need(v is None and controls['seed']==20270101 and (raw,edited)==ERP_SELECTED[ids],'regenerated or substituted audio in user-selected ERP excerpt')
   return (lid,ids,sig),dict(raw=raw,edited=edited,seed=controls['seed'],key=m['key'],samples=len(x))
-def restore(paths,official,request,prior_bytes,course,out):
+def restore(paths,official,request,prior_bytes,course,out,strict_source_dir=None):
  spec,prev,mi,alocks=pinned_plan(request,prior_bytes,official,paths);batch=request['batch'];lids=IDS[int(batch)*2:int(batch)*2+2]
  approved=prev.get('approved_erp_excerpt',{})
  include_erp=(isinstance(approved,dict) and approved.get('artifact_id')==18427716021 and approved.get('wav_sha256')=='4adb084d02f0e317984048ad7620104fb215ae3bf91323a32de8f732e39530da')
- groups,cmap=maps(course,lids,approved_erp=include_erp);valid=allowed_variants(prev,lids,groups,cmap)
+ groups,cmap=maps(course,lids,approved_erp=include_erp,speech_overrides=prev.get('speech_overrides',[]))
+ from strict_archive_variants import prepare,check_actual
+ history=prepare(paths['cache'],request,prev,groups,cmap,strict_source_dir)
+ historical={**prev,'known_prior_variants':[*prev.get('known_prior_variants',[]),*history['variants']]}
+ valid=allowed_variants(historical,lids,groups,cmap)
  need(not out.exists(),'fresh restore required');out.mkdir(parents=True,mode=0o700)
  raws={};choices={};alns={};takes={};restored={};selected=set()
  for kind,archive in paths.items():
@@ -122,19 +130,23 @@ def restore(paths,official,request,prior_bytes,course,out):
      if len(parts)<2 or parts[-2]!='candidate-take-cache':continue
      name=parts[-1];need(re.fullmatch(HEX+r'\.npz',name),'unknown candidate file');dest=out/'candidate-take-cache'/name
     need(dest not in selected and 0<i.file_size<100_000_000,'oversized/duplicate member');selected.add(dest);b=z.read(i)
+    if kind=='cache' and (lid,name) in history['incomplete_choice_names']:
+     dest=out/'quarantine-incomplete-selector'/lid/name;dest.parent.mkdir(parents=True,exist_ok=True)
+     with dest.open('xb') as f:f.write(b)
+     continue
     if kind=='debug':
      candidate(b,name);ck=name.split('.')[0];need(ck in cmap,'candidate does not belong to this actual text, group, voice and permitted seed')
      with np.load(io.BytesIO(b),allow_pickle=False) as q:takes[ck]=h(aspcm(q['samples'],int(q['rate'])).tobytes())
     elif re.fullmatch(HEX+r'\.raw\.npz',name):
      k,v=unpack_raw(b,name,lid,groups,valid);need(k not in raws,'duplicate raw for same controls');raws[k]=v
     elif re.fullmatch(HEX+r'\.alignment\.json',name):
-     ar=alignrec(b,name,lid);i2=json.loads(b)['identity'];ids=tuple(ar['cue_ids']);need((lid,ids) in groups and i2['cue_source_sha256']==groups[lid,ids][2] and i2['alignment_lock'] in alocks,'unrecognized historical alignment/source')
+     ar=alignrec(b,name,lid);i2=json.loads(b)['identity'];ids=tuple(ar['cue_ids']);need((lid,ids) in groups and groups.get_version(lid,ids,cue_sha=i2['cue_source_sha256']) and i2['alignment_lock'] in alocks,'unrecognized historical alignment/source')
      k=(lid,ids,i2['alignment_lock'],i2['actual_edited_pcm_sha256']);need(k not in alns,'duplicate alignment for exact PCM/algorithm');alns[k]=name
     elif re.fullmatch('choice-'+HEX+r'\.json',name):
-     c=json.loads(b);ids=tuple(c['cue_ids']);sig=c.get('repair_variant');need((lid,ids) in groups,'foreign choice cue range');ctx=groups[lid,ids][0]
+     c=json.loads(b);ids=tuple(c['cue_ids']);sig=c.get('repair_variant');need((lid,ids) in groups,'foreign choice cue range');ctx=groups.get_version(lid,ids,sha=c['text_sha256'])[0]
      ident={'voice_identity':VOICE,'text_sha256':ctx['capture_text_sha256'],'cues':list(ids),'policy':POLICY}
      if sig is not None:
-      a=valid.get((lid,ids,sig));need(a and c['selected_seed']==a['seed'] and c['repair_reason']==a['reason'],'choice is not an authorized published repair');ident['repair_variant']=sig
+      a=valid.get((lid,ids,sig));need(a and c['selected_seed']==a['seed'] and (c.get('repair_reason')==a['reason'] or ((lid,ids,sig) in history['auto_keys'] and c.get('reason')==a['reason'])),'choice is not an authorized published repair');ident['repair_variant']=sig
      else:need(c['selected_seed'] in (20270101,20270102),'unscoped choice seed')
      cans=c.get('candidates',[]);need(len(cans) in (1,2) and len({z['seed'] for z in cans})==len(cans) and
        c['policy']==POLICY and c['group'] in [cc['group'] for cc in groups.contexts[lid,ids]] and c['text_sha256']==ctx['capture_text_sha256'] and c['schema']=='actual-cadence-selection/1' and c['human_listened'] is False and
@@ -150,7 +162,7 @@ def restore(paths,official,request,prior_bytes,course,out):
   lid,ids,sig=k
   if sig is not None:
    prior=valid[k]['prior_pcm_sha256']
-   need(any(ok[0]==lid and ok[1]==ids and old['raw']==prior for ok,old in raws.items()),'archived superseded preimage lost')
+   need(any(ok[0]==lid and ok[1]==ids and old['raw']==prior for ok,old in raws.items()) or any(cmap[q][0]==lid and cmap[q][1]==ids and amt==prior for q,amt in takes.items()),'archived superseded preimage lost')
  for lid,ids,lock,d in alns:need(any(k[0]==lid and k[1]==ids and r['edited']==d for k,r in raws.items()),'alignment has no matching preserved edited PCM')
  for ck,d in takes.items():
   lid,ids,vs,seed=cmap[ck]
@@ -160,6 +172,7 @@ def restore(paths,official,request,prior_bytes,course,out):
  # Never silently forget a successful historical variant and thereby select the
  # old rejected audio. Future requests may supersede it only by naming *that*
  # latest actual prior PCM. Completed media reuse is handled separately.
+ verified_automatic=check_actual(history,raws,choices,takes,cmap,alns,groups,paths['debug'],out)
  active={(v['lesson'],tuple(v['cues'])):v for v in request.get('variants',[])}
  reqprev={(v['lesson'],tuple(v['cues'])):v for v in prev.get('variants',[])}
  for k,v in reqprev.items():
@@ -168,7 +181,7 @@ def restore(paths,official,request,prior_bytes,course,out):
    n=active.get(k);need(n is not None and (n==v or n.get('prior_pcm_sha256')==raw['raw']),'next request drops or wrongly supersedes a prior real variant')
  evidence={'schema':'v3-official-scoped-repair-restore/2','batch':batch,'source_run':PARENT_RUN,'source_sha':PARENT_SHA,'preimage_run':spec['run_id'],'preimage_sha':spec['source_sha'],
      'previous_request_git_blob':spec['previous_request_git_blob'],'artifacts':{k:{'id':m['id'],'bytes':m['size_in_bytes'],'digest':m['digest'],'restored':restored[k]} for k,m in mi.items()},
-     'voice_identity':VOICE,'counts':{'raw':len(raws),'choices':len(choices),'acoustic_alignments':len(alns),'candidate_takes':len(takes)},
+     'voice_identity':VOICE,'automatic_selections':verified_automatic,'quarantined_unmaterialized_choices':[list(v) for v in sorted(history['incomplete_choice_names'])],'counts':{'raw':len(raws),'choices':len(choices),'acoustic_alignments':len(alns),'candidate_takes':len(takes)},
      'per_lesson':{lid:{'raw_versions':[{'ids':list(k[1]),'variant':k[2],**v} for k,v in raws.items() if k[0]==lid],
                         'known_alignment_locks':sorted({k[2] for k in alns if k[0]==lid}),
                         'raw_without_alignment':[{'ids':list(k[1]),'variant':k[2],'raw':v['raw']} for k,v in raws.items() if k[0]==lid and not any(a[0]==lid and a[1]==k[1] and a[3]==v['edited'] for a in alns)]} for lid in lids},
@@ -177,6 +190,7 @@ def restore(paths,official,request,prior_bytes,course,out):
 def main():
  p=argparse.ArgumentParser(description=__doc__)
  for k in ('cache','debug','official-metadata','request','previous-request','course','out'):p.add_argument('--'+k,type=Path,required=True)
- a=p.parse_args();s=restore({'cache':a.cache,'debug':a.debug},json.loads(a.official_metadata.read_text())['artifacts'],json.loads(a.request.read_text()),a.previous_request.read_bytes(),a.course,a.out)
+ p.add_argument('--strict-source-dir',type=Path)
+ a=p.parse_args();s=restore({'cache':a.cache,'debug':a.debug},json.loads(a.official_metadata.read_text())['artifacts'],json.loads(a.request.read_text()),a.previous_request.read_bytes(),a.course,a.out,a.strict_source_dir or a.previous_request.parent)
  print(json.dumps({k:s[k] for k in ('source_run','source_sha','preimage_run','preimage_sha','batch','counts','new_tts_calls')}))
 if __name__=='__main__':main()

@@ -11,6 +11,7 @@ from paragraph_recovery import key
 from adaptive_cadence import profile,pcmsha,POLICY,violation
 from natural_voice_provider import reduce_excess_quiet
 from dual_speech_screen import review
+from direct_adjacent_repeat import anchored_repeat
 def need(ok,why):
     if not ok:raise ValueError(why)
 def pcmhash(x):
@@ -59,9 +60,10 @@ class ProvisionalRecognizer:
             raw="".join(t["token"].replace("@@","") for t in tokens if max(0.,a/rate-.065)<=t["onset"]<b/rate-.027)
             small=self.observe(y[a:min(len(y),b+round(.035*rate))],rate)
             flags=review(r["caption"],r["speech"],raw,small)
+            flags.extend(anchored_repeat(r["caption"],r["speech"],raw,small))
             if flags:hits.append({"cue":r["cue"],"caption":r["caption"],"paragraph_asr":raw,"independent_pcm_asr":small,"flags":flags})
         return {"screening_only":True,"human_listened":False,"high_priority_flags":sum(f["priority"]=="high" for h in hits for f in h["flags"]),"items":hits,"method":"Independent provisional PCM screen; final encoded AAC still requires the mandatory full dual-family check."}
-def select_verified(raw_provider,actual_aligner,preflight,small,bank_root,text,ctx,rows,selected_seed,locked_variant=False,prior_rejected=None):
+def select_verified(raw_provider,actual_aligner,preflight,small,bank_root,text,ctx,rows,selected_seed,locked_variant=False,prior_rejected=None,force_pace=False):
     """Try at most the fixed three same-voice seeds; never change the words.
     Existing explicitly targeted variant may be locked so its settings SHA is honored.
     """
@@ -82,7 +84,7 @@ def select_verified(raw_provider,actual_aligner,preflight,small,bank_root,text,c
             trials.append({**pid,"rejected":"strict real acoustic alignment","detail":str(err)});continue
         if dual["high_priority_flags"]>0:
             trials.append({**pid,"rejected":"provisional dual recognition flags","screen":dual});continue
-        if p["source_units"]>=POLICY["minimum_units_for_retry"] and not POLICY["review_min_units_per_second"]<=pace<=POLICY["review_max_units_per_second"]:
+        if (force_pace or p["source_units"]>=POLICY["minimum_units_for_retry"]) and not POLICY["review_min_units_per_second"]<=pace<=POLICY["review_max_units_per_second"]:
             trials.append({**pid,"rejected":"extreme contextual pace","screen":dual});continue
         trials.append({**pid,"accepted":True,"source":"verified historical measurement" if previous is not None else "fresh actual acoustic measurement","screen":dual})
         preflight.ready(y,rate,rows,cuts,ev)

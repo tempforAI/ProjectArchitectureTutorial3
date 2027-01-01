@@ -6,10 +6,10 @@ from paragraph_recovery import key,aspcm
 from restore_production_cache import PARENT_RUN,PARENT_SHA,REPO_ID,HEX,h,need,digest,alignrec
 from restore_repair_cache import VOICE,maps,allowed_variants,unpack_raw
 from natural_voice_batch import IDS
-KNOWN=('7595641804bcb5dad4d9985714e39a9fe9c51ea1854df9c2e55b3ae556b0c558','234c47d9ccd3d798d693393262a39be027f10cc40ce6b42d3f67c4efbeda9747','e9da167a421c0c118a149a07208aafaa77531c2762079ba2c66919ee2ec7dd25')
+KNOWN=('7595641804bcb5dad4d9985714e39a9fe9c51ea1854df9c2e55b3ae556b0c558','234c47d9ccd3d798d693393262a39be027f10cc40ce6b42d3f67c4efbeda9747','e9da167a421c0c118a149a07208aafaa77531c2762079ba2c66919ee2ec7dd25','d65dcd86b7858aeef3f23520756c5f8b2556722f3831f5e2e2d36532b7e8ef94')
 class OfficialAcousticIndex:
  @classmethod
- def from_zip(cls,archive,official,request,course,previous=None):
+ def from_zip(cls,archive,official,request,course,previous=None,verified_restore=None):
     """Supply official REST artifact rows, exact request, original course path.
     For repair archives, previous is the verified previous request's actual bytes.
     """
@@ -25,7 +25,11 @@ class OfficialAcousticIndex:
     can=[x for x in official if x['id']==lock['id']];need(len(can)==1,'artifact ID not unique');meta=can[0];wr=meta['workflow_run']
     need(meta['name']==lock['name']==name and not meta['expired'] and wr['id']==run and wr['head_sha']==source and wr['repository_id']==wr['head_repository_id']==REPO_ID and archive.is_file() and not archive.is_symlink() and archive.stat().st_size==meta['size_in_bytes']==lock['bytes'] and 'sha256:'+digest(archive)==meta['digest']==lock['digest'],'unverified official cache archive')
     flag=pv.get('approved_erp_excerpt',{});has_erp=isinstance(flag,dict) and flag.get('artifact_id')==18427716021 and flag.get('wav_sha256')=='4adb084d02f0e317984048ad7620104fb215ae3bf91323a32de8f732e39530da'
-    lids=IDS[int(batch)*2:int(batch)*2+2];groups,ca=maps(course,lids,approved_erp=has_erp);variants=allowed_variants(pv,lids,groups,ca);ix=cls();ix.by={};ix.orig={}
+    lids=IDS[int(batch)*2:int(batch)*2+2];groups,ca=maps(course,lids,approved_erp=has_erp,speech_overrides=pv.get('speech_overrides',[]))
+    if verified_restore and prior:
+        rr=json.loads((verified_restore/'cache-restore.json').read_text());need(rr['preimage_run']==run and rr['preimage_sha']==source and rr['batch']==batch and rr['artifacts']['cache']['id']==lock['id'] and rr['artifacts']['cache']['digest']==lock['digest'] and rr['voice_identity']==VOICE,'wrong official automatic evidence index')
+        vv=[x['variant'] for x in rr.get('automatic_selections',[])];pv={**pv,'known_prior_variants':[*pv.get('known_prior_variants',[]),*vv]}
+    variants=allowed_variants(pv,lids,groups,ca);ix=cls();ix.by={};ix.orig={}
     ix.origin={'official_artifact':lock['id'],'official_zip_sha256':meta['digest'][7:],'source_run':run,'source_git_commit':source,'batch':batch,'verified_voice_identity':VOICE,'timestamp_model_files':HASHES}
     raw=[];aa=[];seen=set()
     with zipfile.ZipFile(archive) as z:
@@ -38,7 +42,7 @@ class OfficialAcousticIndex:
             if re.fullmatch(HEX+r'\.raw\.npz',n):raw.append(unpack_raw(z.read(ent),n,lid,groups,variants))
             elif re.fullmatch(HEX+r'\.alignment\.json',n):
                 b=z.read(ent);alignrec(b,n,lid);ob=json.loads(b);i=ob['identity'];ids=tuple(i['cues']);ev=ob['evidence'];cuts=ev['cuts']
-                need(i['basis']==BASIS and i['rate']==24000 and i['cue_source_sha256']==groups[lid,ids][2] and i['alignment_lock'] in active and all(type(k)is int and k>=0 for k in cuts) and all(b1-a1>.15*24000 for a1,b1 in zip(cuts,cuts[1:])), 'old model, source or cuts differ')
+                need(i['basis']==BASIS and i['rate']==24000 and groups.get_version(lid,ids,cue_sha=i['cue_source_sha256']) and i['alignment_lock'] in active and all(type(k)is int and k>=0 for k in cuts) and all(b1-a1>.15*24000 for a1,b1 in zip(cuts,cuts[1:])), 'old model, source or cuts differ')
                 ts=ev['receipt']['token_timestamps'];need(all(isinstance(t['token'],str) and type(t['onset']) in (int,float) and t['onset']>=0 for t in ts) and all(a['onset']<=b['onset'] for a,b in zip(ts,ts[1:])),'bad original observed clock')
                 aa.append((lid,ids,i,ob,h(b),ent.filename))
             else:need(re.fullmatch('choice-'+HEX+r'\.json',n),'unknown bank member')

@@ -69,6 +69,9 @@ def restore(root,debug,metadata,batch,restored,request=None,previous=None):
             f=out/name;require(digest(f)==q['inputs'][k]['sha256'] and f.stat().st_size==q['inputs'][k]['bytes'],'previous measured file bytes differ')
         require(digest(out/(lid+'.contact.png'))==q['contact_sheet']['sha256'] and (out/(lid+'-poster.png')).read_bytes().startswith(b'\x89PNG\r\n\x1a\n'),'missing/mismatched visual artifacts')
         receipt['accepted'][lid]={'source_of_accepted_artifact':source['head_sha'],'from_run':source['id'],'from_artifact':meta['id'],'original_or_repair':origin,'materialized_variants':tuples,'files':{n:{'bytes':(out/n).stat().st_size,'sha256':digest(out/n),'original_entry':files[n].filename} for n in public_names(lid)},'duration_seconds':q['media']['durations_seconds']['format'],'source_cues_verified':len(rows),'high_priority_flags':0,'fresh_render':False}
+        from archived_auto_media_controls import bind
+        av=bind(restored,lid,request,out/(lid+'.speech.json'))
+        if av:receipt['accepted'][lid]['materialized_automatic_variants']=av
     stage.rename(base)
  dstmeta.write_text(json.dumps(receipt,indent=2,ensure_ascii=False)+'\n')
  print(json.dumps({'batch':batch,'debug_artifact':meta['id'],'actual_previous_source':source['head_sha'],'actual_previous_run':source['id'],'accepted_prior_lessons':list(receipt['accepted']),'skipped':receipt['skipped'],'fresh_render':False}))
@@ -84,10 +87,14 @@ def previous_media_proof(restored,lid,request):
  root=restored/'prior-dist'/lid;require(not root.is_symlink() and set(p['files'])==set(public_names(lid))==set(q.name for q in root.iterdir()),'wrong media count')
  for n,attrs in p['files'].items():
     f=root/n;require(f.is_file() and not f.is_symlink() and attrs['bytes']==f.stat().st_size and attrs['sha256']==digest(f),'previous verified file changed')
- return {k:p[k] for k in ('source_of_accepted_artifact','from_run','from_artifact','original_or_repair','materialized_variants','fresh_render')}
+ from archived_auto_media_controls import bind
+ av=bind(restored,lid,request,root/(lid+'.speech.json'))
+ if 'materialized_automatic_variants' in p:require(av==p['materialized_automatic_variants'],'automatic archived media proof changed')
+ return {**({'materialized_automatic_variants':av} if av else {}),**{k:p[k] for k in ('source_of_accepted_artifact','from_run','from_artifact','original_or_repair','materialized_variants','fresh_render')}}
 def main():
  p=argparse.ArgumentParser()
  for k in ('debug','metadata','restored'):p.add_argument('--'+k,type=Path,required=True)
  p.add_argument('--batch',required=True);p.add_argument('--request',type=Path);p.add_argument('--previous-request',type=Path);p.add_argument('--root',type=Path,default=Path.cwd())
  a=p.parse_args();restore(a.root,a.debug,json.loads(a.metadata.read_text())['artifacts'],a.batch,a.restored,read_json(a.request) if a.request else None,a.previous_request.read_bytes() if a.previous_request else None)
 if __name__=='__main__':main()
+

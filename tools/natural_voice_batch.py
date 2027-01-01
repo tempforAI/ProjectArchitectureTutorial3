@@ -177,6 +177,8 @@ def render_batch(root,batch,model_dir,asr_model,work,dist,resume=None,repair_req
     from resegment_alignment import with_strict_segmented_retry as with_local_retry
     from adaptive_cadence import choose,pcmsha,profile,violation,POLICY as CADENCE_POLICY
     from strict_group_recovery import PreflightAligner,ProvisionalRecognizer,select_verified,GroupRecoveryFailed
+    from strict_archive_variants import effective_variants
+    from scoped_group_split import apply_splits,verify_split_pace
     from official_acoustic_replay import OfficialAcousticIndex
     from approved_erp_excerpt import ApprovedERP
     from terminal_guard import apply_terminal_guard
@@ -186,7 +188,7 @@ def render_batch(root,batch,model_dir,asr_model,work,dist,resume=None,repair_req
     aligner=with_local_retry(ParaformerAnchorAligner(aligner_dir,threads=2));records=[]
     preflight=PreflightAligner(aligner);aligner.align=preflight.align
     small=ProvisionalRecognizer(asr_model)
-    ix=OfficialAcousticIndex.from_zip(locked/"cache.zip",read_json(locked/"artifacts.json")["artifacts"],repair,root/"course/lessons.json",(locked/"previous-request.json").read_bytes() if (locked/"previous-request.json").is_file() else None) if locked is not None else None
+    ix=OfficialAcousticIndex.from_zip(locked/"cache.zip",read_json(locked/"artifacts.json")["artifacts"],repair,root/"course/lessons.json",(locked/"previous-request.json").read_bytes() if (locked/"previous-request.json").is_file() else None,verified_restore=resume) if locked is not None else None
     approved=ApprovedERP(approved_dir/"approved-erp.zip",read_json(approved_dir/"artifacts.json")["artifacts"],root/"course/lessons.json") if approved_dir is not None else None
     voice_files=["tools/natural_worker.cpp","tools/natural_voice_provider.py","tools/adaptive_cadence.py","course/natural-voice-request.json"]
     voice_identity=key({p:digest(root/p) for p in voice_files})
@@ -218,10 +220,8 @@ def render_batch(root,batch,model_dir,asr_model,work,dist,resume=None,repair_req
             pause_receipts=[];cadence_receipts=[];strict_receipts=[];calls_before=len(actual_calls)
             variants={}
             if repair:
-                for item in repair.get("variants",[]):
-                    if item["lesson"]==lid:
-                        ids=tuple(item["cues"]);require(ids not in variants and item["seed"] in (20270101,20270102,20270103),"bad scoped redo")
-                        variants[ids]=item
+                variants=effective_variants(repair,rr,lid)
+                require(all(tuple(z["cues"])==ids and z["seed"] in (20270101,20270102,20270103) for ids,z in variants.items()),"bad scoped redo")
             active_pairs=pair_fn
             overrides=[x for x in (repair or {}).get("speech_overrides",[]) if x["lesson"]==lid]
             if overrides:
@@ -232,6 +232,7 @@ def render_batch(root,batch,model_dir,asr_model,work,dist,resume=None,repair_req
                 def active_pairs(beat):
                     return [(c,next((z["new_speech"] for z in overrides if c==z["caption"] and t==z["old_speech"]),t)) for c,t in pair_fn(beat)]
             rows=cue_rows(lesson,active_pairs);planned=group_plan(rows)
+            planned,strict_split_ids,split_notices=apply_splits(lid,rows,planned,repair or {},locked)
             if approved and lid=="ch02-05-soa-esb":
                 require([[r["cue"] for r in g] for g in planned[:2]]==[list(range(1,6)),list(range(6,11))],"approved ERP scene plan differs")
                 planned=[rows[:1],rows[1:5],rows[5:9],rows[9:10]]+planned[2:]
@@ -305,7 +306,7 @@ def render_batch(root,batch,model_dir,asr_model,work,dist,resume=None,repair_req
                     if variant:controls["recovery_variant"]=variant["settings_sha256"]
                     try:
                         raw_provider=(lambda t,c:exact_candidate(variant,t,ctx)) if variant and variant.get("reuse_existing_candidate") else restored_or_take
-                        raw,rate,selected_seed,strict=select_verified(raw_provider,aligner,preflight,small,bank.root,text,controls,group,choice["selected_seed"],locked_variant=bool(variant and variant.get("reuse_existing_candidate")),prior_rejected=[variant["prior_pcm_sha256"]] if variant else [])
+                        raw,rate,selected_seed,strict=select_verified(raw_provider,aligner,preflight,small,bank.root,text,controls,group,choice["selected_seed"],locked_variant=bool(variant and variant.get("reuse_existing_candidate")),prior_rejected=[variant["prior_pcm_sha256"]] if variant else [],force_pace=ids in strict_split_ids)
                     except GroupRecoveryFailed as e:
                         write_json(folder/("strict-failure-"+str(ctx["group"])+".json"),{"cue_ids":ctx["cues"],"trials":e.trials});raise
                     strict_receipts.append(strict)
@@ -321,7 +322,7 @@ def render_batch(root,batch,model_dir,asr_model,work,dist,resume=None,repair_req
                 held[ids]=(raw,rate,selected_seed,ctx["capture_text_sha256"])
                 raw,rate=raw_synth(text,{**ctx,"seed":selected_seed})
                 require(choice["policy"]==CADENCE_POLICY and choice["selected_raw_pcm16_sha256"]==pcmsha(raw) and choice["text_sha256"]==ctx["capture_text_sha256"],lid+" selected take receipt mismatch")
-                cadence_receipts.append(choice)
+                cadence_receipts.append({**choice,"group":ctx["group"],"prior_group_ordinal":choice["group"]} if choice["group"]!=ctx["group"] else choice)
                 final,pause=reduce_excess_quiet(raw,rate)
                 pause_receipts.append({"group":ctx["group"],"cues":ctx["cues"],**pause})
                 return final,rate
@@ -331,6 +332,7 @@ def render_batch(root,batch,model_dir,asr_model,work,dist,resume=None,repair_req
             speech_value["pause_processing"]=pause_receipts
             speech_value["cadence_selection"]=cadence_receipts
             speech_value["strict_group_recovery"]=strict_receipts
+            if split_notices:speech_value["scoped_semantic_split"]=verify_split_pace(speech_value,split_notices)
             speech_value["synthesis_calls_scope"]="Accepted continuous speech paragraphs; actual model calls, selected alternative takes and cache reuse are reported separately."
             speech_value["historical_candidate_takes"]=sum(len(r["candidates"]) for r in cadence_receipts)
             speech_value["actual_fresh_provider_calls"]=actual_calls[calls_before:]
