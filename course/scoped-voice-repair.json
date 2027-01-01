@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "original_run": 53205759817,
+  "original_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+  "batch": "05",
+  "artifacts": {
+    "cache": {
+      "id": 18429366412,
+      "name": "natural-voice-v3-cache-05",
+      "bytes": 15941148,
+      "digest": "sha256:91d1c560447de545027ccb209cf3107eefde5a26a1ed2542725dc8c9c9703d59"
+    },
+    "debug": {
+      "id": 18429690742,
+      "name": "natural-voice-v3-debug-05",
+      "bytes": 61064740,
+      "digest": "sha256:554aa635383dd14fc9131d22aea5eb8908a14bbebb4cb556f65d1329403bfafd"
+    }
+  },
+  "variants": [
+    {
+      "lesson": "ch02-10-evolution",
+      "cues": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "seed": 20270101,
+      "prior_pcm_sha256": "ace5b0bcd75551f12d4b428f23c3baafd982d087c024ea4fd849314c14c48856",
+      "text_sha256": "3b50e9342f1693ffb1311cb6a88bfdc847aa9781de003cb05a9818ecc8a1e400",
+      "reason": "Reuse the immutable archived primary-seed candidate; independent small recognition and unprompted Whisper preserve 无关, while the faster selected alternate is jointly mis-transcribed as 五官. No synthesis, speed change, or global gate relaxation.",
+      "reuse_existing_candidate": true,
+      "target_raw_pcm_sha256": "11c866b6968cd8b592bb02b0a06bf665a6400b37fa90fdac062aaab3115aff5a",
+      "candidate_take_key": "457b2aa6c5f2299b9557c6cc20cd67cdc6cd8209e96696b46a7025cc1aa7e4b6",
+      "settings_sha256": "4a58be2abbf5ad6b0aa525256fface609216f843e9c0034a0d97e240b18ff8e0"
+    }
+  ],
+  "diagnosis": "Reuse all verified original PCM/media; retry only failed contextual paragraphs with fixed user-approved same stock voice, enforce actual acoustic time, independent content and pace checks."
+}
