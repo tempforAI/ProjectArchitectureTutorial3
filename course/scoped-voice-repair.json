@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "original_run": 53205759817,
+  "original_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+  "batch": "11",
+  "artifacts": {
+    "cache": {
+      "id": 18428517762,
+      "name": "natural-voice-v3-cache-11",
+      "bytes": 11892669,
+      "digest": "sha256:f35fc46d21d6b1222e67e2239c4cd33366357439b84fdf413e3a463b9a56b2e4"
+    },
+    "debug": {
+      "id": 18429281879,
+      "name": "natural-voice-v3-debug-11",
+      "bytes": 30979846,
+      "digest": "sha256:c336a1fc4c13c076e6c92156b763e47427b3f52d046b4ae08c4e6286bd1e2545"
+    }
+  },
+  "variants": [
+    {
+      "lesson": "ch04-04-mysql-postgresql",
+      "cues": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "seed": 20270102,
+      "prior_pcm_sha256": "10361e936dbffca5ef4f0ad27a88d3ab8cddc1c293f6aed7dc556a3b10fe01c5",
+      "text_sha256": "06a57317e04869aa18e5dfd965057b355f7d0a5ea425e450b54942131c9dad8e",
+      "reason": "All three independent ASR views end at the middle of cue 57; the unchanged 18.16s take omits the two questions. Re-synthesize only this semantic group on the same stock Serena and original style, verify both questions against the actual output, keep all other existing raw audio.",
+      "settings_sha256": "978876bcebdfa028b88a714ebb1201fafa0fa112458d47f1b37ef393bc46e5e5"
+    }
+  ],
+  "diagnosis": "All three independent actual speech recognition families and repeated windows confirm the missing two final questions."
+}
