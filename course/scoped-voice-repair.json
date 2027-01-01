@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "original_run": 53205759817,
+  "original_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+  "batch": "12",
+  "artifacts": {
+    "cache": {
+      "id": 18429928569,
+      "name": "natural-voice-v3-cache-12",
+      "bytes": 28449639,
+      "digest": "sha256:cde977891248ed622d367315564ec42e1c2125e0ff7cfcce7330aa3ca6b8f878"
+    },
+    "debug": {
+      "id": 18430156364,
+      "name": "natural-voice-v3-debug-12",
+      "bytes": 91383062,
+      "digest": "sha256:255b7c9999af70ed55280a725e8b487b2bc7db12ee206bd8e1b1a429b6181b86"
+    }
+  },
+  "variants": [
+    {
+      "lesson": "ch04-07-nginx-gateway",
+      "cues": [
+        9,
+        10,
+        11
+      ],
+      "seed": 20270103,
+      "prior_pcm_sha256": "c699ae8276a489aee5e01be736582888b584d181e18e02ee059eed0d5f31efd0",
+      "text_sha256": "ad37f834119642284cea4531920002d607dfbb25625c9eb8c42d45aecee8382c",
+      "reason": "Both archived takes fall below the existing pacing gate in this specific mixed-language paragraph; retry only these complete cues with the user-approved stock Serena/style and seed 20270103, without global speed changes or relaxed content gates.",
+      "settings_sha256": "ca93fe5578f854b6b26bf948ad4dfaa1a6d7f2e2f7e89253deaffc7f07e7066f"
+    }
+  ],
+  "diagnosis": "Actual slower stock Serena takes in Nginx gateway acoustic paragraph; preserve MongoDB accepted media exact. Retry same utterance with same voice/style seed 20270103, do not relax content/pace validation."
+}
