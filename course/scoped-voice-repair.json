@@ -22,5 +22,31 @@
     "lesson": "ch02-02-layered",
     "cue": 60,
     "error": "unanchored cue onset 60; retain original PCM and require real two-window evidence, not an interpolated cue"
+  },
+  "resume_from": {
+    "run_id": 53208491442,
+    "source_sha": "ddf48520f59d25043b8336213b24bc51151af727",
+    "batch": "01",
+    "voice_identity": "974a4c7f5191d409108d41b6c4889fa3b0513ab7a636898ea6dc34426f514f25",
+    "previous_request_git_blob": "5c4919e419e733a9e52c5f53b351dfb27a3d4590",
+    "previous_request_sha256": "e0e3d66c536b0de247b8f704be11c595cea240622912caf5afa79547e72cc0d1",
+    "verified_alignment_locks": [
+      "7595641804bcb5dad4d9985714e39a9fe9c51ea1854df9c2e55b3ae556b0c558",
+      "e9da167a421c0c118a149a07208aafaa77531c2762079ba2c66919ee2ec7dd25"
+    ],
+    "artifacts": {
+      "cache": {
+        "id": 18430897614,
+        "name": "natural-voice-v3-repair-cache",
+        "bytes": 28201250,
+        "digest": "sha256:a6cd30477ec2d3eb894d8a54a2a800cbb50e96f518f8244d18c827ef21fc3bb4"
+      },
+      "debug": {
+        "id": 18429679922,
+        "name": "natural-voice-v3-repair-debug",
+        "bytes": 100806006,
+        "digest": "sha256:17b3bd68eeda7ca11a77012fd067d9715ce6d37b5186c410be2f91519a10033c"
+      }
+    }
   }
 }
