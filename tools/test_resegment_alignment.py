@@ -21,4 +21,13 @@ class U(unittest.TestCase):
     for span,step in ((12,5.6),(14.1,6.6)):
        w=windows(692870,24000,span,step);self.assertEqual(w[0][0],0);self.assertEqual(w[-1][1],692870)
        self.assertTrue(all(a1>b0 for (_,a1),(b0,_) in zip(w,w[1:])))
+ def test_archived_cue_requires_exact_pcm_and_speech_and_ids(self):
+    from resegment_alignment import archived_hint
+    from paragraph_recovery import key,aspcm,dig
+    a=(np.arange(24000,dtype=np.float32)%200)/32768
+    rows=[{'speech':'原来的句子','cue':7}];dg=dig(aspcm(a,24000).tobytes());lock={dg:((7,),key([rows[0]['speech']]),7,123)}
+    self.assertEqual(archived_hint(a,24000,rows,lock)['cue'],7)
+    self.assertIsNone(archived_hint(a+.000030517578125,24000,rows,lock))
+    self.assertIsNone(archived_hint(a,24000,[{'speech':'改动后的句子','cue':7}],lock))
+    self.assertIsNone(archived_hint(a,24000,[{'speech':'原来的句子','cue':8}],lock))
 if __name__=='__main__':unittest.main()

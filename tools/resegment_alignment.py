@@ -88,7 +88,26 @@ def resegment(x,rate,rows,target,engine):
     raise ValueError('no two full locally measured acoustic paths for cue '+str(target)+': '+str([t.get('rejected','unpaired') for t in trials]))
 
 
-def with_strict_segmented_retry(base):
+# A whole-paragraph ASR truncation can make a previously observed failed cue
+# number disappear. Only grant that diagnostic seed to the identical already
+# archived PCM, exact contiguous cue IDs AND immutable per-cue source speech.
+# This authorizes attempting strict two-window proof, not a pass.
+OBSERVED_FAILED_GROUPS={
+ 'cc0dfc0f2e1cab7a5053b9fd437f3297bc490eb2b7f0aa13408e5e1316583512':((12,13,14,15,16),'cccd70bb02066b9b720259a0c8e485ebdf6e92adeb91e141f70286c6306c74bf',15,18428132478),
+ '6d5adc48b43014aa7f1762ae2d1089f684c20702fb2a2b7c5f623dd423f05b89':((28,29,30,31,32),'760bdb7c2ed0090a6ad301a231f6b20b7f596983f4dc01e8f124affc51279790',31,18427059901),
+ 'ae293558a4f77e467372ce3d6193514b03baa7e9cb537694387399dd26e7a8bc':((57,58,59,60),'381fb1ccccf17eb7d26009e96e2e04ae2854d0ac329378e7a8ce3eb3784413f3',60,18430897614,53208491442),
+ 'e03724579e2d69208f3fa2ea8d535b0cae0e596602f0f262175e0cad0cd6ce81':((33,34,35,36,37,38),'2f3a361c9b2368f666fc1ed9c5e85e0e9b547219c5485cb41724cb7beb56b0f4',37,18429190441)}
+def archived_hint(x,rate,rows,approved=None):
+    from paragraph_recovery import aspcm,dig,key
+    if rate!=24000:return None
+    digest=dig(aspcm(x,rate).tobytes())
+    spec=(OBSERVED_FAILED_GROUPS if approved is None else approved).get(digest)
+    if not spec:return None
+    ids=tuple(r['cue'] for r in rows)
+    if ids!=tuple(spec[0]) or spec[1]!=key([r['speech'] for r in rows]) or spec[2] not in ids:return None
+    return {'cue':spec[2],'original_cache_artifact':spec[3],'original_run':(spec[4] if len(spec)>4 else 53205759817),'actual_edited_pcm_sha256':digest,
+        'exact_speech_inventory_sha256':spec[1],'scope':'prior count only locates the disputed cue; the actual current PCM still needs two strict full reconstructions'}
+def with_strict_segmented_retry(base,approved_hints=None):
     """Install on a freshly verified real ParaformerAnchorAligner in place of
     with_local_retry(). Ordinary successful full-paragraph and prior 2-window
     recoveries are unchanged. Only a named original failed cue can invoke
@@ -101,15 +120,20 @@ def with_strict_segmented_retry(base):
         tok,ts=base.observe(x,rate)
         try:return acoustic_boundaries(rows,tok,ts,len(x),rate,x)
         except ValueError as error:
-            msg=str(error);m=re.search(r'\bcue ([0-9]+)$',msg)
-            if not m:raise
-            idx=next((j for j,r in enumerate(rows) if r['cue']==int(m[1])),None)
+            msg=str(error);m=re.search(r'\bcue (?:onset )?([0-9]+)$',msg);hint=None
+            if m:target=int(m[1])
+            else:
+                hint=archived_hint(x,rate,rows,approved_hints)
+                if not hint:raise
+                target=hint['cue']
+            idx=next((j for j,r in enumerate(rows) if r['cue']==target),None)
             if idx is None:raise
         local_error='not an internal cut'
         if idx:
             try:return repair_one(x,rate,rows,tok,ts,idx,base)
             except ValueError as e:local_error=str(e)
-        cuts,receipt=resegment(x,rate,rows,int(m[1]),base)
+        cuts,receipt=resegment(x,rate,rows,target,base)
+        if hint:receipt['strict_overlap_redecode']['archived_failed_cue_locator']=hint
         receipt['strict_overlap_redecode']['failed_original_full_pass']=msg
         receipt['strict_overlap_redecode']['failed_standard_local_retry']=local_error
         return cuts,receipt
