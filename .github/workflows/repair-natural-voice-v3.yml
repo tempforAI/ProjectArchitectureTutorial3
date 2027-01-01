@@ -38,13 +38,26 @@ jobs:
           READ_ACTIONS_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          "$RUNNER_TEMP/v3-venv/bin/python" -B tools/download_locked_voice_artifacts.py --request course/scoped-voice-repair.json --out "$RUNNER_TEMP/locked-preimage"
+          PY="$RUNNER_TEMP/v3-venv/bin/python"
+          if "$PY" -c 'import json,sys;sys.exit(0 if json.load(open("course/scoped-voice-repair.json")).get("resume_from") else 1)'; then
+            "$PY" -B tools/download_repair_voice_artifacts.py --request course/scoped-voice-repair.json --out "$RUNNER_TEMP/locked-preimage"
+          else
+            "$PY" -B tools/download_locked_voice_artifacts.py --request course/scoped-voice-repair.json --out "$RUNNER_TEMP/locked-preimage"
+          fi
+          if "$PY" -c 'import json,sys;sys.exit(0 if json.load(open("course/scoped-voice-repair.json")).get("approved_erp_excerpt") else 1)'; then
+            "$PY" -B tools/download_approved_erp.py --out "$RUNNER_TEMP/approved-erp"
+          fi
       - name: Restore exact raw paragraph audio and existing alignment evidence
         run: |
           set -euo pipefail
           BATCH=$("$RUNNER_TEMP/v3-venv/bin/python" -c 'import json;print(json.load(open("course/scoped-voice-repair.json"))["batch"])')
-          "$RUNNER_TEMP/v3-venv/bin/python" -B tools/restore_production_cache.py --batch "$BATCH" --cache "$RUNNER_TEMP/locked-preimage/cache.zip" --debug "$RUNNER_TEMP/locked-preimage/debug.zip" --official-metadata "$RUNNER_TEMP/locked-preimage/artifacts.json" --out "$RUNNER_TEMP/restored-voice"
-          "$RUNNER_TEMP/v3-venv/bin/python" -B tools/restore_voice_partial_media.py --batch "$BATCH" --debug "$RUNNER_TEMP/locked-preimage/debug.zip" --metadata "$RUNNER_TEMP/locked-preimage/artifacts.json" --restored "$RUNNER_TEMP/restored-voice"
+          PY="$RUNNER_TEMP/v3-venv/bin/python"
+          if test -f "$RUNNER_TEMP/locked-preimage/previous-request.json"; then
+            "$PY" -B tools/restore_repair_cache.py --request course/scoped-voice-repair.json --cache "$RUNNER_TEMP/locked-preimage/cache.zip" --debug "$RUNNER_TEMP/locked-preimage/debug.zip" --previous-request "$RUNNER_TEMP/locked-preimage/previous-request.json" --official-metadata "$RUNNER_TEMP/locked-preimage/artifacts.json" --course course/lessons.json --out "$RUNNER_TEMP/restored-voice"
+          else
+            "$PY" -B tools/restore_production_cache.py --batch "$BATCH" --cache "$RUNNER_TEMP/locked-preimage/cache.zip" --debug "$RUNNER_TEMP/locked-preimage/debug.zip" --official-metadata "$RUNNER_TEMP/locked-preimage/artifacts.json" --out "$RUNNER_TEMP/restored-voice"
+            "$PY" -B tools/restore_voice_partial_media.py --batch "$BATCH" --debug "$RUNNER_TEMP/locked-preimage/debug.zip" --metadata "$RUNNER_TEMP/locked-preimage/artifacts.json" --restored "$RUNNER_TEMP/restored-voice"
+          fi
       - name: Build pinned same voice and actual recognizer if new narration is needed
         run: '"$RUNNER_TEMP/v3-venv/bin/python" -B tools/natural_voice_batch.py model --destination "$RUNNER_TEMP/v3-model"'
       - name: Resume only specified batch from verified paragraph preimages
@@ -52,7 +65,9 @@ jobs:
         run: |
           set -euo pipefail
           BATCH=$("$RUNNER_TEMP/v3-venv/bin/python" -c 'import json;print(json.load(open("course/scoped-voice-repair.json"))["batch"])')
-          "$RUNNER_TEMP/v3-venv/bin/python" -B tools/natural_voice_batch.py render --batch "$BATCH" --model "$RUNNER_TEMP/v3-model" --asr-model "$RUNNER_TEMP/v3-model/sherpa-onnx-paraformer-zh-small-2024-03-09" --work "$RUNNER_TEMP/v3-render" --dist "$GITHUB_WORKSPACE/dist" --resume "$RUNNER_TEMP/restored-voice" --repair course/scoped-voice-repair.json
+          ARGS=()
+          if test -d "$RUNNER_TEMP/approved-erp"; then ARGS+=(--approved-dir "$RUNNER_TEMP/approved-erp"); fi
+          "$RUNNER_TEMP/v3-venv/bin/python" -B tools/natural_voice_batch.py render --locked "$RUNNER_TEMP/locked-preimage" "${ARGS[@]}" --batch "$BATCH" --model "$RUNNER_TEMP/v3-model" --asr-model "$RUNNER_TEMP/v3-model/sherpa-onnx-paraformer-zh-small-2024-03-09" --work "$RUNNER_TEMP/v3-render" --dist "$GITHUB_WORKSPACE/dist" --resume "$RUNNER_TEMP/restored-voice" --repair course/scoped-voice-repair.json
       - name: Retain successful scoped repair media manifest
         if: steps.render.outcome == 'success'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
