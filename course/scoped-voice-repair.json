@@ -27,12 +27,55 @@
         57,
         58
       ],
+      "seed": 20270103,
+      "prior_pcm_sha256": "edf4318bd8e4147c420da4b68e4002b3a854fe8458aae00adb10607a412573fb",
+      "text_sha256": "06a57317e04869aa18e5dfd965057b355f7d0a5ea425e450b54942131c9dad8e",
+      "reason": "Seed 1 lost the two final database-check questions; seed 2 restored them but pronounces 查一人的 as 查啊爱人的 in the actual final AAC. Large in-paragraph and small final-cue recognition agree; independent Whisper reports 查，艾人的. Try seed 3 only on the same original 54-58 group without changing the actual ERP voice or removing the question. Do not conflate other ASR-only database names with confirmed defects.",
+      "settings_sha256": "73ea741515241dbe96c96ffe485959ab59adf25a34c9096a99f3e6a6498338dd"
+    }
+  ],
+  "diagnosis": "All three independent actual speech recognition families and repeated windows confirm the missing two final questions.",
+  "resume_from": {
+    "run_id": 53208624582,
+    "source_sha": "acb8ebc7c2a280b166eb9c1cd5c49c002c71a582",
+    "batch": "11",
+    "voice_identity": "974a4c7f5191d409108d41b6c4889fa3b0513ab7a636898ea6dc34426f514f25",
+    "previous_request_git_blob": "f2cccbebdb0abb87e87c2014158c60d0a91b8104",
+    "previous_request_sha256": "1bbffb6600a9cc8396c39dde51f254f3af4b6be7ba37ea301700bc4693240854",
+    "verified_alignment_locks": [
+      "7595641804bcb5dad4d9985714e39a9fe9c51ea1854df9c2e55b3ae556b0c558",
+      "e9da167a421c0c118a149a07208aafaa77531c2762079ba2c66919ee2ec7dd25"
+    ],
+    "artifacts": {
+      "cache": {
+        "id": 18428859584,
+        "name": "natural-voice-v3-repair-cache",
+        "bytes": 23743445,
+        "digest": "sha256:553221a3f8fd6091e8130992e1ed3ca139804f4ef1343b4bad41c05cf299e590"
+      },
+      "debug": {
+        "id": 18428679887,
+        "name": "natural-voice-v3-repair-debug",
+        "bytes": 81029548,
+        "digest": "sha256:ba71620220c74d1d8b541337115030513eea0ddc4a2257ffd0e17633313fcd7b"
+      }
+    }
+  },
+  "known_prior_variants": [
+    {
+      "lesson": "ch04-04-mysql-postgresql",
+      "cues": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
       "seed": 20270102,
       "prior_pcm_sha256": "10361e936dbffca5ef4f0ad27a88d3ab8cddc1c293f6aed7dc556a3b10fe01c5",
       "text_sha256": "06a57317e04869aa18e5dfd965057b355f7d0a5ea425e450b54942131c9dad8e",
       "reason": "All three independent ASR views end at the middle of cue 57; the unchanged 18.16s take omits the two questions. Re-synthesize only this semantic group on the same stock Serena and original style, verify both questions against the actual output, keep all other existing raw audio.",
       "settings_sha256": "978876bcebdfa028b88a714ebb1201fafa0fa112458d47f1b37ef393bc46e5e5"
     }
-  ],
-  "diagnosis": "All three independent actual speech recognition families and repeated windows confirm the missing two final questions."
+  ]
 }
