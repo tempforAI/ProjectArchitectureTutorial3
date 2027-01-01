@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "original_run": 53205759817,
+  "original_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+  "batch": "01",
+  "artifacts": {
+    "cache": {
+      "id": 18429735141,
+      "name": "natural-voice-v3-cache-01",
+      "bytes": 12737781,
+      "digest": "sha256:f414ea38315da2074de706264be17dd8edbc4fbc41f1de2d96c390ee09fe0f53"
+    },
+    "debug": {
+      "id": 18429282067,
+      "name": "natural-voice-v3-debug-01",
+      "bytes": 33783046,
+      "digest": "sha256:7c782e7067d35fd4f23e66cf999361b4c63410791fe99cb6d040305297e19df1"
+    }
+  },
+  "variants": [],
+  "diagnosis": {
+    "lesson": "ch02-02-layered",
+    "cue": 60,
+    "error": "unanchored cue onset 60; retain original PCM and require real two-window evidence, not an interpolated cue"
+  }
+}
