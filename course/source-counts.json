@@ -1,0 +1,170 @@
+{
+  "ch02-01-monolith": {
+    "han": 1072,
+    "cues": 69
+  },
+  "ch02-03-modular-monolith": {
+    "han": 1123,
+    "cues": 77
+  },
+  "ch01-methodology": {
+    "han": 1761,
+    "cues": 112
+  },
+  "ch02-04-hexagonal-clean": {
+    "han": 1112,
+    "cues": 76
+  },
+  "ch02-06-microservices": {
+    "han": 1170,
+    "cues": 75
+  },
+  "ch02-02-layered": {
+    "han": 1075,
+    "cues": 75
+  },
+  "ch02-05-soa-esb": {
+    "han": 1083,
+    "cues": 77
+  },
+  "ch02-11-decision-tree": {
+    "han": 1036,
+    "cues": 72
+  },
+  "ch02-08-cqrs-event-sourcing": {
+    "han": 1250,
+    "cues": 83
+  },
+  "ch02-07-event-driven": {
+    "han": 1152,
+    "cues": 78
+  },
+  "ch03-02-solid": {
+    "han": 1036,
+    "cues": 72
+  },
+  "ch03-01-cohesion-coupling": {
+    "han": 1084,
+    "cues": 76
+  },
+  "ch02-09-serverless": {
+    "han": 992,
+    "cues": 73
+  },
+  "ch02-10-evolution": {
+    "han": 1319,
+    "cues": 85
+  },
+  "ch04-01-redis": {
+    "han": 1563,
+    "cues": 113
+  },
+  "ch03-04-when-to-use-patterns": {
+    "han": 897,
+    "cues": 56
+  },
+  "ch03-06-module-layers": {
+    "han": 1118,
+    "cues": 77
+  },
+  "ch03-05-ddd-tactical": {
+    "han": 1023,
+    "cues": 61
+  },
+  "ch03-07-decision-tree": {
+    "han": 969,
+    "cues": 62
+  },
+  "ch04-02-kafka": {
+    "han": 1015,
+    "cues": 68
+  },
+  "ch03-03-design-patterns": {
+    "han": 1347,
+    "cues": 88
+  },
+  "ch04-06-mongodb": {
+    "han": 862,
+    "cues": 59
+  },
+  "ch04-08-nacos-consul": {
+    "han": 1089,
+    "cues": 74
+  },
+  "ch04-09-docker-kubernetes": {
+    "han": 1145,
+    "cues": 84
+  },
+  "ch04-03-rabbitmq-rocketmq": {
+    "han": 949,
+    "cues": 70
+  },
+  "ch04-07-nginx-gateway": {
+    "han": 1266,
+    "cues": 89
+  },
+  "ch04-04-mysql-postgresql": {
+    "han": 882,
+    "cues": 60
+  },
+  "ch04-05-elasticsearch": {
+    "han": 814,
+    "cues": 59
+  },
+  "ch05-04-distributed-transactions": {
+    "han": 1227,
+    "cues": 83
+  },
+  "ch05-01-cap-base": {
+    "han": 1038,
+    "cues": 71
+  },
+  "ch05-05-rate-limit-circuit-breaker": {
+    "han": 1303,
+    "cues": 81
+  },
+  "ch05-03-idempotency": {
+    "han": 1339,
+    "cues": 81
+  },
+  "ch04-10-observability": {
+    "han": 1195,
+    "cues": 88
+  },
+  "ch05-02-cache-consistency": {
+    "han": 1075,
+    "cues": 71
+  },
+  "ch04-11-tool-selection": {
+    "han": 1041,
+    "cues": 74
+  },
+  "ch06-01-day-one-monolith": {
+    "han": 1108,
+    "cues": 73
+  },
+  "ch06-02-add-redis": {
+    "han": 1079,
+    "cues": 81
+  },
+  "ch06-04-microservices": {
+    "han": 1116,
+    "cues": 74
+  },
+  "ch06-03-add-kafka": {
+    "han": 1085,
+    "cues": 79
+  },
+  "ch06-05-big-sale": {
+    "han": 998,
+    "cues": 70
+  },
+  "ch06-06-retrospective": {
+    "han": 818,
+    "cues": 58
+  },
+  "ch05-06-distributed-id-lock": {
+    "han": 1166,
+    "cues": 85
+  }
+}
