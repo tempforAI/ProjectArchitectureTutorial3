@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "original_run": 53205759817,
+  "original_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+  "batch": "04",
+  "artifacts": {
+    "cache": {
+      "id": 18429970324,
+      "name": "natural-voice-v3-cache-04",
+      "bytes": 16931030,
+      "digest": "sha256:992f56dabb4eb02735c01d129c11904c15947a44726e25d597f8bbf5b69c2c19"
+    },
+    "debug": {
+      "id": 18428743043,
+      "name": "natural-voice-v3-debug-04",
+      "bytes": 62381155,
+      "digest": "sha256:e765bc5a87294a292721d62396273d3c893db9a35b1fbb36154f7154429802a2"
+    }
+  },
+  "variants": [
+    {
+      "lesson": "ch02-08-cqrs-event-sourcing",
+      "cues": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "seed": 20270102,
+      "prior_pcm_sha256": "d3b4fb00a0ff537c7676c2cdec24f316b95892d8015587f167ea77c2e1a7b072",
+      "text_sha256": "f25833f7418c0a139cb6ded71be472410950feffba4431f2117a24f526cfdae1",
+      "reason": "Both Paraformer routes and independent unprompted Whisper fail to recover the explicit 一 in 当前那一行; preserve exact script and semantic meaning, and retry only this complete paragraph with seed 20270102 rather than weakening the numeric gate.",
+      "settings_sha256": "3faabecfc51316c33392422ba89255e6da0c598b29eba74be577b183458f9616"
+    },
+    {
+      "lesson": "ch02-08-cqrs-event-sourcing",
+      "cues": [
+        12,
+        13,
+        14
+      ],
+      "seed": 20270101,
+      "prior_pcm_sha256": "7cfea6d68be7b781e3384c4a4dea7de9496f2247ee4e0f6a1216009149622721",
+      "text_sha256": "00ee3f3561833cd572d40fd4d4b3d22beab3af34a077f5eee00c9e3472c8895b",
+      "reason": "Narrow spoken spelling of CQRS in verified unclear term; preserve source caption, knowledge and all other voice parameters.",
+      "settings_sha256": "844cc27db2869f1abe1e47cd5c6b47cffb80018f860faa2ac1917f9e303ed70b"
+    }
+  ],
+  "speech_overrides": [
+    {
+      "lesson": "ch02-08-cqrs-event-sourcing",
+      "cue": 12,
+      "caption": "这叫命令与查询职责分离，缩写屏幕写作 CQRS。",
+      "old_speech": "这叫命令与查询职责分离，缩写屏幕写作 CQRS。",
+      "new_speech": "这叫命令与查询职责分离，缩写屏幕写作 C Q R S。"
+    }
+  ],
+  "diagnosis": "Reuse all verified original PCM/media; retry only failed contextual paragraphs with fixed user-approved same stock voice, enforce actual acoustic time, independent content and pace checks."
+}

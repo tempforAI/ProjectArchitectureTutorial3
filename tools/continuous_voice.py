@@ -251,14 +251,16 @@ def cached_synthesizer(fn,folder,signature):
 
 def stamp(sample,rate):
     ms=round(sample*1000/rate);return f"{ms//3600000:02}:{ms//60000%60:02}:{ms//1000%60:02},{ms%1000:03}"
-def narrate(lesson,synthesizer,aligner,work,*,model,speaker,pair_fn=raw_pairs,target=95,cap=152,max_cues=7):
+def narrate(lesson,synthesizer,aligner,work,*,model,speaker,pair_fn=raw_pairs,target=95,cap=152,max_cues=7,planned_groups=None):
     """synthesizer(text,context)->(mono float [-1,1] or signed PCM16 array,rate).
     Caller owns provider provenance and its chosen voice. No music or external audio sources.
     """
     work=Path(work);work.mkdir(exist_ok=True,parents=True)
     lid=lesson["id"];outputs=[work/"speech.wav",work/"timing.json",work/(lid+".srt"),work/(lid+".speech.json")]
     need(all(not p.exists() for p in outputs),"voice outputs already exist")
-    rows=cue_rows(lesson,pair_fn);grouped=group_plan(rows,target=target,cap=cap,max_cues=max_cues);records=[];lines=[];parts=[];pos=0;rate=None
+    rows=cue_rows(lesson,pair_fn);grouped=group_plan(rows,target=target,cap=cap,max_cues=max_cues) if planned_groups is None else planned_groups
+    need(all(isinstance(g,list) and g for g in grouped) and [r for group in grouped for r in group]==rows,"explicit grouping altered or omitted a reviewed cue")
+    records=[];lines=[];parts=[];pos=0;rate=None
     for gi,group in enumerate(grouped):
         # Preserve original internal punctuation and let synthesizer decide its phrasing.
         parts_text=[r["speech"].strip() for r in group];text="".join((s if j==len(group)-1 or re.search(r'[，。！？；：,.!?;:…][”’」』]*$',s) else s+"。") for j,s in enumerate(parts_text))
