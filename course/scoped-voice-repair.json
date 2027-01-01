@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "original_run": 53205759817,
+  "original_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+  "batch": "16",
+  "artifacts": {
+    "cache": {
+      "id": 18427334961,
+      "name": "natural-voice-v3-cache-16",
+      "bytes": 16480704,
+      "digest": "sha256:292559f22019025ef9082688b60d5455f496e3f67cf813f3130181091a00447e"
+    },
+    "debug": {
+      "id": 18428222800,
+      "name": "natural-voice-v3-debug-16",
+      "bytes": 54790848,
+      "digest": "sha256:b78f356a7895e4b20ccea7a41bd397d450246bdefb4f53551f93dde2cb005a77"
+    }
+  },
+  "variants": [
+    {
+      "lesson": "ch05-03-idempotency",
+      "cues": [
+        53,
+        54,
+        55,
+        56
+      ],
+      "seed": 20270102,
+      "prior_pcm_sha256": "628ffb063f1f7948a7d74845d5184193ce635b9d3c462d7b57d5a9a06946d38c",
+      "text_sha256": "412f589dbc50bc0c77571edeb563f89c911e39790e1c9b80ce6cdfec000247b7",
+      "reason": "Three independent recognition families confirm that the generated group omits 没必要拥有相同寿命; preserve all other paragraphs and retry the same voice with seed 20270102.",
+      "settings_sha256": "b24d911e0bed5f3b74b39b52d49fdaabc38c0e892d875cad1fff0d0b7c4876ff"
+    }
+  ],
+  "diagnosis": "Completed video and original PCM both omit the nine-character semantic qualifier; verified by three independent recognizer families."
+}
