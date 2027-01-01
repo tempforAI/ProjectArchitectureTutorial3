@@ -1,0 +1,202 @@
+{
+  "schema": 1,
+  "pilot_source": "241cd9729f730a51985969eaa419ca4f50a847b0",
+  "source_run": 53132433068,
+  "review_workflow_source": "25bf732cc71afca23c4f1c65fd343b099fdd496e",
+  "pilot_only": true,
+  "not_final_course": true,
+  "archive_hash_basis": "Official artifact metadata; actual extracted media independently match original QA hashes",
+  "full_av_decodes": 2,
+  "human_listened": false,
+  "items": [
+    {
+      "id": "ch01-methodology",
+      "seconds": 521.208333,
+      "sample_clock_seconds": 521.17375,
+      "cues": 105,
+      "high_review_count": 1,
+      "raw_character_error_rate": 0.0503,
+      "full_av_decode": true,
+      "files": {
+        "ch01-methodology.mp4": {
+          "sha256": "9725c6db3d8dd7d2287611936c8abfe12209ddd3802de2dcfa7668a85f546b9f",
+          "bytes": 10561414
+        },
+        "ch01-methodology.srt": {
+          "sha256": "b2e705ddd61dd866841c4ea76b442ab416a91f1ff950741d8ce272a9dc2be438",
+          "bytes": 10511
+        },
+        "ch01-methodology.qa.json": {
+          "sha256": "85fe3ec5579659a627bcdb7995112cd9145ab2ddc00bd6629523b5b2d6abb7d9",
+          "bytes": 35227
+        },
+        "ch01-methodology.asr.json": {
+          "sha256": "2d25c203d7207b9d00138f5ce167c74769bce3648e32bef1152b7ccf51bfd41f",
+          "bytes": 27399
+        },
+        "ch01-methodology.contact.png": {
+          "sha256": "180d792a651be33cbc169e807f8125f457cdef2df4e941de94d3d779fbdf9310",
+          "bytes": 392030
+        },
+        "ch01-methodology-poster.png": {
+          "sha256": "39b94a7eeb9d7a748e7a2aafffe7987ad9492a313ee5fe6881bc8abe4ab0c343",
+          "bytes": 82548
+        },
+        "ch01-methodology.timing.json": {
+          "sha256": "11dd8232d77aa2c4be4c68d21c3b0f025654cf0e5c6a87f18ca1012bd482c45d",
+          "bytes": 37063
+        }
+      },
+      "high_review_cues": [
+        {
+          "cue": 80,
+          "caption": "每项方案打分一到五，把得分乘它的权重，再相加。",
+          "recognized": "为向方按打分一到五把他分成他的权重再相加",
+          "chars": 20,
+          "edits": 6
+        }
+      ],
+      "human_listened": false
+    },
+    {
+      "id": "ch04-01-redis",
+      "seconds": 502.791667,
+      "sample_clock_seconds": 502.7674583333333,
+      "cues": 112,
+      "high_review_count": 14,
+      "raw_character_error_rate": 0.1001,
+      "full_av_decode": true,
+      "files": {
+        "ch04-01-redis.mp4": {
+          "sha256": "44490f430b1e6f446432b0dfa98a3bf96e40e54d0b84580b4ed0151d24f29751",
+          "bytes": 9949896
+        },
+        "ch04-01-redis.srt": {
+          "sha256": "0262bd0664967c763806cfe4b6e3f85a6fd9d3cf339f18bd2dd6111b61178f66",
+          "bytes": 10351
+        },
+        "ch04-01-redis.qa.json": {
+          "sha256": "071f4a2052202f03d9b5326b463245aff982919150ee020f95a90a4d6063e030",
+          "bytes": 37279
+        },
+        "ch04-01-redis.asr.json": {
+          "sha256": "b9f32f85a7015ae410352562732cbfbe6e3dcc079f9e605e39a1b6e6def9e88a",
+          "bytes": 27472
+        },
+        "ch04-01-redis.contact.png": {
+          "sha256": "f3b397ac5430b41097ff69443e4c82ab92faef13b83f92b19b6a663a9e7a2cb0",
+          "bytes": 381465
+        },
+        "ch04-01-redis-poster.png": {
+          "sha256": "5a9995168e2f389102fbe7591be5763d9237ab1a4cc40acc305915e9d7ff867a",
+          "bytes": 88637
+        },
+        "ch04-01-redis.timing.json": {
+          "sha256": "a2ada3e604b3b008026addefee8921c927d15d80ce831f0cef73b57728d308eb",
+          "bytes": 37762
+        }
+      },
+      "high_review_cues": [
+        {
+          "cue": 9,
+          "caption": "它哪天清空了，正式账还要对得上。",
+          "recognized": "他那天晴空了正是账还要对得上",
+          "chars": 14,
+          "edits": 4
+        },
+        {
+          "cue": 13,
+          "caption": "Redis 干的是更简单的活。",
+          "recognized": "干的事更简单的活",
+          "chars": 13,
+          "edits": 6
+        },
+        {
+          "cue": 27,
+          "caption": "把积分放进单独一格，直接让 Redis 把那一格加十。",
+          "recognized": "把积分放进单独一格直接让把纳伊格加时",
+          "chars": 23,
+          "edits": 8
+        },
+        {
+          "cue": 28,
+          "caption": "这样的字段柜叫哈希。",
+          "recognized": "这样的字段贵教哈西",
+          "chars": 9,
+          "edits": 3
+        },
+        {
+          "cue": 32,
+          "caption": "签到还可以按天点亮一格，附近门店可以按位置找。",
+          "recognized": "签到还可以按天点晾衣格不进门店可以按位制找",
+          "chars": 21,
+          "edits": 5
+        },
+        {
+          "cue": 33,
+          "caption": "数访客若能容忍小误差，还有近似计数。",
+          "recognized": "树仿克弱能容忍小误差还有近似技术",
+          "chars": 16,
+          "edits": 6
+        },
+        {
+          "cue": 53,
+          "caption": "改账再删也不是魔法。",
+          "recognized": "盖丈在山也不是魔法",
+          "chars": 9,
+          "edits": 4
+        },
+        {
+          "cue": 66,
+          "caption": "拿到后再看一次柜子，确认仍空才去补；",
+          "recognized": "拿到后再看依次柜子却认人空才去不",
+          "chars": 16,
+          "edits": 4
+        },
+        {
+          "cue": 69,
+          "caption": "读不等了，但内容暂时旧。",
+          "recognized": "独步等了但内容暂时就",
+          "chars": 10,
+          "edits": 3
+        },
+        {
+          "cue": 93,
+          "caption": "锁像临时领走的钥匙，记录谁领走、多久失效；",
+          "recognized": "左向临时灵走的钥匙记录水领走多久失效",
+          "chars": 18,
+          "edits": 4
+        },
+        {
+          "cue": 94,
+          "caption": "归还时先验主人，别把后来者的锁删了。",
+          "recognized": "归还时鲜艳助人也把后来者的锁删了",
+          "chars": 16,
+          "edits": 4
+        },
+        {
+          "cue": 101,
+          "caption": "多台共用副本，或要计数、排行，Redis 才体现优势。",
+          "recognized": "多台共用副本或要技术排行才体现优势",
+          "chars": 22,
+          "edits": 7
+        },
+        {
+          "cue": 102,
+          "caption": "只做简单键值缓存也可比较 Memcached。",
+          "recognized": "只做简单键值缓存也可比较",
+          "chars": 21,
+          "edits": 9
+        },
+        {
+          "cue": 106,
+          "caption": "哪一张适合先试？",
+          "recognized": "那一张是何先生",
+          "chars": 7,
+          "edits": 4
+        }
+      ],
+      "human_listened": false
+    }
+  ]
+}
