@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "original_run": 53205759817,
+  "original_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+  "batch": "07",
+  "artifacts": {
+    "cache": {
+      "id": 18427934619,
+      "name": "natural-voice-v3-cache-07",
+      "bytes": 17141010,
+      "digest": "sha256:8e107619d9d896b82cce16574d29c232d765e6d4b680913d0615a1ad8938422c"
+    },
+    "debug": {
+      "id": 18428283874,
+      "name": "natural-voice-v3-debug-07",
+      "bytes": 55875745,
+      "digest": "sha256:058be4342d8f7b4395dce49a70942c228d00284826f6921a282b05db051c53b2"
+    }
+  },
+  "variants": [
+    {
+      "lesson": "ch03-03-design-patterns",
+      "cues": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "seed": 20270103,
+      "prior_pcm_sha256": "16e7110a296fe9673651fee17204d8a058672eb2cbbd700dd501f74a88ebaa3f",
+      "text_sha256": "117522a1d3ac0692d0b5e710d35b1b99f86cfdf5b3ebd300302ad42677fc711c",
+      "reason": "Re-test only this exact source paragraph, with the same approved ERP Serena/style, because both original measured takes miss the bounded cadence or the alternate loses content. No global rate change, no silence-only shortcut; retain both acoustic and content gates.",
+      "settings_sha256": "8a860f33a57136afc48f8c68de43939d11093a5bf2ee5a0a37f1c4f97f52409a"
+    }
+  ],
+  "diagnosis": "Reuse all verified original PCM/media; retry only failed contextual paragraphs with fixed user-approved same stock voice, enforce actual acoustic time, independent content and pace checks."
+}
