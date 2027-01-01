@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "original_run": 53205759817,
+  "original_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+  "batch": "20",
+  "artifacts": {
+    "cache": {
+      "id": 18430300149,
+      "name": "natural-voice-v3-cache-20",
+      "bytes": 25623850,
+      "digest": "sha256:e5a1fba5781d1fbfe7de16c60561652b86c32ea40d36da4ac2c52e4f074aedda"
+    },
+    "debug": {
+      "id": 18429244372,
+      "name": "natural-voice-v3-debug-20",
+      "bytes": 87113626,
+      "digest": "sha256:1b1f29be857b9f748d3f0904b41f3313e8126155e744639a514b4078a4720582"
+    }
+  },
+  "variants": [],
+  "diagnosis": "Reuse all verified original PCM/media; retry only failed contextual paragraphs with fixed user-approved same stock voice, enforce actual acoustic time, independent content and pace checks."
+}
