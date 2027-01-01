@@ -1,22 +1,21 @@
 {
   "schema": 1,
   "baseline": "4d6997d9b8914699026dc7ece1696d1923ba6acc",
+  "previous_pilot_run": 53201101418,
   "cases": [
     [
-      "ch01-methodology",
-      1,
-      8
+      "ch02-05-soa-esb",
+      2,
+      9
     ],
     [
       "ch04-01-redis",
       13,
       20
-    ],
-    [
-      "ch02-05-soa-esb",
-      2,
-      9
     ]
   ],
-  "purpose": "actual long-paragraph stock-voice comparison; no publication"
+  "target": 95,
+  "cap": 152,
+  "max_cues": 7,
+  "purpose": "Production-sized continuous paragraphs; spoken quote and technical label correction; no publication"
 }

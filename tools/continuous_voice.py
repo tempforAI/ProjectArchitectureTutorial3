@@ -189,6 +189,29 @@ def acoustic_boundaries(rows,tokens,times,n,rate,audio=None):
                         events=[k for k in range(hit[0][1]+1,hit[1][1]) if abs(time_map[k]-ee/rate)<.16]
                         if events:
                             boundary=ee;record.update(source="corrected early repeated ASR token using measured pause and next observed token",breath_end_sample=ee,breath_ms=round(1000*(ee-ss)/rate))
+            # When a lexical token's frame fires late, prefer the measured end of an
+            # immediately preceding substantial pause. No detected pause = leave the
+            # lexical timestamp untouched (do not search for a convenient arbitrary dip).
+            if audio is not None and "breath_end_sample" not in record:
+                hop=max(1,round(.005*rate)); low=max(bounds[-1]+int(.15*rate),boundary-round(.43*rate))
+                hi=min(n,boundary+round(.045*rate));window=audio[low:hi]
+                levels=np.array([float(np.sqrt(np.mean(window[k:k+hop]**2))) for k in range(0,len(window)-hop+1,hop)])
+                if len(levels)>25:
+                    threshold=max(.002,min(.007,.045*float(np.max(levels))));quiet=levels<threshold
+                    spans=[];begin=None
+                    for k2,z in enumerate(np.r_[quiet,False]):
+                        if z and begin is None:begin=k2
+                        if not z and begin is not None:
+                            if k2-begin>=15 and k2+6<=len(levels) and np.max(levels[k2:k2+6])>=threshold*2.5:
+                                edge=low+k2*hop
+                                if boundary-round(.28*rate)<=edge<=boundary+round(.015*rate):
+                                    spans.append((edge,k2-begin))
+                            begin=None
+                    if len(spans)==1:
+                        edge,frames=spans[0]
+                        record.update(original_lexical_anchor_sample=boundary,voicing_onset_sample=edge,
+                            measured_preceding_quiet_ms=round(frames*hop*1000/rate,2),onset_refinement="observed 5ms frame RMS transition")
+                        boundary=edge
             record.update(chosen_actual_token=tokens[k],chosen_token_onset=round(time_map[first],4),boundary_sample=boundary);need(bounds[-1]+int(.15*rate)<boundary,"overlap or implausibly short acoustic span");bounds.append(boundary)
         ev.append(record);base+=len(part)
     need(n-bounds[-1]>=.15*rate,"missing final spoken cue")
