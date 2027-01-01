@@ -1,0 +1,762 @@
+{
+  "id": "ch04-06-mongodb",
+  "schema": 1,
+  "all_cues": 50,
+  "model_sha256": "6ea79a9e7384721688b715d0fd4075a057559ca98e82b17760ead993918c777c",
+  "actual_oov_words_or_characters": 0,
+  "all_expected_han_covered": true,
+  "contextual_token_matches": 2,
+  "human_listened": false,
+  "cues": [
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 1,
+      "scene": 0,
+      "beat": 0,
+      "caption": "运营点开草莓，想填产地和每盒几克。",
+      "speech": "运营点开草莓，想填产地和每盒几克。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 2,
+      "scene": 0,
+      "beat": 1,
+      "caption": "点开咖啡豆，关心的是日晒还是水洗。",
+      "speech": "点开咖啡豆，关心的是日晒还是水洗。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还是",
+          "phones": "ㄏ ㄞ 2 ㄕ 十 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 3,
+      "scene": 0,
+      "beat": 2,
+      "caption": "要不要给全店每种货都加烘焙度？",
+      "speech": "要不要给全店每种货都加烘焙度？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 4,
+      "scene": 0,
+      "beat": 3,
+      "caption": "统一表格好处是规矩明确，坏处是某些稀奇属性要占一大堆空栏，也可能拆到很多相关表里。",
+      "speech": "统一表格好处是规矩明确，坏处是某些稀奇属性要占一大堆空栏，也可能拆到很多相关表里。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "好处",
+          "phones": "ㄏ ㄠ 3 ㄔ ㄨ 4"
+        },
+        {
+          "word": "坏处",
+          "phones": "ㄏ 外 4 ㄔ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 5,
+      "scene": 0,
+      "beat": 4,
+      "caption": "文档数据库像一个货品一个档案袋。",
+      "speech": "文档数据库像一个货品一个档案袋。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 6,
+      "scene": 0,
+      "beat": 5,
+      "caption": "共同字段还在，袋子里可以附不同属性卡。",
+      "speech": "共同字段还在，袋子里可以附不同属性卡。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 7,
+      "scene": 0,
+      "beat": 6,
+      "caption": "许多这样的袋子归到一个集合。",
+      "speech": "许多这样的袋子归到一个集合。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 8,
+      "scene": 0,
+      "beat": 7,
+      "caption": "MongoDB 就是这种数据库。",
+      "speech": "Mongo D B 就是这种数据库。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 9,
+      "scene": 0,
+      "beat": 8,
+      "caption": "它不是网盘里的文档，而是程序能查、能改、能建索引的结构化记录。",
+      "speech": "它不是网盘里的文档，而是程序能查、能改、能建索引的结构化记录。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结构",
+          "phones": "ㄐ ㄝ 2 ㄍ ㄡ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 10,
+      "scene": 1,
+      "beat": 0,
+      "caption": "一盒、两盒是同一商品下的几种规格，数量有上限，顾客看详情时总想一起看。",
+      "speech": "一盒、两盒是同一商品下的几种规格，数量有上限，顾客看详情时总想一起看。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数量",
+          "phones": "ㄕ ㄨ 4 ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 11,
+      "scene": 1,
+      "beat": 1,
+      "caption": "把它们放进同一个文档，叫嵌入。",
+      "speech": "把它们放进同一个文档，叫嵌入。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 12,
+      "scene": 1,
+      "beat": 2,
+      "caption": "单个文档里的改动可以一起完成，不必让页面拼四份结果。",
+      "speech": "单个文档里的改动可以一起完成，不必让页面拼四份结果。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 13,
+      "scene": 1,
+      "beat": 3,
+      "caption": "关系库也能用关联查询，并不是用了表就必然往返四次。",
+      "speech": "关系库也能用关联查询，并不是用了表就必然往返四次。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 14,
+      "scene": 1,
+      "beat": 4,
+      "caption": "评论今天十条，明年也许五万条。",
+      "speech": "评论今天十条，明年也许五万条。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 15,
+      "scene": 1,
+      "beat": 5,
+      "caption": "全塞进商品详情，不看评论的人也要搬大包，而且单份 BSON 文档有十六兆字节上限。",
+      "speech": "全塞进商品详情，不看评论的人也要搬大包，而且单份 B S O N 文档有十六兆字节上限。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 16,
+      "scene": 1,
+      "beat": 6,
+      "caption": "把完整评论放在别的集合，只记它属于哪个商品，叫引用。",
+      "speech": "把完整评论放在别的集合，只记它属于哪个商品，叫引用。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 17,
+      "scene": 1,
+      "beat": 7,
+      "caption": "详情先带最新三条，大列表另外分页。",
+      "speech": "详情先带最新三条，大列表另外分页。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 18,
+      "scene": 2,
+      "beat": 0,
+      "caption": "不同品类都把属性写成成对的名字和值，例如“产地、云南”。",
+      "speech": "不同品类都把属性写成成对的名字和值，例如产地、云南。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 19,
+      "scene": 2,
+      "beat": 1,
+      "caption": "这样能沿相似路径建索引，不是给每种豆子写一种程序。",
+      "speech": "这样能沿相似路径建索引，不是给每种豆子写一种程序。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "相似",
+          "phones": "ㄒ 阳 1 ㄙ ㄭ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 20,
+      "scene": 2,
+      "beat": 2,
+      "caption": "一袋豆子同时有“产地、云南”和“风味、柑橘”。",
+      "speech": "一袋豆子同时有产地、云南和风味、柑橘。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 21,
+      "scene": 2,
+      "beat": 3,
+      "caption": "查产地是柑橘时必须保证名字和值出自同一张卡，不能各命中一半就算数。",
+      "speech": "查产地是柑橘时必须保证名字和值出自同一张卡，不能各命中一半就算数。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "算数",
+          "phones": "ㄙ 万 4 ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 22,
+      "scene": 2,
+      "beat": 4,
+      "caption": "评分事先合计，读详情就不用临时翻完所有评论。",
+      "speech": "评分事先合计，读详情就不用临时翻完所有评论。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 23,
+      "scene": 2,
+      "beat": 5,
+      "caption": "可差评后来撤回时，合计和次数也要跟着改，不能只在增加时维护。",
+      "speech": "可差评后来撤回时，合计和次数也要跟着改，不能只在增加时维护。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "差",
+          "phones": "ㄔ ㄚ 4"
+        },
+        {
+          "word": "次数",
+          "phones": "ㄘ ㄭ 4 ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 24,
+      "scene": 2,
+      "beat": 6,
+      "caption": "保留最新三条是子集，预存评分是计算，统一属性卡是属性模式。",
+      "speech": "保留最新三条是子集，预存评分是计算，统一属性卡是属性模式。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "模式",
+          "phones": "ㄇ ㄛ 2 ㄕ 十 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 25,
+      "scene": 2,
+      "beat": 7,
+      "caption": "三者省的是不同工，付出的都是写入时多一点维护。",
+      "speech": "三者省的是不同工，付出的都是写入时多一点维护。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 26,
+      "scene": 3,
+      "beat": 0,
+      "caption": "第十一条评论存好了，程序还没把评分改过来就断电。",
+      "speech": "第十一条评论存好了，程序还没把评分改过来就断电。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 27,
+      "scene": 3,
+      "beat": 1,
+      "caption": "详情说十条，点进去却看到十一条。",
+      "speech": "详情说十条，点进去却看到十一条。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 28,
+      "scene": 3,
+      "beat": 2,
+      "caption": "如果规则要求两边立即对上，分别放在两个集合中的修改就要一起提交。",
+      "speech": "如果规则要求两边立即对上，分别放在两个集合中的修改就要一起提交。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 29,
+      "scene": 3,
+      "beat": 3,
+      "caption": "原演示用支持事务的副本集，不是任意独立单机都能照搬。",
+      "speech": "原演示用支持事务的副本集，不是任意独立单机都能照搬。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 30,
+      "scene": 3,
+      "beat": 4,
+      "caption": "另一种约定是汇总允许稍晚。",
+      "speech": "另一种约定是汇总允许稍晚。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 31,
+      "scene": 3,
+      "beat": 5,
+      "caption": "那就记下待更新事项、补算并测出最长延迟，不能无声地少算一天。",
+      "speech": "那就记下待更新事项、补算并测出最长延迟，不能无声地少算一天。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "最长",
+          "phones": "ㄗ 为 4 ㄔ ㄤ 2"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "最长",
+          "phones": "ㄗ 为 4 ㄔ ㄤ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 32,
+      "scene": 3,
+      "beat": 6,
+      "caption": "索引方面也要实测。",
+      "speech": "索引方面也要实测。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 33,
+      "scene": 3,
+      "beat": 7,
+      "caption": "原例有三千款商品。",
+      "speech": "原例有三千款商品。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 34,
+      "scene": 3,
+      "beat": 7,
+      "caption": "要找某款芯片、三千元以内的手机，不用目录要检查三千份商品档案；",
+      "speech": "要找某款芯片、三千元以内的手机，不用目录要检查三千份商品档案；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 35,
+      "scene": 3,
+      "beat": 7,
+      "caption": "有了目录，只检查二百二十八份。",
+      "speech": "有了目录，只检查二百二十八份。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 36,
+      "scene": 3,
+      "beat": 7,
+      "caption": "这个数不是找到了二百二十八部手机。",
+      "speech": "这个数不是找到了二百二十八部手机。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数",
+          "phones": "ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 37,
+      "scene": 3,
+      "beat": 8,
+      "caption": "你的查询是否命中，看执行计划，不凭品牌猜。",
+      "speech": "你的查询是否命中，看执行计划，不凭品牌猜。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "执行",
+          "phones": "ㄓ 十 2 ㄒ 应 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 38,
+      "scene": 4,
+      "beat": 0,
+      "caption": "如果只是把保质期设成新商品的必填项，原有的冷冻青豆怎么办？",
+      "speech": "如果只是把保质期设成新商品的必填项，原有的冷冻青豆怎么办？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 39,
+      "scene": 4,
+      "beat": 1,
+      "caption": "缺一栏不是已经过期，也不是永远不过期。",
+      "speech": "缺一栏不是已经过期，也不是永远不过期。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 40,
+      "scene": 4,
+      "beat": 2,
+      "caption": "先约好页面怎样显示未知，再补有凭据的旧记录。",
+      "speech": "先约好页面怎样显示未知，再补有凭据的旧记录。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 41,
+      "scene": 4,
+      "beat": 3,
+      "caption": "只有确认旧数据也能通过，才收紧校验。",
+      "speech": "只有确认旧数据也能通过，才收紧校验。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 42,
+      "scene": 4,
+      "beat": 4,
+      "caption": "拿一款老商品和一款新品分别走一遍上架、筛选、详情，才知道所谓灵活有没有把麻烦推给顾客。",
+      "speech": "拿一款老商品和一款新品分别走一遍上架、筛选、详情，才知道所谓灵活有没有把麻烦推给顾客。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 43,
+      "scene": 5,
+      "beat": 0,
+      "caption": "新品咖啡豆多一个烘焙度，一份文档便可带上。",
+      "speech": "新品咖啡豆多一个烘焙度，一份文档便可带上。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 44,
+      "scene": 5,
+      "beat": 1,
+      "caption": "旧商品读不到这个字段时，前端要显示未知，而不是擅自补成“深烘”。",
+      "speech": "旧商品读不到这个字段时，前端要显示未知，而不是擅自补成深烘。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 45,
+      "scene": 5,
+      "beat": 2,
+      "caption": "给集合写验证规则，缺商品号、价格不是数字，就不应进正式商品目录。",
+      "speech": "给集合写验证规则，缺商品号、价格不是数字，就不应进正式商品目录。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数字",
+          "phones": "ㄕ ㄨ 4 ㄗ ㄭ 4"
+        },
+        {
+          "word": "应",
+          "phones": "应 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 46,
+      "scene": 5,
+      "beat": 3,
+      "caption": "能自由加属性不等于允许任意质量的数据。",
+      "speech": "能自由加属性不等于允许任意质量的数据。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "质量",
+          "phones": "ㄓ 十 4 ㄌ 阳 4"
+        },
+        {
+          "word": "数据",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 47,
+      "scene": 5,
+      "beat": 4,
+      "caption": "现在只是品类不同，已有关系库的 JSON 列也可能足够；",
+      "speech": "现在只是品类不同，已有关系库的 Jason 列也可能足够；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 48,
+      "scene": 5,
+      "beat": 4,
+      "caption": "如果总是读整袋、多变属性是系统主体，再对比专门的文档库。",
+      "speech": "如果总是读整袋、多变属性是系统主体，再对比专门的文档库。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 49,
+      "scene": 5,
+      "beat": 5,
+      "caption": "真正的订单、支付、库存要先明确事务和一致性，不要为了一袋草莓的字段灵活，把账本也一股脑搬走。",
+      "speech": "真正的订单、支付、库存要先明确事务和一致性，不要为了一袋草莓的字段灵活，把账本也一股脑搬走。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "为了",
+          "phones": "为 4 ㄌ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "cue": 50,
+      "scene": 5,
+      "beat": 6,
+      "caption": "拿纸画一个详情页：一起读且有上限的嵌入，越长越多的引用，汇总若必须立即准确就把更新边界一并画出来。",
+      "speech": "拿纸画一个详情页：一起读且有上限的嵌入，越长越多的引用，汇总若必须立即准确就把更新边界一并画出来。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "越长",
+          "phones": "月 4 ㄔ ㄤ 2"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        },
+        {
+          "word": "越长",
+          "phones": "月 4 ㄔ ㄤ 2"
+        }
+      ],
+      "possible_overlaps": []
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "tool": "sherpa-onnx paraformer zh small 2024-03-09",
+  "id": "ch05-02-cache-consistency",
+  "screening_only": true,
+  "human_listened": false,
+  "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
+  "edits": 93,
+  "chars": 1240,
+  "raw_character_error_rate": 0.075,
+  "high_review_count": 5,
+  "cues": [
+    {
+      "cue": 1,
+      "caption": "晚七点草莓从十元改成十二元。",
+      "recognized": "晚七点草莓从十元改成十二元",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 2,
+      "caption": "收银台能查到十二，门口的小程序却还写十。",
+      "recognized": "收银台能查到十二门口的小程序却还写实",
+      "chars": 18,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 3,
+      "caption": "两边没瘫，也没人排队，是数对不上。",
+      "recognized": "两边没摊也没人排队是数对不上",
+      "chars": 14,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 4,
+      "caption": "上一章谈缓存扛不住流量，这里问副本会不会撒谎。",
+      "recognized": "上一张谈缓存扛不住流量这里问副本会不会撒谎",
+      "chars": 21,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 5,
+      "caption": "商品账和缓存由两个系统维护，一笔数据库事务不会自动替你擦掉另一块黑板。",
+      "recognized": "商品账和缓存有两个系统维护一比数据库是不会自动替你擦掉另一块黑板",
+      "chars": 33,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 6,
+      "caption": "先同产品约定，这是允许短暂陈旧的展示价，还是能锁定一段时间的报价？",
+      "recognized": "先同产品约定这是允许短暂成就的展示价还是能锁定一段时间的报价",
+      "chars": 30,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 7,
+      "caption": "若已经向顾客承诺十元，改显示不能偷偷改承诺。",
+      "recognized": "若已经向顾客承诺十元改显示不能偷偷改承诺",
+      "chars": 20,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 8,
+      "caption": "用四张纸标出“旧的十元、新的十二元、员工甲改价、员工乙查询”。",
+      "recognized": "用四张纸标出旧的十元新的十二元员工假改价员工已查询",
+      "chars": 25,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 9,
+      "caption": "别把两条相互穿插的操作想成一件瞬间发生的事。",
+      "recognized": "别把两条相互穿插的操作想成一键瞬间发生的于是",
+      "chars": 21,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 10,
+      "caption": "甲先把十元从缓存删除，正在提交十二元。",
+      "recognized": "甲先把十元从缓存删除正在提交十二元",
+      "chars": 17,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 11,
+      "caption": "乙恰好来查，看到柜子空，就去数据库读。",
+      "recognized": "一恰吼来茶看到柜子空就去数据库读",
+      "chars": 16,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 12,
+      "caption": "甲那次事务还没完成，乙当然只读到已提交的十元，它按正常流程把十元填回缓存。",
+      "recognized": "甲那次事务还没完成一当然只读到已提交的十元他按正常流程把十元填回缓存",
+      "chars": 34,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 13,
+      "caption": "甲终于把十二元提交成功。",
+      "recognized": "价终于把十二元提交成功",
+      "chars": 11,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 14,
+      "caption": "此时正式账是十二，柜子是十。",
+      "recognized": "此时正是账是十二柜子是十",
+      "chars": 12,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 15,
+      "caption": "后面的读都命中旧值，不会主动再去核实。",
+      "recognized": "后面的毒都命中就职不会主动再去核实",
+      "chars": 17,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 16,
+      "caption": "两个程序每一步都看似正确，问题在于顺序。",
+      "recognized": "两个程序每一步都看似正确问题在于顺序",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 17,
+      "caption": "一次不设置到期的回填，甚至可以把错误留很久。",
+      "recognized": "一次布设置到期的回填甚至可以把错误留很久",
+      "chars": 20,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 18,
+      "caption": "把次序换过来。",
+      "recognized": "把次序换过来",
+      "chars": 6,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 19,
+      "caption": "甲先把十二元提交，再删除缓存。",
+      "recognized": "甲先把十二元提交再删除换存",
+      "chars": 13,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 20,
+      "caption": "乙若在删除之前看到旧牌，那是短暂窗口；",
+      "recognized": "你若在删除之前看到旧牌那是短暂窗口",
+      "chars": 17,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 21,
+      "caption": "删除后通常就能读到新价。",
+      "recognized": "删除后通常就能读到新价",
+      "chars": 11,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 22,
+      "caption": "为什么不干脆两边都写十二？",
+      "recognized": "为什么不干脆两边都写十二",
+      "chars": 12,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 23,
+      "caption": "两个运营先后改价，新的缓存更新先到、旧的后到，旧价还是会把新价盖住。",
+      "recognized": "两个运营先后改价新的缓存更新先到旧的后到旧驾还是会把新价盖住",
+      "chars": 30,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 24,
+      "caption": "两次删除倒不怕次序反转。",
+      "recognized": "两次删除到不怕次序反转",
+      "chars": 11,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 25,
+      "caption": "这也不保证绝对同步。",
+      "recognized": "这也不保证绝对同步",
+      "chars": 9,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 26,
+      "caption": "柜子本来是空的，乙先读到十元却还没填回。",
+      "recognized": "柜子本来是空的一先读到十元却还没填回",
+      "chars": 18,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 27,
+      "caption": "甲改成十二又删过了，乙这才把旧十元挂上去。",
+      "recognized": "甲改成十二又山过了你这才把旧十元挂上去",
+      "chars": 19,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 28,
+      "caption": "再比较另一种“双写”：先改缓存后写正式账，若正式账提交失败，顾客会看到根本没成立的新价。",
+      "recognized": "在比较另一种双鞋先改缓存后写正式账若正式账提交失败顾客会看到根本没成立的新价",
+      "chars": 38,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 29,
+      "caption": "四种排列的后果并不相同。",
+      "recognized": "四种排列的后果并不相同",
+      "chars": 11,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 30,
+      "caption": "针对迟到的回填，甲删过一次后，再安排稍晚删一次。",
+      "recognized": "针对迟到的回填架山过一次后再安排烧晚山依次",
+      "chars": 21,
+      "edits": 5,
+      "review": true
+    },
+    {
+      "cue": 31,
+      "caption": "顺序是改账、删、稍后再删，这就叫延迟双删。",
+      "recognized": "顺序式改正删稍后再删这就较延迟双山",
+      "chars": 17,
+      "edits": 4,
+      "review": true
+    },
+    {
+      "cue": 32,
+      "caption": "等多久不能拍脑袋。",
+      "recognized": "等多久不能拍脑袋",
+      "chars": 8,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 33,
+      "caption": "看真实慢读和写回时间；",
+      "recognized": "看真实慢读和写回时间",
+      "chars": 10,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 34,
+      "caption": "读的是只读副本，还要算它追上主库的延迟。",
+      "recognized": "读的是只读副本还要算他追上主库的延迟",
+      "chars": 18,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 35,
+      "caption": "五百毫秒之类只是示例。",
+      "recognized": "五百毫秒之内只是示例",
+      "chars": 10,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 36,
+      "caption": "第二次删除交给后台，不让顾客的改价请求站在原地干等。",
+      "recognized": "第二次删除交给后台不让顾客的改价请求站在原地杆等",
+      "chars": 24,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 37,
+      "caption": "仅用进程里的定时器，进程重启就会忘记，重要任务要有耐久记录。",
+      "recognized": "仅用进程里的定时器进程重启就会忘记重要任务要有耐久记录",
+      "chars": 27,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 38,
+      "caption": "再怎么选一个固定等待值，也不能排除某次读异常地慢。",
+      "recognized": "再怎么选一个固定等待值也不能排除某次毒异常的慢",
+      "chars": 23,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 39,
+      "caption": "若要严格保证结算新价，就不能靠睡得更久。",
+      "recognized": "若要严格保证结算新价就不能靠税得更久",
+      "chars": 18,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 40,
+      "caption": "更普通的故障是账已经改成十二，删缓存的请求却没送到。",
+      "recognized": "更普通的故障试障已经改成十二删缓存的请求却没送到",
+      "chars": 24,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 41,
+      "caption": "只改操作顺序解决不了丢消息。",
+      "recognized": "只改操作顺序解决不了丢消息",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 42,
+      "caption": "数据库变更日志记录提交，可以用 Canal 或 Debezium 订阅后投递。",
+      "recognized": "数据库变更日之记录提交可以用 canna 获得 biisa 并月后投递",
+      "chars": 33,
+      "edits": 12,
+      "review": true
+    },
+    {
+      "cue": 43,
+      "caption": "各业务入口不必人人记得手工擦牌。",
+      "recognized": "各业务入口不必人人际的手工插排",
+      "chars": 15,
+      "edits": 4,
+      "review": true
+    },
+    {
+      "cue": 44,
+      "caption": "清理员按商品号让缓存失效，做完再确认。",
+      "recognized": "请理员按商品号让缓存失效做完再确认",
+      "chars": 17,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 45,
+      "caption": "崩溃后同一条删除做两回通常无害；",
+      "recognized": "崩溃后同一条删除做两为通常无害",
+      "chars": 15,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 46,
+      "caption": "连续失败要报警和补做。",
+      "recognized": "连续失败要报警和补做",
+      "chars": 10,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 47,
+      "caption": "若应用还有本地副本，光清共享缓存并不够；",
+      "recognized": "做应用还有本地副本光清共享缓存并不够",
+      "chars": 18,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 48,
+      "caption": "本地也要有到期或收到失效通知。",
+      "recognized": "本地也要有到期货周到失效通知",
+      "chars": 14,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 49,
+      "caption": "日志订阅断了同样会积压，不要当零延迟。",
+      "recognized": "日制定月断了同样会积呀不要当零延迟",
+      "chars": 17,
+      "edits": 4,
+      "review": true
+    },
+    {
+      "cue": 50,
+      "caption": "运营看见改价成功，只证明商品账写好了。",
+      "recognized": "运营看见改价成功只证明商品账写好了",
+      "chars": 17,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 51,
+      "caption": "如果客服仍看见旧价，分别核对正式提交时间、缓存记录和清理回执，别要求顾客清掉浏览器就当修复。",
+      "recognized": "如果客服人看见旧驾分别核对正式提交时间缓存记录和清理回执别要求顾客清掉浏览器就当修复",
+      "chars": 42,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 52,
+      "caption": "当清理服务临时离线，待办不能丢，后续恢复要能从上次确认位置继续。",
+      "recognized": "当清理服务临时离线代办不能丢后续恢复药能从上次确认为置继续",
+      "chars": 29,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 53,
+      "caption": "重复清一条通常可以，清错另一款商品不行。",
+      "recognized": "重复清一条通常可以清错另一款商品不行",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 54,
+      "caption": "在测试环境安排一次删除失败，恢复后观察多长时间收敛；",
+      "recognized": "在测试环境安排依次删除失败恢复后观察多长时间收敛",
+      "chars": 24,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 55,
+      "caption": "若时间超过业务承诺，就缩短链路或把关键报价放回权威读路径，而不是悄悄放宽承诺。",
+      "recognized": "若时间超过业务承诺就缩短链路或把关键报价棒回权威独路径而不是悄悄放宽承诺",
+      "chars": 36,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 56,
+      "caption": "访问不大，变化很少，先用改库后删缓存，留到期，并核对失败删除。",
+      "recognized": "访问不大变化很少先用该库后删缓存留到期并核对失败删除",
+      "chars": 26,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 57,
+      "caption": "给每个商品的缓存设合理期限，不用为了首页的一次图片更新就堆全套设施。",
+      "recognized": "给每个商品的缓存设合理期限不用为了首页的依次图片更新就堆全套设施",
+      "chars": 32,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 58,
+      "caption": "多个系统甚至人工都能改价，遗漏删除可能性大，再比较变更订阅的成本。",
+      "recognized": "多个系统甚至人工都能改价遗漏删除可能性大再比较变更订阅的成本",
+      "chars": 30,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 59,
+      "caption": "在仪表盘加两条数：正式变更后多久清干净，有几件还没办。",
+      "recognized": "在仪表盘加两条树正式变更后多久清干净有几件还没办",
+      "chars": 24,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 60,
+      "caption": "练习把十元和十二元摆回三个位置：列表、确认页面、支付凭证。",
+      "recognized": "练习把十元和十二元摆回三个位置列表确认页面支付凭证了",
+      "chars": 25,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 61,
+      "caption": "分别问哪个可以晚更新，哪个必须是同一份有效报价。",
+      "recognized": "分别问奶各可以晚更新那各必须是同一份有效报价",
+      "chars": 22,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 62,
+      "caption": "若答不清顾客最终付哪一个，缺的不是缓存算法，而是一条业务约定。",
+      "recognized": "若达不清顾客最终付哪一个缺的不是缓存算法而是一条业务约定",
+      "chars": 28,
+      "edits": 1,
+      "review": false
+    }
+  ]
+}

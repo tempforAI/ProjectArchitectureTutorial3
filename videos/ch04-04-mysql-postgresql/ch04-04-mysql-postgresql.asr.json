@@ -1,0 +1,477 @@
+{
+  "tool": "sherpa-onnx paraformer zh small 2024-03-09",
+  "id": "ch04-04-mysql-postgresql",
+  "screening_only": true,
+  "human_listened": false,
+  "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
+  "edits": 113,
+  "chars": 1136,
+  "raw_character_error_rate": 0.0995,
+  "high_review_count": 6,
+  "cues": [
+    {
+      "cue": 1,
+      "caption": "团长想查老李最近十笔已付款的单，仓库要看茄子还有几袋，财务希望扣款和订单能对上。",
+      "recognized": "团长想查老李最近十笔已付款的单仓库要看茄子还有几袋财务希望扣款和订单能对上",
+      "chars": 37,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 2,
+      "caption": "关系型数据库像多本有共同编号的账。",
+      "recognized": "关系型数据库像多本有共同编号的账",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 3,
+      "caption": "每张表记一类事实，用顾客号、订单号把相关事实接起来。",
+      "recognized": "为张表记一类事实用顾客号订单号把相关事实接起来",
+      "chars": 23,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 4,
+      "caption": "查明细主要问快不快；",
+      "recognized": "查明系主要问快不快",
+      "chars": 9,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 5,
+      "caption": "卖最后一袋菜则问两个人同时来，会不会各拿走一袋。",
+      "recognized": "卖最后一袋菜则问两个人同时来会不会各拿走一袋",
+      "chars": 22,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 6,
+      "caption": "这不是同一道题。",
+      "recognized": "这不是同一道题",
+      "chars": 7,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 7,
+      "caption": "事务是给若干改动划一道边界：要么一起记成，要么撤回。",
+      "recognized": "事务室给若干改动画一道边界要么一起继承要么撤回",
+      "chars": 23,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 8,
+      "caption": "外部短信已经寄出去，可不能靠撤回数据库就收回来。",
+      "recognized": "外部短信已经寄出去可不能靠撤回数据库就收回来",
+      "chars": 22,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 9,
+      "caption": "三十万笔订单里找四十二号顾客付过款的最近十笔，没有合适目录，就可能逐张找再排序。",
+      "recognized": "三十万笔订单里找四十二号顾客付过款的最近设 b 没有合适目录就可能主张找再排序",
+      "chars": 37,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 10,
+      "caption": "按顾客号、付款状态、下单时间顺序做一份联合目录。",
+      "recognized": "但顾客号付款状态下单时间顺序做一份联合目录",
+      "chars": 21,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 11,
+      "caption": "前两个条件固定后，时间已经排好，拿末尾十笔就行。",
+      "recognized": "前两个条件固定后时间已经排好拿末尾十笔就行",
+      "chars": 21,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 12,
+      "caption": "这叫索引。",
+      "recognized": "这叫索引",
+      "chars": 4,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 13,
+      "caption": "原例里，这条查询在 MySQL 从约九十一毫秒降到不到一毫秒；",
+      "recognized": "袁丽丽这条查询在 mysql 从约九十一毫秒降到不到一毫秒",
+      "chars": 27,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 14,
+      "caption": "换 PostgreSQL 测，是约四十毫秒降到两毫秒。",
+      "recognized": "半 p o s t g r s 测制约四十毫秒降到两毫秒",
+      "chars": 23,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 15,
+      "caption": "不是每条查询都有这样的收益。",
+      "recognized": "不是每条查询都有这样的收益",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 16,
+      "caption": "看执行计划，不只看建没建目录：数据库究竟扫多少记录，还另排了几遍？",
+      "recognized": "看执行计划不只看见没见目录数据库究竟扫多少记录还另排了几遍",
+      "chars": 29,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 17,
+      "caption": "目录占空间，写账时也要维护。",
+      "recognized": "目录占空间写账时也要维护",
+      "chars": 12,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 18,
+      "caption": "客服看见一百袋，仓库另一个人卖掉十袋并提交。",
+      "recognized": "客服看见一百袋仓库另一个人脉调十袋并提交",
+      "chars": 20,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 19,
+      "caption": "客服这次事务里再查，是一百还是九十？",
+      "recognized": "客服这次是物理再查是 e 败还是九十",
+      "chars": 16,
+      "edits": 5,
+      "review": true
+    },
+    {
+      "cue": 20,
+      "caption": "这取决于隔离级别。",
+      "recognized": "这取决于隔离级别",
+      "chars": 8,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 21,
+      "caption": "可重复读常让普通查询继续看到同一幅快照，客服不至于读半份旧报表、半份新报表。",
+      "recognized": "课重复读常让普通查询继续看到红衣服快照客服不至于读半份就报表半份新报表",
+      "chars": 35,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 22,
+      "caption": "不要误以为看的是旧图就能拿旧图直接改。",
+      "recognized": "不要误以为看的是就图就能拿就图直接改",
+      "chars": 18,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 23,
+      "caption": "在原演示的并发时序里，MySQL 更新以新值九十减一；",
+      "recognized": "在元演示的并发时序里 mysql 更新以新值九十减一",
+      "chars": 24,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 24,
+      "caption": "PostgreSQL 的可重复读会要求重试。",
+      "recognized": "p o s t g s t a 可重复读会要求重试",
+      "chars": 20,
+      "edits": 5,
+      "review": true
+    },
+    {
+      "cue": 25,
+      "caption": "这是特定隔离级别和写法的结果，不是两种库只能这么办。",
+      "recognized": "这是特定隔理级别和写法的结果不是两种裤子能这么办",
+      "chars": 24,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 26,
+      "caption": "应用要知道什么时候必须从头读、重新判断，而不是只把最后一句再发一次。",
+      "recognized": "应用要知道什么时候必须从头读重新判断而不是只把最后依据再发一次",
+      "chars": 31,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 27,
+      "caption": "还剩五十袋，甲乙同时读到五十，各写回四十九。",
+      "recognized": "排圣武时代甲乙同时独到务时各谢回四十九",
+      "chars": 19,
+      "edits": 9,
+      "review": true
+    },
+    {
+      "cue": 28,
+      "caption": "明明卖出两袋，账却只少一袋。",
+      "recognized": "明明卖出两代账却只少一袋",
+      "chars": 12,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 29,
+      "caption": "悲观锁是在读的时候先拿住该条记录的修改权，别人等你办完。",
+      "recognized": "悲观琐事在读的时候先拿住该条记录的修改权别人等你办完",
+      "chars": 26,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 30,
+      "caption": "若你拿着锁等外部付款，后面都在等。",
+      "recognized": "若你拿着锁等外部付款后面都在等",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 31,
+      "caption": "乐观锁给每条记录带版本，提交时要求版本没变。",
+      "recognized": "乐观所给每条记录带版本递交时要求版本没变",
+      "chars": 20,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 32,
+      "caption": "别人先改过，更新影响零条，要重新检查；",
+      "recognized": "别人先改过更新影响零条要重新检查",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 33,
+      "caption": "人越多，重试越贵。",
+      "recognized": "人越多重事越贵",
+      "chars": 7,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 34,
+      "caption": "单纯扣库存，数据库可在一条更新里写“仅当库存足够才减”。",
+      "recognized": "单纯 co 库存数据库可在一条更新里捷景当库存足够裁剪",
+      "chars": 24,
+      "edits": 6,
+      "review": true
+    },
+    {
+      "cue": 35,
+      "caption": "成功改到一条才算抢到，零条不能当成功。",
+      "recognized": "成功改到一条才算抢到零条不能当成功",
+      "chars": 17,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 36,
+      "caption": "这避免先读再改的缝隙。",
+      "recognized": "这避免先读再改的缝隙",
+      "chars": 10,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 37,
+      "caption": "还得与订单创建同一事务，并按同一次购买去重；",
+      "recognized": "还得与订单创建同一事物并按同一次购买去虫",
+      "chars": 20,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 38,
+      "caption": "否则同一个人点两下还是可能各买一份。",
+      "recognized": "否则统一个人点两下还是可能各买一份",
+      "chars": 17,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 39,
+      "caption": "土豆要写重量，牛奶要写保质期。",
+      "recognized": "土豆要写重量牛奶要写保质期",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 40,
+      "caption": "每个品类都加几十列，很多格永远空着。",
+      "recognized": "每个品类都加急十烈很多格永远空着",
+      "chars": 16,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 41,
+      "caption": "可把变化的属性写成一组有名字的键和值，也就是 JSON。",
+      "recognized": "可把变化的属性写成一组有名字的键合值也就是 jason",
+      "chars": 25,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 42,
+      "caption": "正式金额、订单号仍保留明确类型、约束和索引。",
+      "recognized": "正式金额并单号仍保留明确类型约束和索引",
+      "chars": 19,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 43,
+      "caption": "MySQL 可针对常查的属性设计生成列或合适索引。",
+      "recognized": "myscua 可针对长茶的属性设计增成列或合适索引",
+      "chars": 23,
+      "edits": 6,
+      "review": true
+    },
+    {
+      "cue": 44,
+      "caption": "PostgreSQL 的 JSONB 也能配通用倒排索引，支持一类包含查询。",
+      "recognized": "p o s t r s jason b 也能配通用到排索引支持一类包含查询",
+      "chars": 33,
+      "edits": 7,
+      "review": false
+    },
+    {
+      "cue": 45,
+      "caption": "别以为塞成一团就什么都查得快。",
+      "recognized": "别以为塞成一团就什么都查得快",
+      "chars": 14,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 46,
+      "caption": "拿“品牌等于某牌、容量在某范围”这条真实查询，看计划是否用得上。",
+      "recognized": "拿品牌等于某牌容量在某范围这条真实查询看计划是否用得上",
+      "chars": 27,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 47,
+      "caption": "先查慢在哪。",
+      "recognized": "先查慢再拿",
+      "chars": 5,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 48,
+      "caption": "多查了不需要的列、目录选错，就先改；",
+      "recognized": "多查了不需要的列目录选错就先改",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 49,
+      "caption": "热门详情查了太多次，才看缓存。",
+      "recognized": "热门详情查了太多次才看换存",
+      "chars": 13,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 50,
+      "caption": "读多写少，可让副本帮读。",
+      "recognized": "读多写少可让副本帮读",
+      "chars": 10,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 51,
+      "caption": "可刚付款的订单未必已经复制过去，需要立即看见的请求仍要走合适的读路径。",
+      "recognized": "客刚付款的订单位 b 已经复制过去需要立即看见的请求仍要走合适的读路径",
+      "chars": 33,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 52,
+      "caption": "单台的容量或持续写入真的到顶才考虑分片。",
+      "recognized": "单台的容量或持续写入真的到顶才考虑分片",
+      "chars": 19,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 53,
+      "caption": "按顾客号分，按门店汇总可能需要跨很多片，扩容还要搬数据。",
+      "recognized": "an 顾客号分安门店汇总可能需要跨很多片扩容还要搬数据",
+      "chars": 25,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 54,
+      "caption": "团队熟悉 MySQL 或 PostgreSQL，先比较真实负载和维护能力。",
+      "recognized": "团队熟悉 mysql 或 p o s t g s s 先 b 较真实负载额维护能力",
+      "chars": 32,
+      "edits": 6,
+      "review": false
+    },
+    {
+      "cue": 55,
+      "caption": "复杂文档查询、地理扩展可评估后者；",
+      "recognized": "不杂文档查询意力扩展可评估后者",
+      "chars": 15,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 56,
+      "caption": "确需水平扩展再评估 TiDB 等。",
+      "recognized": "却需水平阔展在评估台 db 等",
+      "chars": 14,
+      "edits": 5,
+      "review": true
+    },
+    {
+      "cue": 57,
+      "caption": "请把“换一种数据库”换成两个可验问题：最忙那分钟能否不超卖？",
+      "recognized": "请把换一种数据库换成两个可验问题最忙那分钟能否不超卖",
+      "chars": 26,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 58,
+      "caption": "查一人的十笔单到底扫了多少页？",
+      "recognized": "茶一人的事比单到底扫了多少页",
+      "chars": 14,
+      "edits": 3,
+      "review": false
+    }
+  ]
+}

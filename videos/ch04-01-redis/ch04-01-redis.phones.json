@@ -1,0 +1,1721 @@
+{
+  "id": "ch04-01-redis",
+  "schema": 1,
+  "all_cues": 116,
+  "model_sha256": "6ea79a9e7384721688b715d0fd4075a057559ca98e82b17760ead993918c777c",
+  "actual_oov_words_or_characters": 0,
+  "all_expected_han_covered": true,
+  "contextual_token_matches": 7,
+  "human_listened": false,
+  "cues": [
+    {
+      "id": "ch04-01-redis",
+      "cue": 1,
+      "scene": 0,
+      "beat": 0,
+      "caption": "六点开团，一千个邻居点开同一箱草莓，只有二十个人真的下单。",
+      "speech": "六点开团，一千个邻居点开同一箱草莓，只有二十个人真的下单。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 2,
+      "scene": 0,
+      "beat": 1,
+      "caption": "假如每次看图、看规格都去翻商品账，最忙的可能不是收银，而是翻账。",
+      "speech": "假如每次看图、看规格都去翻商品账，最忙的可能不是收银，而是翻账。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 3,
+      "scene": 0,
+      "beat": 2,
+      "caption": "饭馆不会为每盘炒菜跑一趟仓库。",
+      "speech": "饭馆不会为每盘炒菜跑一趟仓库。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "为",
+          "phones": "为 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 4,
+      "scene": 0,
+      "beat": 3,
+      "caption": "它把葱花先切好，放在灶边；",
+      "speech": "它把葱花先切好，放在灶边；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 5,
+      "scene": 0,
+      "beat": 3,
+      "caption": "用完才补。",
+      "speech": "用完才补。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 6,
+      "scene": 0,
+      "beat": 4,
+      "caption": "软件也能在手边留一份查过的结果。",
+      "speech": "软件也能在手边留一份查过的结果。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 7,
+      "scene": 0,
+      "beat": 5,
+      "caption": "这份可以再做出来的副本，就叫缓存。",
+      "speech": "这份可以再做出来的副本，就叫缓存。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 8,
+      "scene": 0,
+      "beat": 6,
+      "caption": "卖给谁、收了多少钱，不能只记在备菜台上。",
+      "speech": "卖给谁、收了多少钱，不能只记在备菜台上。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 9,
+      "scene": 0,
+      "beat": 7,
+      "caption": "哪怕缓存被清空，正式账也必须准确。",
+      "speech": "哪怕缓存被清空，正式账也必须准确。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 10,
+      "scene": 0,
+      "beat": 8,
+      "caption": "先问这两个问题：反复来看的究竟是不是同一份东西？",
+      "speech": "先问这两个问题：反复来看的究竟是不是同一份东西？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 11,
+      "scene": 0,
+      "beat": 9,
+      "caption": "看旧几秒，谁会吃亏？",
+      "speech": "看旧几秒，谁会吃亏？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 12,
+      "scene": 1,
+      "beat": 0,
+      "caption": "数据库可以做复杂的事，比如一起查草莓的配货单和付款单，筛出欠款的门店。",
+      "speech": "数据库可以做复杂的事，比如一起查草莓的配货单和付款单，筛出欠款的门店。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 13,
+      "scene": 1,
+      "beat": 1,
+      "caption": "Redis 干的是更简单的活。",
+      "speech": "Redis 干的是更简单的活。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "redis",
+          "phones": "ɹ ˈ ɛ d ɪ s"
+        }
+      ],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 14,
+      "scene": 1,
+      "beat": 2,
+      "caption": "给草莓详情取个固定名字，拿这名字就能找到整份结果。",
+      "speech": "给草莓详情取个固定名字，拿这名字就能找到整份结果。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 15,
+      "scene": 1,
+      "beat": 3,
+      "caption": "名字是键，放进去的内容是值，就像用柜号开储物柜。",
+      "speech": "名字是键，放进去的内容是值，就像用柜号开储物柜。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 16,
+      "scene": 1,
+      "beat": 4,
+      "caption": "常用数据放在内存里，不必临时去磁盘找。",
+      "speech": "常用数据放在内存里，不必临时去磁盘找。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 17,
+      "scene": 1,
+      "beat": 5,
+      "caption": "许多连接能共用一组办事窗口。",
+      "speech": "许多连接能共用一组办事窗口。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 18,
+      "scene": 1,
+      "beat": 6,
+      "caption": "常见命令依次处理，一个加一操作不会只加到一半又让别人插进来。",
+      "speech": "常见命令依次处理，一个加一操作不会只加到一半又让别人插进来。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "处理",
+          "phones": "ㄔ ㄨ 2 ㄌ ㄧ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 19,
+      "scene": 1,
+      "beat": 7,
+      "caption": "但要过网络，命令也有代价。",
+      "speech": "但要过网络，命令也有代价。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 20,
+      "scene": 1,
+      "beat": 8,
+      "caption": "一口气取百万条榜单，后面别人的小请求也会等。",
+      "speech": "一口气取百万条榜单，后面别人的小请求也会等。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 21,
+      "scene": 1,
+      "beat": 9,
+      "caption": "别拿宣传页的速度算预算。",
+      "speech": "别拿宣传页的速度算预算。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "宣传",
+          "phones": "ㄒ 元 1 ㄔ 万 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 22,
+      "scene": 1,
+      "beat": 10,
+      "caption": "拿同一批商品试，看顾客最慢的那一批少等了多久。",
+      "speech": "拿同一批商品试，看顾客最慢的那一批少等了多久。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 23,
+      "scene": 2,
+      "beat": 0,
+      "caption": "详情页总是整份显示，可以把名称、图片、规格打成一包。",
+      "speech": "详情页总是整份显示，可以把名称、图片、规格打成一包。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 24,
+      "scene": 2,
+      "beat": 1,
+      "caption": "字符串本来也能装这一包。",
+      "speech": "字符串本来也能装这一包。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 25,
+      "scene": 2,
+      "beat": 2,
+      "caption": "积分不一样。",
+      "speech": "积分不一样。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 26,
+      "scene": 2,
+      "beat": 3,
+      "caption": "两人同时看见一百分，各加十分，再各写回一百一十，就少算了一次。",
+      "speech": "两人同时看见一百分，各加十分，再各写回一百一十，就少算了一次。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 27,
+      "scene": 2,
+      "beat": 4,
+      "caption": "把积分放进单独一格，直接让 Redis 把那一格加十。",
+      "speech": "把积分放进单独一格，直接让 Redis 把那一格加十。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "redis",
+          "phones": "ɹ ˈ ɛ d ɪ s"
+        }
+      ],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 28,
+      "scene": 2,
+      "beat": 5,
+      "caption": "把一份信息拆成几个字段分别取，这种存法叫哈希。",
+      "speech": "把一份信息拆成几个字段分别取，这种存法叫哈希。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 29,
+      "scene": 2,
+      "beat": 6,
+      "caption": "列表像一列取货单，头尾都能放；",
+      "speech": "列表像一列取货单，头尾都能放；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 30,
+      "scene": 2,
+      "beat": 6,
+      "caption": "集合像已领券名单，名字写两次也只算一人。",
+      "speech": "集合像已领券名单，名字写两次也只算一人。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 31,
+      "scene": 2,
+      "beat": 7,
+      "caption": "有序集合则给每人带一个分数，分数一变就能找出榜首，不用每次把全店重新排序。",
+      "speech": "有序集合则给每人带一个分数，分数一变就能找出榜首，不用每次把全店重新排序。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "分数",
+          "phones": "ㄈ ㄣ 1 ㄕ ㄨ 4"
+        },
+        {
+          "word": "分数",
+          "phones": "ㄈ ㄣ 1 ㄕ ㄨ 4"
+        },
+        {
+          "word": "重新",
+          "phones": "ㄔ 中 2 ㄒ 阴 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 32,
+      "scene": 2,
+      "beat": 8,
+      "caption": "每日签到可以用一格表示当天是否签到。",
+      "speech": "每日签到可以用一格表示当天是否签到。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 33,
+      "scene": 2,
+      "beat": 8,
+      "caption": "找附近门店则按地理位置查。",
+      "speech": "找附近门店则按地理位置查。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 34,
+      "scene": 2,
+      "beat": 9,
+      "caption": "如果只想估算访客人数，能接受很小的误差，还可以做近似计数。",
+      "speech": "如果只想估算访客人数，能接受很小的误差，还可以做近似计数。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "人数",
+          "phones": "ㄖ ㄣ 2 ㄕ ㄨ 4"
+        },
+        {
+          "word": "误差",
+          "phones": "ㄨ 4 ㄔ ㄚ 1"
+        },
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        },
+        {
+          "word": "近似",
+          "phones": "ㄐ 阴 4 ㄙ ㄭ 4"
+        },
+        {
+          "word": "数",
+          "phones": "ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 35,
+      "scene": 2,
+      "beat": 10,
+      "caption": "不是每种结构都要用。",
+      "speech": "不是每种结构都要用。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结构",
+          "phones": "ㄐ ㄝ 2 ㄍ ㄡ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 36,
+      "scene": 2,
+      "beat": 11,
+      "caption": "先说清是取整份、改一个数，还是要找排名，容器才选得对。",
+      "speech": "先说清是取整份、改一个数，还是要找排名，容器才选得对。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数",
+          "phones": "ㄕ ㄨ 4"
+        },
+        {
+          "word": "还是",
+          "phones": "ㄏ ㄞ 2 ㄕ 十 4"
+        },
+        {
+          "word": "得",
+          "phones": "ㄉ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 37,
+      "scene": 3,
+      "beat": 0,
+      "caption": "第一位客人问草莓多少钱。",
+      "speech": "第一位客人问草莓多少钱。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 38,
+      "scene": 3,
+      "beat": 1,
+      "caption": "程序先拿商品号问缓存，发现柜子是空的。",
+      "speech": "程序先拿商品号问缓存，发现柜子是空的。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 39,
+      "scene": 3,
+      "beat": 2,
+      "caption": "缓存说没留这份结果，不是说草莓没货。",
+      "speech": "缓存说没留这份结果，不是说草莓没货。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 40,
+      "scene": 3,
+      "beat": 2,
+      "caption": "接下来查正式账的是应用，不是缓存。",
+      "speech": "接下来查正式账的是应用，不是缓存。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "应用",
+          "phones": "应 4 用 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 41,
+      "scene": 3,
+      "beat": 3,
+      "caption": "于是查正式商品账，得到十元。",
+      "speech": "于是查正式商品账，得到十元。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "得到",
+          "phones": "ㄉ ㄜ 2 ㄉ ㄠ 4"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "得到",
+          "phones": "ㄉ ㄜ 2 ㄉ ㄠ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 42,
+      "scene": 3,
+      "beat": 4,
+      "caption": "把十元放回缓存，同时贴一个到期时间。",
+      "speech": "把十元放回缓存，同时贴一个到期时间。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 43,
+      "scene": 3,
+      "beat": 5,
+      "caption": "第二位就不必再翻账，这次叫命中。",
+      "speech": "第二位就不必再翻账，这次叫命中。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 44,
+      "scene": 3,
+      "beat": 6,
+      "caption": "这叫旁路缓存，意思是程序自己管这次该走哪条路。",
+      "speech": "这叫旁路缓存，意思是程序自己管这次该走哪条路。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 45,
+      "scene": 3,
+      "beat": 7,
+      "caption": "它不是把数据库永久搬家。",
+      "speech": "它不是把数据库永久搬家。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 46,
+      "scene": 3,
+      "beat": 8,
+      "caption": "如果每位客人查的都是不同订单，而且刚读就改，柜子装再多，也省不了几趟。",
+      "speech": "如果每位客人查的都是不同订单，而且刚读就改，柜子装再多，也省不了几趟。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 47,
+      "scene": 3,
+      "beat": 9,
+      "caption": "查得慢也可能因为账本没有目录。",
+      "speech": "查得慢也可能因为账本没有目录。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "得",
+          "phones": "ㄉ ㄜ 5"
+        },
+        {
+          "word": "因为",
+          "phones": "阴 1 为 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 48,
+      "scene": 3,
+      "beat": 10,
+      "caption": "先补索引、别查不用的列，再决定值不值得加机器。",
+      "speech": "先补索引、别查不用的列，再决定值不值得加机器。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "得",
+          "phones": "ㄉ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 49,
+      "scene": 4,
+      "beat": 0,
+      "caption": "两个运营同事先后改价。",
+      "speech": "两个运营同事先后改价。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 50,
+      "scene": 4,
+      "beat": 1,
+      "caption": "若两个人都写一遍缓存，先改的那份可能最后才到。",
+      "speech": "若两个人都写一遍缓存，先改的那份可能最后才到。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 51,
+      "scene": 4,
+      "beat": 2,
+      "caption": "正式账明明已经十二元，柜子却被较早的十元盖回去。",
+      "speech": "正式账明明已经十二元，柜子却被较早的十元盖回去。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 52,
+      "scene": 4,
+      "beat": 3,
+      "caption": "因此常用做法是先改账，再删副本。",
+      "speech": "因此常用做法是先改账，再删副本。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 53,
+      "scene": 4,
+      "beat": 4,
+      "caption": "为什么不先删？",
+      "speech": "为什么不先删？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "为什么",
+          "phones": "为 4 ㄕ ㄣ 2 ㄇ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 54,
+      "scene": 4,
+      "beat": 5,
+      "caption": "删完到改账中间正有人读，柜子是空的，他就从旧账抄十元填回去了。",
+      "speech": "删完到改账中间正有人读，柜子是空的，他就从旧账抄十元填回去了。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 55,
+      "scene": 4,
+      "beat": 6,
+      "caption": "先写正式账再删缓存，也不是万无一失。",
+      "speech": "先写正式账再删缓存，也不是万无一失。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 56,
+      "scene": 4,
+      "beat": 7,
+      "caption": "删除失败要补做；",
+      "speech": "删除失败要补做；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 57,
+      "scene": 4,
+      "beat": 7,
+      "caption": "一个较早开始的慢查询，也可能把旧结果写回来。",
+      "speech": "一个较早开始的慢查询，也可能把旧结果写回来。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 58,
+      "scene": 4,
+      "beat": 8,
+      "caption": "给副本留期限能兜底。",
+      "speech": "给副本留期限能兜底。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 59,
+      "scene": 4,
+      "beat": 9,
+      "caption": "写账入口多时，还可以订阅数据库的变更记录，集中清理。",
+      "speech": "写账入口多时，还可以订阅数据库的变更记录，集中清理。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        },
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 60,
+      "scene": 4,
+      "beat": 10,
+      "caption": "展示允许短暂不齐，结算不能随便用旧的。",
+      "speech": "展示允许短暂不齐，结算不能随便用旧的。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结算",
+          "phones": "ㄐ ㄝ 2 ㄙ 万 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 61,
+      "scene": 4,
+      "beat": 11,
+      "caption": "价格变了，该按哪次报价成交，要先和业务约好。",
+      "speech": "价格变了，该按哪次报价成交，要先和业务约好。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 62,
+      "scene": 5,
+      "beat": 0,
+      "caption": "有人点了一条旧链接，商品号早不存在。",
+      "speech": "有人点了一条旧链接，商品号早不存在。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 63,
+      "scene": 5,
+      "beat": 1,
+      "caption": "每次翻账都白跑，可以把“没查到”短暂记下来。",
+      "speech": "每次翻账都白跑，可以把没查到短暂记下来。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 64,
+      "scene": 5,
+      "beat": 2,
+      "caption": "商品号范围大时，可先用省空间的名单排除肯定没有的号；",
+      "speech": "商品号范围大时，可先用省空间的名单排除肯定没有的号；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 65,
+      "scene": 5,
+      "beat": 2,
+      "caption": "说可能有，仍要查账确认。",
+      "speech": "说可能有，仍要查账确认。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 66,
+      "scene": 5,
+      "beat": 3,
+      "caption": "同一箱热门草莓刚到期，一百个人一起发现柜子空了，一百次查账都在做相同的事。",
+      "speech": "同一箱热门草莓刚到期，一百个人一起发现柜子空了，一百次查账都在做相同的事。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 67,
+      "scene": 5,
+      "beat": 4,
+      "caption": "让一个人拿补货牌。",
+      "speech": "让一个人拿补货牌。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 68,
+      "scene": 5,
+      "beat": 5,
+      "caption": "拿到加锁资格后，先再查一次缓存。",
+      "speech": "拿到加锁资格后，先再查一次缓存。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 69,
+      "scene": 5,
+      "beat": 5,
+      "caption": "只有还是空的，才去读数据库；",
+      "speech": "只有还是空的，才去读数据库；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还是",
+          "phones": "ㄏ ㄞ 2 ㄕ 十 4"
+        },
+        {
+          "word": "读数",
+          "phones": "ㄉ ㄨ 2 ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 70,
+      "scene": 5,
+      "beat": 5,
+      "caption": "其他人稍等再看。",
+      "speech": "其他人稍等再看。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 71,
+      "scene": 5,
+      "beat": 6,
+      "caption": "首页若准许看旧价，也可先给旧副本，只派一人去更新。",
+      "speech": "首页若准许看旧价，也可先给旧副本，只派一人去更新。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 72,
+      "scene": 5,
+      "beat": 7,
+      "caption": "读取不用等待，但这时读到的仍可能是旧值。",
+      "speech": "读取不用等待，但这时读到的仍可能是旧值。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        },
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 73,
+      "scene": 5,
+      "beat": 8,
+      "caption": "若一千个商品都在整点失效，再多补货牌也拦不住。",
+      "speech": "若一千个商品都在整点失效，再多补货牌也拦不住。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 74,
+      "scene": 5,
+      "beat": 9,
+      "caption": "把到期时间稍微错开。",
+      "speech": "把到期时间稍微错开。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 75,
+      "scene": 5,
+      "beat": 10,
+      "caption": "整套缓存掉线是另一回事。",
+      "speech": "整套缓存掉线是另一回事。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 76,
+      "scene": 5,
+      "beat": 11,
+      "caption": "只放数据库承受得起的请求过去，非关键榜单先用旧版。",
+      "speech": "只放数据库承受得起的请求过去，非关键榜单先用旧版。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        },
+        {
+          "word": "得",
+          "phones": "ㄉ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 77,
+      "scene": 6,
+      "beat": 0,
+      "caption": "到期是答应顾客最多保留多久，淘汰是地方不够要先扔谁，两件事别混。",
+      "speech": "到期是答应顾客最多保留多久，淘汰是地方不够要先扔谁，两件事别混。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "答应",
+          "phones": "ㄉ ㄚ 1 应 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 78,
+      "scene": 6,
+      "beat": 1,
+      "caption": "纯缓存通常可以先扔很久没人取的，或最少被取的。",
+      "speech": "纯缓存通常可以先扔很久没人取的，或最少被取的。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 79,
+      "scene": 6,
+      "beat": 2,
+      "caption": "不允许淘汰，满了就可能写不进。",
+      "speech": "不允许淘汰，满了就可能写不进。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 80,
+      "scene": 6,
+      "beat": 3,
+      "caption": "断电怎么办？",
+      "speech": "断电怎么办？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 81,
+      "scene": 6,
+      "beat": 4,
+      "caption": "快照像拍照片，拍完以后做的事不在照片上。",
+      "speech": "快照像拍照片，拍完以后做的事不在照片上。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 82,
+      "scene": 6,
+      "beat": 5,
+      "caption": "追加日志则把写操作依次记下。",
+      "speech": "追加日志则把写操作依次记下。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 83,
+      "scene": 6,
+      "beat": 6,
+      "caption": "日志多久落盘决定可能丢多少。",
+      "speech": "日志多久落盘决定可能丢多少。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 84,
+      "scene": 6,
+      "beat": 7,
+      "caption": "两种都开，也不等于每笔收款绝不会丢。",
+      "speech": "两种都开，也不等于每笔收款绝不会丢。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 85,
+      "scene": 6,
+      "beat": 8,
+      "caption": "一台能装下，只担心停机，可以有副本，由哨兵监测故障、协调切换。",
+      "speech": "一台能装下，只担心停机，可以有副本，由哨兵监测故障、协调切换。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "协调",
+          "phones": "ㄒ ㄝ 2 ㄊ 要 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 86,
+      "scene": 6,
+      "beat": 9,
+      "caption": "异步复制仍有窗口。",
+      "speech": "异步复制仍有窗口。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 87,
+      "scene": 6,
+      "beat": 10,
+      "caption": "一台装不下，才考虑把不同的键分给不同机器。",
+      "speech": "一台装不下，才考虑把不同的键分给不同机器。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 88,
+      "scene": 6,
+      "beat": 11,
+      "caption": "那叫分片，跨分片做一件事更麻烦。",
+      "speech": "那叫分片，跨分片做一件事更麻烦。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 89,
+      "scene": 7,
+      "beat": 0,
+      "caption": "剩十箱草莓，两台机器各自先看还有货再扣一箱，这两步之间会有人插队。",
+      "speech": "剩十箱草莓，两台机器各自先看还有货再扣一箱，这两步之间会有人插队。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 90,
+      "scene": 7,
+      "beat": 1,
+      "caption": "用一个很短的脚本把检查与预扣放在一起。",
+      "speech": "用一个很短的脚本把检查与预扣放在一起。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 91,
+      "scene": 7,
+      "beat": 2,
+      "caption": "抢到的只是预留资格，最终还须落订单、核对库存。",
+      "speech": "抢到的只是预留资格，最终还须落订单、核对库存。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 92,
+      "scene": 7,
+      "beat": 3,
+      "caption": "客人付了款却没成单，必须能凭同一单号恢复或退款。",
+      "speech": "客人付了款却没成单，必须能凭同一单号恢复或退款。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 93,
+      "scene": 7,
+      "beat": 4,
+      "caption": "不能说内存扣过一次就完事。",
+      "speech": "不能说内存扣过一次就完事。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 94,
+      "scene": 7,
+      "beat": 5,
+      "caption": "每分钟只能发一条取货短信，可以记下发了几次，让计数到期清掉。",
+      "speech": "每分钟只能发一条取货短信，可以记下发了几次，让计数到期清掉。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数",
+          "phones": "ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 95,
+      "scene": 7,
+      "beat": 6,
+      "caption": "计数和期限要配套设置。",
+      "speech": "计数和期限要配套设置。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数",
+          "phones": "ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 96,
+      "scene": 7,
+      "beat": 7,
+      "caption": "这把锁像一张有期限的领用单，记录主人是谁，何时到期；",
+      "speech": "这把锁像一张有期限的领用单，记录主人是谁，何时到期；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 97,
+      "scene": 7,
+      "beat": 7,
+      "caption": "归还之前核对主人。",
+      "speech": "归还之前核对主人。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "归还",
+          "phones": "ㄍ 为 1 ㄏ 万 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 98,
+      "scene": 7,
+      "beat": 7,
+      "caption": "只有锁仍属于自己，才有权释放。",
+      "speech": "只有锁仍属于自己，才有权释放。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 99,
+      "scene": 7,
+      "beat": 8,
+      "caption": "若原主人办得太慢，钥匙已经过期，它却还在办事。",
+      "speech": "若原主人办得太慢，钥匙已经过期，它却还在办事。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "得",
+          "phones": "ㄉ ㄜ 5"
+        },
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 100,
+      "scene": 7,
+      "beat": 9,
+      "caption": "收款去重必须依靠正式账约束，不能只靠锁。",
+      "speech": "收款去重必须依靠正式账约束，不能只靠锁。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "去重",
+          "phones": "ㄑ ㄩ 4 ㄔ 中 2"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "去重",
+          "phones": "ㄑ ㄩ 4 ㄔ 中 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 101,
+      "scene": 7,
+      "beat": 10,
+      "caption": "把这些快操作当门卫，而不是财务。",
+      "speech": "把这些快操作当门卫，而不是财务。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 102,
+      "scene": 7,
+      "beat": 11,
+      "caption": "门卫今天放了谁，账房最后记上谁，应当可以对照。",
+      "speech": "门卫今天放了谁，账房最后记上谁，应当可以对照。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "应当",
+          "phones": "应 1 ㄉ ㄤ 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 103,
+      "scene": 8,
+      "beat": 0,
+      "caption": "如果小程序只有一个实例，本地缓存就够用，少养一套服务。",
+      "speech": "如果小程序只有一个实例，本地缓存就够用，少养一套服务。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 104,
+      "scene": 8,
+      "beat": 1,
+      "caption": "多台各留一份，就要想它们怎样更新。",
+      "speech": "多台各留一份，就要想它们怎样更新。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 105,
+      "scene": 8,
+      "beat": 2,
+      "caption": "多台共用副本，或要计数、排行，Redis 才体现优势。",
+      "speech": "多台共用副本，或要计数、排行，Redis 才体现优势。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "redis",
+          "phones": "ɹ ˈ ɛ d ɪ s"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "数",
+          "phones": "ㄕ ㄨ 4"
+        },
+        {
+          "word": "排行",
+          "phones": "ㄆ ㄞ 2 ㄏ ㄤ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 106,
+      "scene": 8,
+      "beat": 3,
+      "caption": "只做简单键值缓存也可比较 Memcached。",
+      "speech": "只做简单键值缓存也可比较 Memcached。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "memcached",
+          "phones": "m ɛ m k ˈ æ ʃ t"
+        }
+      ],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 107,
+      "scene": 8,
+      "beat": 4,
+      "caption": "长期留存一串事件、很多团队从昨天重新消费，问的是消息日志，不是拿柜号取物，通常先比较 Kafka。",
+      "speech": "长期留存一串事件、很多团队从昨天重新消费，问的是消息日志，不是拿柜号取物，通常先比较 Kafka。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "kafka",
+          "phones": "k ˈ ɑ f k ə"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "长期",
+          "phones": "ㄔ ㄤ 2 ㄑ ㄧ 1"
+        },
+        {
+          "word": "重新",
+          "phones": "ㄔ 中 2 ㄒ 阴 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 108,
+      "scene": 8,
+      "beat": 5,
+      "caption": "巨大的单键值、永不过期的冷数据、整批扫描，都可能把本来很快的台面压垮。",
+      "speech": "巨大的单键值、永不过期的冷数据、整批扫描，都可能把本来很快的台面压垮。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 109,
+      "scene": 8,
+      "beat": 6,
+      "caption": "现在给你三张卡：草莓封面、实时收款余额、昨晚的热销榜。",
+      "speech": "现在给你三张卡：草莓封面、实时收款余额、昨晚的热销榜。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 110,
+      "scene": 8,
+      "beat": 7,
+      "caption": "来做一个练习：这家店最该先试哪一种方案？",
+      "speech": "来做一个练习：这家店最该先试哪一种方案？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 111,
+      "scene": 8,
+      "beat": 8,
+      "caption": "封面常读少改；",
+      "speech": "封面常读少改；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 112,
+      "scene": 8,
+      "beat": 8,
+      "caption": "榜单能注明统计时间；",
+      "speech": "榜单能注明统计时间；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 113,
+      "scene": 8,
+      "beat": 8,
+      "caption": "余额要看正式账。",
+      "speech": "余额要看正式账。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 114,
+      "scene": 8,
+      "beat": 9,
+      "caption": "把每张卡允许旧多久写下来。",
+      "speech": "把每张卡允许旧多久写下来。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 115,
+      "scene": 8,
+      "beat": 10,
+      "caption": "最后观察缓存命中、数据库读量、最慢那批请求和断缓存时的回退。",
+      "speech": "最后观察缓存命中、数据库读量、最慢那批请求和断缓存时的回退。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        },
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        },
+        {
+          "word": "量",
+          "phones": "ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-01-redis",
+      "cue": 116,
+      "scene": 8,
+      "beat": 11,
+      "caption": "四项一起看才知道钱花得值。",
+      "speech": "四项一起看才知道钱花得值。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "得",
+          "phones": "ㄉ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    }
+  ]
+}

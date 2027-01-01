@@ -1,0 +1,557 @@
+{
+  "tool": "sherpa-onnx paraformer zh small 2024-03-09",
+  "id": "ch04-07-nginx-gateway",
+  "screening_only": true,
+  "human_listened": false,
+  "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
+  "edits": 110,
+  "chars": 1517,
+  "raw_character_error_rate": 0.0725,
+  "high_review_count": 5,
+  "cues": [
+    {
+      "cue": 1,
+      "caption": "社区店刚开，顾客用一个小程序下单。",
+      "recognized": "社区点刚台顾客用一个小程序下单",
+      "chars": 15,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 2,
+      "caption": "后来订单、商品、支付归不同小组维护，一个小程序还该自己记住每个地址吗？",
+      "recognized": "后来订单商品支付归部同小组维护一个小程序还该自己记住每个地址吗",
+      "chars": 31,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 3,
+      "caption": "假如库房搬家就要顾客升级手机，系统的内部变动就泄漏到门外了。",
+      "recognized": "假如库房搬家就要顾客升级手机系统的内部变动就泄露到门外了",
+      "chars": 28,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 4,
+      "caption": "更麻烦的是，每家都得重复抄身份检查、流量限制和日志规则。",
+      "recognized": "更麻烦的是每家都得重复超身份监查流量限制和日志规则",
+      "chars": 25,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 5,
+      "caption": "让前台先收请求。",
+      "recognized": "让前台先收请求",
+      "chars": 7,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 6,
+      "caption": "它不是替顾客买东西，而是代表店里把请求转给相应的后端，这叫反向代理。",
+      "recognized": "它不是 t 顾客买东西而是代表店里把请求转给相应的后端这叫反向代理",
+      "chars": 31,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 7,
+      "caption": "如果同样的订单程序开了三份，前台要挑一份去办。",
+      "recognized": "如果同样的订单程序开了三份前台要挑一份去斑",
+      "chars": 21,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 8,
+      "caption": "把工作摊给健康副本，是负载均衡，不是把一张订单抄三份。",
+      "recognized": "把工作摊给健康副本是负载均衡不是把一张订单抄三份",
+      "chars": 24,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 9,
+      "caption": "在中大型系统里，一个下单请求要经过好几层。",
+      "recognized": "在中大型系统里一个下单请求要经过好几层",
+      "chars": 19,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 10,
+      "caption": "最外面是云厂商的负载均衡器，它管公网入口、HTTPS证书和跨机器分流。",
+      "recognized": "最外面是云厂商的负载均衡器 cgon 公网入口 https 证书和跨机器分流",
+      "chars": 32,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 11,
+      "caption": "第二层是Nginx，处理静态文件、按IP粗略限流，把接口请求转给网关。",
+      "recognized": "第二层是 engine es 处理静态文件按 ip 粗略限流把接口请求转给网关",
+      "chars": 31,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 12,
+      "caption": "第三层是API网关，它认识用户，负责鉴权、按用户限流、按服务名路由。",
+      "recognized": "第三层是 apr 网关他认识用户负责健全按用户限流看服务名路由",
+      "chars": 29,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 13,
+      "caption": "最后，请求才到达订单服务。",
+      "recognized": "最后请求才到拿订单服务",
+      "chars": 11,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 14,
+      "caption": "这是一种可选的分工，不是三层起步价。",
+      "recognized": "这是一种可选的分工不是三层起步架",
+      "chars": 16,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 15,
+      "caption": "小店可以由托管负载均衡同时做路径转发，不一定另养两台前台。",
+      "recognized": "小店可以由托管负载均衡同时做路径转发不宜定令洋两台前台",
+      "chars": 27,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 16,
+      "caption": "静态菜单图片已经在门口，直接发出去就好。",
+      "recognized": "静态菜单图片已经在门口直接发出去就好",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 17,
+      "caption": "查顾客自己的订单，要知道顾客是谁，才轮到懂身份的网关和订单服务。",
+      "recognized": "查顾客自己的订单要知道顾客是谁才轮到懂身份的网关和订单服务",
+      "chars": 29,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 18,
+      "caption": "网关核验来的人是谁；",
+      "recognized": "忘关河宴来的人是谁",
+      "chars": 9,
+      "edits": 3,
+      "review": true
+    },
+    {
+      "cue": 19,
+      "caption": "订单服务仍要核对这笔订单是不是他的。",
+      "recognized": "订单服务仍要核对这笔订单是不是他的",
+      "chars": 17,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 20,
+      "caption": "谁都不能因为“已经进了门”就任取别人的订单。",
+      "recognized": "谁都不能因为已经进了门就认取别人的订单",
+      "chars": 19,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 21,
+      "caption": "把斜杠订单开头的请求送给订单服务，这条约定叫路由。",
+      "recognized": "八斜钢订单开头的请求送给订单服务这条约定叫路由",
+      "chars": 23,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 22,
+      "caption": "判断路径、请求方法等条件，叫路由的匹配条件。",
+      "recognized": "判断路径请求方法等条件较路由的匹配条件",
+      "chars": 19,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 23,
+      "caption": "网关的核心是一条过滤器链。",
+      "recognized": "网关的核心是一条过滤器链",
+      "chars": 12,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 24,
+      "caption": "请求先拿到一个编号，再按路径找到路由，然后依次经过鉴权、限流，最后选一个实例转发。",
+      "recognized": "请求先拿到一个编号再按路径找到路由然后依次经过健全先留最后选一个实例转发",
+      "chars": 36,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 25,
+      "caption": "没带有效的登录凭据，网关可直接回复需要登录；",
+      "recognized": "没带有效的登录凭据万观可直接回复需要登录",
+      "chars": 20,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 26,
+      "caption": "同一个用户点得太快，可以回复请求过多。",
+      "recognized": "同一个用户点的太快可以回复请求过多",
+      "chars": 17,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 27,
+      "caption": "不等后端忙完再说。",
+      "recognized": "不等后端忙完再说",
+      "chars": 8,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 28,
+      "caption": "允许通过后才转发，回信沿原来链路返回。",
+      "recognized": "允许通过后才转发微信延源来链路返回",
+      "chars": 17,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 29,
+      "caption": "每经过一层要记录耗时和编号，出了问题能知道卡在哪。",
+      "recognized": "每经过一层要记录耗时和编号出了问题能知道卡在哪",
+      "chars": 23,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 30,
+      "caption": "挑副本可以轮流，也可按处理能力给不同权重；",
+      "recognized": "敲副笨可以轮流也可按处理能力给不同权重",
+      "chars": 19,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 31,
+      "caption": "若几次失败暂停选它，不代表刚好正在处理的那笔一定没受影响。",
+      "recognized": "若几次师败赞停选他不代表刚好正在处理的那 b 一定没受影响",
+      "chars": 27,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 32,
+      "caption": "原课把查订单设成每秒补两张票，最多攒四张。",
+      "recognized": "袁客把查订单社成枚秒补两张票最多攒四张",
+      "chars": 19,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 33,
+      "caption": "刚开始有四张，头几次能过，票用完就要等。",
+      "recognized": "刚开始有四张头几次能过票用完就要等",
+      "chars": 17,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 34,
+      "caption": "这种方法叫令牌桶。",
+      "recognized": "这种方法较令排童",
+      "chars": 8,
+      "edits": 3,
+      "review": true
+    },
+    {
+      "cue": 35,
+      "caption": "如果两台前台各自给同一个人发四张票，他换门就能领双份。",
+      "recognized": "如果两台前台各自给同一个人发四张票他换门就能领双份",
+      "chars": 25,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 36,
+      "caption": "需要的是整个店的约束，不是每扇门各算各的。",
+      "recognized": "需要的是整个店的约束不是每扇门各算各的",
+      "chars": 19,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 37,
+      "caption": "演示让两台网关共用 Redis 里的计数。",
+      "recognized": "便是让两台网关共用 redis y 的技术",
+      "chars": 18,
+      "edits": 5,
+      "review": true
+    },
+    {
+      "cue": 38,
+      "caption": "用同一账户快速连查，看总成功次数，而不是只看某一台日志。",
+      "recognized": "用同一账户快速联查看中成功次数而不是只看某一台日志",
+      "chars": 25,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 39,
+      "caption": "Java 示例用 Spring Cloud Gateway 配置路径和过滤器，Python 示例用小型代理把顺序摆给你看。",
+      "recognized": "java 示例用 sprinka gateway 配置路径和过滤器拍放示例用小型代理把顺序摆给你看",
+      "chars": 53,
+      "edits": 12,
+      "review": true
+    },
+    {
+      "cue": 40,
+      "caption": "两种写法检验的是同一条业务约定。",
+      "recognized": "两种写法检验的是同一条业务约定",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 41,
+      "caption": "后面一台机器暂时没回应，菜单查询通常可以换另一台再读，但重试还要受超时和次数约束。",
+      "recognized": "后面一台机器暂时没回应菜单查询通常可以换令一台在读但重试还要受超时和次数约束",
+      "chars": 38,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 42,
+      "caption": "下单却不同。",
+      "recognized": "下单却不同",
+      "chars": 5,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 43,
+      "caption": "可能订单已经落账，只是回应没回来。",
+      "recognized": "可能订单已经落账只是回应没回来",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 44,
+      "caption": "前台若自动再发一次，顾客可能买两单。",
+      "recognized": "前台若自动再发一次祝可可能买两单",
+      "chars": 16,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 45,
+      "caption": "要用同一次购买编号去重并查回原结果，不能拿“换了服务器”当成安全保证。",
+      "recognized": "要用同一次购买编号去同病查回原结果不能拿换了服务器当成安全保证",
+      "chars": 31,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 46,
+      "caption": "能统一的是入口规则，不该塞进网关的是草莓售价、退款审批等业务。",
+      "recognized": "能统一的是入口规则不该塞进网关的是草莓售价退款审批等业务",
+      "chars": 28,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 47,
+      "caption": "把结算逻辑堆在前台，前台会变成新的大单体。",
+      "recognized": "把结算逻辑堆在前台前台会变成新的大单体",
+      "chars": 19,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 48,
+      "caption": "同一个顾客说“看不到订单”，可涉及三种完全不同的情形。",
+      "recognized": "同一个顾客说看不到订单可涉及三种完全不同的情形",
+      "chars": 23,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 49,
+      "caption": "先问时间、请求编号，不要让他把密码或支付凭证发到群里。",
+      "recognized": "先问时间请求编号不要让他把密码或支付凭证发到群里",
+      "chars": 24,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 50,
+      "caption": "入口根本没通过身份核验，和入口已经转发、订单程序却没有及时答复，处理的人不同。",
+      "recognized": "入口根本没通过身份核验和入口已经转发订单程序却没有及时答复处理的人不同",
+      "chars": 35,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 51,
+      "caption": "看到限额提示，也不等于库存服务宕机。",
+      "recognized": "看到限额提示也不等于库存服务宕机",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 52,
+      "caption": "把入口收到的时间、转发时间、后端首个回应摆在一起。",
+      "recognized": "把入口收到的时间转发时间 o 端首个回应摆在一起",
+      "chars": 22,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 53,
+      "caption": "同一个编号前台有、后端没有，应先查路由和上游状态；",
+      "recognized": "同一个编号前台有后端没有应先查路有额上游状态",
+      "chars": 22,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 54,
+      "caption": "两边都有才继续查订单那一段。",
+      "recognized": "两边都有才继续查定单那一段",
+      "chars": 13,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 55,
+      "caption": "小林已经登录，想看昨天买菜的订单。",
+      "recognized": "小林已经登录想看昨天买菜的订单",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 56,
+      "caption": "入口认出了他是谁，却不能因为已经登录，就默认他可以看任意居民的订单。",
+      "recognized": "入口认出了他是谁却不能因为已经登录就默认他可以看任意居民的订单",
+      "chars": 31,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 57,
+      "caption": "订单服务知道买家是谁、哪位客服被授权协助，权限判断必须保留在了解这笔生意的地方。",
+      "recognized": "订单服务知道买家是谁哪位客服被授权协助权限判断必须保留在了解这笔生意的地方",
+      "chars": 37,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 58,
+      "caption": "拿两份专门用于验收的测试订单，让各自账户查看自己的。",
+      "recognized": "拿两份专门用于验收的测试订单让各自账户查看自己的",
+      "chars": 24,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 59,
+      "caption": "再检查跨账户不会得到订单明细。",
+      "recognized": "在检查跨账户不会得到订单明细",
+      "chars": 14,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 60,
+      "caption": "这样前台能把共通的登录规则做一致，业务仍对自己的资料负责。",
+      "recognized": "这样前台能把共通的登录规则做一致业务仍对自己的资料负责",
+      "chars": 27,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 61,
+      "caption": "只有两三个固定服务，先看现有反向代理是否已够。",
+      "recognized": "只有两三个固定服务先看现有反向代理是否已购",
+      "chars": 21,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 62,
+      "caption": "重复规则多、发布频繁，再引入网关并提供冗余，回退也要有路。",
+      "recognized": "重复规则多八不频法再引入网关并提供荣誉回退也要有路",
+      "chars": 25,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 63,
+      "caption": "Java 团队可评估 Spring Cloud Gateway；",
+      "recognized": "java 团队可评估 springka gateway",
+      "chars": 27,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 64,
+      "caption": "多语言的团队可比较 Kong、APISIX 或云上的托管网关。",
+      "recognized": "多语言的团队可比较扛 api six 或云上的托管网关",
+      "chars": 27,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 65,
+      "caption": "关键是规则一致、可观测，不是工具名好听。",
+      "recognized": "关键是规则一致客观测不是工具名好听",
+      "chars": 17,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 66,
+      "caption": "给产品经理一张纸，分别画出一张商品图、一次查自己订单、一次提交付款的路线。",
+      "recognized": "给产品经理一张纸分别画出一张商品图依次查自己订单依次提交付款的路线",
+      "chars": 33,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 67,
+      "caption": "哪一步能拒绝，哪一步不能随便重试？",
+      "recognized": "那一不能拒绝那一布不能随便重试",
+      "chars": 15,
+      "edits": 4,
+      "review": true
+    },
+    {
+      "cue": 68,
+      "caption": "答案写得出，再要求团队演练：停一个入口副本，看其他副本能否接手，同时核对没有重复扣款。",
+      "recognized": "答案写得出在要求团队演练凭一个入口副本看其他副本能否接手同时核对没有重复扣款",
+      "chars": 38,
+      "edits": 2,
+      "review": false
+    }
+  ]
+}

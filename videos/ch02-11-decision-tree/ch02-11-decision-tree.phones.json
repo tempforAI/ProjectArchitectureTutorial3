@@ -1,0 +1,851 @@
+{
+  "id": "ch02-11-decision-tree",
+  "schema": 1,
+  "all_cues": 55,
+  "model_sha256": "6ea79a9e7384721688b715d0fd4075a057559ca98e82b17760ead993918c777c",
+  "actual_oov_words_or_characters": 0,
+  "all_expected_han_covered": true,
+  "contextual_token_matches": 2,
+  "human_listened": false,
+  "cues": [
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 1,
+      "scene": 0,
+      "beat": 0,
+      "caption": "评审会上有人主张单体，有人主张用事件，还有人说最好分层。",
+      "speech": "评审会上有人主张单体，有人主张用事件，还有人说最好分层。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 2,
+      "scene": 0,
+      "beat": 1,
+      "caption": "听起来在投三个不同方案，实际上他们也许都对。",
+      "speech": "听起来在投三个不同方案，实际上他们也许都对。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 3,
+      "scene": 0,
+      "beat": 2,
+      "caption": "第一张图问有几份程序能分别上线。",
+      "speech": "第一张图问有几份程序能分别上线。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 4,
+      "scene": 0,
+      "beat": 3,
+      "caption": "像开几家店，这关系谁值班、哪份数据搬到哪里，改错的代价往往最高。",
+      "speech": "像开几家店，这关系谁值班、哪份数据搬到哪里，改错的代价往往最高。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 5,
+      "scene": 0,
+      "beat": 4,
+      "caption": "第二张图问每家店里谁做什么，是按技术职责分层，还是再按业务分模块。",
+      "speech": "第二张图问每家店里谁做什么，是按技术职责分层，还是再按业务分模块。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还是",
+          "phones": "ㄏ ㄞ 2 ㄕ 十 4"
+        },
+        {
+          "word": "模",
+          "phones": "ㄇ ㄛ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 6,
+      "scene": 0,
+      "beat": 5,
+      "caption": "六边形说的是业务和设备的依赖，不是第六家店。",
+      "speech": "六边形说的是业务和设备的依赖，不是第六家店。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 7,
+      "scene": 0,
+      "beat": 6,
+      "caption": "第三张图才画交接。",
+      "speech": "第三张图才画交接。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 8,
+      "scene": 0,
+      "beat": 7,
+      "caption": "一笔单里这个动作要即时回答，那个动作可以稍后处理。",
+      "speech": "一笔单里这个动作要即时回答，那个动作可以稍后处理。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "处理",
+          "phones": "ㄔ ㄨ 2 ㄌ ㄧ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 9,
+      "scene": 0,
+      "beat": 8,
+      "caption": "一家店内部也能发事件，不用先改成微服务。",
+      "speech": "一家店内部也能发事件，不用先改成微服务。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 10,
+      "scene": 1,
+      "beat": 0,
+      "caption": "先问这家店能否由同一组人交付。",
+      "speech": "先问这家店能否由同一组人交付。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 11,
+      "scene": 1,
+      "beat": 1,
+      "caption": "短期且简单的工具，普通单体分层足够；",
+      "speech": "短期且简单的工具，普通单体分层足够；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 12,
+      "scene": 1,
+      "beat": 1,
+      "caption": "要用好几年，就在同一份程序里先划业务窗口。",
+      "speech": "要用好几年，就在同一份程序里先划业务窗口。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 13,
+      "scene": 1,
+      "beat": 2,
+      "caption": "已有几个组，还要问它们是否真的各自能负责一门生意。",
+      "speech": "已有几个组，还要问它们是否真的各自能负责一门生意。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 14,
+      "scene": 1,
+      "beat": 3,
+      "caption": "改一项需求每家都得动，人数再多也不代表边界清楚。",
+      "speech": "改一项需求每家都得动，人数再多也不代表边界清楚。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "都得",
+          "phones": "ㄉ ㄡ 1 ㄉ ㄟ 3"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "都得",
+          "phones": "ㄉ ㄡ 1 ㄉ ㄟ 3"
+        },
+        {
+          "word": "人数",
+          "phones": "ㄖ ㄣ 2 ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 15,
+      "scene": 1,
+      "beat": 4,
+      "caption": "等发布互等、局部过载或隔离要求都能摆出证据，再问自动发布、跟踪和回退是否到位。",
+      "speech": "等发布互等、局部过载或隔离要求都能摆出证据，再问自动发布、跟踪和回退是否到位。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 16,
+      "scene": 1,
+      "beat": 5,
+      "caption": "痛但没准备，就先补这几项，不一次搬遍全店。",
+      "speech": "痛但没准备，就先补这几项，不一次搬遍全店。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 17,
+      "scene": 2,
+      "beat": 0,
+      "caption": "通知、积分、报表要听同一笔成交，容许晚几秒，可用事件。",
+      "speech": "通知、积分、报表要听同一笔成交，容许晚几秒，可用事件。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 18,
+      "scene": 2,
+      "beat": 1,
+      "caption": "系统内可先保留本地待办；",
+      "speech": "系统内可先保留本地待办；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 19,
+      "scene": 2,
+      "beat": 1,
+      "caption": "跨服务再选能可靠投递的消息工具。",
+      "speech": "跨服务再选能可靠投递的消息工具。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 20,
+      "scene": 2,
+      "beat": 2,
+      "caption": "客服要快速搜、财务要准确认账，两边所需结构不同，才考虑分读写模型。",
+      "speech": "客服要快速搜、财务要准确认账，两边所需结构不同，才考虑分读写模型。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结构",
+          "phones": "ㄐ ㄝ 2 ㄍ ㄡ 4"
+        },
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        },
+        {
+          "word": "模型",
+          "phones": "ㄇ ㄛ 2 ㄒ 应 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 21,
+      "scene": 2,
+      "beat": 3,
+      "caption": "单纯主库写、从库读，记录长得完全一样，还不能叫两套模型。",
+      "speech": "单纯主库写、从库读，记录长得完全一样，还不能叫两套模型。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        },
+        {
+          "word": "长",
+          "phones": "ㄓ ㄤ 3"
+        },
+        {
+          "word": "得",
+          "phones": "ㄉ ㄜ 5"
+        },
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        },
+        {
+          "word": "模型",
+          "phones": "ㄇ ㄛ 2 ㄒ 应 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 22,
+      "scene": 2,
+      "beat": 4,
+      "caption": "每晚才产生一次的日报适合按需运行；",
+      "speech": "每晚才产生一次的日报适合按需运行；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "运行",
+          "phones": "云 4 ㄒ 应 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 23,
+      "scene": 2,
+      "beat": 4,
+      "caption": "晚高峰连续稳定的核心交易，不一定同样划算。",
+      "speech": "晚高峰连续稳定的核心交易，不一定同样划算。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 24,
+      "scene": 2,
+      "beat": 5,
+      "caption": "规则复杂且入口多的订单模块可以用端口和适配器，通讯录却不用跟。",
+      "speech": "规则复杂且入口多的订单模块可以用端口和适配器，通讯录却不用跟。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "模",
+          "phones": "ㄇ ㄛ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 25,
+      "scene": 3,
+      "beat": 0,
+      "caption": "社区团购一个组，计划扩城但还没发生。",
+      "speech": "社区团购一个组，计划扩城但还没发生。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 26,
+      "scene": 3,
+      "beat": 1,
+      "caption": "把商品、库存、订单边界留好，先一次上线，日报和通知仍能选自己合适的处理方式。",
+      "speech": "把商品、库存、订单边界留好，先一次上线，日报和通知仍能选自己合适的处理方式。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "处理",
+          "phones": "ㄔ ㄨ 2 ㄌ ㄧ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 27,
+      "scene": 3,
+      "beat": 2,
+      "caption": "这家电商有二十八名开发，分成四个组。",
+      "speech": "这家电商有二十八名开发，分成四个组。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 28,
+      "scene": 3,
+      "beat": 2,
+      "caption": "搜索流量在大促时涨到平时的二十倍，可一笔单出了错，还追不出卡在哪站。",
+      "speech": "搜索流量在大促时涨到平时的二十倍，可一笔单出了错，还追不出卡在哪站。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "流量",
+          "phones": "ㄌ 又 2 ㄌ 阳 4"
+        },
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 29,
+      "scene": 3,
+      "beat": 3,
+      "caption": "给它的不是“五套服务”，而是先补观测，再单独试点搜索。",
+      "speech": "给它的不是五套服务，而是先补观测，再单独试点搜索。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 30,
+      "scene": 3,
+      "beat": 4,
+      "caption": "集团有独立团队和老仓库。",
+      "speech": "集团有独立团队和老仓库。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 31,
+      "scene": 3,
+      "beat": 5,
+      "caption": "团队内按业务交付，连老仓库时留一层协议翻译。",
+      "speech": "团队内按业务交付，连老仓库时留一层协议翻译。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 32,
+      "scene": 3,
+      "beat": 6,
+      "caption": "同一个系统可同时有微服务、集成层和异步通知，并不矛盾。",
+      "speech": "同一个系统可同时有微服务、集成层和异步通知，并不矛盾。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 33,
+      "scene": 4,
+      "beat": 0,
+      "caption": "库存够不够必须给准话，跟“订单已建，请安排积分”不是同一类交接。",
+      "speech": "库存够不够必须给准话，跟订单已建，请安排积分不是同一类交接。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 34,
+      "scene": 4,
+      "beat": 1,
+      "caption": "问答和告知甚至可以用同一种传输工具，选法看承诺，不看品牌。",
+      "speech": "问答和告知甚至可以用同一种传输工具，选法看承诺，不看品牌。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "传输",
+          "phones": "ㄔ 万 2 ㄕ ㄨ 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 35,
+      "scene": 4,
+      "beat": 2,
+      "caption": "每次变化都要知道当时状态，而且能从事件重建，才值得让已经发生的事件作为根本记录。",
+      "speech": "每次变化都要知道当时状态，而且能从事件重建，才值得让已经发生的事件作为根本记录。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重建",
+          "phones": "ㄔ 中 2 ㄐ 言 4"
+        },
+        {
+          "word": "值得",
+          "phones": "ㄓ 十 2 ㄉ ㄜ 5"
+        },
+        {
+          "word": "作为",
+          "phones": "ㄗ 我 4 为 2"
+        }
+      ],
+      "possible_overlaps": [
+        "得让"
+      ]
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 36,
+      "scene": 4,
+      "beat": 3,
+      "caption": "普通操作日志是旁证，删掉它系统仍然按当前表作判断，两者不能混。",
+      "speech": "普通操作日志是旁证，删掉它系统仍然按当前表作判断，两者不能混。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 37,
+      "scene": 4,
+      "beat": 4,
+      "caption": "什么时候选业务总线而不是普通网关？",
+      "speech": "什么时候选业务总线而不是普通网关？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 38,
+      "scene": 4,
+      "beat": 5,
+      "caption": "很多不能改的老系统，各有协议、单位和契约需要翻译时。",
+      "speech": "很多不能改的老系统，各有协议、单位和契约需要翻译时。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 39,
+      "scene": 4,
+      "beat": 6,
+      "caption": "单纯想为新系统转发地址，不必顺带购入全套流程编排。",
+      "speech": "单纯想为新系统转发地址，不必顺带购入全套流程编排。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "为",
+          "phones": "为 4"
+        },
+        {
+          "word": "转发",
+          "phones": "ㄓ 万 3 ㄈ ㄚ 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 40,
+      "scene": 5,
+      "beat": 0,
+      "caption": "分析师说早上导出日报要等三分钟。",
+      "speech": "分析师说早上导出日报要等三分钟。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 41,
+      "scene": 5,
+      "beat": 1,
+      "caption": "别忙着在架构图上画消息队列，先让她拿出最慢的一份报表和它实际查的东西。",
+      "speech": "别忙着在架构图上画消息队列，先让她拿出最慢的一份报表和它实际查的东西。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 42,
+      "scene": 5,
+      "beat": 2,
+      "caption": "如果同一份查询，夜里快、营业时跟下单抢数据库资源，可以试一份只读副本。",
+      "speech": "如果同一份查询，夜里快、营业时跟下单抢数据库资源，可以试一份只读副本。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        },
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 43,
+      "scene": 5,
+      "beat": 3,
+      "caption": "表的形状不变，业务解释也不变；",
+      "speech": "表的形状不变，业务解释也不变；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "解释",
+          "phones": "ㄐ ㄝ 3 ㄕ 十 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 44,
+      "scene": 5,
+      "beat": 3,
+      "caption": "若副本落后几秒，把时效说清楚。",
+      "speech": "若副本落后几秒，把时效说清楚。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 45,
+      "scene": 5,
+      "beat": 4,
+      "caption": "若报表每次都要把一年的交易重新按社区、品类、退款拆算，换一台机器也仍要遍历这么多资料。",
+      "speech": "若报表每次都要把一年的交易重新按社区、品类、退款拆算，换一台机器也仍要遍历这么多资料。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重新",
+          "phones": "ㄔ 中 2 ㄒ 阴 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 46,
+      "scene": 5,
+      "beat": 5,
+      "caption": "可以逐笔把事实整理成适合报表的汇总，抽两天和原始小票对数。",
+      "speech": "可以逐笔把事实整理成适合报表的汇总，抽两天和原始小票对数。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "对数",
+          "phones": "ㄉ 为 4 ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 47,
+      "scene": 5,
+      "beat": 6,
+      "caption": "这时主动放弃的是看板每一秒都绝对最新，换来更快查询。",
+      "speech": "这时主动放弃的是看板每一秒都绝对最新，换来更快查询。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 48,
+      "scene": 5,
+      "beat": 7,
+      "caption": "若财务在做关账，就要明确截至哪笔、漏来的退款如何补，不把逐步更新的看板当成正式总账。",
+      "speech": "若财务在做关账，就要明确截至哪笔、漏来的退款如何补，不把逐步更新的看板当成正式总账。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 49,
+      "scene": 6,
+      "beat": 0,
+      "caption": "配套示例把每道是非题、两种去向和各自理由写成资料。",
+      "speech": "配套示例把每道是非题、两种去向和各自理由写成资料。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 50,
+      "scene": 6,
+      "beat": 1,
+      "caption": "Java和Python只是照着资料走，理由跟着答案留下，评审者就能挑战某个前提。",
+      "speech": "Java和Python只是照着资料走，理由跟着答案留下，评审者就能挑战某个前提。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 51,
+      "scene": 6,
+      "beat": 2,
+      "caption": "如果只给“微服务”三个字，半年后谁也不知道什么改变才该重选。",
+      "speech": "如果只给微服务三个字，半年后谁也不知道什么改变才该重选。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "重选",
+          "phones": "ㄔ 中 2 ㄒ 元 3"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "重选",
+          "phones": "ㄔ 中 2 ㄒ 元 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 52,
+      "scene": 6,
+      "beat": 3,
+      "caption": "写下代价：拆后能单独发布，却要应付网络未知和两本账。",
+      "speech": "写下代价：拆后能单独发布，却要应付网络未知和两本账。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "应付",
+          "phones": "应 4 ㄈ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 53,
+      "scene": 6,
+      "beat": 4,
+      "caption": "请试一次反向评审：把低流量改成峰值十倍，或把会共同值班的一个组改成三个独立组。",
+      "speech": "请试一次反向评审：把低流量改成峰值十倍，或把会共同值班的一个组改成三个独立组。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "流量",
+          "phones": "ㄌ 又 2 ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 54,
+      "scene": 6,
+      "beat": 5,
+      "caption": "哪一个答案会变，哪一个不变？",
+      "speech": "哪一个答案会变，哪一个不变？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "cue": 55,
+      "scene": 6,
+      "beat": 6,
+      "caption": "再把真实复查信号放进一页决策记录。",
+      "speech": "再把真实复查信号放进一页决策记录。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    }
+  ]
+}

@@ -1,0 +1,453 @@
+{
+  "tool": "sherpa-onnx paraformer zh small 2024-03-09",
+  "id": "ch02-11-decision-tree",
+  "screening_only": true,
+  "human_listened": false,
+  "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
+  "edits": 92,
+  "chars": 1258,
+  "raw_character_error_rate": 0.0731,
+  "high_review_count": 4,
+  "cues": [
+    {
+      "cue": 1,
+      "caption": "评审会上有人主张单体，有人主张用事件，还有人说最好分层。",
+      "recognized": "评审会上有人主张单体有人主张用事件还有人说最好分层",
+      "chars": 25,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 2,
+      "caption": "听起来在投三个不同方案，实际上他们也许都对。",
+      "recognized": "听起来再投三个不同方案实际上他们也许都对",
+      "chars": 20,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 3,
+      "caption": "第一张图问有几份程序能分别上线。",
+      "recognized": "第一张图问有几份程序能分别上线",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 4,
+      "caption": "像开几家店，这关系谁值班、哪份数据搬到哪里，改错的代价往往最高。",
+      "recognized": "像开几家店这关系谁值班那份数据搬到哪里改错的代价往往最高",
+      "chars": 28,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 5,
+      "caption": "第二张图问每家店里谁做什么，是按技术职责分层，还是再按业务分模块。",
+      "recognized": "第二张图问每家店里谁做什么是按技术职责分层还是在按业务分模块",
+      "chars": 30,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 6,
+      "caption": "六边形说的是业务和设备的依赖，不是第六家店。",
+      "recognized": "六边形说的是业务和设备的依赖不是第六家店",
+      "chars": 20,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 7,
+      "caption": "第三张图才画交接。",
+      "recognized": "第三张图才化交接",
+      "chars": 8,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 8,
+      "caption": "一笔单里这个动作要即时回答，那个动作可以稍后处理。",
+      "recognized": "e 比单里这个动作要及时回答那个动作可以稍后处理",
+      "chars": 23,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 9,
+      "caption": "一家店内部也能发事件，不用先改成微服务。",
+      "recognized": "一家店内部也能发事件不用先改成微服务",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 10,
+      "caption": "先问这家店能否由同一组人交付。",
+      "recognized": "先问这家店能否由同一组人交付",
+      "chars": 14,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 11,
+      "caption": "短期且简单的工具，普通单体分层足够；",
+      "recognized": "短期且简单的工具不通单体分层足够",
+      "chars": 16,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 12,
+      "caption": "要用好几年，就在同一份程序里先划业务窗口。",
+      "recognized": "要用好几年就在同一份程序里先画业务窗口",
+      "chars": 19,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 13,
+      "caption": "已有几个组，还要问它们是否真的各自能负责一门生意。",
+      "recognized": "已有几个组还要问他们是否真的各自能负责一门生意",
+      "chars": 23,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 14,
+      "caption": "改一项需求每家都得动，人数再多也不代表边界清楚。",
+      "recognized": "该一项需求每家都得动人数再多也不代表边界清楚",
+      "chars": 22,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 15,
+      "caption": "等发布互等、局部过载或隔离要求都能摆出证据，再问自动发布、跟踪和回退是否到位。",
+      "recognized": "等发布 who 等局部过在或隔离要求都能摆出证据再问自动发布跟踪和回退是否到位",
+      "chars": 35,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 16,
+      "caption": "痛但没准备，就先补这几项，不一次搬遍全店。",
+      "recognized": "痛但没准备就先补这几项不依次搬遍全店",
+      "chars": 18,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 17,
+      "caption": "通知、积分、报表要听同一笔成交，容许晚几秒，可用事件。",
+      "recognized": "通知几份报表要听统一比成交容许完几秒可用事件",
+      "chars": 22,
+      "edits": 5,
+      "review": true
+    },
+    {
+      "cue": 18,
+      "caption": "系统内可先保留本地待办；",
+      "recognized": "系统内科先保留本地代办",
+      "chars": 11,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 19,
+      "caption": "跨服务再选能可靠投递的消息工具。",
+      "recognized": "跨服务在选能可靠投递的消息工具",
+      "chars": 15,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 20,
+      "caption": "客服要快速搜、财务要准确认账，两边所需结构不同，才考虑分读写模型。",
+      "recognized": "客服要快速搜财务要准确认账两边所需结构不同才考虑分读写模型",
+      "chars": 29,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 21,
+      "caption": "单纯主库写、从库读，记录长得完全一样，还不能叫两套模型。",
+      "recognized": "但纯主酷鞋从酷读记录长得完全一样还不能叫两套模型",
+      "chars": 24,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 22,
+      "caption": "每晚才产生一次的日报适合按需运行；",
+      "recognized": "每晚才产生一次的日报是和按需运行",
+      "chars": 16,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 23,
+      "caption": "晚高峰连续稳定的核心交易，不一定同样划算。",
+      "recognized": "晚高峰连续稳定的核心交易不一定同样划算",
+      "chars": 19,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 24,
+      "caption": "规则复杂且入口多的订单模块可以用端口和适配器，通讯录却不用跟。",
+      "recognized": "规则复杂且入口多的订单模块可以用端口合适 paid 器通讯录却不用跟",
+      "chars": 29,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 25,
+      "caption": "社区团购一个组，计划扩城但还没发生。",
+      "recognized": "社区团购一个组计划扩程但还没发生",
+      "chars": 16,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 26,
+      "caption": "把商品、库存、订单边界留好，先一次上线，日报和通知仍能选自己合适的处理方式。",
+      "recognized": "把商品库存订单边界刘好先依次上线日报和通知仍能选自己合适的处理方式",
+      "chars": 33,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 27,
+      "caption": "这家电商有二十八名开发，分成四个组。",
+      "recognized": "这家电商有二十八名开法分成四个组",
+      "chars": 16,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 28,
+      "caption": "搜索流量在大促时涨到平时的二十倍，可一笔单出了错，还追不出卡在哪站。",
+      "recognized": "搜索流量在大促时涨到平时的二十倍可一比单出了错还追不出卡在哪站",
+      "chars": 31,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 29,
+      "caption": "给它的不是“五套服务”，而是先补观测，再单独试点搜索。",
+      "recognized": "给他的不是五套服务而是先补观测再单独试点搜索",
+      "chars": 22,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 30,
+      "caption": "集团有独立团队和老仓库。",
+      "recognized": "集团有独立团队和老仓库",
+      "chars": 11,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 31,
+      "caption": "团队内按业务交付，连老仓库时留一层协议翻译。",
+      "recognized": "团队内按业务交付元老仓库时留一层协议翻译",
+      "chars": 20,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 32,
+      "caption": "同一个系统可同时有微服务、集成层和异步通知，并不矛盾。",
+      "recognized": "同一个系统可同时有微服务集成层和异步通知并不矛盾",
+      "chars": 24,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 33,
+      "caption": "库存够不够必须给准话，跟“订单已建，请安排积分”不是同一类交接。",
+      "recognized": "库存够不够必须给准化跟订单一键性安排积分不是同一类交接",
+      "chars": 27,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 34,
+      "caption": "问答和告知甚至可以用同一种传输工具，选法看承诺，不看品牌。",
+      "recognized": "问答和告知甚至可以用同一种传输工具选法看承诺不看品牌",
+      "chars": 26,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 35,
+      "caption": "每次变化都要知道当时状态，而且能从事件重建，才值得让已经发生的事件作为根本记录。",
+      "recognized": "每次变化都要知道当时状态而且能从事件重建才知道让已经发生的事件作为根本记录",
+      "chars": 37,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 36,
+      "caption": "普通操作日志是旁证，删掉它系统仍然按当前表作判断，两者不能混。",
+      "recognized": "不通操作日志视旁证删掉它系统仍然按当前表作判断两者不能混",
+      "chars": 28,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 37,
+      "caption": "什么时候选业务总线而不是普通网关？",
+      "recognized": "什么时候选业务总线而不是普通网关",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 38,
+      "caption": "很多不能改的老系统，各有协议、单位和契约需要翻译时。",
+      "recognized": "更多不能改的老系统各有协议单位和契约需要翻译时",
+      "chars": 23,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 39,
+      "caption": "单纯想为新系统转发地址，不必顺带购入全套流程编排。",
+      "recognized": "单纯想为心系统转发地址不必顺带购入全套流程编排",
+      "chars": 23,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 40,
+      "caption": "分析师说早上导出日报要等三分钟。",
+      "recognized": "分析师说早上导出日报要等三分钟",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 41,
+      "caption": "别忙着在架构图上画消息队列，先让她拿出最慢的一份报表和它实际查的东西。",
+      "recognized": "别忙着在架构图上把消息队列先让他拿出最慢的一份报表和他实际查的东西",
+      "chars": 33,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 42,
+      "caption": "如果同一份查询，夜里快、营业时跟下单抢数据库资源，可以试一份只读副本。",
+      "recognized": "如果同一份查询业利快营业时跟下单抢数据库资源可以是一份只读副本",
+      "chars": 31,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 43,
+      "caption": "表的形状不变，业务解释也不变；",
+      "recognized": "表的形状不变业务解释也不变",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 44,
+      "caption": "若副本落后几秒，把时效说清楚。",
+      "recognized": "若副本落后几秒大十笑说清楚",
+      "chars": 13,
+      "edits": 3,
+      "review": true
+    },
+    {
+      "cue": 45,
+      "caption": "若报表每次都要把一年的交易重新按社区、品类、退款拆算，换一台机器也仍要遍历这么多资料。",
+      "recognized": "若报表每次都要把一年的交易重新按社区品类退款拆算换一台机器也仍要便利这么多资料",
+      "chars": 39,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 46,
+      "caption": "可以逐笔把事实整理成适合报表的汇总，抽两天和原始小票对数。",
+      "recognized": "可以逐笔把事实整理城市和报表的汇总抽两天和原始小票对数",
+      "chars": 27,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 47,
+      "caption": "这时主动放弃的是看板每一秒都绝对最新，换来更快查询。",
+      "recognized": "这时主动放弃的试看把每一秒都绝对最新换来更快查询",
+      "chars": 24,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 48,
+      "caption": "若财务在做关账，就要明确截至哪笔、漏来的退款如何补，不把逐步更新的看板当成正式总账。",
+      "recognized": "若财务在做官长就要明确截至哪笔漏来的退款如何补不把逐步更新的案板档成正式总账",
+      "chars": 38,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 49,
+      "caption": "配套示例把每道是非题、两种去向和各自理由写成资料。",
+      "recognized": "被套视力把每道是非题两种去向和个子里有写成资料",
+      "chars": 23,
+      "edits": 7,
+      "review": true
+    },
+    {
+      "cue": 50,
+      "caption": "Java和Python只是照着资料走，理由跟着答案留下，评审者就能挑战某个前提。",
+      "recognized": "java 和派方只是照着资料走例由跟着答案留下迎神者就能挑战某个前提",
+      "chars": 37,
+      "edits": 9,
+      "review": true
+    },
+    {
+      "cue": 51,
+      "caption": "如果只给“微服务”三个字，半年后谁也不知道什么改变才该重选。",
+      "recognized": "如果只给微服务三个字半年后谁也不知道怎么改变才该重选",
+      "chars": 26,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 52,
+      "caption": "写下代价：拆后能单独发布，却要应付网络未知和两本账。",
+      "recognized": "写下代价拆后能单独发布却要应付网络未知和两本账",
+      "chars": 23,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 53,
+      "caption": "请试一次反向评审：把低流量改成峰值十倍，或把会共同值班的一个组改成三个独立组。",
+      "recognized": "请是依次反向评审把低流量改成峰值十倍各把会共同值班的一个组改成三个独立组",
+      "chars": 36,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 54,
+      "caption": "哪一个答案会变，哪一个不变？",
+      "recognized": "哪一个答案会变哪一个不变",
+      "chars": 12,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 55,
+      "caption": "再把真实复查信号放进一页决策记录。",
+      "recognized": "再把真实复查信号放进一页决策记录",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    }
+  ]
+}

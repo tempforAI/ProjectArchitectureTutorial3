@@ -1,0 +1,437 @@
+{
+  "tool": "sherpa-onnx paraformer zh small 2024-03-09",
+  "id": "ch05-01-cap-base",
+  "screening_only": true,
+  "human_listened": false,
+  "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
+  "edits": 91,
+  "chars": 1167,
+  "raw_character_error_rate": 0.078,
+  "high_review_count": 3,
+  "cues": [
+    {
+      "cue": 1,
+      "caption": "想象两家仓一起卖十份礼盒，平时每卖一份就互相通话。",
+      "recognized": "想象两家仓蝇起卖十份礼合平时每卖一份就互相通话",
+      "chars": 23,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 2,
+      "caption": "两套记录讲的是同一批货，不是两家各有十份。",
+      "recognized": "两套记录奖的是同一批货不是两家各有十粉",
+      "chars": 19,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 3,
+      "caption": "晚上六点网络断了，两台电脑都还亮着。",
+      "recognized": "晚上六点网络断了两台电脑都还亮着",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 4,
+      "caption": "快卖完时，城西来了位顾客，想买一盒。",
+      "recognized": "快卖完时晨曦来了喂顾客想买一盒",
+      "chars": 15,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 5,
+      "caption": "电话没人接，你敢不敢承诺一定有？",
+      "recognized": "电话没人接你敢不敢承诺一定有",
+      "chars": 14,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 6,
+      "caption": "这种“部分机器仍工作，但彼此收不到消息”的情况叫网络分区。",
+      "recognized": "这种部分机器人工作但彼此收不到消息的情况较网络分区",
+      "chars": 25,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 7,
+      "caption": "不是因为程序写得不好就一定能消除。",
+      "recognized": "不是因为程序写的不好就一定能消除",
+      "chars": 16,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 8,
+      "caption": "架构里的取舍要回答的是当下这一笔允许做什么，不能等明天电话好了，再说今天每个答复都没问题。",
+      "recognized": "架构里的取舍要回答的是了当下这一笔允许做什怎么不能等明天电话好了再说今天每个答复都没问题",
+      "chars": 42,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 9,
+      "caption": "这里的强一致指对外像只有一本依次生效的账。",
+      "recognized": "这里的强移制止对外相纸不一本依次生效的账",
+      "chars": 20,
+      "edits": 6,
+      "review": true
+    },
+    {
+      "cue": 10,
+      "caption": "某笔写已经确认，之后的读不能去孤岛上装作它从未发生。",
+      "recognized": "毛笔血已经确认之后的独步能去孤岛上装作阿从未发生",
+      "chars": 24,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 11,
+      "caption": "理论里的可用不是“网站能打开”，而是送到未故障节点的每个请求最终都能按约定完成。",
+      "recognized": "理论里的可用不是网站能打开而是送到未故障节点的每个请求最终都能按月并完成",
+      "chars": 36,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 12,
+      "caption": "返回一行‘我不知道’，不算完成这次库存查询。",
+      "recognized": "但回忆行我不知道不算完成这次库存查询",
+      "chars": 18,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 13,
+      "caption": "城西收不到城东的消息，无法区分城东刚把最后一盒卖掉，还是根本没人买。",
+      "recognized": "曾吸收不到城东的消息无法区分成东钢把最后一盒卖掉还是根本没人买",
+      "chars": 31,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 14,
+      "caption": "没有一种猜法能在这两种现实里都保证回答正确。",
+      "recognized": "没有一种猜法能在这两种现实里都保证回答正你确",
+      "chars": 21,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 15,
+      "caption": "这就是 CAP 真正逼你选的时刻。",
+      "recognized": "这就是 cap 真正逼拟选的时刻",
+      "chars": 14,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 16,
+      "caption": "不发生分区时不要硬套“三个永远只能有两个”；",
+      "recognized": "不发生分区时不要硬套三个永远只能有两个",
+      "chars": 19,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 17,
+      "caption": "性能延迟则还是现实里的另一层取舍。",
+      "recognized": "性能延迟则还是现实里的另一层取舍",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 18,
+      "caption": "假设店里允许先卖后对账：断线时各仓先开销售凭据，通了再合账。",
+      "recognized": "假设店里允许先卖后对账断线时各仓先开销售凭据通了再合账",
+      "chars": 27,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 19,
+      "caption": "可保存什么，会决定能不能补齐。",
+      "recognized": "可保存什么会决定能不能不齐",
+      "chars": 13,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 20,
+      "caption": "两边都从十减成九。",
+      "recognized": "两边都从十剪成九",
+      "chars": 8,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 21,
+      "caption": "如果合并办法是“留时间更新的那个九”，你就抹掉了一次真实销售。",
+      "recognized": "如果合并办法是留时间更新的那个酒你就抹掉了依次真实销售",
+      "chars": 27,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 22,
+      "caption": "钟快了一秒还可能选错人。",
+      "recognized": "钟快了一秒还可能选错人",
+      "chars": 11,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 23,
+      "caption": "换成两条互不重复的销售凭据，各扣一份，再合到账上，应该剩八。",
+      "recognized": "换成两条互不重复的销售凭据各扣一份在河到账上应该剩八",
+      "chars": 26,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 24,
+      "caption": "这才讲得清最终收敛的结果是什么。",
+      "recognized": "这才讲的清最终收敛的结果是什么",
+      "chars": 15,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 25,
+      "caption": "但如果原来只剩一份，两边仍各卖出一份，合起来会发现欠一份。",
+      "recognized": "但如果原来只剩一份两边仍各卖出一份合起来会发现欠一份",
+      "chars": 26,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 26,
+      "caption": "事后合账不能变出实物，要备补货、退款和通知。",
+      "recognized": "事后和账簿能变出实物要被捕获退款合同值",
+      "chars": 19,
+      "edits": 8,
+      "review": true
+    },
+    {
+      "cue": 27,
+      "caption": "可以提前分配销售额度，每个仓只卖自己拿到的份额。",
+      "recognized": "可以提前分配销售额度每个仓只卖自己拿到的份额",
+      "chars": 22,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 28,
+      "caption": "它改变的是业务约束，不是证明网络断时两边都知道全局最新库存。",
+      "recognized": "它改变的是业务约束不是证明网络断石两边都知道全局最新库存",
+      "chars": 28,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 29,
+      "caption": "如果选的是不能超卖，可以宁愿少接一些单。",
+      "recognized": "如果选的是不能超卖可以宁愿少接一些单",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 30,
+      "caption": "不是断线就让全国停业，先看这次操作需要怎样的确认。",
+      "recognized": "不是断线就让全国停业先看这次操作需要怎样的确认",
+      "chars": 23,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 31,
+      "caption": "三个副本用正确的一致性协议协作，网络分成二和一，能通信的两台组成多数，符合条件时仍能确认新决定。",
+      "recognized": "三个副本用正确的一致性协议协作网络分成二合一能通信的两台组成多数如合条件时仍能确认新决定",
+      "chars": 44,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 32,
+      "caption": "落单的那台不能自行另立新账，否则两边会说出互相冲突的结果。",
+      "recognized": "落单的那台不能自行另立心账否则两边会说出互相冲突的结果",
+      "chars": 27,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 33,
+      "caption": "请顾客稍后查询，或转往能可靠确认的一边。",
+      "recognized": "请顾客稍后查询不转网能可靠确认的一遍",
+      "chars": 18,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 34,
+      "caption": "光在代码里清点到两张票，不等于已经实现完整协议。",
+      "recognized": "光在代码里清点到两张票不等于已经实现完整协议",
+      "chars": 22,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 35,
+      "caption": "成员、任期、旧消息与故障恢复都要处理；",
+      "recognized": "成员任期就消息与故障恢复都要处理",
+      "chars": 16,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 36,
+      "caption": "实际工程通常用成熟系统。",
+      "recognized": "实际工程通常用成熟系统",
+      "chars": 11,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 37,
+      "caption": "三台容一台坏，五台容两台坏。",
+      "recognized": "三台容一台坏五台容量台坏",
+      "chars": 12,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 38,
+      "caption": "多一台增加成本，不是所有集群都一定必须奇数，也不是副本越多越快。",
+      "recognized": "多一台增加成本不是所有集全都一定必须计数也不是副本越多越快",
+      "chars": 29,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 39,
+      "caption": "城西说‘我们正在确认最后一盒，先不收你钱’，这是对一致记录的保护；",
+      "recognized": "程曦说我们正在确认最后一核宣布 soony 前这是对一致记录的报户",
+      "chars": 28,
+      "edits": 13,
+      "review": true
+    },
+    {
+      "cue": 40,
+      "caption": "城东若仍和多数副本正常通信，可能继续卖，说明受影响的是一部分请求。",
+      "recognized": "城东若人额多数副本正常通信可能继续卖说明受影响的是一部分请求",
+      "chars": 30,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 41,
+      "caption": "积分页面说‘你今天的十积分还在路上’，则要有可查询的事件号、预计延迟和超期补办。",
+      "recognized": "积分页面说你今天的时积分还在路上则要有可查询的事件号预计延迟和超期补办",
+      "chars": 35,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 42,
+      "caption": "两处都叫服务降级，但给顾客的承诺完全不同。",
+      "recognized": "两处都叫服务降级但给顾客的承诺完全不同",
+      "chars": 19,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 43,
+      "caption": "积分到账慢可以告诉顾客“处理中”，扣款成功却不能默认当作没扣。",
+      "recognized": "积分到账慢而已告诉顾客处理中扣款成功却不能默认当做没扣",
+      "chars": 27,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 44,
+      "caption": "给每种数据、每个动作选承诺，不给整家公司贴一个标签。",
+      "recognized": "给每种数据每个动作选承诺不给整家公司贴一个标签",
+      "chars": 23,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 45,
+      "caption": "常说的 BASE，是基本可用、允许中间状态，并在没有新冲突且故障修复后让各方收敛。",
+      "recognized": "常说的 base 是基本可用允许中间状态并在没有新冲突且故障修复后让各方收敛",
+      "chars": 36,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 46,
+      "caption": "推荐榜晚一会儿，不妨碍付款。",
+      "recognized": "推荐绑晚一会儿不妨爱付款",
+      "chars": 12,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 47,
+      "caption": "说最终会好，需要追踪待办，失败可重试，重复能识别；",
+      "recognized": "说最终会好需要追踪代办失败可重试重赋能识别",
+      "chars": 21,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 48,
+      "caption": "还要定最长可见延迟，超时有人对账。",
+      "recognized": "还要定最长可见延迟超时有人对账",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 49,
+      "caption": "永远挂在“处理中”不是最终一致。",
+      "recognized": "永远挂在处理中不是最终一致",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 50,
+      "caption": "登记服务地址有时偏向返回最近健康的名单，协调唯一负责人则通常更关心一致决定。",
+      "recognized": "登记服务地只有十偏向返回最近健康的名单协调为依负责任则通常更关心一致决定",
+      "chars": 36,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 51,
+      "caption": "要看具体组件、操作和读写模式，不能只背产品名。",
+      "recognized": "要看具体组件操作和读写模式不能只被产品名",
+      "chars": 20,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 52,
+      "caption": "练习最后一盒和十个浏览数：哪一个可先记后补？",
+      "recognized": "练习最后一和和十个浏览数那一个可先继后补",
+      "chars": 20,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 53,
+      "caption": "如果要两边都能卖，就请你先分配两仓各自的额度。",
+      "recognized": "如果要两边都能卖就请你先分配两仓各自的额度",
+      "chars": 21,
+      "edits": 0,
+      "review": false
+    }
+  ]
+}

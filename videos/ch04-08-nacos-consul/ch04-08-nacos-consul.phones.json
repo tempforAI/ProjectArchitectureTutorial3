@@ -1,0 +1,936 @@
+{
+  "id": "ch04-08-nacos-consul",
+  "schema": 1,
+  "all_cues": 61,
+  "model_sha256": "6ea79a9e7384721688b715d0fd4075a057559ca98e82b17760ead993918c777c",
+  "actual_oov_words_or_characters": 0,
+  "all_expected_han_covered": true,
+  "contextual_token_matches": 4,
+  "human_listened": false,
+  "cues": [
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 1,
+      "scene": 0,
+      "beat": 0,
+      "caption": "邻居点下单，订单台要找一个能扣库存的库房。",
+      "speech": "邻居点下单，订单台要找一个能扣库存的库房。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 2,
+      "scene": 0,
+      "beat": 1,
+      "caption": "上周的号码没人接，不能要求顾客重装软件才换号码。",
+      "speech": "上周的号码没人接，不能要求顾客重装软件才换号码。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "重装",
+          "phones": "ㄔ 中 2 ㄓ 王 1"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "重装",
+          "phones": "ㄔ 中 2 ㄓ 王 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 3,
+      "scene": 0,
+      "beat": 2,
+      "caption": "餐厅开成了连锁店。",
+      "speech": "餐厅开成了连锁店。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 4,
+      "scene": 0,
+      "beat": 3,
+      "caption": "每家分店开业时，到总部通讯录登记地址，关门时注销。",
+      "speech": "每家分店开业时，到总部通讯录登记地址，关门时注销。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 5,
+      "scene": 0,
+      "beat": 4,
+      "caption": "总部还会定期打电话问一句：还在营业吗？",
+      "speech": "总部还会定期打电话问一句：还在营业吗？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        },
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 6,
+      "scene": 0,
+      "beat": 5,
+      "caption": "另一个问题是晚上八点启用限购，地址没换，只是办事规矩换了。",
+      "speech": "另一个问题是晚上八点启用限购，地址没换，只是办事规矩换了。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 7,
+      "scene": 0,
+      "beat": 6,
+      "caption": "通讯录解决服务发现，公告栏解决配置分发。",
+      "speech": "通讯录解决服务发现，公告栏解决配置分发。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "解决",
+          "phones": "ㄐ ㄝ 3 ㄐ 月 2"
+        },
+        {
+          "word": "解决",
+          "phones": "ㄐ ㄝ 3 ㄐ 月 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 8,
+      "scene": 0,
+      "beat": 7,
+      "caption": "如果每次加机器都得发版改一串地址，或者调整一个门店的开关要重启全店，这才有了要解决的真实痛点。",
+      "speech": "如果每次加机器都得发版改一串地址，或者调整一个门店的开关要重启全店，这才有了要解决的真实痛点。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "都得",
+          "phones": "ㄉ ㄡ 1 ㄉ ㄟ 3"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "都得",
+          "phones": "ㄉ ㄡ 1 ㄉ ㄟ 3"
+        },
+        {
+          "word": "调整",
+          "phones": "ㄊ 要 2 ㄓ ㄥ 3"
+        },
+        {
+          "word": "重启",
+          "phones": "ㄔ 中 2 ㄑ ㄧ 3"
+        },
+        {
+          "word": "解决",
+          "phones": "ㄐ ㄝ 3 ㄐ 月 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 9,
+      "scene": 1,
+      "beat": 0,
+      "caption": "注册中心的工作可以拆成五个动作。",
+      "speech": "注册中心的工作可以拆成五个动作。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 10,
+      "scene": 1,
+      "beat": 1,
+      "caption": "第一步，库存服务启动时，把自己的名字、地址、端口登记到注册中心。",
+      "speech": "第一步，库存服务启动时，把自己的名字、地址、端口登记到注册中心。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 11,
+      "scene": 1,
+      "beat": 2,
+      "caption": "名单不是永远有效。",
+      "speech": "名单不是永远有效。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 12,
+      "scene": 1,
+      "beat": 3,
+      "caption": "中心主动探测或实例送心跳，连续不健康时把它排除；",
+      "speech": "中心主动探测或实例送心跳，连续不健康时把它排除；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 13,
+      "scene": 1,
+      "beat": 3,
+      "caption": "从发现到所有人知道，中间有延迟。",
+      "speech": "从发现到所有人知道，中间有延迟。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 14,
+      "scene": 1,
+      "beat": 4,
+      "caption": "第三步，订单服务按服务名，问注册中心要一份健康实例名单，缓存在本地。",
+      "speech": "第三步，订单服务按服务名，问注册中心要一份健康实例名单，缓存在本地。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 15,
+      "scene": 1,
+      "beat": 5,
+      "caption": "第四步，从名单里挑一个，直接调用。",
+      "speech": "第四步，从名单里挑一个，直接调用。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "调用",
+          "phones": "ㄉ 要 4 用 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 16,
+      "scene": 1,
+      "beat": 6,
+      "caption": "扣库存的请求通常直接发给库存实例，不是让通讯录替你扣。",
+      "speech": "扣库存的请求通常直接发给库存实例，不是让通讯录替你扣。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 17,
+      "scene": 1,
+      "beat": 7,
+      "caption": "注册中心短暂失联，本地缓存还能帮一会儿，旧地址也可能已经失效。",
+      "speech": "注册中心短暂失联，本地缓存还能帮一会儿，旧地址也可能已经失效。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 18,
+      "scene": 1,
+      "beat": 8,
+      "caption": "正常下线前先停止接新客，再注销并处理在途请求。",
+      "speech": "正常下线前先停止接新客，再注销并处理在途请求。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "并处",
+          "phones": "ㄅ 应 4 ㄔ ㄨ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 19,
+      "scene": 1,
+      "beat": 9,
+      "caption": "点了注销，不等于所有人手中的名单立刻更新；",
+      "speech": "点了注销，不等于所有人手中的名单立刻更新；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 20,
+      "scene": 1,
+      "beat": 9,
+      "caption": "要等各自的缓存刷新，还要让已经接下的单办完。",
+      "speech": "要等各自的缓存刷新，还要让已经接下的单办完。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 21,
+      "scene": 2,
+      "beat": 0,
+      "caption": "看示例代码的效果。",
+      "speech": "看示例代码的效果。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 22,
+      "scene": 2,
+      "beat": 1,
+      "caption": "四个库存实例，两个Java、两个Python，注册在同一个服务名下。",
+      "speech": "四个库存实例，两个Java、两个Python，注册在同一个服务名下。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 23,
+      "scene": 2,
+      "beat": 2,
+      "caption": "用服务名调用八次，每个实例两次。",
+      "speech": "用服务名调用八次，每个实例两次。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "调用",
+          "phones": "ㄉ 要 4 用 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 24,
+      "scene": 2,
+      "beat": 3,
+      "caption": "原练习让一个实例报告暂不可用，观察发现间隔和调用方缓存刷新之后的分布。",
+      "speech": "原练习让一个实例报告暂不可用，观察发现间隔和调用方缓存刷新之后的分布。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "调用",
+          "phones": "ㄉ 要 4 用 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 25,
+      "scene": 2,
+      "beat": 4,
+      "caption": "不是把进程名字从页面上藏起来就算修好。",
+      "speech": "不是把进程名字从页面上藏起来就算修好。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "藏",
+          "phones": "ㄘ ㄤ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 26,
+      "scene": 2,
+      "beat": 5,
+      "caption": "你可以不用看代码，只对两份记录：被摘掉之后到来的订单，还有没有发去那个库房？",
+      "speech": "你可以不用看代码，只对两份记录：被摘掉之后到来的订单，还有没有发去那个库房？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 27,
+      "scene": 2,
+      "beat": 6,
+      "caption": "等了几秒变化生效？",
+      "speech": "等了几秒变化生效？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 28,
+      "scene": 2,
+      "beat": 7,
+      "caption": "进程还在不等于能接单。",
+      "speech": "进程还在不等于能接单。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 29,
+      "scene": 2,
+      "beat": 8,
+      "caption": "如果正在预热，就让就绪检查说暂不接客；",
+      "speech": "如果正在预热，就让就绪检查说暂不接客；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 30,
+      "scene": 2,
+      "beat": 8,
+      "caption": "不要因为一台通不过就把健康同伴全踢出名单。",
+      "speech": "不要因为一台通不过就把健康同伴全踢出名单。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "因为",
+          "phones": "阴 1 为 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 31,
+      "scene": 3,
+      "beat": 0,
+      "caption": "晚上八点满减从十元改到八元。",
+      "speech": "晚上八点满减从十元改到八元。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 32,
+      "scene": 3,
+      "beat": 1,
+      "caption": "更换配置比发布程序轻，但填错小数点仍然是真金白银。",
+      "speech": "更换配置比发布程序轻，但填错小数点仍然是真金白银。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "小数点",
+          "phones": "ㄒ 要 2 ㄕ ㄨ 2 ㄉ 言 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 33,
+      "scene": 3,
+      "beat": 2,
+      "caption": "原示例按版本号长轮询：问中心有没有新版本，没变就等一等，变了才把新值送回。",
+      "speech": "原示例按版本号长轮询：问中心有没有新版本，没变就等一等，变了才把新值送回。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "长轮询",
+          "phones": "ㄔ ㄤ 2 ㄌ 文 2 ㄒ 云 2"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "长轮询",
+          "phones": "ㄔ ㄤ 2 ㄌ 文 2 ㄒ 云 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 34,
+      "scene": 3,
+      "beat": 3,
+      "caption": "不是每一刻不停查，也不是全世界同时生效。",
+      "speech": "不是每一刻不停查，也不是全世界同时生效。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 35,
+      "scene": 3,
+      "beat": 4,
+      "caption": "Java 客户端替你处理登记和查询；",
+      "speech": "Java 客户端替你处理登记和查询；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "处理",
+          "phones": "ㄔ ㄨ 2 ㄌ ㄧ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 36,
+      "scene": 3,
+      "beat": 4,
+      "caption": "Python 版直接调用公开接口，把请求、版本号和等待过程展示出来。",
+      "speech": "Python 版直接调用公开接口，把请求、版本号和等待过程展示出来。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "调用",
+          "phones": "ㄉ 要 4 用 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 37,
+      "scene": 3,
+      "beat": 5,
+      "caption": "只取健康实例这样的选项要核清。",
+      "speech": "只取健康实例这样的选项要核清。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 38,
+      "scene": 3,
+      "beat": 6,
+      "caption": "先一店生效，记录版本、观察成交和错误。",
+      "speech": "先一店生效，记录版本、观察成交和错误。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 39,
+      "scene": 3,
+      "beat": 7,
+      "caption": "发现不对就回上一版。",
+      "speech": "发现不对就回上一版。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 40,
+      "scene": 3,
+      "beat": 8,
+      "caption": "改了公告栏却没改应用正在用的值，要靠实际订单验证。",
+      "speech": "改了公告栏却没改应用正在用的值，要靠实际订单验证。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "应用",
+          "phones": "应 4 用 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 41,
+      "scene": 4,
+      "beat": 0,
+      "caption": "明天城南增开一个取货仓。",
+      "speech": "明天城南增开一个取货仓。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 42,
+      "scene": 4,
+      "beat": 1,
+      "caption": "上线验收不是看控制台多了一个名字，还要用同一种查询，在重复请求里看到新仓确实接到单，并且预热结束前没被分配流量。",
+      "speech": "上线验收不是看控制台多了一个名字，还要用同一种查询，在重复请求里看到新仓确实接到单，并且预热结束前没被分配流量。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        },
+        {
+          "word": "重复",
+          "phones": "ㄔ 中 2 ㄈ ㄨ 4"
+        },
+        {
+          "word": "结束",
+          "phones": "ㄐ ㄝ 2 ㄕ ㄨ 4"
+        },
+        {
+          "word": "流量",
+          "phones": "ㄌ 又 2 ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 43,
+      "scene": 4,
+      "beat": 2,
+      "caption": "在同一批测试请求上记下规则版本。",
+      "speech": "在同一批测试请求上记下规则版本。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 44,
+      "scene": 4,
+      "beat": 3,
+      "caption": "如果两份服务一份按每人两盒，一份按每人五盒，就暂缓扩大范围。",
+      "speech": "如果两份服务一份按每人两盒，一份按每人五盒，就暂缓扩大范围。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 45,
+      "scene": 4,
+      "beat": 4,
+      "caption": "区分名单和配置这两个观察点，出了事才找得到负责人。",
+      "speech": "区分名单和配置这两个观察点，出了事才找得到负责人。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "找得到",
+          "phones": "ㄓ ㄠ 3 ㄉ ㄜ 5 ㄉ ㄠ 4"
+        }
+      ],
+      "possible_overlaps": [
+        "得到"
+      ]
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 46,
+      "scene": 5,
+      "beat": 0,
+      "caption": "运营说满减改成八元了，财务却说有两张单仍减十元。",
+      "speech": "运营说满减改成八元了，财务却说有两张单仍减十元。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 47,
+      "scene": 5,
+      "beat": 1,
+      "caption": "先别看昨天的公告截图，它只能证明有人点过发布。",
+      "speech": "先别看昨天的公告截图，它只能证明有人点过发布。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 48,
+      "scene": 5,
+      "beat": 2,
+      "caption": "用两张测试订单分别访问旧实例和新实例，记录实际采用的规则版本与生效时间。",
+      "speech": "用两张测试订单分别访问旧实例和新实例，记录实际采用的规则版本与生效时间。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 49,
+      "scene": 5,
+      "beat": 3,
+      "caption": "若同一促销允许分批，就按约定窗口比较。",
+      "speech": "若同一促销允许分批，就按约定窗口比较。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 50,
+      "scene": 5,
+      "beat": 4,
+      "caption": "若业务要求同一笔结算只能用同一份规则，就为订单保存那次适用的版本。",
+      "speech": "若业务要求同一笔结算只能用同一份规则，就为订单保存那次适用的版本。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结算",
+          "phones": "ㄐ ㄝ 2 ㄙ 万 4"
+        },
+        {
+          "word": "为",
+          "phones": "为 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 51,
+      "scene": 5,
+      "beat": 5,
+      "caption": "下一次改公告时，昨天的账仍解释得通。",
+      "speech": "下一次改公告时，昨天的账仍解释得通。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "解释",
+          "phones": "ㄐ ㄝ 3 ㄕ 十 4"
+        },
+        {
+          "word": "得",
+          "phones": "ㄉ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 52,
+      "scene": 6,
+      "beat": 0,
+      "caption": "网络分区时一处库房失联。",
+      "speech": "网络分区时一处库房失联。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "处",
+          "phones": "ㄔ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 53,
+      "scene": 6,
+      "beat": 1,
+      "caption": "有的发现服务愿意给一份可能旧的地址，让调用方试健康实例；",
+      "speech": "有的发现服务愿意给一份可能旧的地址，让调用方试健康实例；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "调用",
+          "phones": "ㄉ 要 4 用 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 54,
+      "scene": 6,
+      "beat": 1,
+      "caption": "试失败要有超时和退路。",
+      "speech": "试失败要有超时和退路。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 55,
+      "scene": 6,
+      "beat": 2,
+      "caption": "有的操作需要大家对同一版状态有一致看法，不能凑齐确认就宁可暂缓写入。",
+      "speech": "有的操作需要大家对同一版状态有一致看法，不能凑齐确认就宁可暂缓写入。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 56,
+      "scene": 6,
+      "beat": 3,
+      "caption": "不要因此断言所有注册中心、所有请求都只选一种。",
+      "speech": "不要因此断言所有注册中心、所有请求都只选一种。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 57,
+      "scene": 6,
+      "beat": 4,
+      "caption": "已有容器平台能按服务名发现实例，也有配置机制，先用现成能力。",
+      "speech": "已有容器平台能按服务名发现实例，也有配置机制，先用现成能力。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 58,
+      "scene": 6,
+      "beat": 5,
+      "caption": "几台固定机器用域名与负载均衡，可能更简单。",
+      "speech": "几台固定机器用域名与负载均衡，可能更简单。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 59,
+      "scene": 6,
+      "beat": 6,
+      "caption": "确需独立中心，可比较 Nacos、Consul、ZooKeeper 等对发现、健康与配置的一手支持，兼顾团队语言和维护能力。",
+      "speech": "确需独立中心，可比较 Nacos、Consul、Zoo Keeper 等对发现、健康与配置的一手支持，兼顾团队语言和维护能力。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "nacos",
+          "phones": "n ˈ ɑ k O s"
+        }
+      ],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 60,
+      "scene": 6,
+      "beat": 7,
+      "caption": "练习：列两种故障，旧地址和旧价格。",
+      "speech": "练习：列两种故障，旧地址和旧价格。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "cue": 61,
+      "scene": 6,
+      "beat": 8,
+      "caption": "前者也许换一个健康仓就行，后者可能要停止成交，两种回退不能照抄。",
+      "speech": "前者也许换一个健康仓就行，后者可能要停止成交，两种回退不能照抄。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "行",
+          "phones": "ㄒ 应 2"
+        }
+      ],
+      "possible_overlaps": []
+    }
+  ]
+}

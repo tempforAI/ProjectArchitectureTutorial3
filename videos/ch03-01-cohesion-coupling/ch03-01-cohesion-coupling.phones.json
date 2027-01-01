@@ -1,0 +1,1009 @@
+{
+  "id": "ch03-01-cohesion-coupling",
+  "schema": 1,
+  "all_cues": 62,
+  "model_sha256": "6ea79a9e7384721688b715d0fd4075a057559ca98e82b17760ead993918c777c",
+  "actual_oov_words_or_characters": 0,
+  "all_expected_han_covered": true,
+  "contextual_token_matches": 5,
+  "human_listened": false,
+  "cues": [
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 1,
+      "scene": 0,
+      "beat": 0,
+      "caption": "运营想确认，金卡会员买一百元菜是不是只付九十。",
+      "speech": "运营想确认，金卡会员买一百元菜是不是只付九十。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 2,
+      "scene": 0,
+      "beat": 1,
+      "caption": "开发说“得先下一单才能知道”，测试后库存少了一袋，还真给团长发了短信。",
+      "speech": "开发说得先下一单才能知道，测试后库存少了一袋，还真给团长发了短信。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "得先",
+          "phones": "ㄉ ㄟ 3 ㄒ 阴 1"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "得先",
+          "phones": "ㄉ ㄟ 3 ㄒ 阴 1"
+        },
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        },
+        {
+          "word": "团长",
+          "phones": "ㄊ 万 2 ㄓ ㄤ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 3,
+      "scene": 0,
+      "beat": 2,
+      "caption": "为什么一个算术题会惊动仓库？",
+      "speech": "为什么一个算术题会惊动仓库？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "为什么",
+          "phones": "为 4 ㄕ ㄣ 2 ㄇ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 4,
+      "scene": 0,
+      "beat": 3,
+      "caption": "原来报价、扣货、保存、发短信全藏在同一个下单动作里，没有只算价格的入口。",
+      "speech": "原来报价、扣货、保存、发短信全藏在同一个下单动作里，没有只算价格的入口。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "藏",
+          "phones": "ㄘ ㄤ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 5,
+      "scene": 0,
+      "beat": 4,
+      "caption": "这些事每件都对，可绑在一起让测试既贵又危险。",
+      "speech": "这些事每件都对，可绑在一起让测试既贵又危险。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 6,
+      "scene": 0,
+      "beat": 5,
+      "caption": "判断代码好不好，先看下一次小改动会牵动几位毫不相干的人。",
+      "speech": "判断代码好不好，先看下一次小改动会牵动几位毫不相干的人。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 7,
+      "scene": 1,
+      "beat": 0,
+      "caption": "高内聚是说，一块代码里的动作和数据围着同一门事打转。",
+      "speech": "高内聚是说，一块代码里的动作和数据围着同一门事打转。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "和数",
+          "phones": "ㄏ ㄜ 2 ㄕ ㄨ 4"
+        },
+        {
+          "word": "打转",
+          "phones": "ㄉ ㄚ 2 ㄓ 万 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 8,
+      "scene": 1,
+      "beat": 1,
+      "caption": "定价规则改了，这里的东西一起变化，很正常。",
+      "speech": "定价规则改了，这里的东西一起变化，很正常。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 9,
+      "scene": 1,
+      "beat": 2,
+      "caption": "要是同一块代码既开订单，又改会员密码，还导出报表呢？",
+      "speech": "要是同一块代码既开订单，又改会员密码，还导出报表呢？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 10,
+      "scene": 1,
+      "beat": 3,
+      "caption": "财务、客服、运营都会因不同的理由来改它。",
+      "speech": "财务、客服、运营都会因不同的理由来改它。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 11,
+      "scene": 1,
+      "beat": 4,
+      "caption": "今天的修改踩到明天另一门活，就不划算。",
+      "speech": "今天的修改踩到明天另一门活，就不划算。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 12,
+      "scene": 1,
+      "beat": 5,
+      "caption": "让同事用一句不带一串“以及”的话说明它负责什么，是个提示，不是语文测验。",
+      "speech": "让同事用一句不带一串以及的话说明它负责什么，是个提示，不是语文测验。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 13,
+      "scene": 1,
+      "beat": 6,
+      "caption": "能看出谁会因什么需求来改，就比统计各个类有多少行有用。",
+      "speech": "能看出谁会因什么需求来改，就比统计各个类有多少行有用。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "行",
+          "phones": "ㄒ 应 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 14,
+      "scene": 2,
+      "beat": 0,
+      "caption": "两家档口要用同一份高汤，面档直接伸勺进热菜锅，热菜悄悄换汤底，面也跟着变味。",
+      "speech": "两家档口要用同一份高汤，面档直接伸勺进热菜锅，热菜悄悄换汤底，面也跟着变味。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 15,
+      "scene": 2,
+      "beat": 1,
+      "caption": "软件里直接改另一模块的内部表，就是这样。",
+      "speech": "软件里直接改另一模块的内部表，就是这样。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "模",
+          "phones": "ㄇ ㄛ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 16,
+      "scene": 2,
+      "beat": 2,
+      "caption": "设一个传菜口，约定“给我两份清汤”，热菜换锅也不影响面档。",
+      "speech": "设一个传菜口，约定给我两份清汤，热菜换锅也不影响面档。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "传",
+          "phones": "ㄔ 万 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 17,
+      "scene": 2,
+      "beat": 3,
+      "caption": "耦合是两块之间的牵连，低耦合是少依赖无关细节，不是大家不说话。",
+      "speech": "耦合是两块之间的牵连，低耦合是少依赖无关细节，不是大家不说话。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 18,
+      "scene": 2,
+      "beat": 4,
+      "caption": "共享全局状态、用数字开关让对方悄悄改变做法，比传清楚的业务数据难追。",
+      "speech": "共享全局状态、用数字开关让对方悄悄改变做法，比传清楚的业务数据难追。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数字",
+          "phones": "ㄕ ㄨ 4 ㄗ ㄭ 4"
+        },
+        {
+          "word": "传",
+          "phones": "ㄔ 万 2"
+        },
+        {
+          "word": "数据",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 19,
+      "scene": 2,
+      "beat": 5,
+      "caption": "即便用接口，若传整张内部表也一样绑得紧。",
+      "speech": "即便用接口，若传整张内部表也一样绑得紧。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "传",
+          "phones": "ㄔ 万 2"
+        },
+        {
+          "word": "得",
+          "phones": "ㄉ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 20,
+      "scene": 3,
+      "beat": 0,
+      "caption": "先抽出只做计算的计价器。",
+      "speech": "先抽出只做计算的计价器。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 21,
+      "scene": 3,
+      "beat": 1,
+      "caption": "给商品价格、件数和会员等级，拿回总额；",
+      "speech": "给商品价格、件数和会员等级，拿回总额；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "件数",
+          "phones": "ㄐ 言 4 ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 22,
+      "scene": 3,
+      "beat": 1,
+      "caption": "不存单、不扣货、不发通知，同样输入能反复算。",
+      "speech": "不存单、不扣货、不发通知，同样输入能反复算。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 23,
+      "scene": 3,
+      "beat": 2,
+      "caption": "库存和订单存储要碰外部世界，用“预留”“记录订单”这样的接口说话。",
+      "speech": "库存和订单存储要碰外部世界，用预留记录订单这样的接口说话。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 24,
+      "scene": 3,
+      "beat": 3,
+      "caption": "通知只需接“这笔单已建”，不必让下单流程知道是短信还是微信。",
+      "speech": "通知只需接这笔单已建，不必让下单流程知道是短信还是微信。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还是",
+          "phones": "ㄏ ㄞ 2 ㄕ 十 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 25,
+      "scene": 3,
+      "beat": 4,
+      "caption": "剩下的下单用例当领班：查库存、算钱、扣货、保存，然后安排通知。",
+      "speech": "剩下的下单用例当领班：查库存、算钱、扣货、保存，然后安排通知。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 26,
+      "scene": 3,
+      "beat": 5,
+      "caption": "把具体库存和通知实现从外面交给领班，这叫依赖注入，不是每次下单都临时造一套短信客户端。",
+      "speech": "把具体库存和通知实现从外面交给领班，这叫依赖注入，不是每次下单都临时造一套短信客户端。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 27,
+      "scene": 4,
+      "beat": 0,
+      "caption": "运营不用启动整家店就能核九折。",
+      "speech": "运营不用启动整家店就能核九折。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "折",
+          "phones": "ㄓ ㄜ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 28,
+      "scene": 4,
+      "beat": 1,
+      "caption": "仓库单独试缺货，确认没有产生负库存。",
+      "speech": "仓库单独试缺货，确认没有产生负库存。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 29,
+      "scene": 4,
+      "beat": 2,
+      "caption": "通知用只记录调用的替身，不把测试消息发给真的顾客。",
+      "speech": "通知用只记录调用的替身，不把测试消息发给真的顾客。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "调用",
+          "phones": "ㄉ 要 4 用 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 30,
+      "scene": 4,
+      "beat": 3,
+      "caption": "改用微信时，增加适配这条渠道的实现接上去，再专门测实际接头的回执和错误。",
+      "speech": "改用微信时，增加适配这条渠道的实现接上去，再专门测实际接头的回执和错误。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 31,
+      "scene": 4,
+      "beat": 4,
+      "caption": "替身只证明用例发了要求，不证明微信已送达。",
+      "speech": "替身只证明用例发了要求，不证明微信已送达。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 32,
+      "scene": 5,
+      "beat": 0,
+      "caption": "原例还做了个代码体检：把共用数据的方法连线，统计有几个互不相连的群。",
+      "speech": "原例还做了个代码体检：把共用数据的方法连线，统计有几个互不相连的群。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        },
+        {
+          "word": "数据",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 33,
+      "scene": 5,
+      "beat": 1,
+      "caption": "原订单类分出两群，重置密码和下单几乎毫无相干。",
+      "speech": "原订单类分出两群，重置密码和下单几乎毫无相干。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "重置",
+          "phones": "ㄔ 中 2 ㄓ 十 4"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "重置",
+          "phones": "ㄔ 中 2 ㄓ 十 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 34,
+      "scene": 5,
+      "beat": 2,
+      "caption": "若两批改动互相不需要任何数据，却非得进同一段代码，维护的人就可能被迫读懂无关逻辑。",
+      "speech": "若两批改动互相不需要任何数据，却非得进同一段代码，维护的人就可能被迫读懂无关逻辑。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "非得",
+          "phones": "ㄈ ㄟ 1 ㄉ ㄟ 3"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "数据",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4"
+        },
+        {
+          "word": "非得",
+          "phones": "ㄈ ㄟ 1 ㄉ ㄟ 3"
+        },
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 35,
+      "scene": 5,
+      "beat": 3,
+      "caption": "这个数能提示，不会替业务划界。",
+      "speech": "这个数能提示，不会替业务划界。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数",
+          "phones": "ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 36,
+      "scene": 6,
+      "beat": 0,
+      "caption": "客服只想知道团长所在社区能不能配送。",
+      "speech": "客服只想知道团长所在社区能不能配送。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "团长",
+          "phones": "ㄊ 万 2 ㄓ ㄤ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 37,
+      "scene": 6,
+      "beat": 1,
+      "caption": "若把整张顾客表交给物流，物流顺便读了内部标记，改一个列名可能连配送也坏。",
+      "speech": "若把整张顾客表交给物流，物流顺便读了内部标记，改一个列名可能连配送也坏。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 38,
+      "scene": 6,
+      "beat": 2,
+      "caption": "还能看到不该拿的私人备注。",
+      "speech": "还能看到不该拿的私人备注。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 39,
+      "scene": 6,
+      "beat": 3,
+      "caption": "换成传一个数字一，并不自然等于更松。",
+      "speech": "换成传一个数字一，并不自然等于更松。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "传",
+          "phones": "ㄔ 万 2"
+        },
+        {
+          "word": "数字",
+          "phones": "ㄕ ㄨ 4 ㄗ ㄭ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 40,
+      "scene": 6,
+      "beat": 4,
+      "caption": "一代表只查询，还是立刻派单？",
+      "speech": "一代表只查询，还是立刻派单？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还是",
+          "phones": "ㄏ ㄞ 2 ㄕ 十 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 41,
+      "scene": 6,
+      "beat": 5,
+      "caption": "两边都偷偷知道这个开关的含义，后来加一种模式，读代码的人很难查清。",
+      "speech": "两边都偷偷知道这个开关的含义，后来加一种模式，读代码的人很难查清。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "模式",
+          "phones": "ㄇ ㄛ 2 ㄕ 十 4"
+        },
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 42,
+      "scene": 6,
+      "beat": 6,
+      "caption": "要是能否配送只取决于社区编号和日期，就只递这两项，明确回答可送、不可送还是暂时查不到。",
+      "speech": "要是能否配送只取决于社区编号和日期，就只递这两项，明确回答可送、不可送还是暂时查不到。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "送还",
+          "phones": "ㄙ 中 4 ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 43,
+      "scene": 6,
+      "beat": 7,
+      "caption": "前两项是业务结论，最后一项不是让客户换地址的理由。",
+      "speech": "前两项是业务结论，最后一项不是让客户换地址的理由。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结论",
+          "phones": "ㄐ ㄝ 2 ㄌ 文 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 44,
+      "scene": 6,
+      "beat": 8,
+      "caption": "哪天顾客表换了列名，这个接头不该变；",
+      "speech": "哪天顾客表换了列名，这个接头不该变；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 45,
+      "scene": 6,
+      "beat": 8,
+      "caption": "若出现冷链商品不能送的真实新要求，双方才一起修改承诺。",
+      "speech": "若出现冷链商品不能送的真实新要求，双方才一起修改承诺。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 46,
+      "scene": 6,
+      "beat": 9,
+      "caption": "没有刻意让模块永不变化，而是只为相关的原因变化。",
+      "speech": "没有刻意让模块永不变化，而是只为相关的原因变化。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "模",
+          "phones": "ㄇ ㄛ 2"
+        },
+        {
+          "word": "为",
+          "phones": "为 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 47,
+      "scene": 7,
+      "beat": 0,
+      "caption": "拿过去两次需求对照。",
+      "speech": "拿过去两次需求对照。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 48,
+      "scene": 7,
+      "beat": 1,
+      "caption": "换短信文字时运费动没动？",
+      "speech": "换短信文字时运费动没动？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 49,
+      "scene": 7,
+      "beat": 2,
+      "caption": "改偏远地区加价时通知模板动没动？",
+      "speech": "改偏远地区加价时通知模板动没动？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "模板",
+          "phones": "ㄇ ㄨ 2 ㄅ ㄢ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 50,
+      "scene": 7,
+      "beat": 3,
+      "caption": "碰巧两件事同一天上线，不说明必须写在一起。",
+      "speech": "碰巧两件事同一天上线，不说明必须写在一起。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 51,
+      "scene": 7,
+      "beat": 4,
+      "caption": "要看的是改一件事时，另一件是否真的因同一条业务规则也要变。",
+      "speech": "要看的是改一件事时，另一件是否真的因同一条业务规则也要变。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 52,
+      "scene": 7,
+      "beat": 5,
+      "caption": "如果报价可以不触碰发送记录，通知回执也能单独重试，负责人就多了两份独立证据。",
+      "speech": "如果报价可以不触碰发送记录，通知回执也能单独重试，负责人就多了两份独立证据。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "重试",
+          "phones": "ㄔ 中 2 ㄕ 十 4"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "重试",
+          "phones": "ㄔ 中 2 ㄕ 十 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 53,
+      "scene": 7,
+      "beat": 6,
+      "caption": "反过来总要改同两处，那条边界值得重新看。",
+      "speech": "反过来总要改同两处，那条边界值得重新看。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "处",
+          "phones": "ㄔ ㄨ 4"
+        },
+        {
+          "word": "值得",
+          "phones": "ㄓ 十 2 ㄉ ㄜ 5"
+        },
+        {
+          "word": "重新",
+          "phones": "ㄔ 中 2 ㄒ 阴 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 54,
+      "scene": 8,
+      "beat": 0,
+      "caption": "假如新建一项报表，要翻五个只有十行的小类，五处还总要一起改，把它们分开反而降低内聚。",
+      "speech": "假如新建一项报表，要翻五个只有十行的小类，五处还总要一起改，把它们分开反而降低内聚。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "十行",
+          "phones": "ㄕ 十 2 ㄏ ㄤ 2"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "十行",
+          "phones": "ㄕ 十 2 ㄏ ㄤ 2"
+        },
+        {
+          "word": "处",
+          "phones": "ㄔ ㄨ 4"
+        },
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 55,
+      "scene": 8,
+      "beat": 1,
+      "caption": "文件短不等于职责清楚。",
+      "speech": "文件短不等于职责清楚。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 56,
+      "scene": 8,
+      "beat": 2,
+      "caption": "优先看经常被改且容易出错的地方。",
+      "speech": "优先看经常被改且容易出错的地方。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 57,
+      "scene": 8,
+      "beat": 3,
+      "caption": "一次性工具只要写清楚就够；",
+      "speech": "一次性工具只要写清楚就够；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 58,
+      "scene": 8,
+      "beat": 3,
+      "caption": "核心交易已有多种独立变化来源，就把业务归属和外部依赖分出来。",
+      "speech": "核心交易已有多种独立变化来源，就把业务归属和外部依赖分出来。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 59,
+      "scene": 8,
+      "beat": 4,
+      "caption": "自动检查能发现谁越过窗口，直接用了别人的内部实现。",
+      "speech": "自动检查能发现谁越过窗口，直接用了别人的内部实现。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 60,
+      "scene": 8,
+      "beat": 5,
+      "caption": "代码复杂度能提示哪里可疑；",
+      "speech": "代码复杂度能提示哪里可疑；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 61,
+      "scene": 8,
+      "beat": 5,
+      "caption": "最后仍要靠一次真实改动验证。",
+      "speech": "最后仍要靠一次真实改动验证。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "cue": 62,
+      "scene": 8,
+      "beat": 6,
+      "caption": "团长问“换通知渠道，要不要再测算价”，这时应该能明确说出原因。",
+      "speech": "团长问换通知渠道，要不要再测算价，这时应该能明确说出原因。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "团长",
+          "phones": "ㄊ 万 2 ㄓ ㄤ 3"
+        },
+        {
+          "word": "应该",
+          "phones": "应 1 ㄍ ㄞ 1"
+        }
+      ],
+      "possible_overlaps": []
+    }
+  ]
+}

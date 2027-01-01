@@ -1,0 +1,1033 @@
+{
+  "id": "ch02-04-hexagonal-clean",
+  "schema": 1,
+  "all_cues": 65,
+  "model_sha256": "6ea79a9e7384721688b715d0fd4075a057559ca98e82b17760ead993918c777c",
+  "actual_oov_words_or_characters": 0,
+  "all_expected_han_covered": true,
+  "contextual_token_matches": 3,
+  "human_listened": false,
+  "cues": [
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 1,
+      "scene": 0,
+      "beat": 0,
+      "caption": "假设一道菜的说明是“三号电磁炉调到七档”。",
+      "speech": "假设一道菜的说明是三号电磁炉调到七档。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "调到七档",
+          "phones": "ㄊ 要 2 ㄉ ㄠ 4 ㄑ ㄧ 1 ㄉ ㄤ 4"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "调到七档",
+          "phones": "ㄊ 要 2 ㄉ ㄠ 4 ㄑ ㄧ 1 ㄉ ㄤ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 2,
+      "scene": 0,
+      "beat": 1,
+      "caption": "分店只有燃气炉，明明也会做这道菜，照说明却做不下去。",
+      "speech": "分店只有燃气炉，明明也会做这道菜，照说明却做不下去。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 3,
+      "scene": 0,
+      "beat": 2,
+      "caption": "菜谱真正需要的是大火和三百克肉。",
+      "speech": "菜谱真正需要的是大火和三百克肉。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 4,
+      "scene": 0,
+      "beat": 3,
+      "caption": "至于怎么生火，分店自己解决就行。",
+      "speech": "至于怎么生火，分店自己解决就行。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "解决",
+          "phones": "ㄐ ㄝ 3 ㄐ 月 2"
+        },
+        {
+          "word": "行",
+          "phones": "ㄒ 应 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 5,
+      "scene": 0,
+      "beat": 4,
+      "caption": "同理，买菜订单只需要能查到库存，不需要懂仓库用哪家的数据库。",
+      "speech": "同理，买菜订单只需要能查到库存，不需要懂仓库用哪家的数据库。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 6,
+      "scene": 0,
+      "beat": 5,
+      "caption": "如果满减规则里到处写着某种数据库的查询格式，每次换存储、测优惠都要先把设备搬齐。",
+      "speech": "如果满减规则里到处写着某种数据库的查询格式，每次换存储、测优惠都要先把设备搬齐。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "到处",
+          "phones": "ㄉ ㄠ 4 ㄔ ㄨ 4"
+        },
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 7,
+      "scene": 0,
+      "beat": 6,
+      "caption": "不是规则难，是规则被设备绑住了。",
+      "speech": "不是规则难，是规则被设备绑住了。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 8,
+      "scene": 1,
+      "beat": 0,
+      "caption": "六边形只是帮助画图的形状。",
+      "speech": "六边形只是帮助画图的形状。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 9,
+      "scene": 1,
+      "beat": 1,
+      "caption": "中心是一笔买卖必须遵守的规矩，和完成一次下单到底要做哪些事。",
+      "speech": "中心是一笔买卖必须遵守的规矩，和完成一次下单到底要做哪些事。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 10,
+      "scene": 1,
+      "beat": 2,
+      "caption": "门上写“提交订单”，就是入站端口。",
+      "speech": "门上写提交订单，就是入站端口。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 11,
+      "scene": 1,
+      "beat": 3,
+      "caption": "手机、收银台、测试用的表格可以长得完全不一样，都把内容翻译成同一份订单申请。",
+      "speech": "手机、收银台、测试用的表格可以长得完全不一样，都把内容翻译成同一份订单申请。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "长",
+          "phones": "ㄓ ㄤ 3"
+        },
+        {
+          "word": "得",
+          "phones": "ㄉ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 12,
+      "scene": 1,
+      "beat": 4,
+      "caption": "另一扇门上写“给这笔订单留两份货”，这是出站端口。",
+      "speech": "另一扇门上写给这笔订单留两份货，这是出站端口。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 13,
+      "scene": 1,
+      "beat": 5,
+      "caption": "库存用数据库还是内存，负责接这扇门的人去翻译。",
+      "speech": "库存用数据库还是内存，负责接这扇门的人去翻译。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        },
+        {
+          "word": "还是",
+          "phones": "ㄏ ㄞ 2 ㄕ 十 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 14,
+      "scene": 1,
+      "beat": 6,
+      "caption": "负责这种翻译的东西叫适配器。",
+      "speech": "负责这种翻译的东西叫适配器。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 15,
+      "scene": 1,
+      "beat": 7,
+      "caption": "端口讲期望，适配器做对接。",
+      "speech": "端口讲期望，适配器做对接。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 16,
+      "scene": 1,
+      "beat": 8,
+      "caption": "对着实物看，比记“入站”“出站”容易得多。",
+      "speech": "对着实物看，比记入站出站容易得多。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "得",
+          "phones": "ㄉ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 17,
+      "scene": 2,
+      "beat": 0,
+      "caption": "下单时，业务当然还是从里向外去问库存。",
+      "speech": "下单时，业务当然还是从里向外去问库存。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还是",
+          "phones": "ㄏ ㄞ 2 ㄕ 十 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 18,
+      "scene": 2,
+      "beat": 1,
+      "caption": "如果仓库闭着门，业务不可能凭空知道有多少米。",
+      "speech": "如果仓库闭着门，业务不可能凭空知道有多少米。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 19,
+      "scene": 2,
+      "beat": 2,
+      "caption": "区别在于谁来起草那张交接单。",
+      "speech": "区别在于谁来起草那张交接单。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 20,
+      "scene": 2,
+      "beat": 3,
+      "caption": "核心写“查询可卖数、保存留货结果”，不用填哪台服务器、哪张表。",
+      "speech": "核心写查询可卖数、保存留货结果，不用填哪台服务器、哪张表。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数",
+          "phones": "ㄕ ㄨ 4"
+        },
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 21,
+      "scene": 2,
+      "beat": 4,
+      "caption": "数据库适配器要看懂核心定下的约定，核心却不认识这个数据库。",
+      "speech": "数据库适配器要看懂核心定下的约定，核心却不认识这个数据库。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        },
+        {
+          "word": "认识",
+          "phones": "ㄖ ㄣ 4 ㄕ 十 5"
+        },
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 22,
+      "scene": 2,
+      "beat": 4,
+      "caption": "此刻的箭头指的是代码依赖，不是请求往哪儿送。",
+      "speech": "此刻的箭头指的是代码依赖，不是请求往哪儿送。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 23,
+      "scene": 2,
+      "beat": 5,
+      "caption": "换成内存适配器，也照同样的约定答复。",
+      "speech": "换成内存适配器，也照同样的约定答复。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 24,
+      "scene": 2,
+      "beat": 6,
+      "caption": "这就是依赖方向反过来。",
+      "speech": "这就是依赖方向反过来。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 25,
+      "scene": 2,
+      "beat": 7,
+      "caption": "代码里的认识关系从外向内；",
+      "speech": "代码里的认识关系从外向内；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "认识",
+          "phones": "ㄖ ㄣ 4 ㄕ 十 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 26,
+      "scene": 2,
+      "beat": 7,
+      "caption": "一次请求运行的路线可以从内向外。",
+      "speech": "一次请求运行的路线可以从内向外。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "运行",
+          "phones": "云 4 ㄒ 应 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 27,
+      "scene": 2,
+      "beat": 8,
+      "caption": "把这两个箭头分开，整洁架构和洋葱架构的核心就不神秘了。",
+      "speech": "把这两个箭头分开，整洁架构和洋葱架构的核心就不神秘了。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 28,
+      "scene": 3,
+      "beat": 0,
+      "caption": "还是原例的鼠标和显示器。",
+      "speech": "还是原例的鼠标和显示器。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还是",
+          "phones": "ㄏ ㄞ 2 ㄕ 十 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 29,
+      "scene": 3,
+      "beat": 1,
+      "caption": "第一样够、第二样不够，不能留下一个少了鼠标却没有订单的结果。",
+      "speech": "第一样够、第二样不够，不能留下一个少了鼠标却没有订单的结果。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 30,
+      "scene": 3,
+      "beat": 2,
+      "caption": "一起成功是生意要求，具体怎样提交、怎样恢复，才是数据库的事。",
+      "speech": "一起成功是生意要求，具体怎样提交、怎样恢复，才是数据库的事。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 31,
+      "scene": 3,
+      "beat": 3,
+      "caption": "核心让外界提供一个“把这些动作一起完成”的约定。",
+      "speech": "核心让外界提供一个把这些动作一起完成的约定。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "提供",
+          "phones": "ㄊ ㄧ 2 ㄍ 中 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 32,
+      "scene": 3,
+      "beat": 4,
+      "caption": "入口只翻译结果：冲突时告诉手机货不够。",
+      "speech": "入口只翻译结果：冲突时告诉手机货不够。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 33,
+      "scene": 3,
+      "beat": 5,
+      "caption": "这让同一套业务在页面、测试台、团长批量导入时都遵守同样的规矩。",
+      "speech": "这让同一套业务在页面、测试台、团长批量导入时都遵守同样的规矩。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "团长",
+          "phones": "ㄊ 万 2 ㄓ ㄤ 3"
+        },
+        {
+          "word": "批量",
+          "phones": "ㄆ ㄧ 1 ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 34,
+      "scene": 3,
+      "beat": 6,
+      "caption": "如果需求是换个数据库，验收不要只看页面能打开。",
+      "speech": "如果需求是换个数据库，验收不要只看页面能打开。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 35,
+      "scene": 3,
+      "beat": 7,
+      "caption": "要查第一件货的库存有没有还原、应付金额有没有变化。",
+      "speech": "要查第一件货的库存有没有还原、应付金额有没有变化。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "应付金额",
+          "phones": "应 1 ㄈ ㄨ 4 ㄐ 阴 1 ㄜ 2"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "还原",
+          "phones": "ㄏ 万 2 元 2"
+        },
+        {
+          "word": "应付金额",
+          "phones": "应 1 ㄈ ㄨ 4 ㄐ 阴 1 ㄜ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 36,
+      "scene": 4,
+      "beat": 0,
+      "caption": "组装程序启动时，把库存、订单、短信的适配器接好。",
+      "speech": "组装程序启动时，把库存、订单、短信的适配器接好。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 37,
+      "scene": 4,
+      "beat": 1,
+      "caption": "只有这个接线处需要知道今天用哪种设备。",
+      "speech": "只有这个接线处需要知道今天用哪种设备。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "处",
+          "phones": "ㄔ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 38,
+      "scene": 4,
+      "beat": 2,
+      "caption": "先插内存替身和不会真发短信的记录器。",
+      "speech": "先插内存替身和不会真发短信的记录器。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 39,
+      "scene": 4,
+      "beat": 3,
+      "caption": "测规则时不必启动网页、联络顾客，试错很快。",
+      "speech": "测规则时不必启动网页、联络顾客，试错很快。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 40,
+      "scene": 4,
+      "beat": 4,
+      "caption": "再插真正的数据库适配器，重复同一组案例。",
+      "speech": "再插真正的数据库适配器，重复同一组案例。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        },
+        {
+          "word": "重复",
+          "phones": "ㄔ 中 2 ㄈ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 41,
+      "scene": 4,
+      "beat": 5,
+      "caption": "范例两种存储都算出应付五百六十八元；",
+      "speech": "范例两种存储都算出应付五百六十八元；",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "应付五百",
+          "phones": "应 1 ㄈ ㄨ 4 ㄨ 2 ㄅ ㄞ 3"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "应付五百",
+          "phones": "应 1 ㄈ ㄨ 4 ㄨ 2 ㄅ ㄞ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 42,
+      "scene": 4,
+      "beat": 5,
+      "caption": "缺货时也都拒绝。",
+      "speech": "缺货时也都拒绝。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 43,
+      "scene": 4,
+      "beat": 6,
+      "caption": "重启再查，差别才显出：内存那份没了，数据库里还在。",
+      "speech": "重启再查，差别才显出：内存那份没了，数据库里还在。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重启",
+          "phones": "ㄔ 中 2 ㄑ ㄧ 3"
+        },
+        {
+          "word": "差别",
+          "phones": "ㄔ ㄚ 1 ㄅ ㄝ 2"
+        },
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        },
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 44,
+      "scene": 4,
+      "beat": 7,
+      "caption": "相同的是业务答案，不是所有存储特性。",
+      "speech": "相同的是业务答案，不是所有存储特性。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 45,
+      "scene": 4,
+      "beat": 8,
+      "caption": "重要的持久性必须单测，不能拿替身通过代替。",
+      "speech": "重要的持久性必须单测，不能拿替身通过代替。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重要",
+          "phones": "ㄓ 中 4 要 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 46,
+      "scene": 5,
+      "beat": 0,
+      "caption": "财务想试一百种满减组合。",
+      "speech": "财务想试一百种满减组合。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 47,
+      "scene": 5,
+      "beat": 1,
+      "caption": "每算一次都真的发短信，费用和误通知都成了问题。",
+      "speech": "每算一次都真的发短信，费用和误通知都成了问题。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 48,
+      "scene": 5,
+      "beat": 2,
+      "caption": "替身可以只记下发给谁、发哪一笔，团队能快速看到规则有没有走错。",
+      "speech": "替身可以只记下发给谁、发哪一笔，团队能快速看到规则有没有走错。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 49,
+      "scene": 5,
+      "beat": 3,
+      "caption": "这能证明办单人在正确时刻提出通知，不证明短信已经送达。",
+      "speech": "这能证明办单人在正确时刻提出通知，不证明短信已经送达。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 50,
+      "scene": 5,
+      "beat": 4,
+      "caption": "如果替身总会成功，真实仓库却可能拒绝预留，测试就太乐观了。",
+      "speech": "如果替身总会成功，真实仓库却可能拒绝预留，测试就太乐观了。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "乐观",
+          "phones": "ㄌ ㄜ 4 ㄍ 万 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 51,
+      "scene": 5,
+      "beat": 5,
+      "caption": "让两种适配器都接一张缺货的单，再核对返回结果与库存，这样接口的意思才不会各说各话。",
+      "speech": "让两种适配器都接一张缺货的单，再核对返回结果与库存，这样接口的意思才不会各说各话。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 52,
+      "scene": 6,
+      "beat": 0,
+      "caption": "先在练习本上约定动作：一笔单要两袋米和三盒鸡蛋。",
+      "speech": "先在练习本上约定动作：一笔单要两袋米和三盒鸡蛋。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 53,
+      "scene": 6,
+      "beat": 1,
+      "caption": "两样都有，就按单号留好；",
+      "speech": "两样都有，就按单号留好；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 54,
+      "scene": 6,
+      "beat": 1,
+      "caption": "鸡蛋少一盒，米也不能被占住。",
+      "speech": "鸡蛋少一盒，米也不能被占住。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 55,
+      "scene": 6,
+      "beat": 2,
+      "caption": "让简化仓库和真实仓库各接一遍这两种单。",
+      "speech": "让简化仓库和真实仓库各接一遍这两种单。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 56,
+      "scene": 6,
+      "beat": 3,
+      "caption": "简化版本可能一次把清单写进去，真库却要分两次更新，可能只留下半单。",
+      "speech": "简化版本可能一次把清单写进去，真库却要分两次更新，可能只留下半单。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 57,
+      "scene": 6,
+      "beat": 4,
+      "caption": "同一组例子都过了，才有理由相信这两个接头能换用。",
+      "speech": "同一组例子都过了，才有理由相信这两个接头能换用。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 58,
+      "scene": 6,
+      "beat": 5,
+      "caption": "能把接口名称拼对，只证明电话拨得出去，不证明对面办的是同一件事。",
+      "speech": "能把接口名称拼对，只证明电话拨得出去，不证明对面办的是同一件事。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "得",
+          "phones": "ㄉ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 59,
+      "scene": 7,
+      "beat": 0,
+      "caption": "同一套计价要在网页、门店、电话代客下单跑，还常换支付和物流，多个接头能省很多重复工作。",
+      "speech": "同一套计价要在网页、门店、电话代客下单跑，还常换支付和物流，多个接头能省很多重复工作。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        },
+        {
+          "word": "重复",
+          "phones": "ㄔ 中 2 ㄈ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 60,
+      "scene": 7,
+      "beat": 1,
+      "caption": "反过来，团长电话簿只有新增、修改、查看三件事。",
+      "speech": "反过来，团长电话簿只有新增、修改、查看三件事。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "团长",
+          "phones": "ㄊ 万 2 ㄓ ㄤ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 61,
+      "scene": 7,
+      "beat": 2,
+      "caption": "做两套端口和四套转换，改个号码要翻十个文件，未必划算。",
+      "speech": "做两套端口和四套转换，改个号码要翻十个文件，未必划算。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "转换",
+          "phones": "ㄓ 万 3 ㄏ 万 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 62,
+      "scene": 7,
+      "beat": 3,
+      "caption": "请团队展示一个自动检查：核心一旦直接引用网页框架或数据库工具，这次改动能不能被拦住？",
+      "speech": "请团队展示一个自动检查：核心一旦直接引用网页框架或数据库工具，这次改动能不能被拦住？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 63,
+      "scene": 7,
+      "beat": 4,
+      "caption": "这比“我们用了六边形”更有说服力。",
+      "speech": "这比我们用了六边形更有说服力。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 64,
+      "scene": 7,
+      "beat": 5,
+      "caption": "试着跟同事分三张卡：“这订单能不能退”“如何把它写入库存表”“手机如何展示结果”。",
+      "speech": "试着跟同事分三张卡：这订单能不能退如何把它写入库存表手机如何展示结果。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "cue": 65,
+      "scene": 7,
+      "beat": 6,
+      "caption": "第一张不认识后两张，才算真的能换插头。",
+      "speech": "第一张不认识后两张，才算真的能换插头。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "认识",
+          "phones": "ㄖ ㄣ 4 ㄕ 十 5"
+        }
+      ],
+      "possible_overlaps": []
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "tool": "sherpa-onnx paraformer zh small 2024-03-09",
+  "id": "ch06-05-big-sale",
+  "screening_only": true,
+  "human_listened": false,
+  "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
+  "edits": 94,
+  "chars": 1311,
+  "raw_character_error_rate": 0.0717,
+  "high_review_count": 2,
+  "cues": [
+    {
+      "cue": 1,
+      "caption": "零点，平时每秒两百次的下单突然冲到一万。",
+      "recognized": "零点平时每秒两百次的下单突然冲到意万",
+      "chars": 18,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 2,
+      "caption": "上次压测只撑住两千五百，这不是晚一点处理就能追上的小波动。",
+      "recognized": "上次压测只撑住两千五百这不是晚一点处理就能追上的小波动",
+      "chars": 27,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 3,
+      "caption": "抢的是同一种特价菜。",
+      "recognized": "讲的是同一种特价菜",
+      "chars": 9,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 4,
+      "caption": "数据库要轮流批准对同一条库存的修改，一次操作从五毫秒拖到三秒。",
+      "recognized": "数据库要轮流批准对同一条库存的修改依次操作从五毫秒拖到三秒",
+      "chars": 29,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 5,
+      "caption": "订单服务只有两百个处理位置，大家都握着位置等库存。",
+      "recognized": "订单服务值有两百个处理位置大家都握着位置等库存",
+      "chars": 23,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 6,
+      "caption": "商品页也要问库存，连不打算抢的人都打不开详情。",
+      "recognized": "商品页也要问库存连不打算抢的人都打不开详情",
+      "chars": 21,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 7,
+      "caption": "最后入口等不到里面答复，顾客看见网关错误。",
+      "recognized": "最后入口等不到里面答复顾客看见网关错误",
+      "chars": 19,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 8,
+      "caption": "示例事故花了二十五分钟才恢复，坏的不是所有零件，是一处的等待占光了别处的位置。",
+      "recognized": "士力士固花了二十五分钟才恢复坏的不是所有零件是一处的等待战光了别处的位置",
+      "chars": 36,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 9,
+      "caption": "把等库存的时间设成八百毫秒，当然比一直等强。",
+      "recognized": "把等库存的直间设成八百毫秒当然比一直更强",
+      "chars": 20,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 10,
+      "caption": "可一秒来一万人，每个人白等八百毫秒，就可能同时有几千份工作占着地方。",
+      "recognized": "可一秒来一万人每个人百等八百毫秒就可能同时有几千份工作占着地方",
+      "chars": 31,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 11,
+      "caption": "先在门口按能力发号。",
+      "recognized": "先在门口按能力发好",
+      "chars": 9,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 12,
+      "caption": "拿不到号尽早回请稍后再试，而不是收下一万张单，最后连本来能做的也失败。",
+      "recognized": "拿不到号尽早为请稍后在世而不是收下一万张单最后连本来能做的也失败",
+      "chars": 32,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 13,
+      "caption": "即使人数不多，若库存服务本身已经病了，人人都过去问一次也没必要。",
+      "recognized": "即使人数不多若库存服务本身已经病了人人都过去问一次也没必要",
+      "chars": 29,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 14,
+      "caption": "熔断管的是这通电话还值不值得打，不是今天准进几个人。",
+      "recognized": "熔断管的是这通电话还值不值得打不是今天准进几个人",
+      "chars": 24,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 15,
+      "caption": "别把这两道关装在同一个指标上。",
+      "recognized": "别把这两道温装在同一个指标上",
+      "chars": 14,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 16,
+      "caption": "入口看整体来量和容量，熔断要分别看每个被调用的服务有没有慢和错。",
+      "recognized": "入口看整体来量和容量中断要分别看每个被调用的服务有没有慢和错",
+      "chars": 30,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 17,
+      "caption": "想象门口放一筒号牌，过一秒补二十个，空闲时可以攒起来，应付一小波人同时到。",
+      "recognized": "想象门口放一桶号牌过疫苗补二十个空闲时可以攒起来应付一小拨人同时道",
+      "chars": 33,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 18,
+      "caption": "筒最多装四十个，不等于每秒只能来四十个人。",
+      "recognized": "桶最多装四十个不等于每秒只能来四十个人",
+      "chars": 19,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 19,
+      "caption": "测试那拨两百个请求抵达有先后，期间也在补号，最后放进四十七个。",
+      "recognized": "测试那波粮百个请求底打有先后期间也在补号最后放进四十七个",
+      "chars": 28,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 20,
+      "caption": "没拿到号的一百五十三个得到的是限流回执，不是系统故障，也不是订单成功。",
+      "recognized": "没拿到号的一百五十三个得到的制限流回执不是系统故障也不是订单成功",
+      "chars": 32,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 21,
+      "caption": "别叫所有客户端同一瞬间再冲一遍。",
+      "recognized": "别叫所有客户端统一瞬间再冲一遍",
+      "chars": 15,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 22,
+      "caption": "允许每人试几次、分给哪条路线多少名额，要按库存依赖的实测能力商量。",
+      "recognized": "允许每人设计测分给哪条路线多少名额要按库存依赖的实测能力商量",
+      "chars": 30,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 23,
+      "caption": "多台网关各自发一桶，还要小心总量跟着机器数翻倍。",
+      "recognized": "多台网关各自发一桶还要小心总量跟着机器数翻倍",
+      "chars": 22,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 24,
+      "caption": "原例把库存每次响应拖到两秒。",
+      "recognized": "原力把库存每次响应拖到两秒",
+      "chars": 13,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 25,
+      "caption": "前几次先经历八百毫秒超时，有了足够样本，再按最近一段的失败或慢请求比例来判断。",
+      "recognized": "前几次先经历八百毫秒超时有了足够样本再按最近一段的失败或慢请求比例来判断",
+      "chars": 36,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 26,
+      "caption": "超过门槛，暂时不再拨这家。",
+      "recognized": "超过门槛暂时不再播这家",
+      "chars": 11,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 27,
+      "caption": "原例中后面的请求大约七毫秒就收到了替代答复，不必每次熬到超时。",
+      "recognized": "原理中后面的请求大约七毫秒就收到了替代打 full 不必每次熬到超时",
+      "chars": 29,
+      "edits": 6,
+      "review": false
+    },
+    {
+      "cue": 28,
+      "caption": "隔了五秒只放少数试探请求。",
+      "recognized": "隔了五秒只放少数试探请球",
+      "chars": 12,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 29,
+      "caption": "连续探成功再恢复正常，失败就继续隔开；",
+      "recognized": "连续探成功载恢复正常失败就继续隔开",
+      "chars": 17,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 30,
+      "caption": "这些具体数是示例，不是所有商店的药方。",
+      "recognized": "这些具体竖式设立不是所有商店的药方",
+      "chars": 17,
+      "edits": 4,
+      "review": true
+    },
+    {
+      "cue": 31,
+      "caption": "卖光是库存正确回答了没有货，不应算系统坏。",
+      "recognized": "卖光是库存正确回答了没有货不应算系统坏",
+      "chars": 19,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 32,
+      "caption": "另要区分从未发出请求，和发出了却没等到回复；",
+      "recognized": "并要区分从未发出请求得发出了却没等到回复",
+      "chars": 20,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 33,
+      "caption": "后者可能已扣，不能闭眼再扣一遍。",
+      "recognized": "后者可能易扣不能闭眼再扣一遍",
+      "chars": 14,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 34,
+      "caption": "首页推荐慢，可以先显示通用热门，或者少摆一排菜。",
+      "recognized": "首页推荐慢可以先显示通用热门或者少百衣排菜",
+      "chars": 21,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 35,
+      "caption": "这种降级仍给顾客可用的东西，也明显比把整页拖住好。",
+      "recognized": "这种降级人给顾客可用的东西也明显比把整页托住好",
+      "chars": 23,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 36,
+      "caption": "商品图片和介绍还在，库存却查不到，页面可以说暂不能确认。",
+      "recognized": "商品图片和介绍还在库存却查不到页面可以说赞不能确认",
+      "chars": 25,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 37,
+      "caption": "没查到不等于没货，更不能凭上次的绿灯放行。",
+      "recognized": "没查到不等于没火更不能凭上次的绿灯放行",
+      "chars": 19,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 38,
+      "caption": "付款、成交金额和实物名额不能靠猜。",
+      "recognized": "付款成交金额和实物名额不能靠采",
+      "chars": 15,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 39,
+      "caption": "若一单已经到了处理中，恢复与补偿也要有独立的处理机会，不能被入口一起永远挡住。",
+      "recognized": "若一丹已经到了处理中恢复于补偿也要有独立的处理机会不能被入口一起永远挡住",
+      "chars": 36,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 40,
+      "caption": "给产品经理的检查方法很直接，关掉推荐看能否买菜；",
+      "recognized": "给产品经理的检查方法更直接关掉推荐看能否买菜",
+      "chars": 22,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 41,
+      "caption": "关掉库存看是否拒绝虚假确认。",
+      "recognized": "关掉库存看是哦拒绝虚假确认",
+      "chars": 13,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 42,
+      "caption": "减少功能和歪曲事实，是两条不同的线。",
+      "recognized": "减少功能和歪曲事实是两条不同的线",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 43,
+      "caption": "一千人抢五十份，不让一千个人全挤同一条数据库记录。",
+      "recognized": "一千人强五十份不让一千个人犬及同一条数据库记录",
+      "chars": 23,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 44,
+      "caption": "先在共享存储里把检查和预留一次做完，再给候选人一个可查的号。",
+      "recognized": "先在共享存储里把检查和预留一次做完再给候选人一个可查的好",
+      "chars": 28,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 45,
+      "caption": "抢到名额的工作才送进队列。",
+      "recognized": "向道明额的工作才送进队列",
+      "chars": 12,
+      "edits": 3,
+      "review": true
+    },
+    {
+      "cue": 46,
+      "caption": "页面告诉他正在处理，不说付款成功；",
+      "recognized": "页面告诉他正在处理不说付款成功",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 47,
+      "caption": "没抢到的尽早知道，也不占后面的位置。",
+      "recognized": "没抢到的尽早知道也不占后面的位置",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 48,
+      "caption": "后面的程序按同一领取号建单，数据库仍做条件扣减。",
+      "recognized": "后面的程序按同一零取号建单数据库仍做条件扣减",
+      "chars": 22,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 49,
+      "caption": "消息来两次不能算两份；",
+      "recognized": "消息来两次不能算两份",
+      "chars": 10,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 50,
+      "caption": "预留成了却没入队的要能查出、补送或释放。",
+      "recognized": "预留成了却没入队的要能查出补送货释放",
+      "chars": 18,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 51,
+      "caption": "原例一千抢五十，最后建成五十单、余量为零，用了约两三秒。",
+      "recognized": "袁力一千强五十最后见乘五十单余量为零用了约两三秒",
+      "chars": 24,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 52,
+      "caption": "验收不是背这个秒数，而是对上已确认数、未决预留和仓里真实的数。",
+      "recognized": "验收不是被这个描述而是对上已确认数未觉预留和仓里真实的数",
+      "chars": 28,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 53,
+      "caption": "活动当天把限流比例和入口流量放一起看。",
+      "recognized": "活动当天把限流比例和入口流量放一起看",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 54,
+      "caption": "拒绝很多并不自动意味着坏，要分是活动超过预算，还是门槛定得过低。",
+      "recognized": "拒绝很多病步自动意味着坏掉分是活动超过预算还是门槛定得过低",
+      "chars": 29,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 55,
+      "caption": "再看哪道熔断打开、恢复用了多久。",
+      "recognized": "再看哪豆熔断打开恢复用了多久",
+      "chars": 14,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 56,
+      "caption": "单看平均响应很快，可能只是大家都在七毫秒里拿到错误。",
+      "recognized": "单看平均响应很快可能只是大家都在七毫秒里拿到错误",
+      "chars": 24,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 57,
+      "caption": "最后看最老的一张领取号等了多久，队列何时清空，客服能不能查每一笔。",
+      "recognized": "最后看最老的一张领取号等了多久队列何时倾孔客服能不能查美一比",
+      "chars": 30,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 58,
+      "caption": "正常顾客还能完成多少单，才是这些保险丝要保护的东西。",
+      "recognized": "正常顾客还能完成多少单才是这些保险思要保护的东西",
+      "chars": 24,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 59,
+      "caption": "平日小流量全上这套会添不少演练和调参成本；",
+      "recognized": "平日小流量全上这套会添不少演练和调参成本",
+      "chars": 20,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 60,
+      "caption": "已知峰值远超实测容量却什么也不做，等到故障时就只能临时关店。",
+      "recognized": "一只风只远超时测容量却什么也不做等到故障时就只能临时关电",
+      "chars": 28,
+      "edits": 6,
+      "review": false
+    }
+  ]
+}

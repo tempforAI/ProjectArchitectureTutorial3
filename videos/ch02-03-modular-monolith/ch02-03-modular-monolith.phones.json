@@ -1,0 +1,1029 @@
+{
+  "id": "ch02-03-modular-monolith",
+  "schema": 1,
+  "all_cues": 67,
+  "model_sha256": "6ea79a9e7384721688b715d0fd4075a057559ca98e82b17760ead993918c777c",
+  "actual_oov_words_or_characters": 0,
+  "all_expected_han_covered": true,
+  "contextual_token_matches": 2,
+  "human_listened": false,
+  "cues": [
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 1,
+      "scene": 0,
+      "beat": 0,
+      "caption": "团购做了一年，开发说要把库存单独改一改。",
+      "speech": "团购做了一年，开发说要把库存单独改一改。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 2,
+      "scene": 0,
+      "beat": 1,
+      "caption": "可一查才发现，好多地方自己拿库存表扣数字，谁也说不清当初为什么。",
+      "speech": "可一查才发现，好多地方自己拿库存表扣数字，谁也说不清当初为什么。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数字",
+          "phones": "ㄕ ㄨ 4 ㄗ ㄭ 4"
+        },
+        {
+          "word": "为什么",
+          "phones": "为 4 ㄕ ㄣ 2 ㄇ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 3,
+      "scene": 0,
+      "beat": 2,
+      "caption": "哪怕文件按入口、业务、数据分成三层，只要订单仍能直接改别人的表，也拦不住这种纠缠。",
+      "speech": "哪怕文件按入口、业务、数据分成三层，只要订单仍能直接改别人的表，也拦不住这种纠缠。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 4,
+      "scene": 0,
+      "beat": 3,
+      "caption": "先不开第二家店。",
+      "speech": "先不开第二家店。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 5,
+      "scene": 0,
+      "beat": 4,
+      "caption": "把商品目录、库存、订单、通知按业务分出窗口，四个窗口合起来仍只发一个版本。",
+      "speech": "把商品目录、库存、订单、通知按业务分出窗口，四个窗口合起来仍只发一个版本。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 6,
+      "scene": 0,
+      "beat": 5,
+      "caption": "这就是模块化单体。",
+      "speech": "这就是模块化单体。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "模",
+          "phones": "ㄇ ㄛ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 7,
+      "scene": 1,
+      "beat": 0,
+      "caption": "顾客选了两袋米，订单先请目录报价，再请库存留货。",
+      "speech": "顾客选了两袋米，订单先请目录报价，再请库存留货。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 8,
+      "scene": 1,
+      "beat": 1,
+      "caption": "它关心的是这两袋有没有留住，不需要知道仓管怎样摆货。",
+      "speech": "它关心的是这两袋有没有留住，不需要知道仓管怎样摆货。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 9,
+      "scene": 1,
+      "beat": 2,
+      "caption": "“替这笔订单预留两袋”是公开接口。",
+      "speech": "替这笔订单预留两袋是公开接口。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 10,
+      "scene": 1,
+      "beat": 3,
+      "caption": "仓管可以用一张表，也可以分成可用、已留两栏，订单都不用跟着重写。",
+      "speech": "仓管可以用一张表，也可以分成可用、已留两栏，订单都不用跟着重写。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "重写",
+          "phones": "ㄔ 中 2 ㄒ ㄝ 3"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "重写",
+          "phones": "ㄔ 中 2 ㄒ ㄝ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 11,
+      "scene": 1,
+      "beat": 4,
+      "caption": "接口不能含糊。",
+      "speech": "接口不能含糊。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 12,
+      "scene": 1,
+      "beat": 5,
+      "caption": "留货失败要返回缺货，不能默默扣成负数，再让客服猜发生了什么。",
+      "speech": "留货失败要返回缺货，不能默默扣成负数，再让客服猜发生了什么。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "负数",
+          "phones": "ㄈ ㄨ 4 ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 13,
+      "scene": 1,
+      "beat": 6,
+      "caption": "给模块划一块表不是必须分成多个数据库。",
+      "speech": "给模块划一块表不是必须分成多个数据库。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "模",
+          "phones": "ㄇ ㄛ 2"
+        },
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 14,
+      "scene": 1,
+      "beat": 7,
+      "caption": "把表放在同一库中，但谁能改由谁定义，仍可以在同一个本地事务里做成这笔单。",
+      "speech": "把表放在同一库中，但谁能改由谁定义，仍可以在同一个本地事务里做成这笔单。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 15,
+      "scene": 2,
+      "beat": 0,
+      "caption": "原例里团队想挪走库存，竟有二十三处查询直接把别的表跟库存表拼在一起。",
+      "speech": "原例里团队想挪走库存，竟有二十三处查询直接把别的表跟库存表拼在一起。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "处",
+          "phones": "ㄔ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 16,
+      "scene": 2,
+      "beat": 1,
+      "caption": "改一个字段，它们全要跟着改，连分析报表也不能漏。",
+      "speech": "改一个字段，它们全要跟着改，连分析报表也不能漏。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 17,
+      "scene": 2,
+      "beat": 2,
+      "caption": "库存同事想把可售和预留分两栏，问了一圈，竟没人敢答应整店一起改。",
+      "speech": "库存同事想把可售和预留分两栏，问了一圈，竟没人敢答应整店一起改。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "答应",
+          "phones": "ㄉ ㄚ 1 应 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 18,
+      "scene": 2,
+      "beat": 3,
+      "caption": "需要报表不是要禁止取数，而是把用途讲清。",
+      "speech": "需要报表不是要禁止取数，而是把用途讲清。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数",
+          "phones": "ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 19,
+      "scene": 2,
+      "beat": 4,
+      "caption": "比如，库存方每天给分析师一份出入库明细，写清统计截止时间。",
+      "speech": "比如，库存方每天给分析师一份出入库明细，写清统计截止时间。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 20,
+      "scene": 2,
+      "beat": 5,
+      "caption": "看昨天卖多少，不需要有权修改今天架上还有几袋米。",
+      "speech": "看昨天卖多少，不需要有权修改今天架上还有几袋米。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 21,
+      "scene": 3,
+      "beat": 0,
+      "caption": "库存够不够，顾客正在等答案。",
+      "speech": "库存够不够，顾客正在等答案。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 22,
+      "scene": 3,
+      "beat": 1,
+      "caption": "订单直接调用库存公开入口，没拿到确认，就不能告诉顾客买到了。",
+      "speech": "订单直接调用库存公开入口，没拿到确认，就不能告诉顾客买到了。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "调用",
+          "phones": "ㄉ 要 4 用 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 23,
+      "scene": 3,
+      "beat": 2,
+      "caption": "短信是另一件事。",
+      "speech": "短信是另一件事。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 24,
+      "scene": 3,
+      "beat": 3,
+      "caption": "顾客下单成功以后通知团长，晚几秒没有关系。",
+      "speech": "顾客下单成功以后通知团长，晚几秒没有关系。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "团长",
+          "phones": "ㄊ 万 2 ㄓ ㄤ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 25,
+      "scene": 3,
+      "beat": 4,
+      "caption": "订单只说“这笔订单已经建立”，不必认识每个接收方。",
+      "speech": "订单只说这笔订单已经建立，不必认识每个接收方。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "认识",
+          "phones": "ㄖ ㄣ 4 ㄕ 十 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 26,
+      "scene": 3,
+      "beat": 5,
+      "caption": "这条已经发生的事实叫事件。",
+      "speech": "这条已经发生的事实叫事件。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 27,
+      "scene": 3,
+      "beat": 6,
+      "caption": "今天通知模块来听，明天加积分也可以来听，订单本身不用多写一段呼叫。",
+      "speech": "今天通知模块来听，明天加积分也可以来听，订单本身不用多写一段呼叫。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "模",
+          "phones": "ㄇ ㄛ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 28,
+      "scene": 3,
+      "beat": 7,
+      "caption": "但是广播这个词不等于可靠。",
+      "speech": "但是广播这个词不等于可靠。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 29,
+      "scene": 3,
+      "beat": 8,
+      "caption": "若订单写好了程序马上断电，只喊过一声却没留下记录，通知仍可能永远收不到。",
+      "speech": "若订单写好了程序马上断电，只喊过一声却没留下记录，通知仍可能永远收不到。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 30,
+      "scene": 4,
+      "beat": 0,
+      "caption": "先把原子性的要求讲明白：订单、扣掉的库存、这笔订单的待发事项，要么一起留下，要么都不留。",
+      "speech": "先把原子性的要求讲明白：订单、扣掉的库存、这笔订单的待发事项，要么一起留下，要么都不留。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 31,
+      "scene": 4,
+      "beat": 1,
+      "caption": "用同一个数据库事务提交这三样。",
+      "speech": "用同一个数据库事务提交这三样。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 32,
+      "scene": 4,
+      "beat": 2,
+      "caption": "失败时一起撤销，成功后团队可以随时查到还有哪项待办。",
+      "speech": "失败时一起撤销，成功后团队可以随时查到还有哪项待办。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 33,
+      "scene": 4,
+      "beat": 3,
+      "caption": "后台读登记，调用短信服务。",
+      "speech": "后台读登记，调用短信服务。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        },
+        {
+          "word": "调用",
+          "phones": "ㄉ 要 4 用 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 34,
+      "scene": 4,
+      "beat": 4,
+      "caption": "服务商确认接单，才把这项发送任务勾为已提交。",
+      "speech": "服务商确认接单，才把这项发送任务勾为已提交。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "为",
+          "phones": "为 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 35,
+      "scene": 4,
+      "beat": 4,
+      "caption": "顾客手机是不是收到，要另看送达回执。",
+      "speech": "顾客手机是不是收到，要另看送达回执。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 36,
+      "scene": 4,
+      "beat": 4,
+      "caption": "服务商没响应，待办留着，订单仍有效。",
+      "speech": "服务商没响应，待办留着，订单仍有效。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "响应",
+          "phones": "ㄒ 阳 3 应 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 37,
+      "scene": 4,
+      "beat": 5,
+      "caption": "如果短信其实送到了，确认却丢了，再发就可能重复。",
+      "speech": "如果短信其实送到了，确认却丢了，再发就可能重复。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重复",
+          "phones": "ㄔ 中 2 ㄈ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 38,
+      "scene": 4,
+      "beat": 6,
+      "caption": "给每个通知一个固定编号，让接收方认出旧活，别把可靠补送说成永不重复。",
+      "speech": "给每个通知一个固定编号，让接收方认出旧活，别把可靠补送说成永不重复。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重复",
+          "phones": "ㄔ 中 2 ㄈ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 39,
+      "scene": 5,
+      "beat": 0,
+      "caption": "现在请团长在测试商店下一单，记住编号。",
+      "speech": "现在请团长在测试商店下一单，记住编号。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "团长",
+          "phones": "ㄊ 万 2 ㄓ ㄤ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 40,
+      "scene": 5,
+      "beat": 1,
+      "caption": "货架少两袋，订单能找到，短信通常随后就来，这是正常路线。",
+      "speech": "货架少两袋，订单能找到，短信通常随后就来，这是正常路线。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 41,
+      "scene": 5,
+      "beat": 2,
+      "caption": "再把第二件商品设成缺货。",
+      "speech": "再把第二件商品设成缺货。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 42,
+      "scene": 5,
+      "beat": 3,
+      "caption": "查第一件，数字应该没少；",
+      "speech": "查第一件，数字应该没少；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数字",
+          "phones": "ㄕ ㄨ 4 ㄗ ㄭ 4"
+        },
+        {
+          "word": "应该",
+          "phones": "应 1 ㄍ ㄞ 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 43,
+      "scene": 5,
+      "beat": 3,
+      "caption": "查订单和发信待办，两边都不该有这次成交。",
+      "speech": "查订单和发信待办，两边都不该有这次成交。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 44,
+      "scene": 5,
+      "beat": 4,
+      "caption": "最后只让短信平台不可用。",
+      "speech": "最后只让短信平台不可用。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 45,
+      "scene": 5,
+      "beat": 5,
+      "caption": "顾客应能看到订单成功；",
+      "speech": "顾客应能看到订单成功；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "应",
+          "phones": "应 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 46,
+      "scene": 5,
+      "beat": 5,
+      "caption": "后台留下未完成的登记。",
+      "speech": "后台留下未完成的登记。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 47,
+      "scene": 5,
+      "beat": 6,
+      "caption": "通讯恢复以后再查，待办才被勾掉。",
+      "speech": "通讯恢复以后再查，待办才被勾掉。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 48,
+      "scene": 5,
+      "beat": 7,
+      "caption": "这三次实验比看目录名更能说明边界起作用了。",
+      "speech": "这三次实验比看目录名更能说明边界起作用了。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 49,
+      "scene": 5,
+      "beat": 8,
+      "caption": "失败落在哪里，谁要跟着失败，已经能单独说清。",
+      "speech": "失败落在哪里，谁要跟着失败，已经能单独说清。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 50,
+      "scene": 6,
+      "beat": 0,
+      "caption": "库存同事把算法换掉，其他组不再跟着改代码，是模块边界的收益。",
+      "speech": "库存同事把算法换掉，其他组不再跟着改代码，是模块边界的收益。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "模",
+          "phones": "ㄇ ㄛ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 51,
+      "scene": 6,
+      "beat": 1,
+      "caption": "可要让新算法真正上线，仍得把整个程序发布一遍。",
+      "speech": "可要让新算法真正上线，仍得把整个程序发布一遍。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "得把",
+          "phones": "ㄉ ㄟ 2 ㄅ ㄚ 3"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "得把",
+          "phones": "ㄉ ㄟ 2 ㄅ ㄚ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 52,
+      "scene": 6,
+      "beat": 2,
+      "caption": "库存查得太猛，也还会用掉订单要用的那份资源。",
+      "speech": "库存查得太猛，也还会用掉订单要用的那份资源。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "得",
+          "phones": "ㄉ ㄜ 5"
+        },
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 53,
+      "scene": 6,
+      "beat": 3,
+      "caption": "如果两边已经各守自己的表，照样在晚高峰互相拖慢，问题就不只是代码乱。",
+      "speech": "如果两边已经各守自己的表，照样在晚高峰互相拖慢，问题就不只是代码乱。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 54,
+      "scene": 6,
+      "beat": 4,
+      "caption": "反过来，一个三人小组每周一同上线，主要痛点是不同人总改错表。",
+      "speech": "反过来，一个三人小组每周一同上线，主要痛点是不同人总改错表。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 55,
+      "scene": 6,
+      "beat": 5,
+      "caption": "先把开口和账本分清，没必要为解决这个问题，多养一套独立服务。",
+      "speech": "先把开口和账本分清，没必要为解决这个问题，多养一套独立服务。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "为",
+          "phones": "为 4"
+        },
+        {
+          "word": "解决",
+          "phones": "ㄐ ㄝ 3 ㄐ 月 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 56,
+      "scene": 6,
+      "beat": 6,
+      "caption": "问清楚是改一次牵连太多，还是发一次必须等太久。",
+      "speech": "问清楚是改一次牵连太多，还是发一次必须等太久。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还是",
+          "phones": "ㄏ ㄞ 2 ㄕ 十 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 57,
+      "scene": 6,
+      "beat": 7,
+      "caption": "两种抱怨都叫慢，花钱的地方却不同。",
+      "speech": "两种抱怨都叫慢，花钱的地方却不同。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 58,
+      "scene": 7,
+      "beat": 0,
+      "caption": "要是赶进度时可以直接引用库存内部类，规矩很快又会变成装饰。",
+      "speech": "要是赶进度时可以直接引用库存内部类，规矩很快又会变成装饰。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 59,
+      "scene": 7,
+      "beat": 1,
+      "caption": "原例让模块检查故意抓一次越界，这项改动就不能合入。",
+      "speech": "原例让模块检查故意抓一次越界，这项改动就不能合入。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "模",
+          "phones": "ㄇ ㄛ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 60,
+      "scene": 7,
+      "beat": 2,
+      "caption": "再画一张依赖图。",
+      "speech": "再画一张依赖图。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 61,
+      "scene": 7,
+      "beat": 3,
+      "caption": "订单需要库存，但库存不应该反过来等订单完成，形成谁都离不开谁的圈。",
+      "speech": "订单需要库存，但库存不应该反过来等订单完成，形成谁都离不开谁的圈。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "应该",
+          "phones": "应 1 ㄍ ㄞ 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 62,
+      "scene": 7,
+      "beat": 4,
+      "caption": "通知改听事件可以解开一类圈。",
+      "speech": "通知改听事件可以解开一类圈。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "解开",
+          "phones": "ㄐ ㄝ 3 ㄎ ㄞ 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 63,
+      "scene": 7,
+      "beat": 5,
+      "caption": "收益是能先在一个程序里试错，保留本地事务，不必每个窗口都配一班值班人。",
+      "speech": "收益是能先在一个程序里试错，保留本地事务，不必每个窗口都配一班值班人。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 64,
+      "scene": 7,
+      "beat": 6,
+      "caption": "代价是不能随手跨表，通知会滞后，而且所有模块仍一起发布。",
+      "speech": "代价是不能随手跨表，通知会滞后，而且所有模块仍一起发布。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "模",
+          "phones": "ㄇ ㄛ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 65,
+      "scene": 7,
+      "beat": 7,
+      "caption": "一两个人维护几个简单页面，分层也许足够。",
+      "speech": "一两个人维护几个简单页面，分层也许足够。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 66,
+      "scene": 7,
+      "beat": 8,
+      "caption": "业务能分清、还不必独立发布时，先划窗口。",
+      "speech": "业务能分清、还不必独立发布时，先划窗口。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "cue": 67,
+      "scene": 7,
+      "beat": 9,
+      "caption": "真到了一个窗口长期拖住另外三个，再商量搬出去。",
+      "speech": "真到了一个窗口长期拖住另外三个，再商量搬出去。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "长期",
+          "phones": "ㄔ ㄤ 2 ㄑ ㄧ 1"
+        },
+        {
+          "word": "商量",
+          "phones": "ㄕ ㄤ 1 ㄌ 阳 5"
+        }
+      ],
+      "possible_overlaps": []
+    }
+  ]
+}

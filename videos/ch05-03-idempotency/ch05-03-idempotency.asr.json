@@ -1,0 +1,549 @@
+{
+  "tool": "sherpa-onnx paraformer zh small 2024-03-09",
+  "id": "ch05-03-idempotency",
+  "screening_only": true,
+  "human_listened": false,
+  "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
+  "edits": 100,
+  "chars": 1469,
+  "raw_character_error_rate": 0.0681,
+  "high_review_count": 3,
+  "cues": [
+    {
+      "cue": 1,
+      "caption": "顾客买一箱草莓，页面转圈两秒后说网络繁忙。",
+      "recognized": "顾客买一箱草莓页面转圈两秒后说网络繁忙",
+      "chars": 19,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 2,
+      "caption": "这位顾客最怕什么？",
+      "recognized": "这位顾客最怕什么",
+      "chars": 8,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 3,
+      "caption": "通常不是多等两秒，而是再点一次被扣两次钱。",
+      "recognized": "通常不是多等两秒而是再点一次被扣两次钱",
+      "chars": 19,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 4,
+      "caption": "订单台其实已经存好订单。",
+      "recognized": "订单台其实已经存好订单",
+      "chars": 11,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 5,
+      "caption": "只是在把成功结果送回手机以前，网络慢了一拍。",
+      "recognized": "只是在把成功解我送回手机以前忘落慢了一排",
+      "chars": 20,
+      "edits": 5,
+      "review": true
+    },
+    {
+      "cue": 6,
+      "caption": "手机上没收到回信的人，分不清是请求没送到、订单还在办，还是办完了却没收到结果。",
+      "recognized": "手机上没收到回信的人分不清是请求没送到订单还在办还是办完了却没收到结果",
+      "chars": 35,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 7,
+      "caption": "超时描述的是我等够了，不是对方肯定失败。",
+      "recognized": "超时描述的是我等够了不是对方肯定失败",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 8,
+      "caption": "此时不要指望把按钮变灰就解决问题。",
+      "recognized": "此时不要指望把按钮变灰就解决问题",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 9,
+      "caption": "网关会再发、支付平台会补通知、机器再次启动后待办会再跑；",
+      "recognized": "旺观会再罚支付平台汇补通知机器再次启动后待办会再跑",
+      "chars": 25,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 10,
+      "caption": "这些都不在顾客手里。",
+      "recognized": "这些都不在顾客手里",
+      "chars": 9,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 11,
+      "caption": "餐厅的单子被风吹回厨房再递一遍，仍是那一张。",
+      "recognized": "餐厅的单子被风吹回厨昂在第一遍仍是那一张",
+      "chars": 20,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 12,
+      "caption": "但同一位顾客真想加一盘菜，应该开新单。",
+      "recognized": "但同一位顾客真想加一盘菜应该开新单",
+      "chars": 17,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 13,
+      "caption": "要先分清意图，才能谈去重。",
+      "recognized": "要先分清意图才能弹去虫",
+      "chars": 11,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 14,
+      "caption": "不能拿顾客号直接当钥匙，否则同一个人下周再买也被当成重复。",
+      "recognized": "不能拿顾客号直接当钥匙否则统一个人下周再买也被当成重复",
+      "chars": 27,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 15,
+      "caption": "也不能每次网络再试都生成新号，那样每次都像新买。",
+      "recognized": "也不能每次网络再试 o 生成新号那样每次都向新买",
+      "chars": 22,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 16,
+      "caption": "所谓幂等，是对同一个操作做多次，关键业务效果和做一次相同。",
+      "recognized": "所谓 me 等是对同一个操作做多次关键业务效果额作依次相同",
+      "chars": 26,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 17,
+      "caption": "不代表服务器只收到一次，更不代表永不重试。",
+      "recognized": "不代表服务器只收到一次更不代表永不重试",
+      "chars": 19,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 18,
+      "caption": "下单要只出一个订单号，积分只加一次。",
+      "recognized": "下单要指出一个订单号积分只加一次",
+      "chars": 16,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 19,
+      "caption": "重发拿到的结果应能对应第一次，而不只是告诉顾客“重复了，请自行猜”。",
+      "recognized": "重发拿到的结果应能对应第一次而不只是告诉顾客重复了请自行猜",
+      "chars": 29,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 20,
+      "caption": "如果程序先问“这单办过吗”，没有就插一行，看上去挺稳。",
+      "recognized": "如果程序先问这单办过吗没有就差一行看上去停稳",
+      "chars": 22,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 21,
+      "caption": "两份重发恰好同时到，甲和乙却都可能先查到空。",
+      "recognized": "让愤虫发洽好同时道甲和乙雀都可能先查到空",
+      "chars": 20,
+      "edits": 6,
+      "review": true
+    },
+    {
+      "cue": 22,
+      "caption": "查和写之间没封起来，两个人都会放行。",
+      "recognized": "茶和血之间没风起来两个人都会放行",
+      "chars": 16,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 23,
+      "caption": "原示例十个并发请求能写出十张单，不是网络特别坏，而是判断没跟动作绑在一起。",
+      "recognized": "原始力十个并发请求能写出十张单不是网络特别坏而是判断没跟动作绑在一起",
+      "chars": 34,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 24,
+      "caption": "给请求编号加唯一约束，让数据库在写入时原子判断。",
+      "recognized": "被请求编号加为一约束让数据库在写入时源子判断",
+      "chars": 22,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 25,
+      "caption": "只能有一个相同的键成功，冲突的一方去核对并取回原订单结果。",
+      "recognized": "只能有一个相同的建成功冲突的一方去核对并取回原订单结果",
+      "chars": 27,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 26,
+      "caption": "同一个编号却换了商品或金额，不能把别人的参数当原单返回。",
+      "recognized": "同一个编号却换了商品或金额不能把别人的参数当原单返回",
+      "chars": 26,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 27,
+      "caption": "把标识限定到正确业务范围并核对意图内容；",
+      "recognized": "把标志限定到正确业务范围并核对意图内容",
+      "chars": 19,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 28,
+      "caption": "处理中也要给可查询状态。",
+      "recognized": "处理中也要给可查询状态",
+      "chars": 11,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 29,
+      "caption": "有些页面先发一张只能用一次的号牌，提交时一次性花掉。",
+      "recognized": "右些页面先发一张只能用一次的号牌提交时一次性花掉",
+      "chars": 24,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 30,
+      "caption": "原例用 Redis 的原子删除，看谁第一次成功领走资格。",
+      "recognized": "原理用 redis 的源子删除看谁第一次成功领走资格",
+      "chars": 24,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 31,
+      "caption": "如果先查票还在，再另发请求删票，两份并发又会一起进门。",
+      "recognized": "如果先查票还在再另发请求删票两份并发又会一起进门",
+      "chars": 24,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 32,
+      "caption": "读一眼和真正把票收走是两件事。",
+      "recognized": "无一眼和真正把票收走私两件事",
+      "chars": 14,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 33,
+      "caption": "票收走了，创建订单却失败，顾客该怎么恢复？",
+      "recognized": "跳搜走了创建订单却失败顾客该怎么恢复",
+      "chars": 18,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 34,
+      "caption": "单用票不保存完整业务结果，往往需要重新领取或通过订单号查询。",
+      "recognized": "单用票不保存完整业务结果往往需要重新领取货通过订单号查询",
+      "chars": 28,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 35,
+      "caption": "因此票适合减少表单重复提交，不替代正式账的交易标识和约束。",
+      "recognized": "因此票式和减少表单重复提交不替代正式账的交易标志和约束",
+      "chars": 27,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 36,
+      "caption": "涉及付款时，应有支付方对应请求号、回查与对账。",
+      "recognized": "涉及付款时应有支付方对应请求好回查与对账",
+      "chars": 20,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 37,
+      "caption": "支付平台没听见商家说收到，可能把同一条付款成功通知送五回。",
+      "recognized": "支付平台没听见商家说收到可能把同一条付款成功通知送物回",
+      "chars": 27,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 38,
+      "caption": "别把五回都当五笔新进账。",
+      "recognized": "别把五回都当无比心进账",
+      "chars": 11,
+      "edits": 3,
+      "review": true
+    },
+    {
+      "cue": 39,
+      "caption": "查询并核验来源与交易事实后，写“仅当订单仍待支付，才转为已支付”。",
+      "recognized": "查询并核验来源与交易事实后协警当订单仍待支付才转为已支付",
+      "chars": 28,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 40,
+      "caption": "数据库确实改动一条，才说明这一回完成状态变化。",
+      "recognized": "数据库确实改动一条才说明这一回完成状态变化",
+      "chars": 21,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 41,
+      "caption": "若已是同笔付款成功，可确认收到而不再送积分。",
+      "recognized": "若已是同比付款成功可确认收到而不再送积分",
+      "chars": 20,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 42,
+      "caption": "若金额不对、交易不符或是别的状态，要核实，不能一律报成功。",
+      "recognized": "若金额不对交易不符或是别的状态要何时不能一律报成功",
+      "chars": 25,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 43,
+      "caption": "把待发送积分的事项和状态更新在同一事务里记下，不能状态变了但通知凭据从未留下。",
+      "recognized": "把待发送积分的事项和状态更新在同一事物里 g 下不能状态变了但通知凭据从未留下",
+      "chars": 37,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 44,
+      "caption": "消息读了一遍，加完分后还没把阅读位置向前挪，机器再次启动便会再读一遍。",
+      "recognized": "消息读了一遍加完分后还没把阅读位志向前挪机器再次启动遍会再读一遍",
+      "chars": 32,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 45,
+      "caption": "这符合至少一次投递的约定。",
+      "recognized": "这符合至少依次投递的约定",
+      "chars": 12,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 46,
+      "caption": "在自己的事务里先登记这个事件号，再给顾客加十分，两件一起成或一起撤。",
+      "recognized": "在自己的事物里先登记这个事件后再给顾客加十分两件一起乘货一起撤",
+      "chars": 31,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 47,
+      "caption": "号已经存在，核对确实办成后就可以确认这次重复消息。",
+      "recognized": "后已经存在核队确实办成后就可以确认这次重复消息",
+      "chars": 23,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 48,
+      "caption": "如果登记和加分分开，先记“已办”再失败就永远不给分；",
+      "recognized": "如果登记和加分分开先记忆办在失败就永远不给分",
+      "chars": 22,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 49,
+      "caption": "先给分再登记失败，下次又会给。",
+      "recognized": "先给分仔登记失败下次又会给",
+      "chars": 13,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 50,
+      "caption": "两头都要防。",
+      "recognized": "两头都药房",
+      "chars": 5,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 51,
+      "caption": "只在缓存里短暂记见过的号，缓存过期或切换可能失忆。",
+      "recognized": "只在缓存里短暂计件过的号缓存过期或切换可能失意",
+      "chars": 23,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 52,
+      "caption": "保留多久要覆盖真实重发和回放窗口，关键结果以正式记录为准。",
+      "recognized": "保留多久要覆盖真实重发和回放窗口关键结果以正式记录为准",
+      "chars": 27,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 53,
+      "caption": "假设程序把防重标记只留十分钟，支付方的补通知第二天才到。",
+      "recognized": "假设程序把防虫标记只留十分钟支付方的补通知第二天才到",
+      "chars": 26,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 54,
+      "caption": "系统早忘了处理过，即使这十分钟内一切实验都绿，顾客仍有重记的风险。",
+      "recognized": "系统早忘了处理过即使这十分钟内一切实验都虑顾客人有重记的风险",
+      "chars": 30,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 55,
+      "caption": "查清付款方最长补送时间、消息系统能回放多远，以及财务要求保留的交易凭证，再决定防重窗口。",
+      "recognized": "查清付款方罪长补送时间消息系统能回放多远以及财务要求保留的交易凭证在决定防虫窗口",
+      "chars": 40,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 56,
+      "caption": "交易流水和短期网络令牌没必要拥有相同寿命。",
+      "recognized": "交易流水和短期网络令还没必要拥有相同寿命",
+      "chars": 20,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 57,
+      "caption": "还要区分同编号正在办和已经办完。",
+      "recognized": "还要区分同编号正在办盒已经办完",
+      "chars": 15,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 58,
+      "caption": "前者返回处理中和查询方式，后者返回原结果；",
+      "recognized": "前者返回处理综合查询方式后者返回原结果",
+      "chars": 19,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 59,
+      "caption": "不能为了让页面看起来成功，另起一条扣款。",
+      "recognized": "不能为了让页面看起来成功另起一条扣款",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 60,
+      "caption": "最后抽取这张订单的所有尝试记录，一共收到几次请求，改变了几次库存，产生几笔扣款。",
+      "recognized": "最后抽取这张订单的所有尝试记录一共收到几次请求改变了几次库存产生几笔扣款",
+      "chars": 36,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 61,
+      "caption": "前一个数字可以大于一，后两个必须符合那一次意图。",
+      "recognized": "前一个数字可以大于一后两个必须符和那一次意图",
+      "chars": 22,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 62,
+      "caption": "请一个人演顾客，拿同一张购买编号提交十次。",
+      "recognized": "请一个人厌顾客拿同一张 go 买编号提交十次",
+      "chars": 19,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 63,
+      "caption": "另一个人演收银员，回答的关键不是十次都有提示，而是最终有几张订单、几笔扣款。",
+      "recognized": "另一个人眼收银员回答的关键不是十次都有提示而是最终有几张订单几笔扣款",
+      "chars": 34,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 64,
+      "caption": "再给系统一笔新的购买，用另一个编号，确保它没把正当的第二单挡住。",
+      "recognized": "再给系统一比心的购买用另一个编号确保他没把正当的第二单挡住",
+      "chars": 29,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 65,
+      "caption": "只测重复不测新单也不完整。",
+      "recognized": "只测重复不测新单也不完整",
+      "chars": 12,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 66,
+      "caption": "最后只剪断回信、保留服务器处理，看看客服能不能根据同一编号查回结果。",
+      "recognized": "最后值剪断回信保留服务器处理看看客服能不能根据同一编号查回结果",
+      "chars": 31,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 67,
+      "caption": "可以查回并且不多办，这才是给顾客的保证。",
+      "recognized": "可以查回并且不多办这才是给顾客的保证",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    }
+  ]
+}

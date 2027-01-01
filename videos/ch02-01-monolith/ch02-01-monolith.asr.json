@@ -1,0 +1,517 @@
+{
+  "tool": "sherpa-onnx paraformer zh small 2024-03-09",
+  "id": "ch02-01-monolith",
+  "screening_only": true,
+  "human_listened": false,
+  "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
+  "edits": 97,
+  "chars": 1280,
+  "raw_character_error_rate": 0.0758,
+  "high_review_count": 3,
+  "cues": [
+    {
+      "cue": 1,
+      "caption": "晚高峰，团长加开两个取货柜台。",
+      "recognized": "晚高峰馆长加开两个取货柜台",
+      "chars": 13,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 2,
+      "caption": "三个柜台拿的还是同一份菜谱、同一套收银规则。",
+      "recognized": "三个柜台拿的还是同一份菜谱同一套收银规则",
+      "chars": 20,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 3,
+      "caption": "要改满减算法，三个柜台得一起换版本。",
+      "recognized": "要改满简算法三个柜台得一起换版本",
+      "chars": 16,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 4,
+      "caption": "软件也是这样：商品、库存和订单打在一个安装包里，合起来上线，叫单体。",
+      "recognized": "软件也是这样商品库存核定单打在一个安装包里合起来上线较单题",
+      "chars": 29,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 5,
+      "caption": "开三份相同的程序接客，仍是单体。",
+      "recognized": "开三份相同的程序接可仍是单题",
+      "chars": 14,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 6,
+      "caption": "判断时别光问有几个数据库。",
+      "recognized": "判断识别光问有几个数据库",
+      "chars": 12,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 7,
+      "caption": "问开发：我只想换库存算法，不动订单程序，做得到吗？",
+      "recognized": "问开发我只想换库存算法不动订单程序做得到买",
+      "chars": 21,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 8,
+      "caption": "小店开张，两个人把点菜、算账、收票都放一起，沟通近，改起来也快。",
+      "recognized": "小店开张两个人把点菜算账收票都放一起沟通进改起来也快",
+      "chars": 26,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 9,
+      "caption": "一起上线说的是交付方式，不是必须把每条规则挤在一个文件里。",
+      "recognized": "一起上线说的是交付方式不是必须把每条规则挤在一个文件里",
+      "chars": 27,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 10,
+      "caption": "库存谁能改，退货谁来核准，是内部如何分工。",
+      "recognized": "库存谁能改退货谁来核准室内不如何分工",
+      "chars": 18,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 11,
+      "caption": "即便同在一份程序里，也可以让责任分明。",
+      "recognized": "即便同在一份程序里也可以让责任分明",
+      "chars": 17,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 12,
+      "caption": "反过来，把乱成一团的代码搬到五台机器上，原来的纠缠还在。",
+      "recognized": "反过来把乱成一团的代码搬到五台机器上原来的纠缠还在",
+      "chars": 25,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 13,
+      "caption": "现在还得操心电话打不通、回信没来。",
+      "recognized": "现在还得操心电话打不通回信没来",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 14,
+      "caption": "先分清要治哪种病。",
+      "recognized": "先分清药治哪种病",
+      "chars": 8,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 15,
+      "caption": "只有一个接单程序，开发可以顺着一笔订单往下看。",
+      "recognized": "只有一个接单程序开发可以顺着以笔订单往下看",
+      "chars": 21,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 16,
+      "caption": "查价花了多久？",
+      "recognized": "差价花了多久",
+      "chars": 6,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 17,
+      "caption": "哪件货没了？",
+      "recognized": "哪件货没了",
+      "chars": 5,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 18,
+      "caption": "最后写成订单了吗？",
+      "recognized": "最后写成订单了吗",
+      "chars": 8,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 19,
+      "caption": "不必先把几台机器的时钟和日志对齐。",
+      "recognized": "不必先把几台机器的值中和日志对齐",
+      "chars": 16,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 20,
+      "caption": "可只要调用外面的短信商，这条便利就到边界了。",
+      "recognized": "可只要调用外面的短信上这条便利就到边界了",
+      "chars": 20,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 21,
+      "caption": "程序写着“已调用”只说明按了发送键，不说明团长手机已经亮了。",
+      "recognized": "程序写着已调用纸说明按了发送键不说明团长手机已经亮了",
+      "chars": 26,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 22,
+      "caption": "验收时分开记“已保存订单”和“通知已送达”，客服才有话可答。",
+      "recognized": "验收十分开机以保存订单核通知已送达客服才有话客答",
+      "chars": 24,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 23,
+      "caption": "多开一项独立观测，不等于多拆一套服务。",
+      "recognized": "多开一项独立观测不等于多拆一套服务",
+      "chars": 17,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 24,
+      "caption": "看原例，顾客买一个鼠标和一台显示器。",
+      "recognized": "看袁丽顾客买一个鼠标和一台显示器",
+      "chars": 16,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 25,
+      "caption": "把它们换成一袋米和一盒蛋，问题完全一样。",
+      "recognized": "把它们换成一袋米和一核弹问题完全一样",
+      "chars": 18,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 26,
+      "caption": "程序查价格，先扣掉第一项库存，轮到第二项才发现货不够。",
+      "recognized": "程序查价格先扣掉第一项库存轮到第二项才发现货不够",
+      "chars": 24,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 27,
+      "caption": "屏幕说失败，米却少了一袋，这账谁来平？",
+      "recognized": "屏幕说失败米却少了一袋这账谁来评",
+      "chars": 16,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 28,
+      "caption": "在同一个数据库内，让扣库存、算满三百减三十、写订单这一组改动一起提交。",
+      "recognized": "在同一个数据库内让扣库存算满三百减三十写订单这一组改动一起提交",
+      "chars": 31,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 29,
+      "caption": "任何一项没做成，就撤销前面未提交的改动，叫回滚。",
+      "recognized": "任何一项没做成就撤销前面位移交的改动叫回滚",
+      "chars": 21,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 30,
+      "caption": "这条大家同成同败的边界叫事务。",
+      "recognized": "这条大家同城 on 拜的边界教士物",
+      "chars": 14,
+      "edits": 7,
+      "review": true
+    },
+    {
+      "cue": 31,
+      "caption": "你不必会写它，验收时问一句：第二件缺货，第一件的库存数字回去了没有？",
+      "recognized": "你不必会谢他验收时问依据第二件缺货第一件的库存数字回去了没有",
+      "chars": 30,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 32,
+      "caption": "还剩最后一盒鸡蛋。",
+      "recognized": "还剩最后一盒鸡蛋",
+      "chars": 8,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 33,
+      "caption": "两个人几乎同时点开，都看见还有货。",
+      "recognized": "两个人几乎同时点开都看见还有货",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 34,
+      "caption": "页面显示的是方才的样子，不是把鸡蛋锁给了谁。",
+      "recognized": "页面显示的是方财的样子不是把鸡蛋锁给了水",
+      "chars": 20,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 35,
+      "caption": "哪怕程序都在一处，两次结账也可能撞在一起。",
+      "recognized": "那怕程序都在一处两次结账也可能撞在一起",
+      "chars": 19,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 36,
+      "caption": "要让扣货在账上有一道闸：只在尚有一盒时允许减一。",
+      "recognized": "要让扣货在账上有一道闸只在上有一和十允许减易",
+      "chars": 22,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 37,
+      "caption": "第二个人得到明确的缺货答复，而不是两张都盖了成功章的小票。",
+      "recognized": "第二个人得到明确的缺货答复而不是两张都盖了成功章的小票",
+      "chars": 27,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 38,
+      "caption": "测试时刻意让两部手机同时结账，清点收据，再核对剩余库存。",
+      "recognized": "测试时刻 e 让两部手机同时结账清点收据在核对剩余库存",
+      "chars": 25,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 39,
+      "caption": "两份请求只有一份成单，比看两页都能打开更能说明问题。",
+      "recognized": "两份请求只有一份承担比看两页都能打开更能说明问题",
+      "chars": 24,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 40,
+      "caption": "原来的示例在保存订单之后，顺手给顾客发短信，然后才让数据库提交。",
+      "recognized": "原来的事例在保存订单之后顺手给顾客发短信然后才让数据库提交",
+      "chars": 29,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 41,
+      "caption": "写在同一段程序里固然好追查，也可能把不该绑的事绑起来。",
+      "recognized": "写在同一段程序里固然好追查也可能把不该绑的翅绑起来",
+      "chars": 25,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 42,
+      "caption": "发信的服务这时碰巧坏了，报错传回下单程序。",
+      "recognized": "八信的服务这时碰巧坏了报错传回下单程序",
+      "chars": 19,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 43,
+      "caption": "数据库那组未完成的改动被撤回，顾客只看到下单失败。",
+      "recognized": "数据库那组未完成的改动被撤回不克制看到下单失败",
+      "chars": 23,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 44,
+      "caption": "缺货当然要拦，晚几秒收到短信却不该拦。",
+      "recognized": "缺货当然要拦晚几秒收到短信却不该拦",
+      "chars": 17,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 45,
+      "caption": "把“需要发通知”连订单一起记稳，再让后台照着这条记录补发。",
+      "recognized": "把需要发通知连订单一起记完再让后台照着这条记录补发",
+      "chars": 25,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 46,
+      "caption": "数据库撤回不了已经发到手机的短信。",
+      "recognized": "数据库撤回不了已经发到手机的短信",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 47,
+      "caption": "别把“代码写在事务里”错当成外部世界也能跟着倒带。",
+      "recognized": "别把代码写在事物里错荡城外部世界也能跟着豆带",
+      "chars": 22,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 48,
+      "caption": "运营想知道哪种菜最畅销，于是在八点抢购时点开昨日销量。",
+      "recognized": "运营想知道哪种菜最畅销于是在八点抢购十点开昨日销量",
+      "chars": 25,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 49,
+      "caption": "如果报表和下单都等同一份资源，两边就会排队。",
+      "recognized": "如果报表和下单都等同一份资源两边就会排队",
+      "chars": 20,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 50,
+      "caption": "原教学例里故意占住数据库两秒，平常约两毫秒的一单等到接近一千八百毫秒。",
+      "recognized": "元教学历里故 e 站住数据库两秒平常约两毫秒的一单等到接近一千八百毫秒",
+      "chars": 33,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 51,
+      "caption": "这是那次演示的数字，不是所有数据库的速度。",
+      "recognized": "这是那次演示的数字不是所有数据库的速度",
+      "chars": 19,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 52,
+      "caption": "先把报表换到低峰，或者让它只读一份可稍晚更新的副本。",
+      "recognized": "先把报表换到低分或者让他只读一份可稍晚更新的副本",
+      "chars": 24,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 53,
+      "caption": "下单查可卖库存仍要靠当时可信的记录。",
+      "recognized": "下单茶可卖库文仍要靠当时可信的记录",
+      "chars": 17,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 54,
+      "caption": "这时就算再复制三个接单程序，慢的那道数据库工序也没有变快。",
+      "recognized": "这时就算在复制单个接单程序慢的那道数据库工序也没有变快",
+      "chars": 27,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 55,
+      "caption": "先定位堵在哪，再花钱。",
+      "recognized": "先定未赌再哪再花钱",
+      "chars": 9,
+      "edits": 3,
+      "review": true
+    },
+    {
+      "cue": 56,
+      "caption": "若慢的是接单程序本身，可以让入口把请求分到多个相同副本。",
+      "recognized": "过漫的世界单程序本身可以让入口把请求分到多个相同副本",
+      "chars": 26,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 57,
+      "caption": "关键是顾客下一次换到别台，仍找得到购物车和账号。",
+      "recognized": "关键事顾客下依次换到别台仍找得到购物车和账号",
+      "chars": 22,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 58,
+      "caption": "不要把唯一一份订单只藏在某个副本的内存里。",
+      "recognized": "不要把唯一一份订单纸藏在某个副本的内存里",
+      "chars": 20,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 59,
+      "caption": "共享存储、数据库和缓存各有用途，不是开店第一天必须买齐的套餐。",
+      "recognized": "共享存储数据库和缓存更有用途不是开店第一天必须买其的套餐",
+      "chars": 28,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 60,
+      "caption": "只有一个小组，流程还在试，每次一份日志就能追单，这种简单很值钱。",
+      "recognized": "只有一个小组流程还在试每次一份日志就能追赶这种简单很值钱",
+      "chars": 28,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 61,
+      "caption": "若三组总在等彼此发版，或者只有搜索必须单独扩十倍，再算拆开的账。",
+      "recognized": "若三组纵在等比此发版或者只有搜索必须单独扩十倍再算拆开的账",
+      "chars": 29,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 62,
+      "caption": "纸上试一遍：短信坏了、显示器卖光了、报表很慢，哪次应该撤销订单？",
+      "recognized": "至上市一遍短信坏了显示器卖光了报表很慢哪次应该撤销订单",
+      "chars": 27,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 63,
+      "caption": "分清这三种失败，比会背架构名更要紧。",
+      "recognized": "分清这三种失败必会被架购明更要紧",
+      "chars": 16,
+      "edits": 4,
+      "review": true
+    }
+  ]
+}

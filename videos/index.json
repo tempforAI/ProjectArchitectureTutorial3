@@ -1,0 +1,2242 @@
+{
+  "schema": 1,
+  "duration_seconds_total": 14397.500001,
+  "original_seconds_total": 10903.516669,
+  "edition": "no-code-v3",
+  "lessons": 42,
+  "render_source": "307e9c9a22f72df175d9f85fe57bfda695842a81",
+  "original_repository": "tempforAI/ProjectArchitectureTutorial",
+  "original_commit": "1f9e492ddf603499b701d7b5c8834b1b366a485a",
+  "all_measured_checks_passed": true,
+  "human_listening_verified": false,
+  "review_limits": [
+    "Automatic sample-clock, audio and frame checks are not human listening.",
+    "Pronunciation, naturalness, aesthetic and pedagogical quality need separate review.",
+    "This production pipeline synthesizes only speech and introduces no music."
+  ],
+  "model": {
+    "id": "kokoro-int8-multi-lang-v1_1",
+    "sha256": "6ea79a9e7384721688b715d0fd4075a057559ca98e82b17760ead993918c777c",
+    "speaker": 14
+  },
+  "items": [
+    {
+      "asr_review_count": 0,
+      "id": "ch01-methodology",
+      "title": "两个月开卖，哪些决定值得现在争？",
+      "question": "四个后端开发要做社区团购。该先拆成五套服务，还是先卖出第一袋菜？",
+      "seconds": 525.0,
+      "original_seconds": 402.25,
+      "video": "videos/ch01-methodology/ch01-methodology.mp4",
+      "subtitles": "videos/ch01-methodology/ch01-methodology.srt",
+      "notes": "chapters/ch01-methodology.md",
+      "files": {
+        "ch01-methodology.mp4": {
+          "sha256": "38694db9ec88b7b1d836dff18f1e42735552a5a709fa33c2673d0256dc1eff3f",
+          "bytes": 10655260
+        },
+        "ch01-methodology.srt": {
+          "sha256": "eefe395c9148ed3f53132de41931d47a573a60b0dc72f71cd0efeae98d637515",
+          "bytes": 10598
+        },
+        "ch01-methodology.timing.json": {
+          "sha256": "38a4b1ee8545b586e27805928fcae3f4042d938a3cf894265b03b0868aad1499",
+          "bytes": 37385
+        },
+        "ch01-methodology.qa.json": {
+          "sha256": "639d5649dd1ff6e8c8e693d3f7473ae6d7a33912118647ef2d94e8599f7b4736",
+          "bytes": 35470
+        },
+        "ch01-methodology.contact.png": {
+          "sha256": "c8c885a35cad851e10cde066e079453552c5bc9893b4f74607d27765564551df",
+          "bytes": 421401
+        },
+        "ch01-methodology-poster.png": {
+          "sha256": "39b94a7eeb9d7a748e7a2aafffe7987ad9492a313ee5fe6881bc8abe4ab0c343",
+          "bytes": 82548
+        },
+        "ch01-methodology.asr.json": {
+          "sha256": "e3c5537eea5ea7afb2c2b717de9bded55112d35f03d1a589220a82ae35fecef5",
+          "bytes": 27636
+        },
+        "ch01-methodology.phones.json": {
+          "sha256": "9b16a406f58f377f2d007b728b2623943112c0f9bc25e5b847bcc2e735ab945a",
+          "bytes": 46842
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 3,
+      "id": "ch02-01-monolith",
+      "title": "只换库存，为什么还得把整家店一起更新？",
+      "question": "三个副本都能卖菜，这是三个服务，还是同一份程序？",
+      "seconds": 329.125,
+      "original_seconds": 243.291667,
+      "video": "videos/ch02-01-monolith/ch02-01-monolith.mp4",
+      "subtitles": "videos/ch02-01-monolith/ch02-01-monolith.srt",
+      "notes": "chapters/ch02-01-monolith.md",
+      "files": {
+        "ch02-01-monolith.mp4": {
+          "sha256": "3d484f2b62b75e96172b220c35e0efc36f82daa2317345d4e59c6ddb26c0ae82",
+          "bytes": 6780569
+        },
+        "ch02-01-monolith.srt": {
+          "sha256": "87b06ca5135242d953ba1014a311483a2e58a2b3d7928ea5cdb872cd674f15a9",
+          "bytes": 6488
+        },
+        "ch02-01-monolith.timing.json": {
+          "sha256": "63ede53815ca6cb3e2a870e2e3361a9144d8854d78cdee7c7c71fd4ad51eed99",
+          "bytes": 22594
+        },
+        "ch02-01-monolith.qa.json": {
+          "sha256": "30f3fcc9a13402e11e580d7c450e0849fd4cb8310c82cbb6f238ef055bd24e61",
+          "bytes": 24018
+        },
+        "ch02-01-monolith.contact.png": {
+          "sha256": "e9aef9c747ecf9c26f25a4974483168d5cdb94d4a6ef3802a2a5e6ae54578505",
+          "bytes": 400148
+        },
+        "ch02-01-monolith-poster.png": {
+          "sha256": "cfc545cca95a12acee99fc4ba9a475c93eb7037ba16ba0e7b05ff6dac4ec63dd",
+          "bytes": 84594
+        },
+        "ch02-01-monolith.asr.json": {
+          "sha256": "a11d38798a26c7fd054a327fb604d158770ce463e4217f01230374613bec3797",
+          "bytes": 16923
+        },
+        "ch02-01-monolith.phones.json": {
+          "sha256": "5ea25d272f8ad7ac0de2ceaae6aced7afe764a788e7c5a1cfaa2f460bff4f513",
+          "bytes": 28939
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 3,
+      "id": "ch02-02-layered",
+      "title": "同一张优惠券，为什么手机能用、团购代下单却不能？",
+      "question": "把手机入口换成定时补单，满减规则是否还要写第二份？",
+      "seconds": 328.75,
+      "original_seconds": 261.2,
+      "video": "videos/ch02-02-layered/ch02-02-layered.mp4",
+      "subtitles": "videos/ch02-02-layered/ch02-02-layered.srt",
+      "notes": "chapters/ch02-02-layered.md",
+      "files": {
+        "ch02-02-layered.mp4": {
+          "sha256": "476a3d816fd33ca58fbcc79c255a5d0e0211a5f78b3b2ab85ea285f3ed818c68",
+          "bytes": 6897855
+        },
+        "ch02-02-layered.srt": {
+          "sha256": "231361880dba7740652bf68bab766d680d3688ea24b645fb060d95aaaee95edf",
+          "bytes": 6490
+        },
+        "ch02-02-layered.timing.json": {
+          "sha256": "46aad2247f2c4a654a832a77d66df8b630bdfa43892b0613cae6bf4cc59a48fb",
+          "bytes": 22912
+        },
+        "ch02-02-layered.qa.json": {
+          "sha256": "a8b2341025d2437b27ea17f7daaf4fe26e168f2d14cc6f423d90127fa189bb2d",
+          "bytes": 24554
+        },
+        "ch02-02-layered.contact.png": {
+          "sha256": "946f9554c02f982ae40c630175dd72878db4548d339fcb7c92190ada36c64519",
+          "bytes": 394076
+        },
+        "ch02-02-layered-poster.png": {
+          "sha256": "54d4edf4fee12a8997e74413c7210c5e820fe1805d60248304d4807d990f73c2",
+          "bytes": 90526
+        },
+        "ch02-02-layered.asr.json": {
+          "sha256": "137bb43b74ac33a46053e709cead6888f60a9dc5295e61259dbaa53693442149",
+          "bytes": 17074
+        },
+        "ch02-02-layered.phones.json": {
+          "sha256": "9eedbf871380c50b4abad3e17d9e5cbb1924bd8af456adb8ad1f8a19d24dd954",
+          "bytes": 30573
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 0,
+      "id": "ch02-03-modular-monolith",
+      "title": "订单要留两袋米，为什么不能直接改库存表？",
+      "question": "同一家店只有一个程序，怎样先试出将来有用的业务边界？",
+      "seconds": 354.916667,
+      "original_seconds": 257.25,
+      "video": "videos/ch02-03-modular-monolith/ch02-03-modular-monolith.mp4",
+      "subtitles": "videos/ch02-03-modular-monolith/ch02-03-modular-monolith.srt",
+      "notes": "chapters/ch02-03-modular-monolith.md",
+      "files": {
+        "ch02-03-modular-monolith.mp4": {
+          "sha256": "71f9c45967202372c4418c4df328201f02e2e170fdca84259e4396ed8b9be939",
+          "bytes": 7460066
+        },
+        "ch02-03-modular-monolith.srt": {
+          "sha256": "579cca800d6f035a149210360cbf8d3de47ac91efc91fdd2de2111af6e44a19f",
+          "bytes": 6943
+        },
+        "ch02-03-modular-monolith.timing.json": {
+          "sha256": "a8a506c3b7dfb3562e0c8d867247e1c6e6b617a54a2d760f3e5f4acac8764c88",
+          "bytes": 24214
+        },
+        "ch02-03-modular-monolith.qa.json": {
+          "sha256": "2a1eeaa2f2a5bde3c6a8e2b4f1624cbc83f73b095eb188959147b31908d0f41b",
+          "bytes": 25141
+        },
+        "ch02-03-modular-monolith.contact.png": {
+          "sha256": "bed5cd3a681bdfc0ec998927d1a7fdc2a1f614ad9c9f9b6194105488c7e9d06a",
+          "bytes": 408122
+        },
+        "ch02-03-modular-monolith-poster.png": {
+          "sha256": "cdf009f79789597c4ad6d06866a076d1463b459ca1bf4128f9dd8db95994d464",
+          "bytes": 82349
+        },
+        "ch02-03-modular-monolith.asr.json": {
+          "sha256": "01957595bf15c36104ca0b1e0260d27423e32920fe974c9e804dc38ee0684ca0",
+          "bytes": 18078
+        },
+        "ch02-03-modular-monolith.phones.json": {
+          "sha256": "18375844ecafeb25aa8ae0f0a1c8f4aa44d012668f1d397124c378844f87025a",
+          "bytes": 31464
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 3,
+      "id": "ch02-04-hexagonal-clean",
+      "title": "换一台打印机，为什么要重写退货规则？",
+      "question": "门店换设备、线上增加入口，哪些规则不应该跟着改？",
+      "seconds": 338.791667,
+      "original_seconds": 264.125,
+      "video": "videos/ch02-04-hexagonal-clean/ch02-04-hexagonal-clean.mp4",
+      "subtitles": "videos/ch02-04-hexagonal-clean/ch02-04-hexagonal-clean.srt",
+      "notes": "chapters/ch02-04-hexagonal-clean.md",
+      "files": {
+        "ch02-04-hexagonal-clean.mp4": {
+          "sha256": "1adf25dddc729d797238a674f64f3ae8add21e9c29e03938b41b3a4d5566632c",
+          "bytes": 7057449
+        },
+        "ch02-04-hexagonal-clean.srt": {
+          "sha256": "923ad6bbfa5f2f177c961ca350262353e6b71223b4b55f59b9b26aae8ddeeb25",
+          "bytes": 6765
+        },
+        "ch02-04-hexagonal-clean.timing.json": {
+          "sha256": "48da532ab0e01aad2718808f5edf09dc8a734a2ed61c96781ece7a3298d9ba7a",
+          "bytes": 23445
+        },
+        "ch02-04-hexagonal-clean.qa.json": {
+          "sha256": "9d211176513840393c9e943c1c807877a6a242f1fbc4c69cd61fde50e1112e91",
+          "bytes": 24597
+        },
+        "ch02-04-hexagonal-clean.contact.png": {
+          "sha256": "e669b331eaa854059f847d315590618d1862e6c580f8018e272115a20b79a9c7",
+          "bytes": 408282
+        },
+        "ch02-04-hexagonal-clean-poster.png": {
+          "sha256": "6b9c921da3daf5e8f16872d5cb9e677b17744590ccf7eba2195b3d67a2ec8306",
+          "bytes": 75353
+        },
+        "ch02-04-hexagonal-clean.asr.json": {
+          "sha256": "7120eb912797c4123bf0a0140225a193bb9c060b3f0756bef9de66c61a5ff0ab",
+          "bytes": 17573
+        },
+        "ch02-04-hexagonal-clean.phones.json": {
+          "sha256": "d6c88ea024f3e176f30a7d01fe4ef45fcd5db0d2f2284ceed3c7ebf1d7e058e5",
+          "bytes": 31576
+        }
+      },
+      "media_provenance": {
+        "kind": "regenerated",
+        "render_source": "307e9c9a22f72df175d9f85fe57bfda695842a81",
+        "run_id": 53180008234,
+        "affected_cue": 58,
+        "before_polyphone_token": [
+          "得出",
+          "ㄉ ㄜ 2 ㄔ ㄨ 1"
+        ],
+        "after_polyphone_token": [
+          "得",
+          "ㄉ ㄜ 5"
+        ]
+      }
+    },
+    {
+      "asr_review_count": 2,
+      "id": "ch02-05-soa-esb",
+      "title": "新订单怎么让老仓库留两袋米？",
+      "question": "新品小程序说一种格式，不能停机更换的老库存系统只认另一种，谁来翻译？",
+      "seconds": 401.375,
+      "original_seconds": 265.5,
+      "video": "videos/ch02-05-soa-esb/ch02-05-soa-esb.mp4",
+      "subtitles": "videos/ch02-05-soa-esb/ch02-05-soa-esb.srt",
+      "notes": "chapters/ch02-05-soa-esb.md",
+      "files": {
+        "ch02-05-soa-esb.mp4": {
+          "sha256": "2eb04ba10aefd55c3ecad55a1d4845518c32f86577952cdc0ac6ea55961c728d",
+          "bytes": 8425239
+        },
+        "ch02-05-soa-esb.srt": {
+          "sha256": "de92b5c2112ca8897fa2ce20cd741091673b585b2c6a51f4d124391d4380a82d",
+          "bytes": 8005
+        },
+        "ch02-05-soa-esb.timing.json": {
+          "sha256": "6ed73611145d24dc9db2d3ecd965fb5a2194bd741e26728bcad53bfc13a9ecf8",
+          "bytes": 27937
+        },
+        "ch02-05-soa-esb.qa.json": {
+          "sha256": "dc21a7c78ce0d1b67c15e3eca40615ef35fa04d0445d9bcfa873a0af4480a98c",
+          "bytes": 28216
+        },
+        "ch02-05-soa-esb.contact.png": {
+          "sha256": "625f05accb9823847418f7a8457f442644696a8c73538e6e0b09db7c9fef1df1",
+          "bytes": 447654
+        },
+        "ch02-05-soa-esb-poster.png": {
+          "sha256": "8eb23bc0488967e8ab7f577fb75438922024eb5fee4e81ad33b305015e4a850b",
+          "bytes": 90840
+        },
+        "ch02-05-soa-esb.asr.json": {
+          "sha256": "de5d0709c91e38cb6de44045f78ec287d0ae6f5d7e5f6744d41f7cdbb803d919",
+          "bytes": 20857
+        },
+        "ch02-05-soa-esb.phones.json": {
+          "sha256": "7dacf5db791633d9528db99cd8f065a756ed1676f83b292c393083d3ae3c4908",
+          "bytes": 34453
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 4,
+      "id": "ch02-06-microservices",
+      "title": "库存没回信，能不能告诉顾客“肯定没扣”？",
+      "question": "把库存从订单程序中拆出去，到底多了哪一种以前少见的结果？",
+      "seconds": 350.083333,
+      "original_seconds": 264,
+      "video": "videos/ch02-06-microservices/ch02-06-microservices.mp4",
+      "subtitles": "videos/ch02-06-microservices/ch02-06-microservices.srt",
+      "notes": "chapters/ch02-06-microservices.md",
+      "files": {
+        "ch02-06-microservices.mp4": {
+          "sha256": "ec45e048bf72f3dad5acb6058c93b51e1e8525b109a25e3d540c80f4702165cc",
+          "bytes": 7318749
+        },
+        "ch02-06-microservices.srt": {
+          "sha256": "2681e706757dcd66bf94a9142a5d933dfc1e1abf6584a4709d8da58dd9502daa",
+          "bytes": 6869
+        },
+        "ch02-06-microservices.timing.json": {
+          "sha256": "baf1bf528216867e0b5afdb1c030947f9c5b71ca40671dd9d4d36db2ea1254b1",
+          "bytes": 23817
+        },
+        "ch02-06-microservices.qa.json": {
+          "sha256": "0f726dea4bab8c678774e2e7d012e7138467b3c5c24260fb120701f438ece64b",
+          "bytes": 24842
+        },
+        "ch02-06-microservices.contact.png": {
+          "sha256": "46371981a0d23c6b78d5c879ad68da0962ba9f0718bcb8cad77ff57f7bd8b2dd",
+          "bytes": 404421
+        },
+        "ch02-06-microservices-poster.png": {
+          "sha256": "23d933b6a27ee979e4437e843c7835aae86011b59f9fabe29fbc081503acaaab",
+          "bytes": 87788
+        },
+        "ch02-06-microservices.asr.json": {
+          "sha256": "9795bf8a75c4f8c41e51dafa55f820b00944e9534fe5f42c3e21310ce4952a16",
+          "bytes": 17872
+        },
+        "ch02-06-microservices.phones.json": {
+          "sha256": "3129dc67d3d8bd762ed0d9bf5d27198abd4148dd47257119fd03d2923676b016",
+          "bytes": 31873
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 3,
+      "id": "ch02-07-event-driven",
+      "title": "顾客已经下单，为什么还得等积分部回电话？",
+      "question": "下单后短信、积分和仓库都要知道，哪些必须马上回答，哪些可以稍后跟上？",
+      "seconds": 350.916667,
+      "original_seconds": 265.4,
+      "video": "videos/ch02-07-event-driven/ch02-07-event-driven.mp4",
+      "subtitles": "videos/ch02-07-event-driven/ch02-07-event-driven.srt",
+      "notes": "chapters/ch02-07-event-driven.md",
+      "files": {
+        "ch02-07-event-driven.mp4": {
+          "sha256": "ada0149305ebc7f9b38ce4cc36de003970aa9599ba989663e30b279238ceacae",
+          "bytes": 7352081
+        },
+        "ch02-07-event-driven.srt": {
+          "sha256": "b24e054ea0099c7f0559302e1182e2956595ca33ffb32d542bf7c21997f53db5",
+          "bytes": 6902
+        },
+        "ch02-07-event-driven.timing.json": {
+          "sha256": "f2adc8be17d52cc9a75598aa9c1447065168bff924f8f1d75202cdf457e8ad7e",
+          "bytes": 23904
+        },
+        "ch02-07-event-driven.qa.json": {
+          "sha256": "e58d5d0386982a1ad89d2367c903c1bde266eb02a9328a653ca167ebbe099303",
+          "bytes": 24852
+        },
+        "ch02-07-event-driven.contact.png": {
+          "sha256": "35d3d34853ab86473bd30002a4f1699d8966375d4fb4fa74d8259680c5fce6f2",
+          "bytes": 412325
+        },
+        "ch02-07-event-driven-poster.png": {
+          "sha256": "bceadde759e7f03ee99b84f6b7fc1444aa236d41aa2cbd4d4e241f35c0c54ded",
+          "bytes": 77980
+        },
+        "ch02-07-event-driven.asr.json": {
+          "sha256": "fae5082e111d275d6853d4ff5c9bfb5849848aeef06e9946f438045795247e5c",
+          "bytes": 17896
+        },
+        "ch02-07-event-driven.phones.json": {
+          "sha256": "d2c5afa07d53cab97dd2620ec11a80d6148ec714b898ce8cfa1cc87ed0b819d5",
+          "bytes": 33354
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 4,
+      "id": "ch02-08-cqrs-event-sourcing",
+      "title": "客服看到“已取消”，怎么知道顾客是否先付了钱？",
+      "question": "一个字段只留下最后结果。要查清经过、又要快速显示列表，该保留什么？",
+      "seconds": 386.541667,
+      "original_seconds": 284.5,
+      "video": "videos/ch02-08-cqrs-event-sourcing/ch02-08-cqrs-event-sourcing.mp4",
+      "subtitles": "videos/ch02-08-cqrs-event-sourcing/ch02-08-cqrs-event-sourcing.srt",
+      "notes": "chapters/ch02-08-cqrs-event-sourcing.md",
+      "files": {
+        "ch02-08-cqrs-event-sourcing.mp4": {
+          "sha256": "d1fd3ddda04b35326bc857e598bff149619d53d60c9a746d571d09f75b1fb792",
+          "bytes": 8197442
+        },
+        "ch02-08-cqrs-event-sourcing.srt": {
+          "sha256": "2347c7011512f764bbd5cea64592141d3e288f041acafbb1bc820717dc5fa003",
+          "bytes": 7587
+        },
+        "ch02-08-cqrs-event-sourcing.timing.json": {
+          "sha256": "944294e6d2bb2879dc27768810f2bf9320a33ad1ab21b5dda84ad60ab7ae7f0c",
+          "bytes": 26329
+        },
+        "ch02-08-cqrs-event-sourcing.qa.json": {
+          "sha256": "ce417bc7dbf7326e2db80c53ab6a0f3aee0570a180335ef8d92d81ae42f2ef63",
+          "bytes": 26732
+        },
+        "ch02-08-cqrs-event-sourcing.contact.png": {
+          "sha256": "7d4529db816fe9f8a5c84d460c543971da26697a45a8a6ea17c4e7a3a0a839a1",
+          "bytes": 425615
+        },
+        "ch02-08-cqrs-event-sourcing-poster.png": {
+          "sha256": "bf0cf5aeee22c71e1aa1323a2a6f972c52c70b9da4590950a128eaf76d425b66",
+          "bytes": 90825
+        },
+        "ch02-08-cqrs-event-sourcing.asr.json": {
+          "sha256": "4a0d9434142c4b0035a4b42758c794cfd2794c0c715dd538972969ee088c22a3",
+          "bytes": 19727
+        },
+        "ch02-08-cqrs-event-sourcing.phones.json": {
+          "sha256": "4de67ff63c56e7121a4e4f1743be1145a300ebf2e771c34a6298670e34c6c565",
+          "bytes": 34716
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 1,
+      "id": "ch02-09-serverless",
+      "title": "每天只跑半分钟的日报，值得养一台全天开机的服务器吗？",
+      "question": "把程序交给平台按次运行，省了哪些事，又不能指望它替你记住什么？",
+      "seconds": 315.833333,
+      "original_seconds": 237.166667,
+      "video": "videos/ch02-09-serverless/ch02-09-serverless.mp4",
+      "subtitles": "videos/ch02-09-serverless/ch02-09-serverless.srt",
+      "notes": "chapters/ch02-09-serverless.md",
+      "files": {
+        "ch02-09-serverless.mp4": {
+          "sha256": "dfee68f8fe5e114f7781114d7a161d16447c09447d2c393b304862568c57dc7b",
+          "bytes": 6567837
+        },
+        "ch02-09-serverless.srt": {
+          "sha256": "69e102acfe132f69ea304512cd22c4e7d36e5d0d2c2a5ab4ebec5e283a52079f",
+          "bytes": 6107
+        },
+        "ch02-09-serverless.timing.json": {
+          "sha256": "7054890ebb02e22505a4aa4cb1fb5826e8c1c09478f51b687db39110e38fb619",
+          "bytes": 20941
+        },
+        "ch02-09-serverless.qa.json": {
+          "sha256": "1d31891db66e1c00920d6ae2d5ec9154dc9d24f09b606e1c30e5953a9b5319d3",
+          "bytes": 22221
+        },
+        "ch02-09-serverless.contact.png": {
+          "sha256": "85f31ba4dab26baf28789ec1377c1093caaec5efe7e7f943dce3bf9d6182d9f4",
+          "bytes": 369322
+        },
+        "ch02-09-serverless-poster.png": {
+          "sha256": "b9f1700df40e820d676d785f61ab0cab23d452bc242a2aad39a8bba90ddf0018",
+          "bytes": 68127
+        },
+        "ch02-09-serverless.asr.json": {
+          "sha256": "474537d37fc433f3b12b8d37735ff54931e95094027db82d8cc250871b7688b1",
+          "bytes": 15835
+        },
+        "ch02-09-serverless.phones.json": {
+          "sha256": "478ef817c49ca8ae98a84f9246ed6e66d3a86f3be7bf87336ca461ea87792455",
+          "bytes": 29230
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 5,
+      "id": "ch02-10-evolution",
+      "title": "外卖挤住堂食，是搬走一个窗口，还是推倒整家店？",
+      "question": "团队都觉得现在太乱了。什么证据能证明拆开会比先整理更划算？",
+      "seconds": 387.666667,
+      "original_seconds": 299.208333,
+      "video": "videos/ch02-10-evolution/ch02-10-evolution.mp4",
+      "subtitles": "videos/ch02-10-evolution/ch02-10-evolution.srt",
+      "notes": "chapters/ch02-10-evolution.md",
+      "files": {
+        "ch02-10-evolution.mp4": {
+          "sha256": "8ffe78ddeba2734fda40d56da7f037b2f45fb0210fea895e4b1a642e41379acd",
+          "bytes": 8112694
+        },
+        "ch02-10-evolution.srt": {
+          "sha256": "0cd6daa27da53d3b687e00b5a5167bdaf61cd494250a19ccbe95d8da626e8c27",
+          "bytes": 7540
+        },
+        "ch02-10-evolution.timing.json": {
+          "sha256": "7a55c66303c5ec3d47ef881911ae2e4cc3cd03546ee37b74b2d8fa2b2d9cac81",
+          "bytes": 25717
+        },
+        "ch02-10-evolution.qa.json": {
+          "sha256": "314f882abb7d6c1cb39b3debd3b1a96be86e8233c6a9a63f12448ae425c87c4e",
+          "bytes": 25901
+        },
+        "ch02-10-evolution.contact.png": {
+          "sha256": "249305675e73e3b580cae8e14024a0016cd7df5be5f41dda90573824501c472e",
+          "bytes": 391203
+        },
+        "ch02-10-evolution-poster.png": {
+          "sha256": "30b646a308ff496558060488e1f7f4e101a00965d8d3c5c0ff621654eda57498",
+          "bytes": 82292
+        },
+        "ch02-10-evolution.asr.json": {
+          "sha256": "e97531eb32ed3c57d1d56e47d97d68caefe7c8a7f85b28a71e74067bab66034c",
+          "bytes": 19384
+        },
+        "ch02-10-evolution.phones.json": {
+          "sha256": "8e0e4e3fe62bb1a6ece0c4214d5c198a15645ca7a406a283a437f3fcde773666",
+          "bytes": 33974
+        }
+      },
+      "media_provenance": {
+        "kind": "regenerated",
+        "render_source": "307e9c9a22f72df175d9f85fe57bfda695842a81",
+        "run_id": 53180008234,
+        "affected_cue": 16,
+        "before_polyphone_token": [
+          "得出",
+          "ㄉ ㄜ 2 ㄔ ㄨ 1"
+        ],
+        "after_polyphone_token": [
+          "得",
+          "ㄉ ㄜ 5"
+        ]
+      }
+    },
+    {
+      "asr_review_count": 4,
+      "id": "ch02-11-decision-tree",
+      "title": "选架构时，为什么不该把九张工具卡排成一场淘汰赛？",
+      "question": "单体、消息、六边形、读写模型能否出现在同一套团购系统里？",
+      "seconds": 317.458333,
+      "original_seconds": 245.208333,
+      "video": "videos/ch02-11-decision-tree/ch02-11-decision-tree.mp4",
+      "subtitles": "videos/ch02-11-decision-tree/ch02-11-decision-tree.srt",
+      "notes": "chapters/ch02-11-decision-tree.md",
+      "files": {
+        "ch02-11-decision-tree.mp4": {
+          "sha256": "782910bc4be09be288fbd3993e067eece5a214b49b8fe9b4f1eb379e44795247",
+          "bytes": 6737243
+        },
+        "ch02-11-decision-tree.srt": {
+          "sha256": "b9d2018c67b8285cda90d36cc4df98f319351e512a9a2d55e1457012c0fdd692",
+          "bytes": 6089
+        },
+        "ch02-11-decision-tree.timing.json": {
+          "sha256": "63ada83b38ccac5b023929a8c0d3e2bb6dc6ee3b81f4d11a5b556d27a2fdca62",
+          "bytes": 20567
+        },
+        "ch02-11-decision-tree.qa.json": {
+          "sha256": "0aabefa6101eb93f9e3c804f8a52fe45f79de9713c6b0241bddb6d489c422bc0",
+          "bytes": 21693
+        },
+        "ch02-11-decision-tree.contact.png": {
+          "sha256": "6da1e284a699424a31e811b45a0f435f4f3cae1835908139ba3e2d33ebf4eb85",
+          "bytes": 389654
+        },
+        "ch02-11-decision-tree-poster.png": {
+          "sha256": "ce39b66be242e89896f5148b942987348d9ea4afca81cbe678a4aac80a267052",
+          "bytes": 82325
+        },
+        "ch02-11-decision-tree.asr.json": {
+          "sha256": "e922a83618b2a21e76acd715bf523ea9431704a4025712f08e96e7ddfaeba314",
+          "bytes": 15659
+        },
+        "ch02-11-decision-tree.phones.json": {
+          "sha256": "b8a10d12a2d955226072bec53e143026b0b99df60c3157a2e103eab1ab046de8",
+          "bytes": 26662
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 5,
+      "id": "ch03-01-cohesion-coupling",
+      "title": "只想试九折，为什么仓库少了一袋米？",
+      "question": "怎样判断代码分工是否合理，即使你完全不看代码？",
+      "seconds": 346.916667,
+      "original_seconds": 249.666667,
+      "video": "videos/ch03-01-cohesion-coupling/ch03-01-cohesion-coupling.mp4",
+      "subtitles": "videos/ch03-01-cohesion-coupling/ch03-01-cohesion-coupling.srt",
+      "notes": "chapters/ch03-01-cohesion-coupling.md",
+      "files": {
+        "ch03-01-cohesion-coupling.mp4": {
+          "sha256": "574c8d6450c979890a925360e4a555dcd0fd713e70cbb864d29d7880b987c03f",
+          "bytes": 7322573
+        },
+        "ch03-01-cohesion-coupling.srt": {
+          "sha256": "407cb39e73abdf7fb1cbfb656a044479e0a511309058a3c408c618cb41eeae1d",
+          "bytes": 6759
+        },
+        "ch03-01-cohesion-coupling.timing.json": {
+          "sha256": "60646931a8a2c3bcc12e2ec204a380d833ed80eea694ba3f772c333ca37fc5ff",
+          "bytes": 22937
+        },
+        "ch03-01-cohesion-coupling.qa.json": {
+          "sha256": "f462acc38a0523761b09d9976c1b3efe2ada28b403069bf8cf85a2269397f3eb",
+          "bytes": 24030
+        },
+        "ch03-01-cohesion-coupling.contact.png": {
+          "sha256": "1df5e352e11ad8e91cff6c7c98fc50c720a2580e8bd2ad1d4597d68a4bafc262",
+          "bytes": 428596
+        },
+        "ch03-01-cohesion-coupling-poster.png": {
+          "sha256": "596f99c49935bdd6b5afe516f64130219dc99c995ff9e64884a5bbf43a49d233",
+          "bytes": 83430
+        },
+        "ch03-01-cohesion-coupling.asr.json": {
+          "sha256": "e24f313b8e85ee7d72ee0b226ce166cfc651cbab820f485f9ae7bb20429ae802",
+          "bytes": 17401
+        },
+        "ch03-01-cohesion-coupling.phones.json": {
+          "sha256": "80d8811194ebd21df66af5f006b44790095d485ecd40e8907c990905c33d0bae",
+          "bytes": 30982
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 1,
+      "id": "ch03-02-solid",
+      "title": "同一张发票为什么会被三个部门改坏？",
+      "question": "听完五条设计原则，能不能拿它们检查一次普通需求，而不必背五个字母？",
+      "seconds": 335.5,
+      "original_seconds": 237.75,
+      "video": "videos/ch03-02-solid/ch03-02-solid.mp4",
+      "subtitles": "videos/ch03-02-solid/ch03-02-solid.srt",
+      "notes": "chapters/ch03-02-solid.md",
+      "files": {
+        "ch03-02-solid.mp4": {
+          "sha256": "fa603853b9398943bcd21e741044abd238c40d3c53eb43d5bf70913db9a3c898",
+          "bytes": 6992885
+        },
+        "ch03-02-solid.srt": {
+          "sha256": "6e30fea04f792d934ecfa911be6ef4397d659f087f57edfc38d9b8d4fa596d72",
+          "bytes": 6700
+        },
+        "ch03-02-solid.timing.json": {
+          "sha256": "a98a28617e333568e766a2efe1355ad9cb88c5d5f978c3dfe5bcb1af718c9b5a",
+          "bytes": 23626
+        },
+        "ch03-02-solid.qa.json": {
+          "sha256": "13de0e5c54363923cef6c34a927e6dfbe59cc150e58c41f8d9b4eba2758f71e7",
+          "bytes": 25060
+        },
+        "ch03-02-solid.contact.png": {
+          "sha256": "76f280bf48bad0b4e67e739e87241693e66b631ace99157caa363b20b1741ed0",
+          "bytes": 407907
+        },
+        "ch03-02-solid-poster.png": {
+          "sha256": "c169f1671a84b37e0d2c0522c432371228009886a421793c1f37cad5398555b3",
+          "bytes": 89685
+        },
+        "ch03-02-solid.asr.json": {
+          "sha256": "7b8c469b59723cb279079d0b224a135a50ac75eaecf19ad43670225bd26fa4ae",
+          "bytes": 17611
+        },
+        "ch03-02-solid.phones.json": {
+          "sha256": "4f2257524ddb4357f1f81d61f98c89f863fce32792d555791123218ad1143e4f",
+          "bytes": 29776
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 7,
+      "id": "ch03-03-design-patterns",
+      "title": "一笔订单八种难题，是不是得背八个模式？",
+      "question": "支付选一种、优惠叠几层、校验有一项不合格就停。它们看起来都像分支，为什么不能写成同一套流程？",
+      "seconds": 397.041667,
+      "original_seconds": 302.166667,
+      "video": "videos/ch03-03-design-patterns/ch03-03-design-patterns.mp4",
+      "subtitles": "videos/ch03-03-design-patterns/ch03-03-design-patterns.srt",
+      "notes": "chapters/ch03-03-design-patterns.md",
+      "files": {
+        "ch03-03-design-patterns.mp4": {
+          "sha256": "fbbdaffce5f7fcacfba0ab965e94d2afe4a418dee8aa364744cd760462c7bf6a",
+          "bytes": 8231068
+        },
+        "ch03-03-design-patterns.srt": {
+          "sha256": "1afdb0d94cb09116f98b1dd5884b17e32fe4378c254ef746d99ba7e1a558c04a",
+          "bytes": 7808
+        },
+        "ch03-03-design-patterns.timing.json": {
+          "sha256": "0675f8dcf2621c89068236b4c479d239eb01b3ee4c17e3a4ddbaea28639b5505",
+          "bytes": 26575
+        },
+        "ch03-03-design-patterns.qa.json": {
+          "sha256": "ffd8a1629cfc54cadcad232ed948d8b0cf17ae08064e80cc04abfdfafd372f47",
+          "bytes": 26682
+        },
+        "ch03-03-design-patterns.contact.png": {
+          "sha256": "c13c46fff467b74c13dc6c2cf6efa7bb680af38fb44d47221754e100804c8ac2",
+          "bytes": 455190
+        },
+        "ch03-03-design-patterns-poster.png": {
+          "sha256": "2d99f6684df13bdca79f192379998fb609c3127149b7736ea77007cac1fbbfbd",
+          "bytes": 88726
+        },
+        "ch03-03-design-patterns.asr.json": {
+          "sha256": "20f5deacb5197ead33637479e19bb70fb0b0d6218f1cfe179375fd7d8286d1cc",
+          "bytes": 20030
+        },
+        "ch03-03-design-patterns.phones.json": {
+          "sha256": "2c8c6da5a481cc9e67d94d640740b3d4f78d40c24c83d7482d850a266ecd65ca",
+          "bytes": 33903
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 1,
+      "id": "ch03-04-when-to-use-patterns",
+      "title": "只有两种运费，值得一上来就上规则引擎吗？",
+      "question": "今天是可读的小判断，明年会不会变成谁都不敢碰的运费表？",
+      "seconds": 287.291667,
+      "original_seconds": 200.541667,
+      "video": "videos/ch03-04-when-to-use-patterns/ch03-04-when-to-use-patterns.mp4",
+      "subtitles": "videos/ch03-04-when-to-use-patterns/ch03-04-when-to-use-patterns.srt",
+      "notes": "chapters/ch03-04-when-to-use-patterns.md",
+      "files": {
+        "ch03-04-when-to-use-patterns.mp4": {
+          "sha256": "91ae858107d98e693fbb50c78fc1d23e060f109127fc107ddb12d1ddfb0fb9dc",
+          "bytes": 5977355
+        },
+        "ch03-04-when-to-use-patterns.srt": {
+          "sha256": "2edb6d504952bddd00d31f0bbc12ec4d2b2ac56e2fff40e1d4d10cd61ca19b84",
+          "bytes": 5549
+        },
+        "ch03-04-when-to-use-patterns.timing.json": {
+          "sha256": "a83e55dc5bebe73987898b9629affc080ac1b4017494ab761524c2cb4dfa063a",
+          "bytes": 18937
+        },
+        "ch03-04-when-to-use-patterns.qa.json": {
+          "sha256": "1d97c773345a063da5ca8380d69252782b0074e76b526fa4068206b44aa6e2df",
+          "bytes": 20642
+        },
+        "ch03-04-when-to-use-patterns.contact.png": {
+          "sha256": "b16422b8c15ee2c4cf8564533a3b3ad452b512edef6755133dbce981b7bcf9b1",
+          "bytes": 385281
+        },
+        "ch03-04-when-to-use-patterns-poster.png": {
+          "sha256": "370efbd8e5b43a5f926074c47cc8b1d54d0e951be500a3ecdaf2dc4fef4c5f9b",
+          "bytes": 93290
+        },
+        "ch03-04-when-to-use-patterns.asr.json": {
+          "sha256": "d5c15f8641e0f5e896b12156dca7ce7073d0fee19c10960b3105577c224471ac",
+          "bytes": 14359
+        },
+        "ch03-04-when-to-use-patterns.phones.json": {
+          "sha256": "0c1de16bae0fd61a165e82d902f48f232ad17971eb05da3dddab782d967844ce",
+          "bytes": 25050
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 3,
+      "id": "ch03-05-ddd-tactical",
+      "title": "赠品已经装进袋了，为什么财务的总额没变？",
+      "question": "多个入口都能改订单，怎样让一条重要规矩不靠每位同事记得？",
+      "seconds": 357.0,
+      "original_seconds": 224.166667,
+      "video": "videos/ch03-05-ddd-tactical/ch03-05-ddd-tactical.mp4",
+      "subtitles": "videos/ch03-05-ddd-tactical/ch03-05-ddd-tactical.srt",
+      "notes": "chapters/ch03-05-ddd-tactical.md",
+      "files": {
+        "ch03-05-ddd-tactical.mp4": {
+          "sha256": "879b39ff1fc34e2b203b5e0bfca4e7de44acbd002798792d19039df04945e830",
+          "bytes": 7430973
+        },
+        "ch03-05-ddd-tactical.srt": {
+          "sha256": "27dbd4ba8fd62508fce412b0821324535c6685a9cd7457e7e526bcedb263bd45",
+          "bytes": 6914
+        },
+        "ch03-05-ddd-tactical.timing.json": {
+          "sha256": "9ef8ded41a7947f0f248212d5c97ac0bc5b564369ccba3ba51915b07595a4e1f",
+          "bytes": 23450
+        },
+        "ch03-05-ddd-tactical.qa.json": {
+          "sha256": "254978a7b4b015905ad6e2323ebd12ba1d010b3ed382705a0c4d22b16bfdff51",
+          "bytes": 23807
+        },
+        "ch03-05-ddd-tactical.contact.png": {
+          "sha256": "d8c10a61aaf8d48749e597b2c301f3558ec3ffbd0b034b1429743cb6f6d57bca",
+          "bytes": 343645
+        },
+        "ch03-05-ddd-tactical-poster.png": {
+          "sha256": "eac9cf9413b89281d0bef4a625edda748fab98852ce10bda70ecd8bfe5d29be8",
+          "bytes": 86978
+        },
+        "ch03-05-ddd-tactical.asr.json": {
+          "sha256": "6ca413306d342ab8d47c2666b057f48082ad5ed08f7253ea4685a546e918f6d5",
+          "bytes": 17766
+        },
+        "ch03-05-ddd-tactical.phones.json": {
+          "sha256": "a7569e3fbd631691666b02609db61e3fd8417770b495b67c06167dfb779cf96c",
+          "bytes": 31142
+        }
+      },
+      "media_provenance": {
+        "kind": "regenerated",
+        "render_source": "307e9c9a22f72df175d9f85fe57bfda695842a81",
+        "run_id": 53180008234,
+        "affected_cue": 60,
+        "before_polyphone_token": [
+          "得出",
+          "ㄉ ㄜ 2 ㄔ ㄨ 1"
+        ],
+        "after_polyphone_token": [
+          "得",
+          "ㄉ ㄜ 5"
+        ]
+      }
+    },
+    {
+      "asr_review_count": 2,
+      "id": "ch03-06-module-layers",
+      "title": "两行各六十支笔都合法，为什么整单不能过？",
+      "question": "表单已经检查完数字，业务还要检查什么？哪一层才管一整笔订单要不要撤销？",
+      "seconds": 327.5,
+      "original_seconds": 253.875,
+      "video": "videos/ch03-06-module-layers/ch03-06-module-layers.mp4",
+      "subtitles": "videos/ch03-06-module-layers/ch03-06-module-layers.srt",
+      "notes": "chapters/ch03-06-module-layers.md",
+      "files": {
+        "ch03-06-module-layers.mp4": {
+          "sha256": "2a8f4bd21b23c8dae3245544f72b578867ee91efa21cf52d309b96d95b0f0b68",
+          "bytes": 6860434
+        },
+        "ch03-06-module-layers.srt": {
+          "sha256": "9832274b2694a322beddfc8f54e7cd77d74dd77cc007a50c345857f76b0df6df",
+          "bytes": 6243
+        },
+        "ch03-06-module-layers.timing.json": {
+          "sha256": "d96be49927fb1c1b4002ef7caf296ef97e92eee25b33454d7d26734013629c15",
+          "bytes": 20911
+        },
+        "ch03-06-module-layers.qa.json": {
+          "sha256": "cda7f40ef978c54b795103fe8fa78cd1a4db74a99282fee60ef11551c3446ace",
+          "bytes": 21672
+        },
+        "ch03-06-module-layers.contact.png": {
+          "sha256": "08df47e8e10e441113f1222da67f1c2f2110ed79ff652d7928c8ba1fbfcd3478",
+          "bytes": 407943
+        },
+        "ch03-06-module-layers-poster.png": {
+          "sha256": "87ac0ddfab2ff13a1cb886d93933c5af43f48cfbca3d37105e3ec3302f410cd1",
+          "bytes": 90969
+        },
+        "ch03-06-module-layers.asr.json": {
+          "sha256": "e251c4609e42d057ec391f18638970fd459312314627473c0f3ceccd30ebf3a0",
+          "bytes": 15960
+        },
+        "ch03-06-module-layers.phones.json": {
+          "sha256": "a20b54c0c2c60b06a0445ee4e73610b0da902e868b135a5ac7e9e8edb15a6e90",
+          "bytes": 27171
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 3,
+      "id": "ch03-07-decision-tree",
+      "title": "拿到一段难改的代码，第一句话该问什么？",
+      "question": "系统已经很乱，先引入设计模式、先重写，还是先找到一件真的难改的事？",
+      "seconds": 289.291667,
+      "original_seconds": 222,
+      "video": "videos/ch03-07-decision-tree/ch03-07-decision-tree.mp4",
+      "subtitles": "videos/ch03-07-decision-tree/ch03-07-decision-tree.srt",
+      "notes": "chapters/ch03-07-decision-tree.md",
+      "files": {
+        "ch03-07-decision-tree.mp4": {
+          "sha256": "ccd5ea9073e889397eaeaca1029d6992f296d75def004f46dbb5768c70b78faf",
+          "bytes": 6069118
+        },
+        "ch03-07-decision-tree.srt": {
+          "sha256": "44868df2a6b0393693d64b80f4f5feb1989750f9e3df9a30bc5f457cec716f09",
+          "bytes": 5520
+        },
+        "ch03-07-decision-tree.timing.json": {
+          "sha256": "12dcc8e8ca844f6ad5493c4d2f7ebba1a644a8de89c64e2772efa0e153c93d19",
+          "bytes": 18673
+        },
+        "ch03-07-decision-tree.qa.json": {
+          "sha256": "d5439967ad2e4402b2ba9a444225058634e8109aa8e470be2ce2a95ddfe19e04",
+          "bytes": 20364
+        },
+        "ch03-07-decision-tree.contact.png": {
+          "sha256": "95f80503beed0b414b543f8bee4b51e68c9e0733c24aa72314a6879d1a5ac3f9",
+          "bytes": 396223
+        },
+        "ch03-07-decision-tree-poster.png": {
+          "sha256": "62e2b478600974aa7db0089b12ab212fdaac6cc4581950859ab67a91a15ec41a",
+          "bytes": 93467
+        },
+        "ch03-07-decision-tree.asr.json": {
+          "sha256": "d38f4be39fbea7e167f0de44388666084b4443d8ff952f6a453962b7c4e83099",
+          "bytes": 14221
+        },
+        "ch03-07-decision-tree.phones.json": {
+          "sha256": "9e88ada435257a4e17aa417761ec8b79ca1e984d29d89e0304252dd6e4811902",
+          "bytes": 25535
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 3,
+      "id": "ch04-01-redis",
+      "title": "同一份菜谱，为什么不必查一千遍",
+      "question": "晚上六点，几千人盯着同一箱草莓，明明才改过价，为什么有人看到旧价？",
+      "seconds": 529.208333,
+      "original_seconds": 384.791667,
+      "video": "videos/ch04-01-redis/ch04-01-redis.mp4",
+      "subtitles": "videos/ch04-01-redis/ch04-01-redis.srt",
+      "notes": "chapters/ch04-01-redis.md",
+      "files": {
+        "ch04-01-redis.mp4": {
+          "sha256": "47268113a55db36a711d499afecfe138e27b9c60ff5bacc8851391b7cdb430d6",
+          "bytes": 10536140
+        },
+        "ch04-01-redis.srt": {
+          "sha256": "884a0aecb0e257165159c33a7e75f09b1f0a5cc4b565931a40e78695b188a923",
+          "bytes": 10807
+        },
+        "ch04-01-redis.timing.json": {
+          "sha256": "b54e95397a9370c87f53f3ad5fd504b7217c7328261969d9463d70fc494ff316",
+          "bytes": 39281
+        },
+        "ch04-01-redis.qa.json": {
+          "sha256": "7925485a39590b7a5f75a44055683d583c654808aeb18827b135263d731c3ae9",
+          "bytes": 38323
+        },
+        "ch04-01-redis.contact.png": {
+          "sha256": "d272b1d5c1e826aa81b90386b14169c9d88c5098c9c35b3dbb514a4acde86b91",
+          "bytes": 404812
+        },
+        "ch04-01-redis-poster.png": {
+          "sha256": "5a9995168e2f389102fbe7591be5763d9237ab1a4cc40acc305915e9d7ff867a",
+          "bytes": 88637
+        },
+        "ch04-01-redis.asr.json": {
+          "sha256": "50070a94d4055c3e483609aaeb68741bbefc9d0b4f1df807fa137d02f7d28e91",
+          "bytes": 28656
+        },
+        "ch04-01-redis.phones.json": {
+          "sha256": "d80f7f7d6b992ffa4fd81ee08b85169f82479c2bf11fcfc3b775d303d7a94472",
+          "bytes": 49710
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 4,
+      "id": "ch04-02-kafka",
+      "title": "下单成功了，为什么短信可以晚到",
+      "question": "每个新订单都要通知仓库、积分和统计，谁真的要让顾客站在收银台等？",
+      "seconds": 339.916667,
+      "original_seconds": 240.625,
+      "video": "videos/ch04-02-kafka/ch04-02-kafka.mp4",
+      "subtitles": "videos/ch04-02-kafka/ch04-02-kafka.srt",
+      "notes": "chapters/ch04-02-kafka.md",
+      "files": {
+        "ch04-02-kafka.mp4": {
+          "sha256": "2f9eea8764a4d1740e12bd102dfd497e4aacb00e0c0a82ca69aed3098562e15d",
+          "bytes": 6871858
+        },
+        "ch04-02-kafka.srt": {
+          "sha256": "12f17a29d80f32b00e84a5074a57e7cb2c84ed9f803e7cd2869070f5deee6c0f",
+          "bytes": 6911
+        },
+        "ch04-02-kafka.timing.json": {
+          "sha256": "435769744fddb6a8d28ddf5a2a5a0d692e09735e137819fc227c490be1ef3412",
+          "bytes": 24672
+        },
+        "ch04-02-kafka.qa.json": {
+          "sha256": "8bdf5e8024a8ce0cdde232f419daf98dc4bd96922c999df3e8f5d244a8fdabb5",
+          "bytes": 25671
+        },
+        "ch04-02-kafka.contact.png": {
+          "sha256": "7d24f0b5a3c53a4e3a1412b9ea69a40f6c896152de59e522e110b44c77ff9257",
+          "bytes": 319403
+        },
+        "ch04-02-kafka-poster.png": {
+          "sha256": "efe8c80d25e25d0ca7ae2a66b5eb7d0f38628854e63d1e6e772065493717d3be",
+          "bytes": 75045
+        },
+        "ch04-02-kafka.asr.json": {
+          "sha256": "4e59c284debf0c76665af43dafe090fd3c3fadefc9ee2c75940ae0ba0651645e",
+          "bytes": 18275
+        },
+        "ch04-02-kafka.phones.json": {
+          "sha256": "fa42038bec424b28299ef27cc05296507c9c558e6804d4d3a7f7a2f12c714c7f",
+          "bytes": 31342
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 2,
+      "id": "ch04-03-rabbitmq-rocketmq",
+      "title": "这条付款消息，该送给谁",
+      "question": "一笔付款只给同城仓发货，却要让财务留下每一笔凭据，邮差该照哪条规则走？",
+      "seconds": 290.333333,
+      "original_seconds": 229.166667,
+      "video": "videos/ch04-03-rabbitmq-rocketmq/ch04-03-rabbitmq-rocketmq.mp4",
+      "subtitles": "videos/ch04-03-rabbitmq-rocketmq/ch04-03-rabbitmq-rocketmq.srt",
+      "notes": "chapters/ch04-03-rabbitmq-rocketmq.md",
+      "files": {
+        "ch04-03-rabbitmq-rocketmq.mp4": {
+          "sha256": "f1121dfb116d256fe444e8d5116e8cc89a8ade569b03675f600bbe63b8ff1a19",
+          "bytes": 5906188
+        },
+        "ch04-03-rabbitmq-rocketmq.srt": {
+          "sha256": "0769acbf63a0a4b350b5bef984d913f466392f3d8ae8b5c97cec3b628a3d966b",
+          "bytes": 5835
+        },
+        "ch04-03-rabbitmq-rocketmq.timing.json": {
+          "sha256": "47c6a47eb2f8a6e477a9e811e512f8296f4efc737c03e4d8d5ff77c6a87230e2",
+          "bytes": 20559
+        },
+        "ch04-03-rabbitmq-rocketmq.qa.json": {
+          "sha256": "be1d1931cc4e72ad92170f6674f53d5229dc9e26af9bf8f853d8dce8e12d3916",
+          "bytes": 22264
+        },
+        "ch04-03-rabbitmq-rocketmq.contact.png": {
+          "sha256": "661929886cc3e7d2336a859f737987d53ee0194b4144a0b773b54a3115e91fcf",
+          "bytes": 322774
+        },
+        "ch04-03-rabbitmq-rocketmq-poster.png": {
+          "sha256": "5534fd0cc963a42029b1de0459e68e9c9ebc5f5e9546bfbe2f1d1dd487840024",
+          "bytes": 81925
+        },
+        "ch04-03-rabbitmq-rocketmq.asr.json": {
+          "sha256": "5409993dfc3257d7d7480de3887d7573d85cef2f9cb4d665fae41b967df9b822",
+          "bytes": 15371
+        },
+        "ch04-03-rabbitmq-rocketmq.phones.json": {
+          "sha256": "69d44285b5a81483728be7b9c00fb35453865b218a21b3c800b7c3b997aa03e8",
+          "bytes": 26684
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 6,
+      "id": "ch04-04-mysql-postgresql",
+      "title": "两百人抢一百份菜，账本怎么不记错",
+      "question": "看起来是同一个“减一”，为什么有的写法能卖出两百份？",
+      "seconds": 280.875,
+      "original_seconds": 214.25,
+      "video": "videos/ch04-04-mysql-postgresql/ch04-04-mysql-postgresql.mp4",
+      "subtitles": "videos/ch04-04-mysql-postgresql/ch04-04-mysql-postgresql.srt",
+      "notes": "chapters/ch04-04-mysql-postgresql.md",
+      "files": {
+        "ch04-04-mysql-postgresql.mp4": {
+          "sha256": "fe26312c911a62711e6f8b2d57f58c233188cc7225a3fc4e0509b0583c800d25",
+          "bytes": 5609156
+        },
+        "ch04-04-mysql-postgresql.srt": {
+          "sha256": "5ea7b369aba26240a047dee37142ae9552e323769102978adb74fda7883bd8c5",
+          "bytes": 5664
+        },
+        "ch04-04-mysql-postgresql.timing.json": {
+          "sha256": "09a8cda575ae22eb7f0b3760e9751a2ddc073086bd3db1193ad4bb8394ce4377",
+          "bytes": 20177
+        },
+        "ch04-04-mysql-postgresql.qa.json": {
+          "sha256": "5f2ea0cd337a321d00b8d7989a826decb3955b6fae57e1730f1a4c9e46514daf",
+          "bytes": 22259
+        },
+        "ch04-04-mysql-postgresql.contact.png": {
+          "sha256": "88e908dd84964c6d855cd15bc96f8f98cd369da548d5183ad5c5a2c41d4d6d23",
+          "bytes": 311949
+        },
+        "ch04-04-mysql-postgresql-poster.png": {
+          "sha256": "fd875527234221bcd54427e0c1d4bb1bda7f5b3b1d47bfb5145814c29756d2bf",
+          "bytes": 83976
+        },
+        "ch04-04-mysql-postgresql.asr.json": {
+          "sha256": "37c156979df5d95d756c098af48a668ff205cecdeb9b83e7c022fc9ba0e7dab9",
+          "bytes": 15060
+        },
+        "ch04-04-mysql-postgresql.phones.json": {
+          "sha256": "96097ed79372e77132c257336713bea9ff38de9b6e1f001c9bcce605efffef65",
+          "bytes": 27827
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 2,
+      "id": "ch04-05-elasticsearch",
+      "title": "搜“降噪耳机”，为什么好耳机反而消失了",
+      "question": "店里有“蓝牙耳机，主动降噪”，搜降噪耳机却没结果，该换数据库吗？",
+      "seconds": 264.458333,
+      "original_seconds": 197.166667,
+      "video": "videos/ch04-05-elasticsearch/ch04-05-elasticsearch.mp4",
+      "subtitles": "videos/ch04-05-elasticsearch/ch04-05-elasticsearch.srt",
+      "notes": "chapters/ch04-05-elasticsearch.md",
+      "files": {
+        "ch04-05-elasticsearch.mp4": {
+          "sha256": "57a7ed04f82d89c709091edcb2e6cfe9db3c27cf5a5203eff97ee859af62472d",
+          "bytes": 5439634
+        },
+        "ch04-05-elasticsearch.srt": {
+          "sha256": "99a825d7deef1880b1187ffd0da1bd107ad3cc598276e29a259925cbc3333c13",
+          "bytes": 5188
+        },
+        "ch04-05-elasticsearch.timing.json": {
+          "sha256": "eca07c915ac2921fd3b918536c5f9facbe91b3aeb2dea23dc1698b2b4dbfb79a",
+          "bytes": 17885
+        },
+        "ch04-05-elasticsearch.qa.json": {
+          "sha256": "9d339cee9e7f375bb344dc66279e85fc3cc2e7686070e59bc162bfb2f091a421",
+          "bytes": 19651
+        },
+        "ch04-05-elasticsearch.contact.png": {
+          "sha256": "dc962896c72ee85968375397141eb858d2cfaf3c994d73c5d839788d19bcd7a8",
+          "bytes": 317043
+        },
+        "ch04-05-elasticsearch-poster.png": {
+          "sha256": "71245552811b17cc07cd552653d375560137abbab2b761599bf871c74a271b70",
+          "bytes": 107279
+        },
+        "ch04-05-elasticsearch.asr.json": {
+          "sha256": "5143a8159a2d036bb5d062b6e6df1a5cd0ac29f13fb1d876127baaf299632f20",
+          "bytes": 13516
+        },
+        "ch04-05-elasticsearch.phones.json": {
+          "sha256": "6da8ee328335c554815b7ad2e658022f79a55c9a5e04a53a85ac31750812b42b",
+          "bytes": 22218
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 2,
+      "id": "ch04-06-mongodb",
+      "title": "一盒草莓和一袋咖啡，需要同一张表吗",
+      "question": "每上一个新品类都要加几十个空栏，换文档数据库便能解决所有问题吗？",
+      "seconds": 278.75,
+      "original_seconds": 205.875,
+      "video": "videos/ch04-06-mongodb/ch04-06-mongodb.mp4",
+      "subtitles": "videos/ch04-06-mongodb/ch04-06-mongodb.srt",
+      "notes": "chapters/ch04-06-mongodb.md",
+      "files": {
+        "ch04-06-mongodb.mp4": {
+          "sha256": "439566874d51e4c2190f3599a1a50f7d7e5afbc7d252f348b9a9ec34d3fd24c6",
+          "bytes": 5681460
+        },
+        "ch04-06-mongodb.srt": {
+          "sha256": "aba2939dbc773df1874b3481c3f9eed91617c3fb04072359dfee0cb930b2edfc",
+          "bytes": 5384
+        },
+        "ch04-06-mongodb.timing.json": {
+          "sha256": "1600658a09f06ca33cfb161b6b17ccb38ef790c6b49393e1a3fd462ea04ddfb6",
+          "bytes": 18424
+        },
+        "ch04-06-mongodb.qa.json": {
+          "sha256": "475ef8b719d33989cf2c0084502c085c5ea1fafb3561df2d28c083d4baa7e5f6",
+          "bytes": 20101
+        },
+        "ch04-06-mongodb.contact.png": {
+          "sha256": "000cd19be4ff4b59621cd2389690ca67862697fb2b86325715fa3952cb67ecbc",
+          "bytes": 317899
+        },
+        "ch04-06-mongodb-poster.png": {
+          "sha256": "70e7843a3ef3e829f5207a94a9edcb1bf71126117e827cfbd503f9ab206dcdf0",
+          "bytes": 102543
+        },
+        "ch04-06-mongodb.asr.json": {
+          "sha256": "48fec84b3d7145ffaa66e0829bf1234b623b08234beb967b48d5cc43c8e1fb3a",
+          "bytes": 13971
+        },
+        "ch04-06-mongodb.phones.json": {
+          "sha256": "5035d573c6c1ade71c6e72fea01bae5b83f337fa28c69d5d99cb5852e89ff065",
+          "bytes": 23381
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 5,
+      "id": "ch04-07-nginx-gateway",
+      "title": "顾客只点一次，订单经过几道门",
+      "question": "商品页、下单和查物流分开部署后，顾客手机要存三份地址吗？",
+      "seconds": 375.541667,
+      "original_seconds": 305.333333,
+      "video": "videos/ch04-07-nginx-gateway/ch04-07-nginx-gateway.mp4",
+      "subtitles": "videos/ch04-07-nginx-gateway/ch04-07-nginx-gateway.srt",
+      "notes": "chapters/ch04-07-nginx-gateway.md",
+      "files": {
+        "ch04-07-nginx-gateway.mp4": {
+          "sha256": "1ce63dfae62cc2c461fab8079778006cd410179aa7bfcc1cf7910e9b7ca06c35",
+          "bytes": 7672267
+        },
+        "ch04-07-nginx-gateway.srt": {
+          "sha256": "0799cb6aebbea28024a569f49a9c1b1fae534dde5148cae6360a8ff1821a92f8",
+          "bytes": 7267
+        },
+        "ch04-07-nginx-gateway.timing.json": {
+          "sha256": "906130b361b566309e4e7368636703163683130cb92d5b0281802abe0313101e",
+          "bytes": 24936
+        },
+        "ch04-07-nginx-gateway.qa.json": {
+          "sha256": "72efd489287f7339065e9526298bdcd34417977cb98cbc7e27c04078bd01d2e7",
+          "bytes": 25390
+        },
+        "ch04-07-nginx-gateway.contact.png": {
+          "sha256": "2b9ab73083c2c5eb526aaaa8a4e0fa18d1b72b51afa8ceb8315a4b3da6d27e54",
+          "bytes": 379080
+        },
+        "ch04-07-nginx-gateway-poster.png": {
+          "sha256": "f74eea9643dffff7c7a8b2ef91b449af030bb2e71c3a4f1a6e1df48f6f8c08ea",
+          "bytes": 83651
+        },
+        "ch04-07-nginx-gateway.asr.json": {
+          "sha256": "ac6b98e83d2a75c8626af3e3a8b7c93bc57460d3490f779b449067b62cf735e4",
+          "bytes": 18768
+        },
+        "ch04-07-nginx-gateway.phones.json": {
+          "sha256": "4e6e144d1d9b93f4d7a350f4404264832bcf798715a735433b55f37ccb05c2e2",
+          "bytes": 32510
+        }
+      },
+      "media_provenance": {
+        "kind": "regenerated",
+        "render_source": "307e9c9a22f72df175d9f85fe57bfda695842a81",
+        "run_id": 53180008234,
+        "affected_cue": 68,
+        "before_polyphone_token": [
+          "得出",
+          "ㄉ ㄜ 2 ㄔ ㄨ 1"
+        ],
+        "after_polyphone_token": [
+          "得",
+          "ㄉ ㄜ 5"
+        ]
+      }
+    },
+    {
+      "asr_review_count": 3,
+      "id": "ch04-08-nacos-consul",
+      "title": "库房搬了，谁通知接单台",
+      "question": "库存服务的机器地址每次扩容都换，订单台怎样知道找谁？",
+      "seconds": 324.25,
+      "original_seconds": 253.208333,
+      "video": "videos/ch04-08-nacos-consul/ch04-08-nacos-consul.mp4",
+      "subtitles": "videos/ch04-08-nacos-consul/ch04-08-nacos-consul.srt",
+      "notes": "chapters/ch04-08-nacos-consul.md",
+      "files": {
+        "ch04-08-nacos-consul.mp4": {
+          "sha256": "ec4635884384cde95446ea4105c2d127cb5409f84878c8733c014ef8dc3b1867",
+          "bytes": 6688982
+        },
+        "ch04-08-nacos-consul.srt": {
+          "sha256": "0a5627c53ba01a3926f88ba26ed8179c07b55aff31c1f471a587918c33152f59",
+          "bytes": 6405
+        },
+        "ch04-08-nacos-consul.timing.json": {
+          "sha256": "8ff79b7f38b1ac23a8d3efa7af6258d59a2bcea478dc72d04176e7cc44c9f8b1",
+          "bytes": 22195
+        },
+        "ch04-08-nacos-consul.qa.json": {
+          "sha256": "36af4946ce703a30bd01f4f7ead41719f08e72f306eddf950520931ef96bc43a",
+          "bytes": 23285
+        },
+        "ch04-08-nacos-consul.contact.png": {
+          "sha256": "e6343e89bfe8976fc9df21591d4ee68089daa68e461d68cb22388e29daf21d43",
+          "bytes": 352593
+        },
+        "ch04-08-nacos-consul-poster.png": {
+          "sha256": "e75b31cd4d9ea62a05e351d5a399ddcfe987bd4817ce4bb0cc0d9b4bb459d0f8",
+          "bytes": 100337
+        },
+        "ch04-08-nacos-consul.asr.json": {
+          "sha256": "9daf4008a31721a56347f457d3ef781d178209f5f55119169c84e9f519d6e23e",
+          "bytes": 16688
+        },
+        "ch04-08-nacos-consul.phones.json": {
+          "sha256": "7f968214ae30e23f0a2f5f5fbe7426f60be8e8a1cfaca82e8ac977be2fa10889",
+          "bytes": 28654
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 4,
+      "id": "ch04-09-docker-kubernetes",
+      "title": "同一份程序，怎样从一家店搬到五十家",
+      "question": "新版本在开发机上能启动，为什么一到门店就不能接单？",
+      "seconds": 360.208333,
+      "original_seconds": 279.416667,
+      "video": "videos/ch04-09-docker-kubernetes/ch04-09-docker-kubernetes.mp4",
+      "subtitles": "videos/ch04-09-docker-kubernetes/ch04-09-docker-kubernetes.srt",
+      "notes": "chapters/ch04-09-docker-kubernetes.md",
+      "files": {
+        "ch04-09-docker-kubernetes.mp4": {
+          "sha256": "f137af16c6bce7d6fd583a2056f75ec26bed4e602111811576261ccfacd9611b",
+          "bytes": 7359147
+        },
+        "ch04-09-docker-kubernetes.srt": {
+          "sha256": "69e45175dfc2409e407df4aa8cd81a390fd4ec5d5f61e2ed9655744cf004927d",
+          "bytes": 6833
+        },
+        "ch04-09-docker-kubernetes.timing.json": {
+          "sha256": "52f7e5bb0626f46d76da429ce6fdd36bad91931cae0dbcf80e1de914a95437fa",
+          "bytes": 23159
+        },
+        "ch04-09-docker-kubernetes.qa.json": {
+          "sha256": "48e3263f4d20e2bd06285165370f55d1a9943a6549be27121cb01be04203415d",
+          "bytes": 23792
+        },
+        "ch04-09-docker-kubernetes.contact.png": {
+          "sha256": "928ddc2665bd0fbe69c29a3c4d161a5fcdcb535b13837b94919e45a7c80ee016",
+          "bytes": 392155
+        },
+        "ch04-09-docker-kubernetes-poster.png": {
+          "sha256": "d9feeb6dbfbd5e7630570992a85ca74da34717718aaa4098c7db5955e9227a56",
+          "bytes": 69359
+        },
+        "ch04-09-docker-kubernetes.asr.json": {
+          "sha256": "993206e1222e2b4c5bca0a345d44144833700e58f0b01df8378224fd2606a7df",
+          "bytes": 17603
+        },
+        "ch04-09-docker-kubernetes.phones.json": {
+          "sha256": "6e5e52e06466f035ff6fcbd73d87be66ce014fd913199fd422db7105fe446b8c",
+          "bytes": 31013
+        }
+      },
+      "media_provenance": {
+        "kind": "regenerated",
+        "render_source": "307e9c9a22f72df175d9f85fe57bfda695842a81",
+        "run_id": 53180008234,
+        "affected_cue": 18,
+        "before_polyphone_token": [
+          "得出",
+          "ㄉ ㄜ 2 ㄔ ㄨ 1"
+        ],
+        "after_polyphone_token": [
+          "得",
+          "ㄉ ㄜ 5"
+        ]
+      }
+    },
+    {
+      "asr_review_count": 4,
+      "id": "ch04-10-observability",
+      "title": "下单慢了十秒，到底是哪一站慢",
+      "question": "客服、仓库、支付各说自己没坏，怎样找到那一张卡住的订单？",
+      "seconds": 359.916667,
+      "original_seconds": 287.291667,
+      "video": "videos/ch04-10-observability/ch04-10-observability.mp4",
+      "subtitles": "videos/ch04-10-observability/ch04-10-observability.srt",
+      "notes": "chapters/ch04-10-observability.md",
+      "files": {
+        "ch04-10-observability.mp4": {
+          "sha256": "746ca8884bf275f7c2541e6597cfd56d7ef2c4ac0a29b524e9ae52eacb4576eb",
+          "bytes": 7299423
+        },
+        "ch04-10-observability.srt": {
+          "sha256": "975deb2c825fc8cad8cc7ebfeb143ab8cf29df75778f5095a2e2f9951dffbc10",
+          "bytes": 7033
+        },
+        "ch04-10-observability.timing.json": {
+          "sha256": "1c3eda7fe983278989e798abdcef5b08e51bfd40175ff478f0e681af62212180",
+          "bytes": 24191
+        },
+        "ch04-10-observability.qa.json": {
+          "sha256": "d89c5c0ddd0e36b8ad2a684b4a34040114070cf04311a838e8c29abe62b380b9",
+          "bytes": 24846
+        },
+        "ch04-10-observability.contact.png": {
+          "sha256": "a7ba467880aee0f847062a4df08a5a36db0004a6cdb1dff103b1e2ea8ae27444",
+          "bytes": 392813
+        },
+        "ch04-10-observability-poster.png": {
+          "sha256": "ede3c58027d4e6e3d4d57d795b983bc80dd102310cf140ba076689036619143c",
+          "bytes": 78178
+        },
+        "ch04-10-observability.asr.json": {
+          "sha256": "15a159a66c9ad7769c157dcea2255136f6ab9bd030145f8e2bf812e300f82f3d",
+          "bytes": 18242
+        },
+        "ch04-10-observability.phones.json": {
+          "sha256": "6360fdbacb4b460160e73bbfbd91060c7b0dca0963fec1646f2147c5d144c006",
+          "bytes": 31486
+        }
+      },
+      "media_provenance": {
+        "kind": "regenerated",
+        "render_source": "307e9c9a22f72df175d9f85fe57bfda695842a81",
+        "run_id": 53180008234,
+        "affected_cue": 47,
+        "before_polyphone_token": [
+          "得出",
+          "ㄉ ㄜ 2 ㄔ ㄨ 1"
+        ],
+        "after_polyphone_token": [
+          "得",
+          "ㄉ ㄜ 5"
+        ]
+      }
+    },
+    {
+      "asr_review_count": 2,
+      "id": "ch04-11-tool-selection",
+      "title": "别先开购物清单，先写故障清单",
+      "question": "小团队拿到一堆漂亮的工具名，今天到底加哪个，哪个先不买？",
+      "seconds": 324.25,
+      "original_seconds": 251.541667,
+      "video": "videos/ch04-11-tool-selection/ch04-11-tool-selection.mp4",
+      "subtitles": "videos/ch04-11-tool-selection/ch04-11-tool-selection.srt",
+      "notes": "chapters/ch04-11-tool-selection.md",
+      "files": {
+        "ch04-11-tool-selection.mp4": {
+          "sha256": "7b5beaeafa83f10b42fe81a808bee232b71d6b12e2deb4896a61a523b6cde795",
+          "bytes": 6666333
+        },
+        "ch04-11-tool-selection.srt": {
+          "sha256": "a054f2f2efb8430d0270dd652d3c30d89e9787909781221db38302d23336763e",
+          "bytes": 6213
+        },
+        "ch04-11-tool-selection.timing.json": {
+          "sha256": "e5b27b5c6c717dcafb4aba4d1efa6f64754662ad8400b19f37974f197bcdbf3d",
+          "bytes": 21122
+        },
+        "ch04-11-tool-selection.qa.json": {
+          "sha256": "8a50bfe711470d356a9668470b011178dddf615071f48fdce5691253415c39de",
+          "bytes": 22454
+        },
+        "ch04-11-tool-selection.contact.png": {
+          "sha256": "5c37f08adda1deb37d385a1f9f2e5095c26ae7bfa7358ed3fa90739597ea5080",
+          "bytes": 396543
+        },
+        "ch04-11-tool-selection-poster.png": {
+          "sha256": "b6ca4cb5b0f52e191279853e91a3b8663d04bae605d1b27f38cba36e5583ccf6",
+          "bytes": 86208
+        },
+        "ch04-11-tool-selection.asr.json": {
+          "sha256": "d79297a3188ea65aea5fb6abf404a60a4e9f7e13d14b5009b1e962836bc7396b",
+          "bytes": 16004
+        },
+        "ch04-11-tool-selection.phones.json": {
+          "sha256": "1f0e750b962c4df5d95233b92f702eae8d79e151071cfd063a0e8132881037cb",
+          "bytes": 27954
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 3,
+      "id": "ch05-01-cap-base",
+      "title": "两家仓库卖最后一盒，电话断了怎么办",
+      "question": "城东和城西同时接单又不能通话，两边都答应一定有货，谁来承担结果？",
+      "seconds": 292.458333,
+      "original_seconds": 244.25,
+      "video": "videos/ch05-01-cap-base/ch05-01-cap-base.mp4",
+      "subtitles": "videos/ch05-01-cap-base/ch05-01-cap-base.srt",
+      "notes": "chapters/ch05-01-cap-base.md",
+      "files": {
+        "ch05-01-cap-base.mp4": {
+          "sha256": "1dcffa82fc2495a92b7520950c11f60fe71200753d230b34074a233178958336",
+          "bytes": 5969199
+        },
+        "ch05-01-cap-base.srt": {
+          "sha256": "a505563d09903b1c3a7df9b23a71d3cdc89747e39dcc3d095d16dd98ee8bbf24",
+          "bytes": 5737
+        },
+        "ch05-01-cap-base.timing.json": {
+          "sha256": "190c36fbb3c395ad3fb1ea83bcf193b12b575857b412e1f5e05f54b2d82f60a0",
+          "bytes": 19525
+        },
+        "ch05-01-cap-base.qa.json": {
+          "sha256": "5eab0dd72674f3e0a72b0bef399b9f5dc5bca7122cad2f3313dd57b2e354f459",
+          "bytes": 20904
+        },
+        "ch05-01-cap-base.contact.png": {
+          "sha256": "a7625cc6c1b60b04b3b11b9059c788f2ea52ac81fefd3b78d0bec28b511d7542",
+          "bytes": 307946
+        },
+        "ch05-01-cap-base-poster.png": {
+          "sha256": "d2e220f246628371fefc6c86e8861a1ebad42fa126a7d57e7717bdbdb4454a2e",
+          "bytes": 90309
+        },
+        "ch05-01-cap-base.asr.json": {
+          "sha256": "c8d8b4353c990237970fea27e41fb80e05319010f4999c8743e0da3cf32d25c6",
+          "bytes": 14847
+        },
+        "ch05-01-cap-base.phones.json": {
+          "sha256": "30aafcf84f447c0dd3c50f3d3e6262ac59c32c5a542b575f39a44fdabcc654ab",
+          "bytes": 25248
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 5,
+      "id": "ch05-02-cache-consistency",
+      "title": "正式账涨价了，门口为什么还挂旧牌",
+      "question": "同一份商品有两处显示。营业员先擦牌，还是先改账，真的有区别吗？",
+      "seconds": 319.916667,
+      "original_seconds": 246.75,
+      "video": "videos/ch05-02-cache-consistency/ch05-02-cache-consistency.mp4",
+      "subtitles": "videos/ch05-02-cache-consistency/ch05-02-cache-consistency.srt",
+      "notes": "chapters/ch05-02-cache-consistency.md",
+      "files": {
+        "ch05-02-cache-consistency.mp4": {
+          "sha256": "d67f54041f780291ba0255738190a7359613beb85d5db70de74b4d84a17f357b",
+          "bytes": 6445185
+        },
+        "ch05-02-cache-consistency.srt": {
+          "sha256": "e47e1a39466a0f79a2a53ab8b303fefaecb5a83393b4fd737c6aa7675cd9e3e5",
+          "bytes": 6269
+        },
+        "ch05-02-cache-consistency.timing.json": {
+          "sha256": "4043ba01511d5771df1a2282e118dacd6a608c4c73226a64adefc4bcdd50458c",
+          "bytes": 22037
+        },
+        "ch05-02-cache-consistency.qa.json": {
+          "sha256": "c896a2d1b621fcbe87d596a487fe2720b7844ba033d40ba728a325f880458c6e",
+          "bytes": 23552
+        },
+        "ch05-02-cache-consistency.contact.png": {
+          "sha256": "dd2bd8bb61534c38048750a714b85f44eabdaddbfb3c48294f8c1ed214c5a2f9",
+          "bytes": 341196
+        },
+        "ch05-02-cache-consistency-poster.png": {
+          "sha256": "a79cb27c74382074816dea05bb84f035b5aa0b65ee1e62893e848290f802c2ac",
+          "bytes": 79352
+        },
+        "ch05-02-cache-consistency.asr.json": {
+          "sha256": "1c27ab855f9d5a6a0c799a0381c6ed5c40ed8551544ca2b231db0166db534d06",
+          "bytes": 16475
+        },
+        "ch05-02-cache-consistency.phones.json": {
+          "sha256": "7fb8d00133c446b6e9380d45ae64c715b242d404d8599e821549e0861138b46b",
+          "bytes": 28905
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 3,
+      "id": "ch05-03-idempotency",
+      "title": "顾客点了两次，怎么只办一单",
+      "question": "网关等了两秒就超时，订单台却在第三秒写成了订单，这次购买算失败了吗？",
+      "seconds": 373.583333,
+      "original_seconds": 294.875,
+      "video": "videos/ch05-03-idempotency/ch05-03-idempotency.mp4",
+      "subtitles": "videos/ch05-03-idempotency/ch05-03-idempotency.srt",
+      "notes": "chapters/ch05-03-idempotency.md",
+      "files": {
+        "ch05-03-idempotency.mp4": {
+          "sha256": "a91a5aa514f6467aa98b11ddbc8bccc2a10beb00f29827ace7834117ed8e87a3",
+          "bytes": 7546485
+        },
+        "ch05-03-idempotency.srt": {
+          "sha256": "5beed720ea8955b86eedc4c4ee9deb736bd3bd35af173394c29743b6af287ef8",
+          "bytes": 7193
+        },
+        "ch05-03-idempotency.timing.json": {
+          "sha256": "c3f55a1020d5611e729ce3fd365b9a58cd6df709f7e1ffe9fd5a141ddbd45c02",
+          "bytes": 24590
+        },
+        "ch05-03-idempotency.qa.json": {
+          "sha256": "3a9d2d21c9bb3a3a4497808ef89fb38945cac746e60ace82a21a54a74b36f4a4",
+          "bytes": 25078
+        },
+        "ch05-03-idempotency.contact.png": {
+          "sha256": "0151340d0117f506b96b513221edd88c979ebdecbf9ce97c1a3bacfbae33c9d5",
+          "bytes": 396899
+        },
+        "ch05-03-idempotency-poster.png": {
+          "sha256": "12deda036fb52c52d0c2fa2d7dc21c928d183c4673da483094524b8abfb5ec53",
+          "bytes": 75981
+        },
+        "ch05-03-idempotency.asr.json": {
+          "sha256": "020bfda1af5adced8dedb3a40578e7ccb6d4cc35e559526246667b8351fb6d9f",
+          "bytes": 18591
+        },
+        "ch05-03-idempotency.phones.json": {
+          "sha256": "15281bb0219c19052801758a724785a6ef62037e880000e55799168d55bdde5b",
+          "bytes": 33944
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 2,
+      "id": "ch05-04-distributed-transactions",
+      "title": "钱扣了、货留了，订单怎么还能失败",
+      "question": "以前在一套账里能整笔撤销，拆成三套账后，为什么退款不是简单把代码倒着执行？",
+      "seconds": 348.333333,
+      "original_seconds": 285.083333,
+      "video": "videos/ch05-04-distributed-transactions/ch05-04-distributed-transactions.mp4",
+      "subtitles": "videos/ch05-04-distributed-transactions/ch05-04-distributed-transactions.srt",
+      "notes": "chapters/ch05-04-distributed-transactions.md",
+      "files": {
+        "ch05-04-distributed-transactions.mp4": {
+          "sha256": "094185c99678a37d6a66ee293c0b196c2cbd097550bf1de8a9b24e8cf7ce37cb",
+          "bytes": 7106237
+        },
+        "ch05-04-distributed-transactions.srt": {
+          "sha256": "3ef0d9ef62c9db27d8aa66667951c836d9c0e2e989cee26b3425cdeb87076deb",
+          "bytes": 6787
+        },
+        "ch05-04-distributed-transactions.timing.json": {
+          "sha256": "9c2daf46c4c84010e6fe06b087a9af4d4add51fbf6ed0eda85d3408fcad62e9d",
+          "bytes": 23364
+        },
+        "ch05-04-distributed-transactions.qa.json": {
+          "sha256": "50190ae35ca57a98629d7247e0f48867a55f0a0503ba4c30d1e196ae741dfa89",
+          "bytes": 24138
+        },
+        "ch05-04-distributed-transactions.contact.png": {
+          "sha256": "ec4172f5622333b686aed5133efebf7e643bc7546deadb59589fb10cb6f7367f",
+          "bytes": 354833
+        },
+        "ch05-04-distributed-transactions-poster.png": {
+          "sha256": "463dead0d259661e3cce0919f9459058fce2e435f6e1be8dcfe8ea4a943c8f31",
+          "bytes": 71147
+        },
+        "ch05-04-distributed-transactions.asr.json": {
+          "sha256": "5d17004fc6852828f4d016c3e114a3b35899b7eb4d3897a3ff1875e824e04752",
+          "bytes": 17613
+        },
+        "ch05-04-distributed-transactions.phones.json": {
+          "sha256": "aebb4091eb8e4223b30fc5460a4bf4ceb4bb44139c7451e7124bb845d4eb1a41",
+          "bytes": 31767
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 4,
+      "id": "ch05-05-rate-limit-circuit-breaker",
+      "title": "猜你喜欢卡住，为什么全店下不了单",
+      "question": "推荐只是小功能，怎么会占光下单的窗口？限流、熔断和降级分别在保护谁？",
+      "seconds": 373.333333,
+      "original_seconds": 289.3,
+      "video": "videos/ch05-05-rate-limit-circuit-breaker/ch05-05-rate-limit-circuit-breaker.mp4",
+      "subtitles": "videos/ch05-05-rate-limit-circuit-breaker/ch05-05-rate-limit-circuit-breaker.srt",
+      "notes": "chapters/ch05-05-rate-limit-circuit-breaker.md",
+      "files": {
+        "ch05-05-rate-limit-circuit-breaker.mp4": {
+          "sha256": "e74a002aae3cfd5ce6eee467bf9112fc2e4cd1cd502b6d2523a125da64c09e5e",
+          "bytes": 7607482
+        },
+        "ch05-05-rate-limit-circuit-breaker.srt": {
+          "sha256": "4418f6388d1fe75da5166f04fe17dfc99587e227a5e88639248c1a3e733a9c2b",
+          "bytes": 7104
+        },
+        "ch05-05-rate-limit-circuit-breaker.timing.json": {
+          "sha256": "b2fa57acc7f8e9cbdc0c8a74ace4d9430c4a437edc855c524653f8b253bd286c",
+          "bytes": 24162
+        },
+        "ch05-05-rate-limit-circuit-breaker.qa.json": {
+          "sha256": "a0c526440e42d80601e39c7511b0bbd4c59af3ed002e6e2456532e73e75316e4",
+          "bytes": 24622
+        },
+        "ch05-05-rate-limit-circuit-breaker.contact.png": {
+          "sha256": "488cee77da2ef2752e849ac75f059eaac27bbd030ba983d2e70d053f51542b21",
+          "bytes": 405136
+        },
+        "ch05-05-rate-limit-circuit-breaker-poster.png": {
+          "sha256": "e81c1ecd845847e755f92fe47956227cca93ea740a4cee29b36f0c90c8260c2a",
+          "bytes": 75911
+        },
+        "ch05-05-rate-limit-circuit-breaker.asr.json": {
+          "sha256": "7c3c7bd23c4722496a07eadb3e0b095a4759fda95e3841b050eea546351bc17e",
+          "bytes": 18283
+        },
+        "ch05-05-rate-limit-circuit-breaker.phones.json": {
+          "sha256": "e7e829fcd2fce542ed3c3b01600d57e09b611898f38290d41cbfdea24483eb5b",
+          "bytes": 32779
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 5,
+      "id": "ch05-06-distributed-id-lock",
+      "title": "订单号不撞车，拿到钥匙就一定安全吗",
+      "question": "一千零一号订单同时出现在两个仓，发号和防止两个人改同一笔账，是不是同一种锁？",
+      "seconds": 322.5,
+      "original_seconds": 271.666667,
+      "video": "videos/ch05-06-distributed-id-lock/ch05-06-distributed-id-lock.mp4",
+      "subtitles": "videos/ch05-06-distributed-id-lock/ch05-06-distributed-id-lock.srt",
+      "notes": "chapters/ch05-06-distributed-id-lock.md",
+      "files": {
+        "ch05-06-distributed-id-lock.mp4": {
+          "sha256": "605a55bac266b848114ab4e0b5af67a08f72b1d26f138333397c656d10f96d7e",
+          "bytes": 6567405
+        },
+        "ch05-06-distributed-id-lock.srt": {
+          "sha256": "6340198ebb0aa28641a4c8996981aa6acc54963b0e0056bc62cb981ca8058e75",
+          "bytes": 6289
+        },
+        "ch05-06-distributed-id-lock.timing.json": {
+          "sha256": "7a31f30a0fd35582a447f96f424a7a9122a1f74270152b0b6c0888dd9c5e891e",
+          "bytes": 21421
+        },
+        "ch05-06-distributed-id-lock.qa.json": {
+          "sha256": "f78bdc78f3fd0f015815d11f4d092fbabc11ff9ed4c49041c061a2947e2e2c1c",
+          "bytes": 22493
+        },
+        "ch05-06-distributed-id-lock.contact.png": {
+          "sha256": "8e4ed1550ecb799edc6b1f252005958c1e3a38a2cf71e36a08d04dec12399c19",
+          "bytes": 356745
+        },
+        "ch05-06-distributed-id-lock-poster.png": {
+          "sha256": "63f90969e49af85eea76c1bb0cc3192437abca7b228b90525aeb053b6647e915",
+          "bytes": 73320
+        },
+        "ch05-06-distributed-id-lock.asr.json": {
+          "sha256": "3c1cde8a5b48b5aeb6daafd9ae6b6af5e7ee793cf789649fced5153b20f535ea",
+          "bytes": 16264
+        },
+        "ch05-06-distributed-id-lock.phones.json": {
+          "sha256": "46042a08bc8680dff5db36d1d615c5a562de450be5a9b6017a79ccae35018b5c",
+          "bytes": 29274
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 1,
+      "id": "ch06-01-day-one-monolith",
+      "title": "第一天，三个后端该搭多大的厨房",
+      "question": "生鲜小店只有两个月上线，第一版要不要拆服务？",
+      "seconds": 328.583333,
+      "original_seconds": 253.375,
+      "video": "videos/ch06-01-day-one-monolith/ch06-01-day-one-monolith.mp4",
+      "subtitles": "videos/ch06-01-day-one-monolith/ch06-01-day-one-monolith.srt",
+      "notes": "chapters/ch06-01-day-one-monolith.md",
+      "files": {
+        "ch06-01-day-one-monolith.mp4": {
+          "sha256": "807f68c71a9185eb97187ada854e20943fc2197c3233bfa10b3596c8090e4fde",
+          "bytes": 6847502
+        },
+        "ch06-01-day-one-monolith.srt": {
+          "sha256": "ef042ac0b76d7ec2c3e0aaafb5d66b6339cfa5296d5b3fdd45045730748feea0",
+          "bytes": 6405
+        },
+        "ch06-01-day-one-monolith.timing.json": {
+          "sha256": "05a8af1a7db4c90fa278f7ed0865e8ecb07c0a60ce37d3694a89243e1ce4a622",
+          "bytes": 22319
+        },
+        "ch06-01-day-one-monolith.qa.json": {
+          "sha256": "c70245f538be1118be7f297d7a5352157c990ae85d0383a9fd1fe033f52f140c",
+          "bytes": 23785
+        },
+        "ch06-01-day-one-monolith.contact.png": {
+          "sha256": "a67c433bae395a745e23d1d83644ea0fbb5207f3bbb3785e009a497f197a7740",
+          "bytes": 404138
+        },
+        "ch06-01-day-one-monolith-poster.png": {
+          "sha256": "bf4e98df7553b31f252dcb0f9a07ddbbfaeac98f5a95dcfcd6a541cf2b4384c5",
+          "bytes": 80060
+        },
+        "ch06-01-day-one-monolith.asr.json": {
+          "sha256": "129ae04dff6ab48615c6aa71bd1bf759e6d220d1415620de17f49c027c7a1f0d",
+          "bytes": 16741
+        },
+        "ch06-01-day-one-monolith.phones.json": {
+          "sha256": "28779cf2f22df22e73634c74f043f1e157e24fde5c06b7942f9a39d714097a27",
+          "bytes": 30724
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 3,
+      "id": "ch06-02-add-redis",
+      "title": "数据库忙到八成半，先别加应用机器",
+      "question": "什么时候一份共享缓存比升配或多开几个服务更值得？",
+      "seconds": 311.5,
+      "original_seconds": 250.958333,
+      "video": "videos/ch06-02-add-redis/ch06-02-add-redis.mp4",
+      "subtitles": "videos/ch06-02-add-redis/ch06-02-add-redis.srt",
+      "notes": "chapters/ch06-02-add-redis.md",
+      "files": {
+        "ch06-02-add-redis.mp4": {
+          "sha256": "31ec3770f1803fbcdf0a179f3d3471b702cc04bbbc1d42c1925036248436a2d1",
+          "bytes": 6428609
+        },
+        "ch06-02-add-redis.srt": {
+          "sha256": "90301f2fcc84d433a97181764e402fd950cf5f0ad03ea49e384ea24f7e11d38c",
+          "bytes": 6000
+        },
+        "ch06-02-add-redis.timing.json": {
+          "sha256": "57107e3e58986320ba7e785982849dca308b13b9074068d4158c8fcb845712f9",
+          "bytes": 20605
+        },
+        "ch06-02-add-redis.qa.json": {
+          "sha256": "7457e2be394d5058e7125c0dfeba7e1991c991ec83804e1318c2512e30121094",
+          "bytes": 21934
+        },
+        "ch06-02-add-redis.contact.png": {
+          "sha256": "faaaa6cfca5bbfa4d4ad2f5c08ec5f5988b1fd218dab5a61cec500498944682f",
+          "bytes": 324106
+        },
+        "ch06-02-add-redis-poster.png": {
+          "sha256": "d853af260f38c8d6ffcab78cb05c8c9cd9c4b6bc0c57ce8cd46ef7eb6abee4e1",
+          "bytes": 92925
+        },
+        "ch06-02-add-redis.asr.json": {
+          "sha256": "3128196a7adf0a811dab904d321c6a8bbd8dc4b30a844dfea4ac17b794effe1e",
+          "bytes": 15588
+        },
+        "ch06-02-add-redis.phones.json": {
+          "sha256": "0098ae4f4881e0cf4e0b3ec987601193de451a61dc9d57366e3d3538f6217441",
+          "bytes": 28506
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 4,
+      "id": "ch06-03-add-kafka",
+      "title": "钱到了，为什么非得等配送接电话",
+      "question": "怎么让付款及时确认，又不把后面的活弄丢？",
+      "seconds": 326.541667,
+      "original_seconds": 254.458333,
+      "video": "videos/ch06-03-add-kafka/ch06-03-add-kafka.mp4",
+      "subtitles": "videos/ch06-03-add-kafka/ch06-03-add-kafka.srt",
+      "notes": "chapters/ch06-03-add-kafka.md",
+      "files": {
+        "ch06-03-add-kafka.mp4": {
+          "sha256": "a8a6cbd27c390e9569aea15b27d70775b0e58560b0957632286c5adb003a30a7",
+          "bytes": 6764006
+        },
+        "ch06-03-add-kafka.srt": {
+          "sha256": "708e9a59c7fdf1707f58e434c3919cf8397c54f31c254f666fd2148b2f820e74",
+          "bytes": 6464
+        },
+        "ch06-03-add-kafka.timing.json": {
+          "sha256": "e26d8b47ceab245fa966e805ff065a6b7ea849e5b71e6a254a8cc6ed3e4207d4",
+          "bytes": 22577
+        },
+        "ch06-03-add-kafka.qa.json": {
+          "sha256": "9c158ec776445fecf85ad93450bf4ddb006e4255cf2d646d2c77b61e5558288b",
+          "bytes": 23801
+        },
+        "ch06-03-add-kafka.contact.png": {
+          "sha256": "1865a940f21a3165f5116a7699e3709aa9b4b0370dac58657487608215ef22b7",
+          "bytes": 366320
+        },
+        "ch06-03-add-kafka-poster.png": {
+          "sha256": "826803ad246cb04e6972492c3c75d82a9afd837bf1522645ff6701b5ff6490f5",
+          "bytes": 85682
+        },
+        "ch06-03-add-kafka.asr.json": {
+          "sha256": "e7a7abb26d3869e47858b2d100422500eddae65ac7d8f83b76e7e7af7f613cc2",
+          "bytes": 16901
+        },
+        "ch06-03-add-kafka.phones.json": {
+          "sha256": "0c7e00869556fb59ef99d09f27c477edbe1dc3d7f0e0da0604c68eae481e4722",
+          "bytes": 30232
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 2,
+      "id": "ch06-04-microservices",
+      "title": "四十个人挤一个发布窗口，要先拆哪一块",
+      "question": "为什么服务拆分这次值得做，之前却不值得？",
+      "seconds": 332.166667,
+      "original_seconds": 255.666667,
+      "video": "videos/ch06-04-microservices/ch06-04-microservices.mp4",
+      "subtitles": "videos/ch06-04-microservices/ch06-04-microservices.srt",
+      "notes": "chapters/ch06-04-microservices.md",
+      "files": {
+        "ch06-04-microservices.mp4": {
+          "sha256": "34ac7f44953c2b18b118971d0efc19c45c3ca0a55660d7532d98770c0d374cd2",
+          "bytes": 6973837
+        },
+        "ch06-04-microservices.srt": {
+          "sha256": "6a604404039a7ea885281b53fcbb1d432ee61d5f4555143aa4e4927afde1d503",
+          "bytes": 6386
+        },
+        "ch06-04-microservices.timing.json": {
+          "sha256": "764352cf6c69b707e937089938e85546458ee72c556e6a025806a25d87e5e9fe",
+          "bytes": 22032
+        },
+        "ch06-04-microservices.qa.json": {
+          "sha256": "cbf432f87f8b99884f4492f691750a782dcc4fbd28da29756058c1da6b8647f5",
+          "bytes": 23023
+        },
+        "ch06-04-microservices.contact.png": {
+          "sha256": "f84d28f01672dc25c186b1e89ec6d138b8db1511d757c65f3948aa4017f7a5b1",
+          "bytes": 384312
+        },
+        "ch06-04-microservices-poster.png": {
+          "sha256": "897a72a8fc31410e9891bccb4b27cf776dd0443b74bf1855cb83703c2957be3d",
+          "bytes": 96348
+        },
+        "ch06-04-microservices.asr.json": {
+          "sha256": "7d83608f2f83d91b27621b8c4acf7e52fa4c0493de9dd23d87516c0c16496e92",
+          "bytes": 16579
+        },
+        "ch06-04-microservices.phones.json": {
+          "sha256": "c65890683d0aede4eb8cace6ad5192f51d940cf73e6c99afedd0881eb7953db9",
+          "bytes": 28216
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 2,
+      "id": "ch06-05-big-sale",
+      "title": "一千人抢五十份，怎样不拖垮整家店",
+      "question": "库存变慢为什么连商品页都打不开，又怎样保住还办得成的订单？",
+      "seconds": 329.166667,
+      "original_seconds": 234.6,
+      "video": "videos/ch06-05-big-sale/ch06-05-big-sale.mp4",
+      "subtitles": "videos/ch06-05-big-sale/ch06-05-big-sale.srt",
+      "notes": "chapters/ch06-05-big-sale.md",
+      "files": {
+        "ch06-05-big-sale.mp4": {
+          "sha256": "01b09c05b0748efb374334a0b4531e0bb9375ceb71d9df0df46f738471d5a3ee",
+          "bytes": 6883059
+        },
+        "ch06-05-big-sale.srt": {
+          "sha256": "3b43842d956c9744782b88b83194a05844bdf96104e686db22b0ad687e49859b",
+          "bytes": 6404
+        },
+        "ch06-05-big-sale.timing.json": {
+          "sha256": "fa042001019cd89f5356bfc87cd87099d0563f983fda69620830a4dc908640c1",
+          "bytes": 22009
+        },
+        "ch06-05-big-sale.qa.json": {
+          "sha256": "f7d3a6524e18518d893528515c68e9374722ee5adaf0ec2cce370519d3d0cb6e",
+          "bytes": 22994
+        },
+        "ch06-05-big-sale.contact.png": {
+          "sha256": "8b1866b7582ebeda99f5466000ad610aa6ec514bb9e9e6f1b4691ca222eb6e95",
+          "bytes": 357659
+        },
+        "ch06-05-big-sale-poster.png": {
+          "sha256": "3a3abf7ca92219595f2a0065a995a2efd3e3558e33f903f0f0d2592b226b3f02",
+          "bytes": 89963
+        },
+        "ch06-05-big-sale.asr.json": {
+          "sha256": "f095ca4914ae78af08664b37eedcf7ec8403dbaa8260d67b3318b9f207aa9140",
+          "bytes": 16642
+        },
+        "ch06-05-big-sale.phones.json": {
+          "sha256": "e05448af025b946dd1b49e17c829528ab9a8b90723bd0ce9f6576ff6a9bd962a",
+          "bytes": 28703
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    },
+    {
+      "asr_review_count": 1,
+      "id": "ch06-06-retrospective",
+      "title": "回头看七年：哪件事该今天做",
+      "question": "没有架构路线图时，如何用自己的证据判断要不要换一种做法？",
+      "seconds": 284.708333,
+      "original_seconds": 194.6,
+      "video": "videos/ch06-06-retrospective/ch06-06-retrospective.mp4",
+      "subtitles": "videos/ch06-06-retrospective/ch06-06-retrospective.srt",
+      "notes": "chapters/ch06-06-retrospective.md",
+      "files": {
+        "ch06-06-retrospective.mp4": {
+          "sha256": "eb3f3ffe286707e7d908bf66415df946a9c9f01ac91ebf61f5d21342ae413914",
+          "bytes": 5988836
+        },
+        "ch06-06-retrospective.srt": {
+          "sha256": "f8cc6c25877d3c005972fba0164987ca63cd42bd1bf8fac807b22f881b49d2b7",
+          "bytes": 5422
+        },
+        "ch06-06-retrospective.timing.json": {
+          "sha256": "c93010145ad29cd556439362b87b2751129fd873145178baec36a0d0045b8a34",
+          "bytes": 18348
+        },
+        "ch06-06-retrospective.qa.json": {
+          "sha256": "0a69864818ea1bac69a2c22d1610472c9f7100367474ab3ba1734c780cd3bc67",
+          "bytes": 19881
+        },
+        "ch06-06-retrospective.contact.png": {
+          "sha256": "e8910b980c05109d3becbd876dec09793c4aca93c67b29d65f883d365b30183f",
+          "bytes": 366170
+        },
+        "ch06-06-retrospective-poster.png": {
+          "sha256": "c4922de061d9d91ef15cceef4c8f3c63bcc407d6233103f869d39e1f3f43f8c6",
+          "bytes": 105463
+        },
+        "ch06-06-retrospective.asr.json": {
+          "sha256": "1435ca6f476f219ed2646ff8f12d72c1f5b292c87f0e2d5f604392ca76f7551f",
+          "bytes": 14004
+        },
+        "ch06-06-retrospective.phones.json": {
+          "sha256": "c6e9bf349eddb36bd0f74f5fbe073347f716621f276558d318a4a5ba5f3bdf25",
+          "bytes": 23503
+        }
+      },
+      "media_provenance": {
+        "kind": "reused-byte-identical",
+        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+        "run_id": 53135056607,
+        "artifact_id": 18400829923
+      }
+    }
+  ],
+  "media_provenance": {
+    "description": "The source identifies this assembly. Each item names its actual media-render source and run.",
+    "baseline": {
+      "run_id": 53135056607,
+      "attempt": 1,
+      "source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+      "artifact_id": 18400829923,
+      "name": "no-code-v3-complete",
+      "bytes": 321565092,
+      "digest": "sha256:5e4298e6df4c90b0117b03584e8118df9ae867748631e5ad49d3fed8e37e4051"
+    },
+    "repair": {
+      "run_id": 53180008234,
+      "source": "307e9c9a22f72df175d9f85fe57bfda695842a81",
+      "affected_cues": {
+        "ch02-04-hexagonal-clean": 58,
+        "ch02-10-evolution": 16,
+        "ch03-05-ddd-tactical": 60,
+        "ch04-07-nginx-gateway": 68,
+        "ch04-09-docker-kubernetes": 18,
+        "ch04-10-observability": 47
+      },
+      "newly_rendered_lessons": 6
+    },
+    "reused_lessons": 36,
+    "reused_files_verified_byte_identical": 288,
+    "human_listened": false
+  }
+}

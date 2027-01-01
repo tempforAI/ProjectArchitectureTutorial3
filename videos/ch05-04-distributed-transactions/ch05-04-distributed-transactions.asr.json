@@ -1,0 +1,525 @@
+{
+  "tool": "sherpa-onnx paraformer zh small 2024-03-09",
+  "id": "ch05-04-distributed-transactions",
+  "screening_only": true,
+  "human_listened": false,
+  "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
+  "edits": 103,
+  "chars": 1380,
+  "raw_character_error_rate": 0.0746,
+  "high_review_count": 2,
+  "cues": [
+    {
+      "cue": 1,
+      "caption": "最早社区店的一张单子只动同一套数据库。",
+      "recognized": "最早社区店的一张单子只动同一套数据库",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 2,
+      "caption": "创建订单和内部库存扣减可以放在同一个本地事务，遇到异常一起撤回。",
+      "recognized": "创建订单和内部库存扣间可以放在同一个本地事物遇到异常一起撤回",
+      "chars": 30,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 3,
+      "caption": "后来库存由另一套服务管理，收款又在外部支付方。",
+      "recognized": "后来库存由另一套服务管理收款又在外部支付方",
+      "chars": 21,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 4,
+      "caption": "订单这边说撤销，不会让另两个已经提交的系统同时把橡皮擦拿出来。",
+      "recognized": "订单这边说撤销不会让令两个已经提交的系统同时把橡皮擦拿出来",
+      "chars": 29,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 5,
+      "caption": "举一个难办的时序：库房留货成功，支付方扣款也成功，但把回信送给订单台时超时。",
+      "recognized": "据一个难办的时序库房流货成功支付方扣款也成功但把回信送给订单台时超时",
+      "chars": 34,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 6,
+      "caption": "这里不能推断扣款失败。",
+      "recognized": "这里不能推断扣款失败",
+      "chars": 10,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 7,
+      "caption": "哪怕还没拆服务，只要同时写数据库和独立的消息系统，就可能一边成、一边没成。",
+      "recognized": "哪怕还没拆服务只要同时写数据库和独立的消息系统就可能一边成一边没成",
+      "chars": 33,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 8,
+      "caption": "分布式事务要管的是跨不同提交边界的业务承诺。",
+      "recognized": "分布式事务要管的是跨不同提交边界的业务层 nor",
+      "chars": 21,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 9,
+      "caption": "办喜宴要订场地、蛋糕和花。",
+      "recognized": "半戏宴要定场地蛋糕和怀",
+      "chars": 11,
+      "edits": 4,
+      "review": true
+    },
+    {
+      "cue": 10,
+      "caption": "第一类办法，请协调员逐一问能否准备好。",
+      "recognized": "第一类办法请协调员逐一问能否准备好",
+      "chars": 17,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 11,
+      "caption": "在正式决定前，三家都为这场宴会留住对应资源。",
+      "recognized": "在正式决定前三家都为这场宴会留住对应资源",
+      "chars": 20,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 12,
+      "caption": "数据库的两阶段提交类似。",
+      "recognized": "数据库的两阶段移交类似",
+      "chars": 11,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 13,
+      "caption": "第一阶段参与者把修改准备妥当，能承诺才投赞成票。",
+      "recognized": "第一阶段参与者把修改准备妥当能承诺财投赞成票",
+      "chars": 22,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 14,
+      "caption": "任一方不能准备，就不能宣布全部提交。",
+      "recognized": "任一方不能准备就不能宣布全部提交",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 15,
+      "caption": "第二阶段由协调者作统一决定。",
+      "recognized": "第二阶段由协调者做统一决定",
+      "chars": 13,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 16,
+      "caption": "好处是用户不必面对花订到了蛋糕却没订到的最终结果，但持锁等待会挡住别人。",
+      "recognized": "到处是用户不避面对花订到了蛋糕却没定到的最终结果但持所等待会挡住别人",
+      "chars": 34,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 17,
+      "caption": "协调者在准备后失联，参与者可能需要等待恢复确认；",
+      "recognized": "协调者在准备后失联参与者可能需要等待恢复确认",
+      "chars": 22,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 18,
+      "caption": "并非每个系统都支持同一提交协议。",
+      "recognized": "并非每个系统都支持统一提交协议",
+      "chars": 15,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 19,
+      "caption": "外部支付更不能靠自己打开一个数据库事务就加入。",
+      "recognized": "外部支付更不能靠自己打开一个数据库事物就加入",
+      "chars": 22,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 20,
+      "caption": "少量受控资源、强一致要求值得评估，跨很多高并发服务代价会很高。",
+      "recognized": "少量受控资源强一致要求值得评估夸很多高并发服务带价会很高",
+      "chars": 28,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 21,
+      "caption": "先确认是不是放回同库就能解。",
+      "recognized": "先确认是不是放回同库就能解",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 22,
+      "caption": "第二类办法让业务本身懂得预留。",
+      "recognized": "第二类办法让业务本身懂得预留",
+      "chars": 14,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 23,
+      "caption": "告诉顾客“暂为你留一盒”，此时别人不能把这盒卖掉，但还没算顾客成交。",
+      "recognized": "告诉顾客暂位你留一盒此时别人不能把这盒卖掉但还没算顾客成交",
+      "chars": 29,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 24,
+      "caption": "这种方案叫 TCC，先试着预留，再确认或取消。",
+      "recognized": "这种方案叫 tcc 先试着预留再确认或取消",
+      "chars": 19,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 25,
+      "caption": "每一步用自己的本地事务，免得数据库里的这条记录一直被锁着。",
+      "recognized": "每一步用自己的本地事务面的数据库里的这条记录一直被锁着",
+      "chars": 27,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 26,
+      "caption": "代价是每项资源要支持这三种动作。",
+      "recognized": "代价是每项资源要支持这三种动作",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 27,
+      "caption": "第一次取消完成后第二次再来不能多退一份；",
+      "recognized": "第一次取消完成后第二次再来不能多退一份",
+      "chars": 19,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 28,
+      "caption": "根本没预留就先收到取消，也不该凭空加货。",
+      "recognized": "根本没预留就先收到取消也不该凭空家货",
+      "chars": 18,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 29,
+      "caption": "若取消先到、迟来的预留才到，系统还得记得这单已经取消，不再把货冻上。",
+      "recognized": "若取消先到迟来的预留财到西通还得记得这单已经取消不再把货动上",
+      "chars": 30,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 30,
+      "caption": "请把这三种时序写进验收，而非只测顺顺利利的一笔。",
+      "recognized": "请把这三种时序写进验收而非只测顺顺利利的一笔",
+      "chars": 22,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 31,
+      "caption": "第三类办法是分步成交。",
+      "recognized": "第三类办法是分布成交",
+      "chars": 10,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 32,
+      "caption": "先创建订单，再留货、收款、建运单，每一站真的把自己那步记下来，这叫 Saga。",
+      "recognized": "先创建订单再留货收款件运单每一战争的把自己那部记下来这叫萨格了",
+      "chars": 32,
+      "edits": 8,
+      "review": true
+    },
+    {
+      "cue": 33,
+      "caption": "建运单失败后，沿已完成步骤反向补偿。",
+      "recognized": "见运单失败后也已完成步骤反向补偿",
+      "chars": 16,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 34,
+      "caption": "可以退款、释放预留、把订单变成已取消。",
+      "recognized": "可以退款释放预留把订单变成一去消",
+      "chars": 16,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 35,
+      "caption": "退款不是抹掉扣款，两条流水都必须留。",
+      "recognized": "退款不是抹掉扣款两条流水都必须留",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 36,
+      "caption": "已经开走的冷藏车也不能“回滚成没出发”，需要有可实行的拦截或售后方案。",
+      "recognized": "一经开走的冷藏车也不能回滚成没处法需要有可实行的拦截或售后方案",
+      "chars": 31,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 37,
+      "caption": "尤其那一站如果只是没回信，先凭交易号查成没成，再走可重复执行的补偿。",
+      "recognized": "尤其那一站如果只是没回信先凭交易后查成没成再走可重复执行的步场",
+      "chars": 31,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 38,
+      "caption": "补偿也会失败，需要重试、超时告警、人工接手。",
+      "recognized": "补偿也会失败需要重试超时告警人共接手",
+      "chars": 18,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 39,
+      "caption": "第四类办法适合“先让订单成立，然后确保别人最终知道”。",
+      "recognized": "第四类办法是额先让订单成立然后确保别人最终知道",
+      "chars": 23,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 40,
+      "caption": "写订单时在同一本账里加一张待寄信，叫本地消息表，也叫发件箱。",
+      "recognized": "写订单时在同一本账里加一张带记信较本 d 消息表也较发件箱",
+      "chars": 27,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 41,
+      "caption": "提交后后台投递员扫描待办。",
+      "recognized": "提交后后台投递原扫描代办",
+      "chars": 12,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 42,
+      "caption": "邮局没确认收妥，就保留原件以后再寄；",
+      "recognized": "邮局没确认收妥就保留原件以后再寄",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 43,
+      "caption": "确认后才改为已投递。",
+      "recognized": "确认后才改为 e 投递",
+      "chars": 9,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 44,
+      "caption": "业务不必一直等邮局修好。",
+      "recognized": "业务不必一直等邮局修好",
+      "chars": 11,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 45,
+      "caption": "如果信送到了但投递员没来得及划掉，下次会再寄一次。",
+      "recognized": "如果信送到了蛋头地原没来得及划掉下次会再 g 一次",
+      "chars": 23,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 46,
+      "caption": "积分按事件号去重且和记分同事务，保证在这个业务边界内不多加。",
+      "recognized": "积分按事件耗去同且和积分同事物保证在这个业务边界内部多家",
+      "chars": 28,
+      "edits": 6,
+      "review": false
+    },
+    {
+      "cue": 47,
+      "caption": "这不是全世界的消息都只送一次。",
+      "recognized": "这不是全世界的消息都只送一次",
+      "chars": 14,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 48,
+      "caption": "RocketMQ 的事务消息用半消息和回查实现另一种协调，本地结果、下游去重依旧要做。",
+      "recognized": "rocket mtu 的事务消息用半消息驳回查实限另一种协调本地结果下游去重一就要做",
+      "chars": 39,
+      "edits": 6,
+      "review": false
+    },
+    {
+      "cue": 49,
+      "caption": "财务盘点不看页面现在是不是绿色，而看今天确认的订单、实际付款流水、实际发货凭据能否按同一关联编号对应。",
+      "recognized": "财务盘点不看页面现在是不是绿色而看今天确认的订单实际付款流水实际发货凭据能否按统一关联编号对应",
+      "chars": 47,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 50,
+      "caption": "查到扣款却找不到订单，先核对支付流水和订单号。",
+      "recognized": "查到扣款确找不到订单先核对支付流水和订单号",
+      "chars": 21,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 51,
+      "caption": "消息晚到就继续追；",
+      "recognized": "消息晚到就继续追",
+      "chars": 8,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 52,
+      "caption": "订单确已取消而钱已经扣了，查清有没有退款，别直接把这笔划掉。",
+      "recognized": "订单却已取消了钱已经扣了查清有没有退款别直接把这笔划掉",
+      "chars": 27,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 53,
+      "caption": "处理过程中把旧凭据保留，补偿不要覆盖证据。",
+      "recognized": "处理过程中把旧凭据保留补偿不要覆盖证据",
+      "chars": 19,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 54,
+      "caption": "有一类事情必须明确交给人，例如退款渠道持续拒绝。",
+      "recognized": "有一类事情必虚名却交给人例如退款渠道持续拒绝",
+      "chars": 22,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 55,
+      "caption": "设置提醒和处理期限，才不会让‘最终一致’变成没人再看的悬案。",
+      "recognized": "设置提醒和处理期限才不会让最终一致变成没人在看的选案",
+      "chars": 26,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 56,
+      "caption": "如果能留在同一数据库做完，简单就是收益。",
+      "recognized": "如果能留在同一数据库做晚建单就是收益",
+      "chars": 18,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 57,
+      "caption": "一定要跨时，先列对方能提供的动作：准备提交、预留、退款，还是只能接收通知？",
+      "recognized": "一定要跨时先列对方能提供的动作准备提交预留退款还是只能接收通知",
+      "chars": 31,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 58,
+      "caption": "必须事前守住有限名额，问能否预留；",
+      "recognized": "必须是前守住有限名额问能否预留",
+      "chars": 15,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 59,
+      "caption": "流程时间长、每步有明确反向动作，比较补偿方案；",
+      "recognized": "流程时间长每部有明确反向动作 b 较补偿方案",
+      "chars": 20,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 60,
+      "caption": "积分晚到可接受，优先可靠通知。",
+      "recognized": "积分晚到可接受优先可靠通知",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 61,
+      "caption": "Seata 等框架能协助不同模式，不会替运营定义已送达草莓的退款口径。",
+      "recognized": "sega 等框架能协助不同模式不会替运营定一以送达草莓的退款口径",
+      "chars": 32,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 62,
+      "caption": "把承诺、未决状态、可接受时长和对账责任都写出来。",
+      "recognized": "把承诺味觉状态可接受时长和对账责任都写出来",
+      "chars": 21,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 63,
+      "caption": "纸笔练习，把“扣款成功回信丢失”和“付款明确拒绝”写在两张纸上。",
+      "recognized": "纸笔练习把扣款成功回信丢失和付款明确句别写在两张至上",
+      "chars": 26,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 64,
+      "caption": "两张都显示超时或失败提示时，后台还需要哪份凭据才敢决定下一步？",
+      "recognized": "两张都显示抛时或失败提示时后台还需要哪份凭据才敢决定下一步",
+      "chars": 29,
+      "edits": 1,
+      "review": false
+    }
+  ]
+}

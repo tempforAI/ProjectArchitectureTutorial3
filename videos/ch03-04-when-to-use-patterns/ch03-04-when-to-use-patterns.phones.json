@@ -1,0 +1,798 @@
+{
+  "id": "ch03-04-when-to-use-patterns",
+  "schema": 1,
+  "all_cues": 51,
+  "model_sha256": "6ea79a9e7384721688b715d0fd4075a057559ca98e82b17760ead993918c777c",
+  "actual_oov_words_or_characters": 0,
+  "all_expected_han_covered": true,
+  "contextual_token_matches": 4,
+  "human_listened": false,
+  "cues": [
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 1,
+      "scene": 0,
+      "beat": 0,
+      "caption": "社区小店只有普通快递和同城配送。",
+      "speech": "社区小店只有普通快递和同城配送。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 2,
+      "scene": 0,
+      "beat": 1,
+      "caption": "产品问同城满多少包邮，开发打开一个页面就能指给你看，改门槛也不过改一个数字。",
+      "speech": "产品问同城满多少包邮，开发打开一个页面就能指给你看，改门槛也不过改一个数字。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数字",
+          "phones": "ㄕ ㄨ 4 ㄗ ㄭ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 3,
+      "scene": 0,
+      "beat": 2,
+      "caption": "若第一天就把两条判断拆成五个对象，看懂一笔十块运费要翻五个文件，可能比原来更贵。",
+      "speech": "若第一天就把两条判断拆成五个对象，看懂一笔十块运费要翻五个文件，可能比原来更贵。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 4,
+      "scene": 0,
+      "beat": 3,
+      "caption": "收银员问刚好到门槛怎么算，最好沿一条例子就能查清。",
+      "speech": "收银员问刚好到门槛怎么算，最好沿一条例子就能查清。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 5,
+      "scene": 0,
+      "beat": 4,
+      "caption": "将来会不会加冷链还没人知道。",
+      "speech": "将来会不会加冷链还没人知道。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 6,
+      "scene": 0,
+      "beat": 5,
+      "caption": "连续几次因为同类需求改同一处，是提醒你观察的信号；",
+      "speech": "连续几次因为同类需求改同一处，是提醒你观察的信号；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "因为",
+          "phones": "阴 1 为 4"
+        },
+        {
+          "word": "处",
+          "phones": "ㄔ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 7,
+      "scene": 0,
+      "beat": 5,
+      "caption": "不是“第三次就必须换设计”的硬规定。",
+      "speech": "不是第三次就必须换设计的硬规定。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 8,
+      "scene": 1,
+      "beat": 0,
+      "caption": "后来有经济快递、次日达、冷链、大件、海外、到店自提，还叠会员和偏远地区规则。",
+      "speech": "后来有经济快递、次日达、冷链、大件、海外、到店自提，还叠会员和偏远地区规则。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 9,
+      "scene": 1,
+      "beat": 1,
+      "caption": "一年里运费代码改了七次。",
+      "speech": "一年里运费代码改了七次。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 10,
+      "scene": 1,
+      "beat": 2,
+      "caption": "按公斤向上取整的算法写了四遍，却有两种版本。",
+      "speech": "按公斤向上取整的算法写了四遍，却有两种版本。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 11,
+      "scene": 1,
+      "beat": 3,
+      "caption": "刚好到包邮门槛时，冷链跟其他渠道用了不同的判断。",
+      "speech": "刚好到包邮门槛时，冷链跟其他渠道用了不同的判断。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 12,
+      "scene": 1,
+      "beat": 4,
+      "caption": "物流组改重量，会员组改包邮，两人互相覆盖。",
+      "speech": "物流组改重量，会员组改包邮，两人互相覆盖。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重量",
+          "phones": "ㄓ 中 4 ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 13,
+      "scene": 1,
+      "beat": 5,
+      "caption": "真正的证据不是“看着很长”，是这几个小错误确实反复出现，没人敢只替冷链改一条。",
+      "speech": "真正的证据不是看着很长，是这几个小错误确实反复出现，没人敢只替冷链改一条。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "很长",
+          "phones": "ㄏ ㄣ 3 ㄔ ㄤ 2"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "很长",
+          "phones": "ㄏ ㄣ 3 ㄔ ㄤ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 14,
+      "scene": 2,
+      "beat": 0,
+      "caption": "重构的意思是行为先不变，只把内部组织理顺。",
+      "speech": "重构的意思是行为先不变，只把内部组织理顺。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "重构",
+          "phones": "ㄔ 中 2 ㄍ ㄡ 4"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "重构",
+          "phones": "ㄔ 中 2 ㄍ ㄡ 4"
+        },
+        {
+          "word": "行为",
+          "phones": "ㄒ 应 2 为 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 15,
+      "scene": 2,
+      "beat": 1,
+      "caption": "怎么证明没误伤顾客？",
+      "speech": "怎么证明没误伤顾客？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 16,
+      "scene": 2,
+      "beat": 2,
+      "caption": "先把旧程序当作已在营业的价目表，抄下一组实算结果。",
+      "speech": "先把旧程序当作已在营业的价目表，抄下一组实算结果。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 17,
+      "scene": 2,
+      "beat": 3,
+      "caption": "每种配送至少挑一个正常订单，再挑边界的两边。",
+      "speech": "每种配送至少挑一个正常订单，再挑边界的两边。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 18,
+      "scene": 2,
+      "beat": 4,
+      "caption": "比如刚好九十九元、差一分、多一分；",
+      "speech": "比如刚好九十九元、差一分、多一分；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "差",
+          "phones": "ㄔ ㄚ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 19,
+      "scene": 2,
+      "beat": 4,
+      "caption": "冷链刚好二百九十九元却仍收费，也先记原样。",
+      "speech": "冷链刚好二百九十九元却仍收费，也先记原样。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 20,
+      "scene": 2,
+      "beat": 5,
+      "caption": "这组记录叫特征测试。",
+      "speech": "这组记录叫特征测试。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 21,
+      "scene": 2,
+      "beat": 6,
+      "caption": "它证明老行为有没有变，不证明老行为一定合理。",
+      "speech": "它证明老行为有没有变，不证明老行为一定合理。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "行为",
+          "phones": "ㄒ 应 2 为 2"
+        },
+        {
+          "word": "行为",
+          "phones": "ㄒ 应 2 为 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 22,
+      "scene": 2,
+      "beat": 7,
+      "caption": "财务若说那笔费用本来就是漏洞，另开需求，别在整理时悄悄改价。",
+      "speech": "财务若说那笔费用本来就是漏洞，另开需求，别在整理时悄悄改价。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 23,
+      "scene": 3,
+      "beat": 0,
+      "caption": "第一步，把真正相同的重量取整提成一个函数。",
+      "speech": "第一步，把真正相同的重量取整提成一个函数。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重量",
+          "phones": "ㄓ 中 4 ㄌ 阳 4"
+        },
+        {
+          "word": "函数",
+          "phones": "ㄏ ㄢ 2 ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 24,
+      "scene": 3,
+      "beat": 1,
+      "caption": "先别把本来不同的两种结果硬合并。",
+      "speech": "先别把本来不同的两种结果硬合并。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 25,
+      "scene": 3,
+      "beat": 2,
+      "caption": "用刚才的试单全部重算，出现差额立即定位。",
+      "speech": "用刚才的试单全部重算，出现差额立即定位。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "重算",
+          "phones": "ㄔ 中 2 ㄙ 万 4"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "重算",
+          "phones": "ㄔ 中 2 ㄙ 万 4"
+        },
+        {
+          "word": "差额",
+          "phones": "ㄔ ㄚ 1 ㄜ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 26,
+      "scene": 3,
+      "beat": 3,
+      "caption": "第二步，把每条配送方式搬到自己的小方法里，入口仍然按原判断选择。",
+      "speech": "第二步，把每条配送方式搬到自己的小方法里，入口仍然按原判断选择。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 27,
+      "scene": 3,
+      "beat": 4,
+      "caption": "若到这里已经清楚、改起来不痛，就可以停。",
+      "speech": "若到这里已经清楚、改起来不痛，就可以停。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 28,
+      "scene": 3,
+      "beat": 5,
+      "caption": "确实还常加渠道，再抽出“给这张单算运费”的共同约定，各种算法自己实现，入口用名称查到规则。",
+      "speech": "确实还常加渠道，再抽出给这张单算运费的共同约定，各种算法自己实现，入口用名称查到规则。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 29,
+      "scene": 3,
+      "beat": 6,
+      "caption": "每一步都能独立撤回。",
+      "speech": "每一步都能独立撤回。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 30,
+      "scene": 3,
+      "beat": 7,
+      "caption": "最后才单独谈冷链边界。",
+      "speech": "最后才单独谈冷链边界。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 31,
+      "scene": 3,
+      "beat": 8,
+      "caption": "先给产品确认，留一条新的期望结果再改判断，账单变化就能明确追到这个决定。",
+      "speech": "先给产品确认，留一条新的期望结果再改判断，账单变化就能明确追到这个决定。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 32,
+      "scene": 4,
+      "beat": 0,
+      "caption": "如果各家都用重量乘单价，只是每公斤费用有区别，一张费用表就够了。",
+      "speech": "如果各家都用重量乘单价，只是每公斤费用有区别，一张费用表就够了。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重量",
+          "phones": "ㄓ 中 4 ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 33,
+      "scene": 4,
+      "beat": 1,
+      "caption": "把八个数字各做一个类，反而更难审计。",
+      "speech": "把八个数字各做一个类，反而更难审计。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数字",
+          "phones": "ㄕ ㄨ 4 ㄗ ㄭ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 34,
+      "scene": 4,
+      "beat": 2,
+      "caption": "冷链要算冰袋、大件要看体积，处理步骤真不同，换成策略才值。",
+      "speech": "冷链要算冰袋、大件要看体积，处理步骤真不同，换成策略才值。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "处理",
+          "phones": "ㄔ ㄨ 2 ㄌ ㄧ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 35,
+      "scene": 4,
+      "beat": 3,
+      "caption": "种类固定又简单时，枚举或几个清楚的小函数就够用。",
+      "speech": "种类固定又简单时，枚举或几个清楚的小函数就够用。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "函数",
+          "phones": "ㄏ ㄢ 2 ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 36,
+      "scene": 4,
+      "beat": 4,
+      "caption": "若运营必须在后台频繁配置复杂组合，可以评估规则引擎。",
+      "speech": "若运营必须在后台频繁配置复杂组合，可以评估规则引擎。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 37,
+      "scene": 4,
+      "beat": 5,
+      "caption": "但谁能改、先试哪组单、出错如何恢复，都要有人负责，不能只把改动权限交出去。",
+      "speech": "但谁能改、先试哪组单、出错如何恢复，都要有人负责，不能只把改动权限交出去。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 38,
+      "scene": 5,
+      "beat": 0,
+      "caption": "原例里有一张寄往南京的冷链单，两公斤，货款正好二百九十九元，旧程序仍收三十五元运费。",
+      "speech": "原例里有一张寄往南京的冷链单，两公斤，货款正好二百九十九元，旧程序仍收三十五元运费。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 39,
+      "scene": 5,
+      "beat": 1,
+      "caption": "先在测试里记下这三十五元，是为了发现整理代码时有没有改价，不是在说这笔钱就该收。",
+      "speech": "先在测试里记下这三十五元，是为了发现整理代码时有没有改价，不是在说这笔钱就该收。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "为了",
+          "phones": "为 4 ㄌ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 40,
+      "scene": 5,
+      "beat": 2,
+      "caption": "运营若决定下月开始免收，让新规则有生效日期。",
+      "speech": "运营若决定下月开始免收，让新规则有生效日期。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 41,
+      "scene": 5,
+      "beat": 3,
+      "caption": "上月的售后补退另有决定，不能让程序今天重新算一次就把旧账改掉。",
+      "speech": "上月的售后补退另有决定，不能让程序今天重新算一次就把旧账改掉。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重新",
+          "phones": "ㄔ 中 2 ㄒ 阴 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 42,
+      "scene": 5,
+      "beat": 4,
+      "caption": "用同一篮菜分别按切换前一天和后一天报价。",
+      "speech": "用同一篮菜分别按切换前一天和后一天报价。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 43,
+      "scene": 5,
+      "beat": 5,
+      "caption": "如果运营批准新规，生效前这单仍收三十五元，生效后才是零。",
+      "speech": "如果运营批准新规，生效前这单仍收三十五元，生效后才是零。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 44,
+      "scene": 5,
+      "beat": 5,
+      "caption": "两张报价一起验，才知道切换日期对不对。",
+      "speech": "两张报价一起验，才知道切换日期对不对。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 45,
+      "scene": 6,
+      "beat": 0,
+      "caption": "现在真要加夜间配送。",
+      "speech": "现在真要加夜间配送。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 46,
+      "scene": 6,
+      "beat": 1,
+      "caption": "好的结构可以单测“夜间、两公斤、刚好到门槛”这一单，再检查其他渠道报价仍与原来一致。",
+      "speech": "好的结构可以单测夜间、两公斤、刚好到门槛这一单，再检查其他渠道报价仍与原来一致。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结构",
+          "phones": "ㄐ ㄝ 2 ㄍ ㄡ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 47,
+      "scene": 6,
+      "beat": 2,
+      "caption": "让研发演示加一条规则要改哪几处，让财务核对边界上的金额。",
+      "speech": "让研发演示加一条规则要改哪几处，让财务核对边界上的金额。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "处",
+          "phones": "ㄔ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 48,
+      "scene": 6,
+      "beat": 3,
+      "caption": "类的数量和代码行数，证明不了报价改对了。",
+      "speech": "类的数量和代码行数，证明不了报价改对了。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "行数",
+          "phones": "ㄏ ㄤ 2 ㄕ ㄨ 4"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "数量",
+          "phones": "ㄕ ㄨ 4 ㄌ 阳 4"
+        },
+        {
+          "word": "行数",
+          "phones": "ㄏ ㄤ 2 ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 49,
+      "scene": 6,
+      "beat": 4,
+      "caption": "给你一道题：明天只把普通快递每公斤加一元，还是增加一类要看温度和时限的配送？",
+      "speech": "给你一道题：明天只把普通快递每公斤加一元，还是增加一类要看温度和时限的配送？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还是",
+          "phones": "ㄏ ㄞ 2 ㄕ 十 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 50,
+      "scene": 6,
+      "beat": 5,
+      "caption": "前者改资料，后者可能要新算法。",
+      "speech": "前者改资料，后者可能要新算法。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "cue": 51,
+      "scene": 6,
+      "beat": 6,
+      "caption": "先辨别变化性质，再谈选哪种模式。",
+      "speech": "先辨别变化性质，再谈选哪种模式。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "模式",
+          "phones": "ㄇ ㄛ 2 ㄕ 十 4"
+        }
+      ],
+      "possible_overlaps": []
+    }
+  ]
+}

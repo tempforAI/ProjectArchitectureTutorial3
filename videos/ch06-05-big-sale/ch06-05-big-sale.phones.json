@@ -1,0 +1,949 @@
+{
+  "id": "ch06-05-big-sale",
+  "schema": 1,
+  "all_cues": 60,
+  "model_sha256": "6ea79a9e7384721688b715d0fd4075a057559ca98e82b17760ead993918c777c",
+  "actual_oov_words_or_characters": 0,
+  "all_expected_han_covered": true,
+  "contextual_token_matches": 3,
+  "human_listened": false,
+  "cues": [
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 1,
+      "scene": 0,
+      "beat": 0,
+      "caption": "零点，平时每秒两百次的下单突然冲到一万。",
+      "speech": "零点，平时每秒两百次的下单突然冲到一万。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 2,
+      "scene": 0,
+      "beat": 1,
+      "caption": "上次压测只撑住两千五百，这不是晚一点处理就能追上的小波动。",
+      "speech": "上次压测只撑住两千五百，这不是晚一点处理就能追上的小波动。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "处理",
+          "phones": "ㄔ ㄨ 2 ㄌ ㄧ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 3,
+      "scene": 0,
+      "beat": 2,
+      "caption": "抢的是同一种特价菜。",
+      "speech": "抢的是同一种特价菜。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 4,
+      "scene": 0,
+      "beat": 3,
+      "caption": "数据库要轮流批准对同一条库存的修改，一次操作从五毫秒拖到三秒。",
+      "speech": "数据库要轮流批准对同一条库存的修改，一次操作从五毫秒拖到三秒。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 5,
+      "scene": 0,
+      "beat": 4,
+      "caption": "订单服务只有两百个处理位置，大家都握着位置等库存。",
+      "speech": "订单服务只有两百个处理位置，大家都握着位置等库存。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "处理",
+          "phones": "ㄔ ㄨ 2 ㄌ ㄧ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 6,
+      "scene": 0,
+      "beat": 5,
+      "caption": "商品页也要问库存，连不打算抢的人都打不开详情。",
+      "speech": "商品页也要问库存，连不打算抢的人都打不开详情。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 7,
+      "scene": 0,
+      "beat": 6,
+      "caption": "最后入口等不到里面答复，顾客看见网关错误。",
+      "speech": "最后入口等不到里面答复，顾客看见网关错误。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 8,
+      "scene": 0,
+      "beat": 7,
+      "caption": "示例事故花了二十五分钟才恢复，坏的不是所有零件，是一处的等待占光了别处的位置。",
+      "speech": "示例事故花了二十五分钟才恢复，坏的不是所有零件，是一处的等待占光了别处的位置。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "处",
+          "phones": "ㄔ ㄨ 4"
+        },
+        {
+          "word": "别处",
+          "phones": "ㄅ ㄝ 2 ㄔ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 9,
+      "scene": 1,
+      "beat": 0,
+      "caption": "把等库存的时间设成八百毫秒，当然比一直等强。",
+      "speech": "把等库存的时间设成八百毫秒，当然比一直等强。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "强",
+          "phones": "ㄑ 阳 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 10,
+      "scene": 1,
+      "beat": 1,
+      "caption": "可一秒来一万人，每个人白等八百毫秒，就可能同时有几千份工作占着地方。",
+      "speech": "可一秒来一万人，每个人白等八百毫秒，就可能同时有几千份工作占着地方。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 11,
+      "scene": 1,
+      "beat": 2,
+      "caption": "先在门口按能力发号。",
+      "speech": "先在门口按能力发号。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 12,
+      "scene": 1,
+      "beat": 3,
+      "caption": "拿不到号尽早回请稍后再试，而不是收下一万张单，最后连本来能做的也失败。",
+      "speech": "拿不到号尽早回请稍后再试，而不是收下一万张单，最后连本来能做的也失败。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 13,
+      "scene": 1,
+      "beat": 4,
+      "caption": "即使人数不多，若库存服务本身已经病了，人人都过去问一次也没必要。",
+      "speech": "即使人数不多，若库存服务本身已经病了，人人都过去问一次也没必要。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "人数",
+          "phones": "ㄖ ㄣ 2 ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 14,
+      "scene": 1,
+      "beat": 5,
+      "caption": "熔断管的是这通电话还值不值得打，不是今天准进几个人。",
+      "speech": "熔断管的是这通电话还值不值得打，不是今天准进几个人。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        },
+        {
+          "word": "得",
+          "phones": "ㄉ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 15,
+      "scene": 1,
+      "beat": 6,
+      "caption": "别把这两道关装在同一个指标上。",
+      "speech": "别把这两道关装在同一个指标上。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 16,
+      "scene": 1,
+      "beat": 7,
+      "caption": "入口看整体来量和容量，熔断要分别看每个被调用的服务有没有慢和错。",
+      "speech": "入口看整体来量和容量，熔断要分别看每个被调用的服务有没有慢和错。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "量",
+          "phones": "ㄌ 阳 4"
+        },
+        {
+          "word": "容量",
+          "phones": "ㄖ 中 2 ㄌ 阳 4"
+        },
+        {
+          "word": "调用",
+          "phones": "ㄉ 要 4 用 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 17,
+      "scene": 2,
+      "beat": 0,
+      "caption": "想象门口放一筒号牌，过一秒补二十个，空闲时可以攒起来，应付一小波人同时到。",
+      "speech": "想象门口放一筒号牌，过一秒补二十个，空闲时可以攒起来，应付一小波人同时到。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "应付",
+          "phones": "应 4 ㄈ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 18,
+      "scene": 2,
+      "beat": 1,
+      "caption": "筒最多装四十个，不等于每秒只能来四十个人。",
+      "speech": "筒最多装四十个，不等于每秒只能来四十个人。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 19,
+      "scene": 2,
+      "beat": 2,
+      "caption": "测试那拨两百个请求抵达有先后，期间也在补号，最后放进四十七个。",
+      "speech": "测试那拨两百个请求抵达有先后，期间也在补号，最后放进四十七个。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 20,
+      "scene": 2,
+      "beat": 3,
+      "caption": "没拿到号的一百五十三个得到的是限流回执，不是系统故障，也不是订单成功。",
+      "speech": "没拿到号的一百五十三个得到的是限流回执，不是系统故障，也不是订单成功。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "得到",
+          "phones": "ㄉ ㄜ 2 ㄉ ㄠ 4"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "得到",
+          "phones": "ㄉ ㄜ 2 ㄉ ㄠ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 21,
+      "scene": 2,
+      "beat": 4,
+      "caption": "别叫所有客户端同一瞬间再冲一遍。",
+      "speech": "别叫所有客户端同一瞬间再冲一遍。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 22,
+      "scene": 2,
+      "beat": 5,
+      "caption": "允许每人试几次、分给哪条路线多少名额，要按库存依赖的实测能力商量。",
+      "speech": "允许每人试几次、分给哪条路线多少名额，要按库存依赖的实测能力商量。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "商量",
+          "phones": "ㄕ ㄤ 1 ㄌ 阳 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 23,
+      "scene": 2,
+      "beat": 6,
+      "caption": "多台网关各自发一桶，还要小心总量跟着机器数翻倍。",
+      "speech": "多台网关各自发一桶，还要小心总量跟着机器数翻倍。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        },
+        {
+          "word": "总量",
+          "phones": "ㄗ 中 3 ㄌ 阳 4"
+        },
+        {
+          "word": "数",
+          "phones": "ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 24,
+      "scene": 3,
+      "beat": 0,
+      "caption": "原例把库存每次响应拖到两秒。",
+      "speech": "原例把库存每次响应拖到两秒。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "响应",
+          "phones": "ㄒ 阳 3 应 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 25,
+      "scene": 3,
+      "beat": 1,
+      "caption": "前几次先经历八百毫秒超时，有了足够样本，再按最近一段的失败或慢请求比例来判断。",
+      "speech": "前几次先经历八百毫秒超时，有了足够样本，再按最近一段的失败或慢请求比例来判断。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 26,
+      "scene": 3,
+      "beat": 2,
+      "caption": "超过门槛，暂时不再拨这家。",
+      "speech": "超过门槛，暂时不再拨这家。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 27,
+      "scene": 3,
+      "beat": 3,
+      "caption": "原例中后面的请求大约七毫秒就收到了替代答复，不必每次熬到超时。",
+      "speech": "原例中后面的请求大约七毫秒就收到了替代答复，不必每次熬到超时。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 28,
+      "scene": 3,
+      "beat": 4,
+      "caption": "隔了五秒只放少数试探请求。",
+      "speech": "隔了五秒只放少数试探请求。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "少数",
+          "phones": "ㄕ ㄠ 3 ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 29,
+      "scene": 3,
+      "beat": 5,
+      "caption": "连续探成功再恢复正常，失败就继续隔开；",
+      "speech": "连续探成功再恢复正常，失败就继续隔开；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 30,
+      "scene": 3,
+      "beat": 5,
+      "caption": "这些具体数是示例，不是所有商店的药方。",
+      "speech": "这些具体数是示例，不是所有商店的药方。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数",
+          "phones": "ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 31,
+      "scene": 3,
+      "beat": 6,
+      "caption": "卖光是库存正确回答了没有货，不应算系统坏。",
+      "speech": "卖光是库存正确回答了没有货，不应算系统坏。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "应",
+          "phones": "应 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 32,
+      "scene": 3,
+      "beat": 7,
+      "caption": "另要区分从未发出请求，和发出了却没等到回复；",
+      "speech": "另要区分从未发出请求，和发出了却没等到回复；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 33,
+      "scene": 3,
+      "beat": 7,
+      "caption": "后者可能已扣，不能闭眼再扣一遍。",
+      "speech": "后者可能已扣，不能闭眼再扣一遍。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 34,
+      "scene": 4,
+      "beat": 0,
+      "caption": "首页推荐慢，可以先显示通用热门，或者少摆一排菜。",
+      "speech": "首页推荐慢，可以先显示通用热门，或者少摆一排菜。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 35,
+      "scene": 4,
+      "beat": 1,
+      "caption": "这种降级仍给顾客可用的东西，也明显比把整页拖住好。",
+      "speech": "这种降级仍给顾客可用的东西，也明显比把整页拖住好。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 36,
+      "scene": 4,
+      "beat": 2,
+      "caption": "商品图片和介绍还在，库存却查不到，页面可以说暂不能确认。",
+      "speech": "商品图片和介绍还在，库存却查不到，页面可以说暂不能确认。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 37,
+      "scene": 4,
+      "beat": 3,
+      "caption": "没查到不等于没货，更不能凭上次的绿灯放行。",
+      "speech": "没查到不等于没货，更不能凭上次的绿灯放行。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "放行",
+          "phones": "ㄈ ㄤ 4 ㄒ 应 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 38,
+      "scene": 4,
+      "beat": 4,
+      "caption": "付款、成交金额和实物名额不能靠猜。",
+      "speech": "付款、成交金额和实物名额不能靠猜。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 39,
+      "scene": 4,
+      "beat": 5,
+      "caption": "若一单已经到了处理中，恢复与补偿也要有独立的处理机会，不能被入口一起永远挡住。",
+      "speech": "若一单已经到了处理中，恢复与补偿也要有独立的处理机会，不能被入口一起永远挡住。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "处理",
+          "phones": "ㄔ ㄨ 2 ㄌ ㄧ 3"
+        },
+        {
+          "word": "处理",
+          "phones": "ㄔ ㄨ 2 ㄌ ㄧ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 40,
+      "scene": 4,
+      "beat": 6,
+      "caption": "给产品经理的检查方法很直接，关掉推荐看能否买菜；",
+      "speech": "给产品经理的检查方法很直接，关掉推荐看能否买菜；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 41,
+      "scene": 4,
+      "beat": 6,
+      "caption": "关掉库存看是否拒绝虚假确认。",
+      "speech": "关掉库存看是否拒绝虚假确认。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 42,
+      "scene": 4,
+      "beat": 7,
+      "caption": "减少功能和歪曲事实，是两条不同的线。",
+      "speech": "减少功能和歪曲事实，是两条不同的线。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 43,
+      "scene": 5,
+      "beat": 0,
+      "caption": "一千人抢五十份，不让一千个人全挤同一条数据库记录。",
+      "speech": "一千人抢五十份，不让一千个人全挤同一条数据库记录。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 44,
+      "scene": 5,
+      "beat": 1,
+      "caption": "先在共享存储里把检查和预留一次做完，再给候选人一个可查的号。",
+      "speech": "先在共享存储里把检查和预留一次做完，再给候选人一个可查的号。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 45,
+      "scene": 5,
+      "beat": 2,
+      "caption": "抢到名额的工作才送进队列。",
+      "speech": "抢到名额的工作才送进队列。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 46,
+      "scene": 5,
+      "beat": 3,
+      "caption": "页面告诉他正在处理，不说付款成功；",
+      "speech": "页面告诉他正在处理，不说付款成功；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "处理",
+          "phones": "ㄔ ㄨ 2 ㄌ ㄧ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 47,
+      "scene": 5,
+      "beat": 3,
+      "caption": "没抢到的尽早知道，也不占后面的位置。",
+      "speech": "没抢到的尽早知道，也不占后面的位置。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 48,
+      "scene": 5,
+      "beat": 4,
+      "caption": "后面的程序按同一领取号建单，数据库仍做条件扣减。",
+      "speech": "后面的程序按同一领取号建单，数据库仍做条件扣减。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 49,
+      "scene": 5,
+      "beat": 5,
+      "caption": "消息来两次不能算两份；",
+      "speech": "消息来两次不能算两份；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 50,
+      "scene": 5,
+      "beat": 5,
+      "caption": "预留成了却没入队的要能查出、补送或释放。",
+      "speech": "预留成了却没入队的要能查出、补送或释放。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 51,
+      "scene": 5,
+      "beat": 6,
+      "caption": "原例一千抢五十，最后建成五十单、余量为零，用了约两三秒。",
+      "speech": "原例一千抢五十，最后建成五十单、余量为零，用了约两三秒。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "为零",
+          "phones": "为 2 ㄌ 应 2"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "余量",
+          "phones": "ㄩ 2 ㄌ 阳 4"
+        },
+        {
+          "word": "为零",
+          "phones": "为 2 ㄌ 应 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 52,
+      "scene": 5,
+      "beat": 7,
+      "caption": "验收不是背这个秒数，而是对上已确认数、未决预留和仓里真实的数。",
+      "speech": "验收不是背这个秒数，而是对上已确认数、未决预留和仓里真实的数。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "背",
+          "phones": "ㄅ ㄟ 4"
+        },
+        {
+          "word": "数",
+          "phones": "ㄕ ㄨ 4"
+        },
+        {
+          "word": "数",
+          "phones": "ㄕ ㄨ 4"
+        },
+        {
+          "word": "数",
+          "phones": "ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 53,
+      "scene": 6,
+      "beat": 0,
+      "caption": "活动当天把限流比例和入口流量放一起看。",
+      "speech": "活动当天把限流比例和入口流量放一起看。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "流量",
+          "phones": "ㄌ 又 2 ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 54,
+      "scene": 6,
+      "beat": 1,
+      "caption": "拒绝很多并不自动意味着坏，要分是活动超过预算，还是门槛定得过低。",
+      "speech": "拒绝很多并不自动意味着坏，要分是活动超过预算，还是门槛定得过低。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还是",
+          "phones": "ㄏ ㄞ 2 ㄕ 十 4"
+        },
+        {
+          "word": "得",
+          "phones": "ㄉ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 55,
+      "scene": 6,
+      "beat": 2,
+      "caption": "再看哪道熔断打开、恢复用了多久。",
+      "speech": "再看哪道熔断打开、恢复用了多久。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 56,
+      "scene": 6,
+      "beat": 3,
+      "caption": "单看平均响应很快，可能只是大家都在七毫秒里拿到错误。",
+      "speech": "单看平均响应很快，可能只是大家都在七毫秒里拿到错误。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "响应",
+          "phones": "ㄒ 阳 3 应 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 57,
+      "scene": 6,
+      "beat": 4,
+      "caption": "最后看最老的一张领取号等了多久，队列何时清空，客服能不能查每一笔。",
+      "speech": "最后看最老的一张领取号等了多久，队列何时清空，客服能不能查每一笔。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 58,
+      "scene": 6,
+      "beat": 5,
+      "caption": "正常顾客还能完成多少单，才是这些保险丝要保护的东西。",
+      "speech": "正常顾客还能完成多少单，才是这些保险丝要保护的东西。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 59,
+      "scene": 6,
+      "beat": 6,
+      "caption": "平日小流量全上这套会添不少演练和调参成本；",
+      "speech": "平日小流量全上这套会添不少演练和调参成本；",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "调参",
+          "phones": "ㄊ 要 2 ㄘ ㄢ 1"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "流量",
+          "phones": "ㄌ 又 2 ㄌ 阳 4"
+        },
+        {
+          "word": "调参",
+          "phones": "ㄊ 要 2 ㄘ ㄢ 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "cue": 60,
+      "scene": 6,
+      "beat": 6,
+      "caption": "已知峰值远超实测容量却什么也不做，等到故障时就只能临时关店。",
+      "speech": "已知峰值远超实测容量却什么也不做，等到故障时就只能临时关店。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "容量",
+          "phones": "ㄖ 中 2 ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    }
+  ]
+}

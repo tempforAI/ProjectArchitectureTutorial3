@@ -1,0 +1,637 @@
+{
+  "tool": "sherpa-onnx paraformer zh small 2024-03-09",
+  "id": "ch02-05-soa-esb",
+  "screening_only": true,
+  "human_listened": false,
+  "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
+  "edits": 100,
+  "chars": 1602,
+  "raw_character_error_rate": 0.0624,
+  "high_review_count": 2,
+  "cues": [
+    {
+      "cue": 1,
+      "caption": "订单员小林想请老仓库给一号商品留两份。",
+      "recognized": "订单员小林想请老仓库给一号商品留两份",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 2,
+      "caption": "新系统把商品号和数量写成一对对名称和值。",
+      "recognized": "新系统把商品耗核数量写成一对对名称何值",
+      "chars": 19,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 3,
+      "caption": "这种文本格式叫 JSON。",
+      "recognized": "这种文本格式叫 jason",
+      "chars": 11,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 4,
+      "caption": "老系统是企业管理软件，常简称 ERP。",
+      "recognized": "老系统式企业管理软件常简称一 ari",
+      "chars": 16,
+      "edits": 4,
+      "review": true
+    },
+    {
+      "cue": 5,
+      "caption": "说它“只认某格式”，指它留给外部办事的窗口，不是说里面存货都用这格式。",
+      "recognized": "说他指认某格式指他留给外部办事的窗口不是说里面存货都用这格式",
+      "chars": 30,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 6,
+      "caption": "老窗口要求写成带开始和结束标签的文本，也就是 XML。",
+      "recognized": "到窗口要求写成待开始和结束标签的文本也就是 xml",
+      "chars": 24,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 7,
+      "caption": "有些老接口还要求消息装进规定的信封，遵守 SOAP 协议。",
+      "recognized": "有些老接口还要求消息装进规定的信奉遵守 soap 协议",
+      "chars": 25,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 8,
+      "caption": "两者不是同义词。",
+      "recognized": "两者不是同义词",
+      "chars": 7,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 9,
+      "caption": "一个是文字格式，一个规定信封和正文等交换规则。",
+      "recognized": "一个是文字格式一个规定信封和正文等交换规则",
+      "chars": 21,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 10,
+      "caption": "原范例用简化的 XML 演示翻译，并没把完整协议都实现。",
+      "recognized": "原范例用简化的 xml 演示翻译并没把完整协议都实现",
+      "chars": 24,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 11,
+      "caption": "一个订单系统直接接一个仓库，没什么不好。",
+      "recognized": "一个订单系统直接接一个仓库没什么不好",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 12,
+      "caption": "后来门店要查货，财务要对账，还有只收夜间文件的老系统。",
+      "recognized": "后来门店要查获财务要对账还有只收夜间文件的老系统",
+      "chars": 24,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 13,
+      "caption": "每对伙伴都自己翻译。",
+      "recognized": "每对伙伴都自己翻译",
+      "chars": 9,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 14,
+      "caption": "老库存搬机房，凡是记着它地址的都要改。",
+      "recognized": "老库存搬机房凡是记着他地址的都要改",
+      "chars": 17,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 15,
+      "caption": "月底少了两袋米，客服分别翻五份日志，连谁发过预留请求都说不清。",
+      "recognized": "月底少了两袋米客服分别翻五份日志连谁发过欲留请求都说不清",
+      "chars": 28,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 16,
+      "caption": "面向服务，是把预留库存、查询余额之类的能力做成有约定的窗口。",
+      "recognized": "面向服务是把预留库存查询余额之类的能力做成有约定的窗口",
+      "chars": 27,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 17,
+      "caption": "各处都能来办事，不限定必须买哪一种产品。",
+      "recognized": "各处都能来办事不限定必须买哪一种产品",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 18,
+      "caption": "企业服务总线是实现集成的一种办法，像一个代转单据的总台。",
+      "recognized": "企业服务总线是直线集成的一种办法像一个待转单据的纵台",
+      "chars": 26,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 19,
+      "caption": "没有总线也可以面向服务；",
+      "recognized": "没有总线也可以面向服务",
+      "chars": 11,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 20,
+      "caption": "也不该为接一个新接口就买一座总台。",
+      "recognized": "也不该为接一个新接口就买一座总台",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 21,
+      "caption": "这一张图用原教程代码里的商品一号、数量二来演示。",
+      "recognized": "这一张图用源教程代码里的商品一号数量二来验示",
+      "chars": 22,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 22,
+      "caption": "新单是带字段名字的两个值，商品编号一，数量二。",
+      "recognized": "清单是带字段名字的两个值商品编号一数量二",
+      "chars": 20,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 23,
+      "caption": "老仓库的这张单，用开始和结束标签包住同样两个值，外层标签说明这是预留操作。",
+      "recognized": "到仓库的这张单用开始和结束标签包住同样两个值外层标签说明这是预留操作",
+      "chars": 34,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 24,
+      "caption": "这两个值必须不变。",
+      "recognized": "这两个值必须不变",
+      "chars": 8,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 25,
+      "caption": "原示例的翻译正发生在这里。",
+      "recognized": "袁示力的翻译正发生在这里",
+      "chars": 12,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 26,
+      "caption": "完整的 SOAP 协议还规定信封和正文等结构。",
+      "recognized": "完整的 sop 协议还规定信封和正文等结构",
+      "chars": 20,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 27,
+      "caption": "图里只画基本结构；",
+      "recognized": "图里只画基本结构",
+      "chars": 8,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 28,
+      "caption": "真正接口还要遵循相应规范。",
+      "recognized": "真正接口还要遵循相应规范",
+      "chars": 12,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 29,
+      "caption": "原例并没有完整实现这份信封，它只是用简单 XML 模仿老接口的风格。",
+      "recognized": "原理并没有完整实现这份信封它只是用简单 xml 模仿老街口的风格",
+      "chars": 30,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 30,
+      "caption": "如果老仓回的是找不到商品，总线必须让新系统知道是明确拒绝，不能把那份回单当成已经留货。",
+      "recognized": "如果老仓回的是找不到商品总线必须让新系统知道是明确拒绝不能把那份回单当成已经留获",
+      "chars": 40,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 31,
+      "caption": "订单把服务名、商品号和数量交给总线，不知道仓库的真实地址。",
+      "recognized": "订单把服务名商品号和数量交给总线不知道仓库的真实地址",
+      "chars": 26,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 32,
+      "caption": "最好再带个请求编号，以后查单时能找回这一来一回。",
+      "recognized": "最好再带个请求编号以后查单时能找回这一来一回",
+      "chars": 22,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 33,
+      "caption": "总线先看路由表。",
+      "recognized": "动线先看路由表",
+      "chars": 7,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 34,
+      "caption": "路由就是按服务名找该送到哪个窗口。",
+      "recognized": "路由就是按服务名找该送到哪个窗口",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 35,
+      "caption": "接着把字段翻成老仓库认的标签，再发给它。",
+      "recognized": "接着把字段翻成老仓库认的标签再发给他",
+      "chars": 18,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 36,
+      "caption": "仓库把自己的答复先交还给总线：两件留好了，还是只剩一件？",
+      "recognized": "仓库把自己的答复先交还给总线量禁流好了还是只剩一件",
+      "chars": 25,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 37,
+      "caption": "总线把回单也翻回来，不能把“收到了”错译成“预留成功”。",
+      "recognized": "总线把回单也翻回来不能把收到了错一成预留成功",
+      "chars": 22,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 38,
+      "caption": "别只比对字符串。",
+      "recognized": "别只比对字符串",
+      "chars": 7,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 39,
+      "caption": "新订单里的二是两袋，老仓库要是按两箱记，再标准的信封也会卖错货。",
+      "recognized": "新订单里的二十两袋老仓库要是按两相计再标准的信封也会卖错货",
+      "chars": 29,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 40,
+      "caption": "字段含义和单位才是契约。",
+      "recognized": "字段含义和单位才是契约",
+      "chars": 11,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 41,
+      "caption": "总台第一件事找对路，第二件事翻译。",
+      "recognized": "总台第一件事找对路第二件事翻译",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 42,
+      "caption": "第三件事按编号记录入站和出站，客服能找到请求在第几站停下了。",
+      "recognized": "第三件事嗯编号记录入站和出站客服能找到请求在第几暂停下了",
+      "chars": 28,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 43,
+      "caption": "第四件事是定通用秩序：谁可请求、每秒收多少、哪个旧版本仍支持。",
+      "recognized": "第四件事是顶通用秩序谁可请求每秒收多少哪个旧版本仍支持",
+      "chars": 27,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 44,
+      "caption": "能回答“请求到了哪”不表示它掌握库存。",
+      "recognized": "能回答请求到了哪不表示阿掌握库存",
+      "chars": 16,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 45,
+      "caption": "比如鲜菜能否延到明天取，不该由总线里的一条隐蔽规则偷偷批准。",
+      "recognized": "比如鲜菜能否延到明天取不该由总县里的一条隐蔽规则偷偷批准",
+      "chars": 28,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 46,
+      "caption": "以后所有人改需求都来排总线团队，这条管道就成了另一个老系统。",
+      "recognized": "以后所有人改需求都来排总线团队这条管道就成了另一个老系统",
+      "chars": 28,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 47,
+      "caption": "原例先预留一只鼠标、再预留显示器，如果第二件不够，订单没法成立。",
+      "recognized": "原理先预留一只鼠标在预留显示器如果第二键不够订单没法成立",
+      "chars": 28,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 48,
+      "caption": "但第一件已经在仓库自己的数据库里扣过。",
+      "recognized": "但第一件已经在仓库自己的数据库里扣过",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 49,
+      "caption": "订单不能伸手把另一个系统的账本倒回去。",
+      "recognized": "订单不能伸手把另一个系统的账本倒回去",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 50,
+      "caption": "它只能再发一张业务单：“释放刚才那一只。”",
+      "recognized": "他只能再发一张业务单释放钢才那一只",
+      "chars": 17,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 51,
+      "caption": "这叫补偿，不是把物理时间倒转。",
+      "recognized": "这叫补偿不是把物理时间倒转",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 52,
+      "caption": "释放单也可能丢了回信。",
+      "recognized": "是放单也可能丢了回信",
+      "chars": 10,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 53,
+      "caption": "应保留原预留号和待核对状态，查清结果、按同一编号补办，或者转人工。",
+      "recognized": "并保留源域留号额待核对状态查清结果按同一编号补办或者转人工",
+      "chars": 29,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 54,
+      "caption": "只在页面显示失败并不会让货自动回来。",
+      "recognized": "制在页面显示失败并不会让或自动回来",
+      "chars": 17,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 55,
+      "caption": "集团已经买了十套系统，不能请它们同时停机重写。",
+      "recognized": "集团已经买了十套系统不能请他们同时停机重写",
+      "chars": 21,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 56,
+      "caption": "集成是在尊重既有窗口的前提下，让这十套能合作。",
+      "recognized": "集成室在尊重 g 有窗口的前提下让这时套能合作",
+      "chars": 21,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 57,
+      "caption": "接好库管的老窗口，不代表从此能独立发布原来的订单程序。",
+      "recognized": "接好库管的老窗口不代表从此能独立发布原来的订单程序",
+      "chars": 25,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 58,
+      "caption": "而另一家公司原本只有一套程序，多个组互相挡住发布，想各管一块，这才是拆服务的题。",
+      "recognized": "而另一家公司原本只有一套程序多个组户相挡住发布向各管一块这才是拆服务的题",
+      "chars": 36,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 59,
+      "caption": "二者可以共存：新的订单系统走自己的节奏，老仓库仍由一层翻译接进来。",
+      "recognized": "二者可以共存新的订单系统走自己的节奏老仓库仍由一层翻译接进来",
+      "chars": 30,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 60,
+      "caption": "反过来，把新订单拆开，老仓库坚持用的纸样也不会自动改变。",
+      "recognized": "反过来把新订单拆开到仓库间持用的只样也不会自动改变",
+      "chars": 25,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 61,
+      "caption": "别用一份漂亮的示例报文就签收。",
+      "recognized": "别用一份漂亮的是立报文就签收",
+      "chars": 14,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 62,
+      "caption": "请库管准备一个测试商品，记下还有三袋，再从订单窗口递交留两袋的申请。",
+      "recognized": "请库管准备一个测试商品记下还有三代再从订单窗口递交流两代的申请",
+      "chars": 31,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 63,
+      "caption": "假如老窗口回的是已接收，可能才排到待办，还没扣货。",
+      "recognized": "假如老窗口回的事已接受可能才排到代办还没扣货",
+      "chars": 22,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 64,
+      "caption": "客服只能说正在向仓库确认，不能请顾客现在来拿。",
+      "recognized": "客服只能说正在向仓库确认不能请顾客现在来拿",
+      "chars": 21,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 65,
+      "caption": "用同一个请求号核对仓库那笔预留和剩余可售的一袋，再看订单状态有没有跟上。",
+      "recognized": "用同一个请求号核对仓库哪以预留和剩余可售各一代在看订单状态有没有跟上",
+      "chars": 34,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 66,
+      "caption": "这样查的是语义有没有跑偏，而不只是线有没有接通。",
+      "recognized": "这样查的事与一有没有跑偏而不知视线有没有接通",
+      "chars": 22,
+      "edits": 5,
+      "review": true
+    },
+    {
+      "cue": 67,
+      "caption": "原演示六份订单同时来，合计十二次调用。",
+      "recognized": "原眼是六份订单同时来合计时二次调用",
+      "chars": 17,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 68,
+      "caption": "原章这次试跑，两个工位办六单，花了一点二五秒；",
+      "recognized": "袁张这次试跑两个工位办六单花了一点二五秒",
+      "chars": 20,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 69,
+      "caption": "换成十个工位，同样六单约零点四五秒。",
+      "recognized": "换成十个工位同样六单约零点四五秒",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 70,
+      "caption": "客人和订单没变，少的主要是排队时间。",
+      "recognized": "客人核订单没变少的主要是排队时间",
+      "chars": 16,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 71,
+      "caption": "把仓库地址只改一处，订单和门店就都能找到新仓；",
+      "recognized": "把仓库地址只改一处订单和门店就都能找到新仓",
+      "chars": 21,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 72,
+      "caption": "可那一处拼错，所有调用方也会一起找不到仓库。",
+      "recognized": "可纳一触拼错所有调用方也会一起找不到仓库",
+      "chars": 20,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 73,
+      "caption": "关掉总线，两端自己健康，交接照样中断。",
+      "recognized": "关掉总线两端自己健康交接照样中断",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 74,
+      "caption": "老系统多、接口异构、又要统一审计，集成层值钱；",
+      "recognized": "到系统多接口异购又要统一审计集成层值钱",
+      "chars": 19,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 75,
+      "caption": "两套新应用遵守同一契约，可以先直接连。",
+      "recognized": "两套心应用遵守同一契约可以先直接连",
+      "chars": 17,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 76,
+      "caption": "需要总线时也要有余量、备用实例和可追查回执。",
+      "recognized": "需要总线时也要有余量被用实力和可追查回执",
+      "chars": 20,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 77,
+      "caption": "一张纸画三站，标出请求去向、回信来向、哪份账本真正决定是否留货。",
+      "recognized": "一张纸画三展标出请求去向微信来向哪份账本真正决定是否留获",
+      "chars": 28,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 78,
+      "caption": "少画一条回箭头，客服就可能把无回应当成没扣。",
+      "recognized": "少画一条回箭头客服就可能把无回应当成没扣",
+      "chars": 20,
+      "edits": 0,
+      "review": false
+    }
+  ]
+}

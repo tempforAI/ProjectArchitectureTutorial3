@@ -1,0 +1,854 @@
+{
+  "id": "ch03-06-module-layers",
+  "schema": 1,
+  "all_cues": 55,
+  "model_sha256": "6ea79a9e7384721688b715d0fd4075a057559ca98e82b17760ead993918c777c",
+  "actual_oov_words_or_characters": 0,
+  "all_expected_han_covered": true,
+  "contextual_token_matches": 5,
+  "human_listened": false,
+  "cues": [
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 1,
+      "scene": 0,
+      "beat": 0,
+      "caption": "团长交来一张团购单，第一行六十支笔，第二行又是同款六十支。",
+      "speech": "团长交来一张团购单，第一行六十支笔，第二行又是同款六十支。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "一行",
+          "phones": "ㄧ 4 ㄏ ㄤ 2"
+        },
+        {
+          "word": "第二行",
+          "phones": "ㄉ ㄧ 4 ㄦ 4 ㄏ ㄤ 2"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "团长",
+          "phones": "ㄊ 万 2 ㄓ ㄤ 3"
+        },
+        {
+          "word": "一行",
+          "phones": "ㄧ 4 ㄏ ㄤ 2"
+        },
+        {
+          "word": "第二行",
+          "phones": "ㄉ ㄧ 4 ㄦ 4 ㄏ ㄤ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 2,
+      "scene": 0,
+      "beat": 1,
+      "caption": "每一格都是正整数，看上去表格没有填错。",
+      "speech": "每一格都是正整数，看上去表格没有填错。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "整数",
+          "phones": "ㄓ ㄥ 3 ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 3,
+      "scene": 0,
+      "beat": 2,
+      "caption": "生意却规定，同一种商品一笔最多九十九件。",
+      "speech": "生意却规定，同一种商品一笔最多九十九件。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 4,
+      "scene": 0,
+      "beat": 3,
+      "caption": "只有把整单的两行放在一起，才知道共一百二十，必须拒绝。",
+      "speech": "只有把整单的两行放在一起，才知道共一百二十，必须拒绝。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "两行",
+          "phones": "ㄌ 阳 3 ㄏ ㄤ 2"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "两行",
+          "phones": "ㄌ 阳 3 ㄏ ㄤ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 5,
+      "scene": 0,
+      "beat": 4,
+      "caption": "所以让导入工具检查格式只是第一道门。",
+      "speech": "所以让导入工具检查格式只是第一道门。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 6,
+      "scene": 0,
+      "beat": 5,
+      "caption": "把真正的限制写在订单对象上，无论手机、夜间任务还是团长导入，都没有绕过去的机会。",
+      "speech": "把真正的限制写在订单对象上，无论手机、夜间任务还是团长导入，都没有绕过去的机会。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还是",
+          "phones": "ㄏ ㄞ 2 ㄕ 十 4"
+        },
+        {
+          "word": "团长",
+          "phones": "ㄊ 万 2 ㄓ ㄤ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 7,
+      "scene": 1,
+      "beat": 0,
+      "caption": "入口层把顾客送来的字段翻成办事需要的数据。",
+      "speech": "入口层把顾客送来的字段翻成办事需要的数据。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 8,
+      "scene": 1,
+      "beat": 1,
+      "caption": "数量写了负一，示例直接返回四百，表示请求格式不合要求，不用去找仓库。",
+      "speech": "数量写了负一，示例直接返回四百，表示请求格式不合要求，不用去找仓库。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数量",
+          "phones": "ㄕ ㄨ 4 ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 9,
+      "scene": 1,
+      "beat": 2,
+      "caption": "应用层安排用例：读商品，让订单自己加明细，等规则全部通过才扣库存、写单。",
+      "speech": "应用层安排用例：读商品，让订单自己加明细，等规则全部通过才扣库存、写单。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "应用",
+          "phones": "应 4 用 4"
+        },
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 10,
+      "scene": 1,
+      "beat": 3,
+      "caption": "领域层不关心数据是从手机还是表格来的。",
+      "speech": "领域层不关心数据是从手机还是表格来的。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "心数",
+          "phones": "ㄒ 阴 1 ㄕ ㄨ 4"
+        },
+        {
+          "word": "还是",
+          "phones": "ㄏ ㄞ 2 ㄕ 十 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 11,
+      "scene": 1,
+      "beat": 4,
+      "caption": "基础设施层接数据库、消息平台和外部设备，把扣货和存单落实。",
+      "speech": "基础设施层接数据库、消息平台和外部设备，把扣货和存单落实。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 12,
+      "scene": 1,
+      "beat": 5,
+      "caption": "成功后入口只返回顾客该看到的单号和金额，不把进货价或内部标记一起给前端。",
+      "speech": "成功后入口只返回顾客该看到的单号和金额，不把进货价或内部标记一起给前端。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 13,
+      "scene": 1,
+      "beat": 6,
+      "caption": "原例规则冲突会返回四百二十二，库存不足可另有冲突结果。",
+      "speech": "原例规则冲突会返回四百二十二，库存不足可另有冲突结果。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 14,
+      "scene": 1,
+      "beat": 7,
+      "caption": "不同系统具体号码可以约定，但“输入读不懂”和“读懂了、交易不允许”不能混成一个笼统故障。",
+      "speech": "不同系统具体号码可以约定，但输入读不懂和读懂了、交易不允许不能混成一个笼统故障。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        },
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 15,
+      "scene": 2,
+      "beat": 0,
+      "caption": "顾客提交的是商品和件数，不是数据库里完整的一条订单。",
+      "speech": "顾客提交的是商品和件数，不是数据库里完整的一条订单。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "件数",
+          "phones": "ㄐ 言 4 ㄕ ㄨ 4"
+        },
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 16,
+      "scene": 2,
+      "beat": 1,
+      "caption": "对外接收资料、返回资料各有约定，常看到 DTO 这个缩写，说的就是传递数据用的对象。",
+      "speech": "对外接收资料、返回资料各有约定，常看到 D T O 这个缩写，说的就是传递数据用的对象。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "传递",
+          "phones": "ㄔ 万 2 ㄉ ㄧ 4"
+        },
+        {
+          "word": "数据",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 17,
+      "scene": 2,
+      "beat": 2,
+      "caption": "内部命令可以把手机字段名翻成清楚的业务意思。",
+      "speech": "内部命令可以把手机字段名翻成清楚的业务意思。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 18,
+      "scene": 2,
+      "beat": 3,
+      "caption": "若一开始只有一个入口，临时少一层也无妨；",
+      "speech": "若一开始只有一个入口，临时少一层也无妨；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 19,
+      "scene": 2,
+      "beat": 3,
+      "caption": "有第二个入口要复用，再抽出来。",
+      "speech": "有第二个入口要复用，再抽出来。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 20,
+      "scene": 2,
+      "beat": 4,
+      "caption": "千万别图省事直接把整份业务订单丢给顾客。",
+      "speech": "千万别图省事直接把整份业务订单丢给顾客。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 21,
+      "scene": 2,
+      "beat": 5,
+      "caption": "内部字段一改，别人页面坏了；",
+      "speech": "内部字段一改，别人页面坏了；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 22,
+      "scene": 2,
+      "beat": 5,
+      "caption": "更糟的是库里的进货成本被带出去。",
+      "speech": "更糟的是库里的进货成本被带出去。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 23,
+      "scene": 2,
+      "beat": 6,
+      "caption": "合约就是明确哪些内容对外负责，哪些不负责。",
+      "speech": "合约就是明确哪些内容对外负责，哪些不负责。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 24,
+      "scene": 3,
+      "beat": 0,
+      "caption": "把示例当成验收账。",
+      "speech": "把示例当成验收账。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 25,
+      "scene": 3,
+      "beat": 1,
+      "caption": "开始有一百支笔、一只马克杯。",
+      "speech": "开始有一百支笔、一只马克杯。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 26,
+      "scene": 3,
+      "beat": 2,
+      "caption": "下单要两支笔、五只杯，第一步很顺利，库存暂时变九十八。",
+      "speech": "下单要两支笔、五只杯，第一步很顺利，库存暂时变九十八。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 27,
+      "scene": 3,
+      "beat": 3,
+      "caption": "第二步发现杯只有一只。",
+      "speech": "第二步发现杯只有一只。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 28,
+      "scene": 3,
+      "beat": 4,
+      "caption": "若每项库存一扣就自己提交，到第二件报错时，两支笔早少了。",
+      "speech": "若每项库存一扣就自己提交，到第二件报错时，两支笔早少了。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 29,
+      "scene": 3,
+      "beat": 5,
+      "caption": "反过来，若从显示页面起就开事务，等回复、等短信都占着资源。",
+      "speech": "反过来，若从显示页面起就开事务，等回复、等短信都占着资源。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 30,
+      "scene": 3,
+      "beat": 6,
+      "caption": "适合的边界是一次业务用例，把扣两类库存和保存同一张订单包起来。",
+      "speech": "适合的边界是一次业务用例，把扣两类库存和保存同一张订单包起来。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 31,
+      "scene": 3,
+      "beat": 7,
+      "caption": "任一环节失败，所有未提交变更一起撤回。",
+      "speech": "任一环节失败，所有未提交变更一起撤回。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 32,
+      "scene": 3,
+      "beat": 8,
+      "caption": "最后查笔仍一百，查不到新订单，这才说明事务真的生效。",
+      "speech": "最后查笔仍一百，查不到新订单，这才说明事务真的生效。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 33,
+      "scene": 4,
+      "beat": 0,
+      "caption": "有的框架靠外面一层代理启动事务。",
+      "speech": "有的框架靠外面一层代理启动事务。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 34,
+      "scene": 4,
+      "beat": 1,
+      "caption": "类里的方法直接叫同一个类的另一个方法，可能绕过外层代理。",
+      "speech": "类里的方法直接叫同一个类的另一个方法，可能绕过外层代理。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 35,
+      "scene": 4,
+      "beat": 2,
+      "caption": "这时标签虽然在，真正启动事务的那一步却没走到。",
+      "speech": "这时标签虽然在，真正启动事务的那一步却没走到。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 36,
+      "scene": 4,
+      "beat": 3,
+      "caption": "错误被程序自己截住不往外报告，框架也可能把步骤当成功。",
+      "speech": "错误被程序自己截住不往外报告，框架也可能把步骤当成功。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 37,
+      "scene": 4,
+      "beat": 4,
+      "caption": "哪些错误会触发回滚要看实际配置，不是把“事务”写在设计图上就万事大吉。",
+      "speech": "哪些错误会触发回滚要看实际配置，不是把事务写在设计图上就万事大吉。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 38,
+      "scene": 4,
+      "beat": 5,
+      "caption": "换成一笔必定在第二件失败的测试单，查询真实库存和订单。",
+      "speech": "换成一笔必定在第二件失败的测试单，查询真实库存和订单。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 39,
+      "scene": 4,
+      "beat": 6,
+      "caption": "远程短信和物流通知另作可靠待办，不能让数据库事务一直占着位置等电话。",
+      "speech": "远程短信和物流通知另作可靠待办，不能让数据库事务一直占着位置等电话。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 40,
+      "scene": 5,
+      "beat": 0,
+      "caption": "如果规定整袋卖，表上写两袋半，连一次有效的申请都还没形成。",
+      "speech": "如果规定整袋卖，表上写两袋半，连一次有效的申请都还没形成。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 41,
+      "scene": 5,
+      "beat": 1,
+      "caption": "入口可直接在那一格指出问题，不必等数据库查完再让顾客重填。",
+      "speech": "入口可直接在那一格指出问题，不必等数据库查完再让顾客重填。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "重填",
+          "phones": "ㄔ 中 2 ㄊ 言 2"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        },
+        {
+          "word": "重填",
+          "phones": "ㄔ 中 2 ㄊ 言 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 42,
+      "scene": 5,
+      "beat": 2,
+      "caption": "换成两行各六十袋，每格都能读懂，只是合在一笔超过限额。",
+      "speech": "换成两行各六十袋，每格都能读懂，只是合在一笔超过限额。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "两行",
+          "phones": "ㄌ 阳 3 ㄏ ㄤ 2"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "两行",
+          "phones": "ㄌ 阳 3 ㄏ ㄤ 2"
+        },
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 43,
+      "scene": 5,
+      "beat": 3,
+      "caption": "若客服只说“字段格式错”，顾客会来回改标点，却找不到真正症结。",
+      "speech": "若客服只说字段格式错，顾客会来回改标点，却找不到真正症结。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "症结",
+          "phones": "ㄓ ㄥ 1 ㄐ ㄝ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 44,
+      "scene": 5,
+      "beat": 4,
+      "caption": "再换成纸上数量合法，拣货时刚好卖光。",
+      "speech": "再换成纸上数量合法，拣货时刚好卖光。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数量",
+          "phones": "ㄕ ㄨ 4 ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 45,
+      "scene": 5,
+      "beat": 5,
+      "caption": "此时要说明暂时没货，不该劝人再发同一张表，更不能把前一步扣掉的东西留在账上。",
+      "speech": "此时要说明暂时没货，不该劝人再发同一张表，更不能把前一步扣掉的东西留在账上。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 46,
+      "scene": 5,
+      "beat": 6,
+      "caption": "拿三张退单分别找能说明原因的人：表单说字段，订单说规矩，库存说事实。",
+      "speech": "拿三张退单分别找能说明原因的人：表单说字段，订单说规矩，库存说事实。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 47,
+      "scene": 5,
+      "beat": 7,
+      "caption": "来自哪一层不是技术面子问题，决定了顾客下一步到底该改什么。",
+      "speech": "来自哪一层不是技术面子问题，决定了顾客下一步到底该改什么。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 48,
+      "scene": 5,
+      "beat": 8,
+      "caption": "客服再回查原单号，能告诉顾客这张没成单，不会随后又莫名扣货。",
+      "speech": "客服再回查原单号，能告诉顾客这张没成单，不会随后又莫名扣货。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 49,
+      "scene": 6,
+      "beat": 0,
+      "caption": "一种写法把订单当一袋数据，所有判断由长长的服务流程负责。",
+      "speech": "一种写法把订单当一袋数据，所有判断由长长的服务流程负责。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4"
+        },
+        {
+          "word": "长长",
+          "phones": "ㄔ ㄤ 2 ㄔ ㄤ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 50,
+      "scene": 6,
+      "beat": 1,
+      "caption": "小工具只有一个入口、几乎都是存取，这不一定有问题。",
+      "speech": "小工具只有一个入口、几乎都是存取，这不一定有问题。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 51,
+      "scene": 6,
+      "beat": 2,
+      "caption": "若谁都能把总额设成负数，或者同一条规则复制到两个入口，光靠每位开发记得检查就不稳。",
+      "speech": "若谁都能把总额设成负数，或者同一条规则复制到两个入口，光靠每位开发记得检查就不稳。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "负数",
+          "phones": "ㄈ ㄨ 4 ㄕ ㄨ 4"
+        },
+        {
+          "word": "记得",
+          "phones": "ㄐ ㄧ 4 ㄉ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 52,
+      "scene": 6,
+      "beat": 3,
+      "caption": "让对象只暴露“付款”“取消”这类动作，比出租任意改字段的钥匙更可靠。",
+      "speech": "让对象只暴露付款取消这类动作，比出租任意改字段的钥匙更可靠。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 53,
+      "scene": 6,
+      "beat": 4,
+      "caption": "把刚才两个六十的例子交给订单对象，不启动网页也应拒绝。",
+      "speech": "把刚才两个六十的例子交给订单对象，不启动网页也应拒绝。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "应",
+          "phones": "应 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 54,
+      "scene": 6,
+      "beat": 5,
+      "caption": "再把笔和杯子的订单交给真实存储，核实库存真的能恢复。",
+      "speech": "再把笔和杯子的订单交给真实存储，核实库存真的能恢复。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "cue": 55,
+      "scene": 6,
+      "beat": 6,
+      "caption": "前者证明规矩，后者证明交接，不能互相冒充。",
+      "speech": "前者证明规矩，后者证明交接，不能互相冒充。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    }
+  ]
+}

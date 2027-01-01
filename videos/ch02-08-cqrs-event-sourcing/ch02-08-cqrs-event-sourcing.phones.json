@@ -1,0 +1,1124 @@
+{
+  "id": "ch02-08-cqrs-event-sourcing",
+  "schema": 1,
+  "all_cues": 73,
+  "model_sha256": "6ea79a9e7384721688b715d0fd4075a057559ca98e82b17760ead993918c777c",
+  "actual_oov_words_or_characters": 0,
+  "all_expected_han_covered": true,
+  "contextual_token_matches": 5,
+  "human_listened": false,
+  "cues": [
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 1,
+      "scene": 0,
+      "beat": 0,
+      "caption": "顾客问能否给这单付款，收款台必须检查当前状态，不能让已经取消的单再收一遍钱。",
+      "speech": "顾客问能否给这单付款，收款台必须检查当前状态，不能让已经取消的单再收一遍钱。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 2,
+      "scene": 0,
+      "beat": 1,
+      "caption": "这个动作会改变系统。",
+      "speech": "这个动作会改变系统。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 3,
+      "scene": 0,
+      "beat": 2,
+      "caption": "客服的题不一样。",
+      "speech": "客服的题不一样。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 4,
+      "scene": 0,
+      "beat": 3,
+      "caption": "屏幕只写“已取消”，客户却有付款回执。",
+      "speech": "屏幕只写已取消，客户却有付款回执。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 5,
+      "scene": 0,
+      "beat": 4,
+      "caption": "要查的是先后顺序，而不是再执行一次取消。",
+      "speech": "要查的是先后顺序，而不是再执行一次取消。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "执行",
+          "phones": "ㄓ 十 2 ㄒ 应 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 6,
+      "scene": 0,
+      "beat": 5,
+      "caption": "分析师想知道平时从下单到付款要几分钟。",
+      "speech": "分析师想知道平时从下单到付款要几分钟。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 7,
+      "scene": 0,
+      "beat": 6,
+      "caption": "若每次改状态都覆盖上一次、又没留时间，最后那一个词根本答不了。",
+      "speech": "若每次改状态都覆盖上一次、又没留时间，最后那一个词根本答不了。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 8,
+      "scene": 1,
+      "beat": 0,
+      "caption": "下单、付款、取消，这些改变事实的请求叫命令。",
+      "speech": "下单、付款、取消，这些改变事实的请求叫命令。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 9,
+      "scene": 1,
+      "beat": 1,
+      "caption": "写的一侧负责保证规矩，在不允许的状态拒绝它。",
+      "speech": "写的一侧负责保证规矩，在不允许的状态拒绝它。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 10,
+      "scene": 1,
+      "beat": 2,
+      "caption": "搜索订单、看每小区销量是查询，不应顺手改货量。",
+      "speech": "搜索订单、看每小区销量是查询，不应顺手改货量。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "销量",
+          "phones": "ㄒ 要 1 ㄌ 阳 4"
+        },
+        {
+          "word": "应",
+          "phones": "应 1"
+        },
+        {
+          "word": "量",
+          "phones": "ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 11,
+      "scene": 1,
+      "beat": 3,
+      "caption": "查询侧可以专门摆一张好读的订单列表，少临时拼很多张表。",
+      "speech": "查询侧可以专门摆一张好读的订单列表，少临时拼很多张表。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 12,
+      "scene": 1,
+      "beat": 4,
+      "caption": "这叫命令与查询职责分离，缩写屏幕写作 CQRS。",
+      "speech": "这叫命令与查询职责分离，缩写屏幕写作 C Q R S。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 13,
+      "scene": 1,
+      "beat": 5,
+      "caption": "重点是使用的模型不同，不一定立刻分两个数据库，更不等于把同一张表复制到从库。",
+      "speech": "重点是使用的模型不同，不一定立刻分两个数据库，更不等于把同一张表复制到从库。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重点",
+          "phones": "ㄓ 中 4 ㄉ 言 3"
+        },
+        {
+          "word": "模型",
+          "phones": "ㄇ ㄛ 2 ㄒ 应 2"
+        },
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 14,
+      "scene": 1,
+      "beat": 6,
+      "caption": "只把写入和读取的模型分开，也可以继续普通地存当前订单，不要求保留全部历史事件。",
+      "speech": "只把写入和读取的模型分开，也可以继续普通地存当前订单，不要求保留全部历史事件。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        },
+        {
+          "word": "模型",
+          "phones": "ㄇ ㄛ 2 ㄒ 应 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 15,
+      "scene": 2,
+      "beat": 0,
+      "caption": "再换一种记法。",
+      "speech": "再换一种记法。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 16,
+      "scene": 2,
+      "beat": 1,
+      "caption": "不是只把订单那一格改成已付，而是在它的流水末尾添“付款已确认”。",
+      "speech": "不是只把订单那一格改成已付，而是在它的流水末尾添付款已确认。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 17,
+      "scene": 2,
+      "beat": 2,
+      "caption": "后面真的发生取消，就另添一条。",
+      "speech": "后面真的发生取消，就另添一条。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 18,
+      "scene": 2,
+      "beat": 3,
+      "caption": "这叫事件溯源：这些按序记录的业务事实才是依据。",
+      "speech": "这叫事件溯源：这些按序记录的业务事实才是依据。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 19,
+      "scene": 2,
+      "beat": 4,
+      "caption": "要知道现在是什么状态，就照顺序把它们套一遍；",
+      "speech": "要知道现在是什么状态，就照顺序把它们套一遍；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 20,
+      "scene": 2,
+      "beat": 4,
+      "caption": "要看昨天，只读到昨天那一条。",
+      "speech": "要看昨天，只读到昨天那一条。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 21,
+      "scene": 2,
+      "beat": 5,
+      "caption": "错了也不是偷擦旧记录。",
+      "speech": "错了也不是偷擦旧记录。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 22,
+      "scene": 2,
+      "beat": 6,
+      "caption": "记录一笔有业务含义的更正，保留当时发生过什么。",
+      "speech": "记录一笔有业务含义的更正，保留当时发生过什么。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 23,
+      "scene": 2,
+      "beat": 7,
+      "caption": "普通审计日志可以辅助排查，却未必足以重新还原状态。",
+      "speech": "普通审计日志可以辅助排查，却未必足以重新还原状态。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重新",
+          "phones": "ㄔ 中 2 ㄒ 阴 1"
+        },
+        {
+          "word": "还原",
+          "phones": "ㄏ 万 2 元 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 24,
+      "scene": 2,
+      "beat": 8,
+      "caption": "现在给分析师两条时间，他能算等待时间了。",
+      "speech": "现在给分析师两条时间，他能算等待时间了。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 25,
+      "scene": 2,
+      "beat": 9,
+      "caption": "要是“付款”其实只是“发起付款”，算出的就不是成交等待，请先对齐业务词义。",
+      "speech": "要是付款其实只是发起付款，算出的就不是成交等待，请先对齐业务词义。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 26,
+      "scene": 3,
+      "beat": 0,
+      "caption": "写入时先读这笔单的历史，还原到当前状态。",
+      "speech": "写入时先读这笔单的历史，还原到当前状态。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        },
+        {
+          "word": "还原",
+          "phones": "ㄏ 万 2 元 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 27,
+      "scene": 3,
+      "beat": 1,
+      "caption": "检查“是否允许付款”的是今天的用例，不是重新审批昨天的每个行为。",
+      "speech": "检查是否允许付款的是今天的用例，不是重新审批昨天的每个行为。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重新",
+          "phones": "ㄔ 中 2 ㄒ 阴 1"
+        },
+        {
+          "word": "行为",
+          "phones": "ㄒ 应 2 为 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 28,
+      "scene": 3,
+      "beat": 2,
+      "caption": "客服打开页面时订单是第一版，准备取消。",
+      "speech": "客服打开页面时订单是第一版，准备取消。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 29,
+      "scene": 3,
+      "beat": 3,
+      "caption": "此时顾客已经付款，服务新增第二条事件，订单来到第二版。",
+      "speech": "此时顾客已经付款，服务新增第二条事件，订单来到第二版。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 30,
+      "scene": 3,
+      "beat": 4,
+      "caption": "客服提交时要带“我看到的是第一版”。",
+      "speech": "客服提交时要带我看到的是第一版。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 31,
+      "scene": 3,
+      "beat": 5,
+      "caption": "存储发现已经有第二版，就拒绝这次基于旧信息的操作，请客服重新核对。",
+      "speech": "存储发现已经有第二版，就拒绝这次基于旧信息的操作，请客服重新核对。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重新",
+          "phones": "ㄔ 中 2 ㄒ 阴 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 32,
+      "scene": 3,
+      "beat": 6,
+      "caption": "这叫乐观并发检查。",
+      "speech": "这叫乐观并发检查。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "乐观",
+          "phones": "ㄌ ㄜ 4 ㄍ 万 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 33,
+      "scene": 3,
+      "beat": 7,
+      "caption": "不是不许两人同时看，是不让后来的旧判断悄悄覆盖已经发生的事实。",
+      "speech": "不是不许两人同时看，是不让后来的旧判断悄悄覆盖已经发生的事实。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 34,
+      "scene": 4,
+      "beat": 0,
+      "caption": "后台有个整理员，读事件流水，把各单最后的状态做成列表，把金额做成销售统计。",
+      "speech": "后台有个整理员，读事件流水，把各单最后的状态做成列表，把金额做成销售统计。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 35,
+      "scene": 4,
+      "beat": 1,
+      "caption": "这种从流水算出视图的过程叫投影。",
+      "speech": "这种从流水算出视图的过程叫投影。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 36,
+      "scene": 4,
+      "beat": 2,
+      "caption": "原例故意让整理员慢两秒。",
+      "speech": "原例故意让整理员慢两秒。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 37,
+      "scene": 4,
+      "beat": 3,
+      "caption": "下单已经成功，马上查查询侧却显示找不到；",
+      "speech": "下单已经成功，马上查查询侧却显示找不到；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 38,
+      "scene": 4,
+      "beat": 3,
+      "caption": "两秒后再查就出现了，这不等于刚才没买成。",
+      "speech": "两秒后再查就出现了，这不等于刚才没买成。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 39,
+      "scene": 4,
+      "beat": 4,
+      "caption": "收银台已经能给出新单号和成交状态；",
+      "speech": "收银台已经能给出新单号和成交状态；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 40,
+      "scene": 4,
+      "beat": 4,
+      "caption": "列表只是晚了一步，可以提示正在更新。",
+      "speech": "列表只是晚了一步，可以提示正在更新。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 41,
+      "scene": 4,
+      "beat": 4,
+      "caption": "别因为一时查不到，就请顾客再付一遍。",
+      "speech": "别因为一时查不到，就请顾客再付一遍。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "因为",
+          "phones": "阴 1 为 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 42,
+      "scene": 4,
+      "beat": 5,
+      "caption": "若是统计公式算错，先改公式。",
+      "speech": "若是统计公式算错，先改公式。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 43,
+      "scene": 4,
+      "beat": 5,
+      "caption": "原例只清掉订单列表和销售统计，不碰九条原始事件；",
+      "speech": "原例只清掉订单列表和销售统计，不碰九条原始事件；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 44,
+      "scene": 4,
+      "beat": 5,
+      "caption": "再读一遍，核对两张表都能算回来。",
+      "speech": "再读一遍，核对两张表都能算回来。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 45,
+      "scene": 4,
+      "beat": 5,
+      "caption": "用旧公式原样重算，当然只会把错数再算一次。",
+      "speech": "用旧公式原样重算，当然只会把错数再算一次。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "重算",
+          "phones": "ㄔ 中 2 ㄙ 万 4"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "重算",
+          "phones": "ㄔ 中 2 ㄙ 万 4"
+        },
+        {
+          "word": "数",
+          "phones": "ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 46,
+      "scene": 4,
+      "beat": 6,
+      "caption": "重建时只更新视图，绝不能顺带发短信，否则两年前下单的人也会再收到通知。",
+      "speech": "重建时只更新视图，绝不能顺带发短信，否则两年前下单的人也会再收到通知。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重建",
+          "phones": "ㄔ 中 2 ㄐ 言 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 47,
+      "scene": 5,
+      "beat": 0,
+      "caption": "客服要的是一眼找出顾客的那笔订单，报表要的是周五每个小区卖了多少袋米。",
+      "speech": "客服要的是一眼找出顾客的那笔订单，报表要的是周五每个小区卖了多少袋米。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 48,
+      "scene": 5,
+      "beat": 1,
+      "caption": "这不是简单把同一张订单表抄一份：两张视图的每一条记录都代表不同的东西。",
+      "speech": "这不是简单把同一张订单表抄一份：两张视图的每一条记录都代表不同的东西。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 49,
+      "scene": 5,
+      "beat": 2,
+      "caption": "给两张表同一串创建、付款、取消事件。",
+      "speech": "给两张表同一串创建、付款、取消事件。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 50,
+      "scene": 5,
+      "beat": 3,
+      "caption": "客服的那笔状态变三次，销量表按口径加减已成交金额。",
+      "speech": "客服的那笔状态变三次，销量表按口径加减已成交金额。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "销量",
+          "phones": "ㄒ 要 1 ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 51,
+      "scene": 5,
+      "beat": 4,
+      "caption": "假如取消只作标记，统计却没减回来，两边都在运行，报表仍是错的。",
+      "speech": "假如取消只作标记，统计却没减回来，两边都在运行，报表仍是错的。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "运行",
+          "phones": "云 4 ㄒ 应 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 52,
+      "scene": 5,
+      "beat": 5,
+      "caption": "练习不用工具：把三张事件卡按时间摆好，用铅笔各算一次列表和统计。",
+      "speech": "练习不用工具：把三张事件卡按时间摆好，用铅笔各算一次列表和统计。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 53,
+      "scene": 5,
+      "beat": 6,
+      "caption": "把第三张拿走再算一次，就知道哪张表该随取消变化。",
+      "speech": "把第三张拿走再算一次，就知道哪张表该随取消变化。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 54,
+      "scene": 6,
+      "beat": 0,
+      "caption": "客服看见需要付四十元，问顾客是不是从来没买过第三袋。",
+      "speech": "客服看见需要付四十元，问顾客是不是从来没买过第三袋。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 55,
+      "scene": 6,
+      "beat": 1,
+      "caption": "只看当前那一行，答不出来；",
+      "speech": "只看当前那一行，答不出来；",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "一行",
+          "phones": "ㄧ 4 ㄏ ㄤ 2"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "一行",
+          "phones": "ㄧ 4 ㄏ ㄤ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 56,
+      "scene": 6,
+      "beat": 1,
+      "caption": "日志里碰巧有一条金额变化，也不说明旧日志一定齐全。",
+      "speech": "日志里碰巧有一条金额变化，也不说明旧日志一定齐全。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 57,
+      "scene": 6,
+      "beat": 2,
+      "caption": "假如订单就靠这本账恢复，每项变动都得可靠记下。",
+      "speech": "假如订单就靠这本账恢复，每项变动都得可靠记下。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "都得",
+          "phones": "ㄉ ㄡ 1 ㄉ ㄟ 3"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "都得",
+          "phones": "ㄉ ㄡ 1 ㄉ ㄟ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 58,
+      "scene": 6,
+      "beat": 3,
+      "caption": "哪笔单先下单、后减量，次序也不能弄反。",
+      "speech": "哪笔单先下单、后减量，次序也不能弄反。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "量",
+          "phones": "ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 59,
+      "scene": 6,
+      "beat": 4,
+      "caption": "它不是事后顺手记的调试信息。",
+      "speech": "它不是事后顺手记的调试信息。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "调试",
+          "phones": "ㄊ 要 2 ㄕ 十 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 60,
+      "scene": 6,
+      "beat": 5,
+      "caption": "现在想给客服多看一列，显示最初订了几袋。",
+      "speech": "现在想给客服多看一列，显示最初订了几袋。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 61,
+      "scene": 6,
+      "beat": 6,
+      "caption": "挑一笔既下过单又减过量的订单，重算原订件数，再对原小票。",
+      "speech": "挑一笔既下过单又减过量的订单，重算原订件数，再对原小票。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "重算",
+          "phones": "ㄔ 中 2 ㄙ 万 4"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "过量",
+          "phones": "ㄍ 我 4 ㄌ 阳 4"
+        },
+        {
+          "word": "重算",
+          "phones": "ㄔ 中 2 ㄙ 万 4"
+        },
+        {
+          "word": "件数",
+          "phones": "ㄐ 言 4 ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 62,
+      "scene": 6,
+      "beat": 7,
+      "caption": "旧记录若只有改成两袋，没有原来三袋，不能靠新图表把缺的事实猜出来。",
+      "speech": "旧记录若只有改成两袋，没有原来三袋，不能靠新图表把缺的事实猜出来。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 63,
+      "scene": 6,
+      "beat": 8,
+      "caption": "那一代资料能答什么，要和客服讲明白。",
+      "speech": "那一代资料能答什么，要和客服讲明白。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 64,
+      "scene": 7,
+      "beat": 0,
+      "caption": "通讯录只是维护当前电话，不值得为每次改号养一套事件系统。",
+      "speech": "通讯录只是维护当前电话，不值得为每次改号养一套事件系统。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "得",
+          "phones": "ㄉ ㄜ 5"
+        },
+        {
+          "word": "为",
+          "phones": "为 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 65,
+      "scene": 7,
+      "beat": 1,
+      "caption": "业务要求能重现某个时刻、按历史尝试新统计口径时，才有另一笔收益。",
+      "speech": "业务要求能重现某个时刻、按历史尝试新统计口径时，才有另一笔收益。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重现",
+          "phones": "ㄔ 中 2 ㄒ 言 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 66,
+      "scene": 7,
+      "beat": 2,
+      "caption": "只因列表慢，先试查询模型，不必同时引入事件溯源。",
+      "speech": "只因列表慢，先试查询模型，不必同时引入事件溯源。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "模型",
+          "phones": "ㄇ ㄛ 2 ㄒ 应 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 67,
+      "scene": 7,
+      "beat": 3,
+      "caption": "只因想存操作记录，也别假设自己已经能还原整笔订单。",
+      "speech": "只因想存操作记录，也别假设自己已经能还原整笔订单。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还原",
+          "phones": "ㄏ 万 2 元 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 68,
+      "scene": 7,
+      "beat": 4,
+      "caption": "若事件是根本，历史格式换代必须兼容旧事件；",
+      "speech": "若事件是根本，历史格式换代必须兼容旧事件；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 69,
+      "scene": 7,
+      "beat": 4,
+      "caption": "回放变慢可以存快照，从快照再读后续。",
+      "speech": "回放变慢可以存快照，从快照再读后续。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 70,
+      "scene": 7,
+      "beat": 5,
+      "caption": "别把必须删除的个人信息直接写进不可随意改写的流水。",
+      "speech": "别把必须删除的个人信息直接写进不可随意改写的流水。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 71,
+      "scene": 7,
+      "beat": 6,
+      "caption": "想象把现在的列表全清掉，哪些原始记录能算回相同结果？",
+      "speech": "想象把现在的列表全清掉，哪些原始记录能算回相同结果？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 72,
+      "scene": 7,
+      "beat": 7,
+      "caption": "哪些付款、发货绝不能重做？",
+      "speech": "哪些付款、发货绝不能重做？",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "重做",
+          "phones": "ㄔ 中 2 ㄗ 我 4"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "重做",
+          "phones": "ㄔ 中 2 ㄗ 我 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "cue": 73,
+      "scene": 7,
+      "beat": 8,
+      "caption": "能解释这两问，再讨论专用事件存储还是数据库中的追加表。",
+      "speech": "能解释这两问，再讨论专用事件存储还是数据库中的追加表。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "解释",
+          "phones": "ㄐ ㄝ 3 ㄕ 十 4"
+        },
+        {
+          "word": "还是",
+          "phones": "ㄏ ㄞ 2 ㄕ 十 4"
+        },
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    }
+  ]
+}

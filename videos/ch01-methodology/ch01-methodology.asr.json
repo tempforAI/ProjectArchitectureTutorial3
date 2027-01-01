@@ -1,0 +1,861 @@
+{
+  "tool": "sherpa-onnx paraformer zh small 2024-03-09",
+  "id": "ch01-methodology",
+  "screening_only": true,
+  "human_listened": false,
+  "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
+  "edits": 97,
+  "chars": 2063,
+  "raw_character_error_rate": 0.047,
+  "high_review_count": 0,
+  "cues": [
+    {
+      "cue": 1,
+      "caption": "假设我们在小区门口做买菜自提。",
+      "recognized": "假设我们在小区门口做买菜自提",
+      "chars": 14,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 2,
+      "caption": "周五开卖，宣传图上的番茄却画成了苹果。",
+      "recognized": "周五开卖宣传图上的番茄却画成了苹果",
+      "chars": 17,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 3,
+      "caption": "换张图就行。",
+      "recognized": "换张图就行",
+      "chars": 5,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 4,
+      "caption": "要是改成每个自提点都从一号开始给订单编号，事情可不一样。",
+      "recognized": "要是改成每个字体点都从一号开始给订单编号事情可不一样",
+      "chars": 26,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 5,
+      "caption": "顾客去邻居的自提点取菜，两个一号撞上了。",
+      "recognized": "顾客去邻居的自提点取菜两个一号撞上了",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 6,
+      "caption": "客服、收款记录和仓库小票也都认这个号码。",
+      "recognized": "客服收款记录和仓库小票也都认这个号码",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 7,
+      "caption": "换编号之前要先弄清谁在用它，旧订单找不找得到，出问题能不能退回去。",
+      "recognized": "换编号之前要先弄清谁再用它就订单找不找得到出问题能不能退回去",
+      "chars": 30,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 8,
+      "caption": "软件架构谈的就是这类牵一发动全身的决定，不是把所有小事都画成一张大图。",
+      "recognized": "软件架构谈的就是这类迁移发动全身的决定不是把所有小事都画成一张大图",
+      "chars": 33,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 9,
+      "caption": "让人工智能给你生成一个下单页面，很快。",
+      "recognized": "让人工智能给你生成一个下单页面很快",
+      "chars": 17,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 10,
+      "caption": "先让它列出依赖订单号的地方，才是这次值钱的问题。",
+      "recognized": "先让他列出依赖订单号的地方才是这次值钱的问题",
+      "chars": 22,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 11,
+      "caption": "开店要卖货、记账、发提货通知，三件事不必开三家公司才能办。",
+      "recognized": "开店要卖货记账发提货通知三件事不必开三家公司才能办",
+      "chars": 25,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 12,
+      "caption": "软件里，把这几件事装在一份程序里，一起换新版本，叫单体。",
+      "recognized": "软件里把这几件事装在一份程序里一起换新版本较单题",
+      "chars": 24,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 13,
+      "caption": "一份程序也能在几台机器上跑。",
+      "recognized": "一份程序也能在几台机器上跑",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 14,
+      "caption": "店里也可以约好：库存只归仓管改，客服只看回执。",
+      "recognized": "便理解可以约好库存只归仓管改客服只看回执",
+      "chars": 20,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 15,
+      "caption": "仍是一家店，职责却清楚了。",
+      "recognized": "仍是一家店职责确清楚了",
+      "chars": 11,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 16,
+      "caption": "对应的软件叫模块化单体。",
+      "recognized": "对应的软件叫模块化单体",
+      "chars": 11,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 17,
+      "caption": "模块就是一组负责同一件事的代码；",
+      "recognized": "模块就是一组负责从一建式的代码",
+      "chars": 15,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 18,
+      "caption": "模块之间按约好的方式交接。",
+      "recognized": "模块之间按约好的方式交接",
+      "chars": 12,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 19,
+      "caption": "再往外拆，订单、库存等各自能换版本、独立运行，才接近微服务。",
+      "recognized": "再问外拆订单库存等各自能换版本独立运行才接近微服务",
+      "chars": 25,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 20,
+      "caption": "交接也从程序内部走到了网络上。",
+      "recognized": "交接也从程序内不走到了网络上",
+      "chars": 14,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 21,
+      "caption": "三个人维护八套服务，光是找哪一次交接超时就可能耽误发货。",
+      "recognized": "三个人为 who 八套服务光是找哪一次交接超时就可能耽误发货",
+      "chars": 26,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 22,
+      "caption": "大团队若每次都排队上线，又会付另一笔账。",
+      "recognized": "大团队若每次都排队上线又会复另一笔账",
+      "chars": 18,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 23,
+      "caption": "所以别问哪种架构最高级。",
+      "recognized": "所以别问哪种架构最高级",
+      "chars": 11,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 24,
+      "caption": "问眼下究竟是哪笔账更贵。",
+      "recognized": "温眼下究竟是拿笔账更贵",
+      "chars": 11,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 25,
+      "caption": "团长说“晚上别卡”，我们要追问。",
+      "recognized": "馆长说晚上别卡我们要追问",
+      "chars": 12,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 26,
+      "caption": "是某个顾客要等十秒，还是同时来一百人，只能接十单？",
+      "recognized": "是某个顾客要等十秒还是同时来一百人只能接实单",
+      "chars": 22,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 27,
+      "caption": "前者是响应时间，后者是吞吐量。",
+      "recognized": "前者是响应时间后者是吞吐量",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 28,
+      "caption": "把请求按等待时间排队，排在百分之九十九位置的值，能提醒我们别只看平均数。",
+      "recognized": "把请求按等待时间排队还在百分之九十九位制的值能提醒我们别只看平均数",
+      "chars": 33,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 29,
+      "caption": "可用性问的是想买时能不能买。",
+      "recognized": "可用性问的是想买时能不能买",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 30,
+      "caption": "全年按时间算，百分之九十九点九的可用率，仍容得下大约九个小时停摆。",
+      "recognized": "全年按时间算百分之九十九点九的可用率仍茸地下大约九个小时停摆",
+      "chars": 30,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 31,
+      "caption": "可扩展性问的是客人翻十倍怎么办。",
+      "recognized": "可扩展性问的是客人翻十倍怎么办",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 32,
+      "caption": "买一台更大的机器跟多开几个接单窗口不同，后者要能共享可靠的订单记录。",
+      "recognized": "卖一台更大的机器跟多开几个接单窗口不同后者要能共享可靠的订单记录",
+      "chars": 32,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 33,
+      "caption": "再看可维护性：改配送费会不会让收款也变错？",
+      "recognized": "再看可维护性该配送费会不会让收款也变错",
+      "chars": 19,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 34,
+      "caption": "安全性：甲团长能不能看到乙小区顾客的电话？",
+      "recognized": "安全性甲团长能不能看到乙小区顾客的电话",
+      "chars": 19,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 35,
+      "caption": "也要计算人力成本。",
+      "recognized": "也要计算人力成本",
+      "chars": 8,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 36,
+      "caption": "多开一个夜里会报警的服务，白天开发的人就得有交接和值班的时间。",
+      "recognized": "多开一个夜里会报警的服务白天开发的人就得有交接和值班的实践",
+      "chars": 29,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 37,
+      "caption": "多放一份库存副本可以读得快，两份数字也就可能暂时不同。",
+      "recognized": "多放一份库存副本可以读得快两份数字也就可能暂时不同",
+      "chars": 25,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 38,
+      "caption": "不能把六项都写“最好”；",
+      "recognized": "不能把六项都写最好",
+      "chars": 9,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 39,
+      "caption": "先说哪两项绝不能丢。",
+      "recognized": "先说拿两项绝不能丢",
+      "chars": 9,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 40,
+      "caption": "试点只在一个城市，四个人做后端，两个月要交到顾客手里。",
+      "recognized": "试点只在一个城市四个人做后端两个月要交到顾客手里",
+      "chars": 24,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 41,
+      "caption": "大家连自提时间怎么改还没谈定。",
+      "recognized": "大家连字提时间怎么改还没谈定",
+      "chars": 14,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 42,
+      "caption": "眼下最大的风险，可能不是机器不够，是货架、支付、售后三头都在变，到日子还没开过张。",
+      "recognized": "面下最大的风险可能不是机器不够是货架支付售后三头都在变到日子还没开过张",
+      "chars": 35,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 43,
+      "caption": "生意起来后，再看晚高峰是看商品的人多，还是写订单占时间。",
+      "recognized": "生意起来后在看晚高峰室看商品的人多还是写定单战时间",
+      "chars": 25,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 44,
+      "caption": "两种慢法的解法不一样。",
+      "recognized": "两种慢法的卸法不一样",
+      "chars": 10,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 45,
+      "caption": "人多了也别只看团队有多少人。",
+      "recognized": "人多了也别只看团队有多少人",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 46,
+      "caption": "看看三个组改三个不同功能，是否每周发布都要等另两个组点头。",
+      "recognized": "看看三个组改三个不同功能是否每周发布都要等令两个组点头",
+      "chars": 27,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 47,
+      "caption": "团队的交接关系常会长进软件里，这个现象叫康威定律。",
+      "recognized": "团队的交接关系常会长进软建立这个现象叫康威定律",
+      "chars": 23,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 48,
+      "caption": "大家本来就在同一张桌上，硬拆成几个窗口只会增加传话。",
+      "recognized": "大家本来就在同一张桌上应拆成几个窗口只会增加传话",
+      "chars": 24,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 49,
+      "caption": "反过来，退款和仓配已经由不同团队各自值班、各有版本，独立交付就可能真的值回成本。",
+      "recognized": "反过来退款和仓配已经由不同团队各自值班各由版本独立交付就可能真的值回成本",
+      "chars": 36,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 50,
+      "caption": "产品经理估计，试点每天两万人来逛。",
+      "recognized": "产品经理估计是点每天两万人来逛",
+      "chars": 15,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 51,
+      "caption": "一个人看列表、看详情、加购物车，一天大约发五十次请求。",
+      "recognized": "一个人看列表看详情加购物车一天大约发五十次请球",
+      "chars": 23,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 52,
+      "caption": "注意这是请求数，不是成交单数。",
+      "recognized": "注意这是请求数不是成交单数",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 53,
+      "caption": "两万乘五十，就是一天约一百万次请求。",
+      "recognized": "两万乘五十就是一天约一百万次请求",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 54,
+      "caption": "一天八万六千四百秒。",
+      "recognized": "一天八万六千四百秒",
+      "chars": 9,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 55,
+      "caption": "把一百万摊开，平均每秒大约十二次。",
+      "recognized": "把一百万摊开平均每秒大约十二次",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 56,
+      "caption": "可没人半夜三点也按平均速度买菜。",
+      "recognized": "可没人半夜三点也按平均速度买菜",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 57,
+      "caption": "如果峰值是平均的五倍，大约每秒五十八次。",
+      "recognized": "如果峰值是平均的五倍大约每秒五十八次",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 58,
+      "caption": "晚八点集中抢购，我们先按十倍算，就接近一百一十六次。",
+      "recognized": "万八点集中抢购我们先按十倍算就接近一百一十六次",
+      "chars": 23,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 59,
+      "caption": "一年后真有五十万日活，照同样的假设才是每秒约两千九百次。",
+      "recognized": "一年后真有五十万日火照同样的假设还是每秒约两千九百次",
+      "chars": 26,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 60,
+      "caption": "“真有”和“同样”都是假设。",
+      "recognized": "真有何同样都是假设",
+      "chars": 9,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 61,
+      "caption": "这笔算术不能证明哪台机器扛得住。",
+      "recognized": "这笔算术不能证明哪台机器扛得住",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 62,
+      "caption": "请开发把读菜单、扣库存的真实比例放进压力测试，记录排队时间和出错数。",
+      "recognized": "庆开发把读菜单扣库存的真实比例放进压力测试记录排队时间和出错数",
+      "chars": 31,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 63,
+      "caption": "数据分析师还能帮一个忙：看开售后第一秒，而不只是那一整小时。",
+      "recognized": "数据分析师还能帮一个忙看开售后第一秒而不只是那一整小时",
+      "chars": 27,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 64,
+      "caption": "平均看起来很轻，队伍可能全挤在第一秒。",
+      "recognized": "平均看起来很轻队伍可能全挤在第一秒",
+      "chars": 17,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 65,
+      "caption": "系统整体怎么放，主要看哪几组人必须独立上线，哪块特别忙，哪块坏了不能连累下单。",
+      "recognized": "系统整体怎么放主要看哪几组人必须独立上线那块特别忙那块坏了不能连累下单",
+      "chars": 35,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 66,
+      "caption": "一个模块里面怎么写，看的是变化。",
+      "recognized": "一个模块里面怎么写看的是变化",
+      "chars": 14,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 67,
+      "caption": "团长名单半年加个字段，很简单；",
+      "recognized": "团长名单半年加个字段很简单",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 68,
+      "caption": "优惠券每周换算法，是另一种活。",
+      "recognized": "优惠券每周换算法是另一种活",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 69,
+      "caption": "下单要过好几道检查，可以把检查顺序写清；",
+      "recognized": "下单要过好几道检查可以把检查顺序写清",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 70,
+      "caption": "从待付到已付再到已取，不许乱跳，就列出允许的状态变化。",
+      "recognized": "从代付到已负再到已取不许乱跳就列出允许的状态变化",
+      "chars": 24,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 71,
+      "caption": "有许多业务名词容易混淆，才值得和财务、团长一起用它们来组织代码。",
+      "recognized": "有许多业务名词容易混淆才值得和财务团长一起用他们来组织代码",
+      "chars": 29,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 72,
+      "caption": "别为了三个判断就引进一堆新名字。",
+      "recognized": "别为了三个判断就引进一堆新名字",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 73,
+      "caption": "今天订单和库存可以住在同一个程序。",
+      "recognized": "今天订单和库存可以住在同一个程序",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 74,
+      "caption": "让订单通过库存约好的入口留货，不自己偷改库存表，就给以后留了接头。",
+      "recognized": "让订单通过库存约好的入口留货不自己偷改库存表就给以后留了接头",
+      "chars": 30,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 75,
+      "caption": "“留接头”和“立刻拆出去”成本不同。",
+      "recognized": "流街头和立刻拆出去成本不同",
+      "chars": 13,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 76,
+      "caption": "两个人现在就要安排五次发布，跟他们约定一条交接规矩，绝不是同一回事。",
+      "recognized": "两个人现在就要安排五次发布跟他们约定一条交接规矩绝不是同一回事",
+      "chars": 31,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 77,
+      "caption": "把刚才三个方案放在纸上。",
+      "recognized": "把刚才三个方案放在纸上",
+      "chars": 11,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 78,
+      "caption": "试点先看速度和成本，各给五份权重；",
+      "recognized": "试点先看速度和成本各给五份权重",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 79,
+      "caption": "性能、可用和安全各给三份，今后扩展给一份。",
+      "recognized": "性能可用和安全各给三份今后扩展给一份",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 80,
+      "caption": "按每项指标给方案打一到五分。",
+      "recognized": "安美项指标给方案打一到五分",
+      "chars": 13,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 81,
+      "caption": "再把分数乘以这项指标的权重，最后加总。",
+      "recognized": "灾霸分数称以这项指标的权重最后加总",
+      "chars": 17,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 82,
+      "caption": "眼前能快上又省人的选择，总分自然更高。",
+      "recognized": "便钱能快上又省人的选择总分自然更高",
+      "chars": 17,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 83,
+      "caption": "用原例的那组判断，普通单体八十五分，模块化单体八十二分。",
+      "recognized": "用原例的那组判断不通单体八十五分模块化单体八十二分",
+      "chars": 25,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 84,
+      "caption": "差三分可不是测量出的真理。",
+      "recognized": "差三分可不是测量出的真理",
+      "chars": 12,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 85,
+      "caption": "微服务六十一分，低分的理由是四个人短期要照看太多份程序，不是微服务天生慢。",
+      "recognized": "微服务六十亿分一分的理由是四个人短期要照看太多份程序不是微服务天生慢",
+      "chars": 34,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 86,
+      "caption": "现在只改一件事：假如第二个城市已签约，把扩展的重要性从一提高到三。",
+      "recognized": "现在只改一件事加如第二个城市已签约大扩展的重要性从一提高到三",
+      "chars": 30,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 87,
+      "caption": "两种单体的名次就反过来了。",
+      "recognized": "两种单体的名次就反过来了",
+      "chars": 12,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 88,
+      "caption": "这叫敏感性分析。",
+      "recognized": "这叫名感性分析",
+      "chars": 7,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 89,
+      "caption": "不是为了把喜欢的方案算成第一，而是替团队找到真正该查的事：扩张消息有多可靠？",
+      "recognized": "不是为了把喜欢的方案算成第一而是替团队找到真正该查的事破张消息有多可靠",
+      "chars": 35,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 90,
+      "caption": "最终这个团队选了模块化单体。",
+      "recognized": "最终这个团队选了模块化单体",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 91,
+      "caption": "代价是写代码时多守一条边界，所得是现在一起上线，以后不必四处找库存逻辑。",
+      "recognized": "代驾是携带码时多手一条边界躲的是现在一起上线以后不必四处找库存逻辑",
+      "chars": 33,
+      "edits": 6,
+      "review": false
+    },
+    {
+      "cue": 92,
+      "caption": "写一页架构决策记录，英文简称可写在文档标题上。",
+      "recognized": "写一页架构决策记录英文简称可写在文档标题上",
+      "chars": 21,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 93,
+      "caption": "内容只要别人读得懂：当时是谁，为哪种生意做了什么决定？",
+      "recognized": "内容只要别人读得懂当时是谁为哪种生意做了什么决定",
+      "chars": 24,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 94,
+      "caption": "列两个没选的方案，写清代价。",
+      "recognized": "列两个没选的方案谢清代驾",
+      "chars": 12,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 95,
+      "caption": "不选微服务，是现在没人值这么多班，不是保证今后永远不选。",
+      "recognized": "不选微服务是现在没人值这么多版不是保证今后永远不选",
+      "chars": 25,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 96,
+      "caption": "选了一份程序，就承认一起发布的代价。",
+      "recognized": "选了一份程序就承认一起发布的代价",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 97,
+      "caption": "把热销商品数据临时存一份虽然快，也要说明显示旧价时怎么办。",
+      "recognized": "大热销商品数据临时存一份虽然快也要说明显示旧驾驶怎么办",
+      "chars": 27,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 98,
+      "caption": "约定复查信号。",
+      "recognized": "约定复查信号",
+      "chars": 6,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 99,
+      "caption": "比如晚高峰订单明显变慢，先看时间到底花在发短信还是改库存，再决定是否把通知挪到后台。",
+      "recognized": "比如晚高峰订单明显变慢先看时间到底花再发短信还是改库存再决定是否把通知挪到后台",
+      "chars": 39,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 100,
+      "caption": "不要因为别家用了新工具、同事想练手，或担心遥远的一亿用户，就让今天的试点承担这笔成本。",
+      "recognized": "不要因为别家用了新工具同事想练手或担心遥远的 ie 用户就让今天的试点承担这笔成本",
+      "chars": 39,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 101,
+      "caption": "最后留个练习：公司八百人，一人每天查五次请假单。",
+      "recognized": "最后留个练习公司八百人一人每天查五次请假单",
+      "chars": 21,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 102,
+      "caption": "哪怕峰值按平均十倍估，也只有每秒约半次。",
+      "recognized": "那帕峰值按平均十倍股也只有每秒约半次",
+      "chars": 18,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 103,
+      "caption": "单凭这个量该不该立刻加缓存？",
+      "recognized": "单凭这个量该不该立刻加缓存",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 104,
+      "caption": "不该。",
+      "recognized": "不该",
+      "chars": 2,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 105,
+      "caption": "先查有没有慢记录。",
+      "recognized": "先查有没有慢记录",
+      "chars": 8,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 106,
+      "caption": "如果假设错了，把新证据写进下一份决定，旧记录留下。",
+      "recognized": "如果假设错了二新证据写尽下一份决定就记录留下",
+      "chars": 22,
+      "edits": 3,
+      "review": false
+    }
+  ]
+}

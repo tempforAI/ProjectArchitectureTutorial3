@@ -1,0 +1,549 @@
+{
+  "tool": "sherpa-onnx paraformer zh small 2024-03-09",
+  "id": "ch02-03-modular-monolith",
+  "screening_only": true,
+  "human_listened": false,
+  "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
+  "edits": 85,
+  "chars": 1378,
+  "raw_character_error_rate": 0.0617,
+  "high_review_count": 0,
+  "cues": [
+    {
+      "cue": 1,
+      "caption": "团购做了一年，开发说要把库存单独改一改。",
+      "recognized": "团购做了一年开发说要把库存单独改一改",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 2,
+      "caption": "可一查才发现，好多地方自己拿库存表扣数字，谁也说不清当初为什么。",
+      "recognized": "可医查才发现好多地方自己拿库臀表扣数字谁也说不清当初为什么",
+      "chars": 29,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 3,
+      "caption": "哪怕文件按入口、业务、数据分成三层，只要订单仍能直接改别人的表，也拦不住这种纠缠。",
+      "recognized": "那 pa 文件按入口业务数据分成三层只要订单仍能直接改别人的表也拦不住这种纠缠",
+      "chars": 36,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 4,
+      "caption": "先不开第二家店。",
+      "recognized": "先不开第二家店",
+      "chars": 7,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 5,
+      "caption": "把商品目录、库存、订单、通知按业务分出窗口，四个窗口合起来仍只发一个版本。",
+      "recognized": "把商品目录库存订单通知按页五分出窗口四个窗口合起来仍只发一个版本",
+      "chars": 32,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 6,
+      "caption": "这就是模块化单体。",
+      "recognized": "这就是模块化单体",
+      "chars": 8,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 7,
+      "caption": "顾客选了两袋米，订单先请目录报价，再请库存留货。",
+      "recognized": "顾客选了两袋米订单先请目录报价再请库存留货",
+      "chars": 21,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 8,
+      "caption": "它关心的是这两袋有没有留住，不需要知道仓管怎样摆货。",
+      "recognized": "他关心的是这两袋有没有留住不需要知道仓馆怎样百货",
+      "chars": 24,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 9,
+      "caption": "“替这笔订单预留两袋”是公开接口。",
+      "recognized": "t 这笔订单预流两袋式公开接口",
+      "chars": 14,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 10,
+      "caption": "仓管可以用一张表，也可以分成可用、已留两栏，订单都不用跟着重写。",
+      "recognized": "餐馆可以用一张表也可以分成可用一流两栏订单都不用跟着重写",
+      "chars": 28,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 11,
+      "caption": "接口不能含糊。",
+      "recognized": "接口不能含糊",
+      "chars": 6,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 12,
+      "caption": "留货失败要返回缺货，不能默默扣成负数，再让客服猜发生了什么。",
+      "recognized": "留或失败要返回缺火不能默默扣成负数再让客服猜发生了什么",
+      "chars": 27,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 13,
+      "caption": "给模块划一块表不是必须分成多个数据库。",
+      "recognized": "a 模块化一块表不是必须分成多个数据库",
+      "chars": 18,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 14,
+      "caption": "把表放在同一库中，但谁能改由谁定义，仍可以在同一个本地事务里做成这笔单。",
+      "recognized": "把表放在同一库中但谁能改由谁定义仍可以在同一个本地事务里做成这笔单",
+      "chars": 33,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 15,
+      "caption": "原例里团队想挪走库存，竟有二十三处查询直接把别的表跟库存表拼在一起。",
+      "recognized": "袁丽丽团队想挪走库存竟有二十三处查询直接把别的表根库存表拼在未且",
+      "chars": 32,
+      "edits": 6,
+      "review": false
+    },
+    {
+      "cue": 16,
+      "caption": "改一个字段，它们全要跟着改，连分析报表也不能漏。",
+      "recognized": "改一个字段他们全要跟着改连分析报表也不能漏",
+      "chars": 21,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 17,
+      "caption": "库存同事想把可售和预留分两栏，问了一圈，竟没人敢答应整店一起改。",
+      "recognized": "库存同事将把可售和玉留分两栏问了一圈竟没人敢答应整店一起改",
+      "chars": 29,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 18,
+      "caption": "需要报表不是要禁止取数，而是把用途讲清。",
+      "recognized": "需要报表不是要禁止取数而是把用途讲清",
+      "chars": 18,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 19,
+      "caption": "比如，库存方每天给分析师一份出入库明细，写清统计截止时间。",
+      "recognized": "比如库存方每天给分析知一份出入库明细写清桶季节值时间",
+      "chars": 26,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 20,
+      "caption": "看昨天卖多少，不需要有权修改今天架上还有几袋米。",
+      "recognized": "看昨天卖多少不需要有权修改今天架上还有几袋米",
+      "chars": 22,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 21,
+      "caption": "库存够不够，顾客正在等答案。",
+      "recognized": "库存够不够顾客正在等答案",
+      "chars": 12,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 22,
+      "caption": "订单直接调用库存公开入口，没拿到确认，就不能告诉顾客买到了。",
+      "recognized": "订单直接调用户存公开入口没拿到确认就不能告诉顾客买到了",
+      "chars": 27,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 23,
+      "caption": "短信是另一件事。",
+      "recognized": "管姓是另一件事",
+      "chars": 7,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 24,
+      "caption": "顾客下单成功以后通知团长，晚几秒没有关系。",
+      "recognized": "顾客下单成功以后通知团长玩几秒没有关系",
+      "chars": 19,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 25,
+      "caption": "订单只说“这笔订单已经建立”，不必认识每个接收方。",
+      "recognized": "订单只说这笔订单已经建立不必认识每个接收方",
+      "chars": 21,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 26,
+      "caption": "这条已经发生的事实叫事件。",
+      "recognized": "这条已经发生的事实教事件",
+      "chars": 12,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 27,
+      "caption": "今天通知模块来听，明天加积分也可以来听，订单本身不用多写一段呼叫。",
+      "recognized": "今天通知模块来听明添加积分也可以来听订单本身不用多写一段呼叫",
+      "chars": 30,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 28,
+      "caption": "但是广播这个词不等于可靠。",
+      "recognized": "但是广播这个词不等于可靠",
+      "chars": 12,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 29,
+      "caption": "若订单写好了程序马上断电，只喊过一声却没留下记录，通知仍可能永远收不到。",
+      "recognized": "若订单写好了程序马上断电只喊过医生却没留下记录通知人可能永远收不到",
+      "chars": 33,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 30,
+      "caption": "先把原子性的要求讲明白：订单、扣掉的库存、这笔订单的待发事项，要么一起留下，要么都不留。",
+      "recognized": "先把原子性的要求讲明白订单扣掉的库存这笔订单的代发事项要么一起留下要么都不留",
+      "chars": 38,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 31,
+      "caption": "用同一个数据库事务提交这三样。",
+      "recognized": "用同一个数据库事物移交这三样",
+      "chars": 14,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 32,
+      "caption": "失败时一起撤销，成功后团队可以随时查到还有哪项待办。",
+      "recognized": "失败时一起撤销成功后团队可以随时查到还有哪项代办",
+      "chars": 24,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 33,
+      "caption": "后台读登记，调用短信服务。",
+      "recognized": "后台独登记调用短信服务",
+      "chars": 11,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 34,
+      "caption": "服务商确认接单，才把这项发送任务勾为已提交。",
+      "recognized": "服务商却认接单才把这项发送任务都位已提交",
+      "chars": 20,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 35,
+      "caption": "顾客手机是不是收到，要另看送达回执。",
+      "recognized": "顾客手机是不是收到要令看送达回执",
+      "chars": 16,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 36,
+      "caption": "服务商没响应，待办留着，订单仍有效。",
+      "recognized": "服务商没响应代办留着订单仍有效",
+      "chars": 15,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 37,
+      "caption": "如果短信其实送到了，确认却丢了，再发就可能重复。",
+      "recognized": "如果短信其实送到了确认确丢了再发就可能重复",
+      "chars": 21,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 38,
+      "caption": "给每个通知一个固定编号，让接收方认出旧活，别把可靠补送说成永不重复。",
+      "recognized": "给每个通知一个固定编号让接收方认出救活别把可靠谱送说成永不重复",
+      "chars": 31,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 39,
+      "caption": "现在请团长在测试商店下一单，记住编号。",
+      "recognized": "现在请团长在测试商店下一单记住编号",
+      "chars": 17,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 40,
+      "caption": "货架少两袋，订单能找到，短信通常随后就来，这是正常路线。",
+      "recognized": "货架少两袋订单能找到短信通常随后就来这是正常路线",
+      "chars": 24,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 41,
+      "caption": "再把第二件商品设成缺货。",
+      "recognized": "再把第二件商品射成缺货",
+      "chars": 11,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 42,
+      "caption": "查第一件，数字应该没少；",
+      "recognized": "查第一件数字应该没少",
+      "chars": 10,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 43,
+      "caption": "查订单和发信待办，两边都不该有这次成交。",
+      "recognized": "查订单和发信代办量边都不该有这次成交",
+      "chars": 18,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 44,
+      "caption": "最后只让短信平台不可用。",
+      "recognized": "最后置让短信平台不可用",
+      "chars": 11,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 45,
+      "caption": "顾客应能看到订单成功；",
+      "recognized": "顾客应能看到订单成功",
+      "chars": 10,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 46,
+      "caption": "后台留下未完成的登记。",
+      "recognized": "后台留下未完成的登记",
+      "chars": 10,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 47,
+      "caption": "通讯恢复以后再查，待办才被勾掉。",
+      "recognized": "通讯恢复以后再查待办才被勾掉",
+      "chars": 14,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 48,
+      "caption": "这三次实验比看目录名更能说明边界起作用了。",
+      "recognized": "这三次实验比看目录明更能说明边界起作用了",
+      "chars": 20,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 49,
+      "caption": "失败落在哪里，谁要跟着失败，已经能单独说清。",
+      "recognized": "失败落在哪里谁要跟着失败一经能单独说清",
+      "chars": 19,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 50,
+      "caption": "库存同事把算法换掉，其他组不再跟着改代码，是模块边界的收益。",
+      "recognized": "库存同事把算法换掉其他组不再跟着改代码是模块边界的收益",
+      "chars": 27,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 51,
+      "caption": "可要让新算法真正上线，仍得把整个程序发布一遍。",
+      "recognized": "可要让新算法真正上线仍得把整个程序发布一遍",
+      "chars": 21,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 52,
+      "caption": "库存查得太猛，也还会用掉订单要用的那份资源。",
+      "recognized": "库存查的太猛也还会用调订单要用的那份资源",
+      "chars": 20,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 53,
+      "caption": "如果两边已经各守自己的表，照样在晚高峰互相拖慢，问题就不只是代码乱。",
+      "recognized": "如果两边已经各手自己的表照样在晚高峰互相拖满问题就不只是代码乱",
+      "chars": 31,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 54,
+      "caption": "反过来，一个三人小组每周一同上线，主要痛点是不同人总改错表。",
+      "recognized": "反过来一个三人小组每周一同上线主要痛点是不同人总改错表",
+      "chars": 27,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 55,
+      "caption": "先把开口和账本分清，没必要为解决这个问题，多养一套独立服务。",
+      "recognized": "先把开口和账本份请没必要为解决这个问题多样依套独立服务",
+      "chars": 27,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 56,
+      "caption": "问清楚是改一次牵连太多，还是发一次必须等太久。",
+      "recognized": "问清楚是改一次牵连太多还是发一次必须等太久",
+      "chars": 21,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 57,
+      "caption": "两种抱怨都叫慢，花钱的地方却不同。",
+      "recognized": "两种抱怨都较慢花钱的地方却不同",
+      "chars": 15,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 58,
+      "caption": "要是赶进度时可以直接引用库存内部类，规矩很快又会变成装饰。",
+      "recognized": "要是赶进度时可以直接引用库呃内部类规矩很快又会变成装饰",
+      "chars": 27,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 59,
+      "caption": "原例让模块检查故意抓一次越界，这项改动就不能合入。",
+      "recognized": "原理让模块检查故以抓依次越界这项改动就不能合入",
+      "chars": 23,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 60,
+      "caption": "再画一张依赖图。",
+      "recognized": "再画一张依赖图",
+      "chars": 7,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 61,
+      "caption": "订单需要库存，但库存不应该反过来等订单完成，形成谁都离不开谁的圈。",
+      "recognized": "订单需要库存但库存不应该反过来等订单完成形成谁都离不开谁的圈",
+      "chars": 30,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 62,
+      "caption": "通知改听事件可以解开一类圈。",
+      "recognized": "通知改听事件可以解开一类圈",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 63,
+      "caption": "收益是能先在一个程序里试错，保留本地事务，不必每个窗口都配一班值班人。",
+      "recognized": "周易是能先在一个程序里试错导流本地事务不必每个窗口都配一般值班人",
+      "chars": 32,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 64,
+      "caption": "代价是不能随手跨表，通知会滞后，而且所有模块仍一起发布。",
+      "recognized": "代价是不能随手跨表通知会滞后而且所有模块仍一起发布",
+      "chars": 25,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 65,
+      "caption": "一两个人维护几个简单页面，分层也许足够。",
+      "recognized": "以两个人为互几个简单页面分层也许足够",
+      "chars": 18,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 66,
+      "caption": "业务能分清、还不必独立发布时，先划窗口。",
+      "recognized": "业务能分清还不必独立发布时先画窗口",
+      "chars": 17,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 67,
+      "caption": "真到了一个窗口长期拖住另外三个，再商量搬出去。",
+      "recognized": "真到了一个窗口长期拖住另外三个再商量搬出去",
+      "chars": 21,
+      "edits": 0,
+      "review": false
+    }
+  ]
+}

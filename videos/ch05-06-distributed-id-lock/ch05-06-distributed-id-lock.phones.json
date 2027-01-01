@@ -1,0 +1,946 @@
+{
+  "id": "ch05-06-distributed-id-lock",
+  "schema": 1,
+  "all_cues": 58,
+  "model_sha256": "6ea79a9e7384721688b715d0fd4075a057559ca98e82b17760ead993918c777c",
+  "actual_oov_words_or_characters": 0,
+  "all_expected_han_covered": true,
+  "contextual_token_matches": 9,
+  "human_listened": false,
+  "cues": [
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 1,
+      "scene": 0,
+      "beat": 0,
+      "caption": "城东和城西各有一本自增账，都从一号开始记。",
+      "speech": "城东和城西各有一本自增账，都从一号开始记。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 2,
+      "scene": 0,
+      "beat": 1,
+      "caption": "顾客报一千零一，客服竟然找到两张完全不同的单。",
+      "speech": "顾客报一千零一，客服竟然找到两张完全不同的单。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 3,
+      "scene": 0,
+      "beat": 2,
+      "caption": "给每个请求发全新的唯一号不能防止重复购买。",
+      "speech": "给每个请求发全新的唯一号不能防止重复购买。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重复",
+          "phones": "ㄔ 中 2 ㄈ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 4,
+      "scene": 0,
+      "beat": 3,
+      "caption": "恰恰相反，同一次购买的网络重发需要沿用稳定的意图标识。",
+      "speech": "恰恰相反，同一次购买的网络重发需要沿用稳定的意图标识。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "重发",
+          "phones": "ㄔ 中 2 ㄈ ㄚ 1"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "重发",
+          "phones": "ㄔ 中 2 ㄈ ㄚ 1"
+        },
+        {
+          "word": "识",
+          "phones": "ㄕ 十 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 5,
+      "scene": 0,
+      "beat": 4,
+      "caption": "发号可以选长随机编号，省去问总部，但索引局部性和存储要评估。",
+      "speech": "发号可以选长随机编号，省去问总部，但索引局部性和存储要评估。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "长随",
+          "phones": "ㄔ ㄤ 2 ㄙ 为 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 6,
+      "scene": 0,
+      "beat": 5,
+      "caption": "也可每次向总部要，简单，不过总部不通时大家都领不到。",
+      "speech": "也可每次向总部要，简单，不过总部不通时大家都领不到。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 7,
+      "scene": 0,
+      "beat": 6,
+      "caption": "锁处理的则是另一个问题：多个工作人员同时修改最后一袋货，谁可以先做？",
+      "speech": "锁处理的则是另一个问题：多个工作人员同时修改最后一袋货，谁可以先做？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "处理",
+          "phones": "ㄔ ㄨ 2 ㄌ ㄧ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 8,
+      "scene": 0,
+      "beat": 7,
+      "caption": "先分清问题再买工具。",
+      "speech": "先分清问题再买工具。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 9,
+      "scene": 1,
+      "beat": 0,
+      "caption": "总部把一至一千分给城东，一千零一至两千分给城西。",
+      "speech": "总部把一至一千分给城东，一千零一至两千分给城西。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 10,
+      "scene": 1,
+      "beat": 1,
+      "caption": "各自从手中那沓顺着发，领号不必每次跨网络。",
+      "speech": "各自从手中那沓顺着发，领号不必每次跨网络。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 11,
+      "scene": 1,
+      "beat": 2,
+      "caption": "一沓没用完就预领下一沓，像 Leaf 号段的双缓冲。",
+      "speech": "一沓没用完就预领下一沓，像 Leaf 号段的双缓冲。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 12,
+      "scene": 1,
+      "beat": 3,
+      "caption": "关店剩几十张可以作废；",
+      "speech": "关店剩几十张可以作废；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 13,
+      "scene": 1,
+      "beat": 3,
+      "caption": "要求唯一，不等于不能留空号。",
+      "speech": "要求唯一，不等于不能留空号。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 14,
+      "scene": 1,
+      "beat": 4,
+      "caption": "连续号还可能泄露业务规模。",
+      "speech": "连续号还可能泄露业务规模。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        },
+        {
+          "word": "规模",
+          "phones": "ㄍ 为 1 ㄇ ㄛ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 15,
+      "scene": 1,
+      "beat": 5,
+      "caption": "另一种叫雪花编号。",
+      "speech": "另一种叫雪花编号。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 16,
+      "scene": 1,
+      "beat": 6,
+      "caption": "常见布局是一个符号位、四十一个时间位、十个机器位和十二个序号位。",
+      "speech": "常见布局是一个符号位、四十一个时间位、十个机器位和十二个序号位。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 17,
+      "scene": 1,
+      "beat": 7,
+      "caption": "同一机器同一毫秒可放四千零九十六个位置。",
+      "speech": "同一机器同一毫秒可放四千零九十六个位置。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 18,
+      "scene": 1,
+      "beat": 8,
+      "caption": "于是时间大致往前，索引插入可受益，却不等于全世界订单严格按真实发生先后排序。",
+      "speech": "于是时间大致往前，索引插入可受益，却不等于全世界订单严格按真实发生先后排序。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 19,
+      "scene": 1,
+      "beat": 9,
+      "caption": "不同节点时钟有偏差。",
+      "speech": "不同节点时钟有偏差。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "偏差",
+          "phones": "ㄆ 言 1 ㄔ ㄚ 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 20,
+      "scene": 1,
+      "beat": 10,
+      "caption": "时间往回跳，可能撞旧号，轻微回拨时等待，严重时拒绝发号并报警。",
+      "speech": "时间往回跳，可能撞旧号，轻微回拨时等待，严重时拒绝发号并报警。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "严重",
+          "phones": "言 2 ㄓ 中 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 21,
+      "scene": 1,
+      "beat": 11,
+      "caption": "机器号也必须唯一。",
+      "speech": "机器号也必须唯一。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 22,
+      "scene": 1,
+      "beat": 12,
+      "caption": "十九位数字给网页展示宜作为字符串，别让浮点数改了末几位。",
+      "speech": "十九位数字给网页展示宜作为字符串，别让浮点数改了末几位。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数字",
+          "phones": "ㄕ ㄨ 4 ㄗ ㄭ 4"
+        },
+        {
+          "word": "作为",
+          "phones": "ㄗ 我 4 为 2"
+        },
+        {
+          "word": "点数",
+          "phones": "ㄉ 言 3 ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 23,
+      "scene": 2,
+      "beat": 0,
+      "caption": "仓里十袋，二十个购买同时来到三台应用。",
+      "speech": "仓里十袋，二十个购买同时来到三台应用。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "应用",
+          "phones": "应 4 用 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 24,
+      "scene": 2,
+      "beat": 1,
+      "caption": "每台把自己的一段代码上锁，管不到另外两台。",
+      "speech": "每台把自己的一段代码上锁，管不到另外两台。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 25,
+      "scene": 2,
+      "beat": 2,
+      "caption": "如果问题只是扣减，正式库一条“还有货才减一”的更新即可，查影响行数判断成功。",
+      "speech": "如果问题只是扣减，正式库一条还有货才减一的更新即可，查影响行数判断成功。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "行数",
+          "phones": "ㄏ ㄤ 2 ㄕ ㄨ 4"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        },
+        {
+          "word": "行数",
+          "phones": "ㄏ ㄤ 2 ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 26,
+      "scene": 2,
+      "beat": 3,
+      "caption": "不要为了原本能一次完成的动作再引入分布式锁。",
+      "speech": "不要为了原本能一次完成的动作再引入分布式锁。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "为了",
+          "phones": "为 4 ㄌ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 27,
+      "scene": 2,
+      "beat": 4,
+      "caption": "防重复建单，用稳定意图编号加唯一约束。",
+      "speech": "防重复建单，用稳定意图编号加唯一约束。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "防重",
+          "phones": "ㄈ ㄤ 2 ㄔ 中 2"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "防重",
+          "phones": "ㄈ ㄤ 2 ㄔ 中 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 28,
+      "scene": 2,
+      "beat": 5,
+      "caption": "唯一发号和唯一建单约束各管一头，不能拿同一个工具名糊过去。",
+      "speech": "唯一发号和唯一建单约束各管一头，不能拿同一个工具名糊过去。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 29,
+      "scene": 2,
+      "beat": 6,
+      "caption": "确实有跨进程的长任务，例如只让一个实例按时汇总同一批次，才来比较协调机制，以及汇总即使重跑能否仍能得到相同结果。",
+      "speech": "确实有跨进程的长任务，例如只让一个实例按时汇总同一批次，才来比较协调机制，以及汇总即使重跑能否仍能得到相同结果。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "长任务",
+          "phones": "ㄔ ㄤ 2 ㄖ ㄣ 4 ㄨ 4"
+        },
+        {
+          "word": "重跑",
+          "phones": "ㄔ 中 2 ㄆ ㄠ 3"
+        },
+        {
+          "word": "得到",
+          "phones": "ㄉ ㄜ 2 ㄉ ㄠ 4"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "长任务",
+          "phones": "ㄔ ㄤ 2 ㄖ ㄣ 4 ㄨ 4"
+        },
+        {
+          "word": "协调",
+          "phones": "ㄒ ㄝ 2 ㄊ 要 2"
+        },
+        {
+          "word": "重跑",
+          "phones": "ㄔ 中 2 ㄆ ㄠ 3"
+        },
+        {
+          "word": "得到",
+          "phones": "ㄉ ㄜ 2 ㄉ ㄠ 4"
+        },
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 30,
+      "scene": 3,
+      "beat": 0,
+      "caption": "假设先写“有人占用”，再另发请求设到期时间，中间停电，钥匙可能永不归还。",
+      "speech": "假设先写有人占用，再另发请求设到期时间，中间停电，钥匙可能永不归还。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "归还",
+          "phones": "ㄍ 为 1 ㄏ 万 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 31,
+      "scene": 3,
+      "beat": 1,
+      "caption": "所以取得和规定租期要在一个原子动作里。",
+      "speech": "所以取得和规定租期要在一个原子动作里。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "取得",
+          "phones": "ㄑ ㄩ 3 ㄉ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 32,
+      "scene": 3,
+      "beat": 2,
+      "caption": "甲忙过头，租期已满，乙刚拿到新钥匙。",
+      "speech": "甲忙过头，租期已满，乙刚拿到新钥匙。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 33,
+      "scene": 3,
+      "beat": 3,
+      "caption": "甲回来直接清除锁，就会错误地把乙的锁删掉。",
+      "speech": "甲回来直接清除锁，就会错误地把乙的锁删掉。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 34,
+      "scene": 3,
+      "beat": 4,
+      "caption": "释放时要原子核对主人凭据。",
+      "speech": "释放时要原子核对主人凭据。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 35,
+      "scene": 3,
+      "beat": 5,
+      "caption": "任务时间不固定，可由看门狗周期性续租，且只给仍属于自己的租约续期。",
+      "speech": "任务时间不固定，可由看门狗周期性续租，且只给仍属于自己的租约续期。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 36,
+      "scene": 3,
+      "beat": 6,
+      "caption": "进程停了，不再续租，锁最终释放。",
+      "speech": "进程停了，不再续租，锁最终释放。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 37,
+      "scene": 3,
+      "beat": 7,
+      "caption": "原演示一秒租期，甲工作一秒半，不续租时乙有机会接手。",
+      "speech": "原演示一秒租期，甲工作一秒半，不续租时乙有机会接手。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 38,
+      "scene": 3,
+      "beat": 8,
+      "caption": "续租能减少过早到期，但如果甲的进程长时间暂停，仍会发生过期。",
+      "speech": "续租能减少过早到期，但如果甲的进程长时间暂停，仍会发生过期。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "长时间",
+          "phones": "ㄔ ㄤ 2 ㄕ 十 2 ㄐ 言 1"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "长时间",
+          "phones": "ㄔ ㄤ 2 ㄕ 十 2 ㄐ 言 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 39,
+      "scene": 4,
+      "beat": 0,
+      "caption": "用 ZooKeeper 等协调服务，可以排队领临时顺序节点，前一个退出才轮到下一个。",
+      "speech": "用 Zoo Keeper 等协调服务，可以排队领临时顺序节点，前一个退出才轮到下一个。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "协调",
+          "phones": "ㄒ ㄝ 2 ㄊ 要 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 40,
+      "scene": 4,
+      "beat": 1,
+      "caption": "会话失效后，它负责清走旧节点。",
+      "speech": "会话失效后，它负责清走旧节点。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 41,
+      "scene": 4,
+      "beat": 2,
+      "caption": "如果甲暂停很久，乙已拿到钥匙完成新写入，甲醒来手里仍有“自以为有效”的旧计划。",
+      "speech": "如果甲暂停很久，乙已拿到钥匙完成新写入，甲醒来手里仍有自以为有效的旧计划。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "以为",
+          "phones": "ㄧ 3 为 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 42,
+      "scene": 4,
+      "beat": 3,
+      "caption": "光在门口检查一次不够。",
+      "speech": "光在门口检查一次不够。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 43,
+      "scene": 4,
+      "beat": 4,
+      "caption": "给每次接手发单调增加的栅栏编号，资源所在的存储记录已见过的最大号，拒绝更旧写入。",
+      "speech": "给每次接手发单调增加的栅栏编号，资源所在的存储记录已见过的最大号，拒绝更旧写入。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "调",
+          "phones": "ㄉ 要 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 44,
+      "scene": 4,
+      "beat": 5,
+      "caption": "关键不是号码漂亮，而是最终落地的地方肯核验。",
+      "speech": "关键不是号码漂亮，而是最终落地的地方肯核验。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 45,
+      "scene": 4,
+      "beat": 6,
+      "caption": "不是每项外部操作都支持栅栏。",
+      "speech": "不是每项外部操作都支持栅栏。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 46,
+      "scene": 4,
+      "beat": 7,
+      "caption": "发短信等不可撤销动作应找业务去重能力或可核对凭据，不能宣称有锁便绝不会重复。",
+      "speech": "发短信等不可撤销动作应找业务去重能力或可核对凭据，不能宣称有锁便绝不会重复。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "去重",
+          "phones": "ㄑ ㄩ 4 ㄔ 中 2"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "应",
+          "phones": "应 1"
+        },
+        {
+          "word": "去重",
+          "phones": "ㄑ ㄩ 4 ㄔ 中 2"
+        },
+        {
+          "word": "重复",
+          "phones": "ㄔ 中 2 ㄈ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 47,
+      "scene": 5,
+      "beat": 0,
+      "caption": "财务审计要求连续票号，订单系统只承诺唯一，不能把这两种编号混用。",
+      "speech": "财务审计要求连续票号，订单系统只承诺唯一，不能把这两种编号混用。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 48,
+      "scene": 5,
+      "beat": 1,
+      "caption": "一个号段没发完发生重启，留下的空号未必代表一张订单丢了。",
+      "speech": "一个号段没发完发生重启，留下的空号未必代表一张订单丢了。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重启",
+          "phones": "ㄔ 中 2 ㄑ ㄧ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 49,
+      "scene": 5,
+      "beat": 2,
+      "caption": "要按支付实际先后核账，读支付事件和权威时间，而不是仅靠比较两个雪花编号大小。",
+      "speech": "要按支付实际先后核账，读支付事件和权威时间，而不是仅靠比较两个雪花编号大小。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 50,
+      "scene": 5,
+      "beat": 3,
+      "caption": "发号地点和时间并不等于交易已提交时间。",
+      "speech": "发号地点和时间并不等于交易已提交时间。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 51,
+      "scene": 5,
+      "beat": 4,
+      "caption": "把两个只在末位不同的长编号传给手机，再从客服页面复制回来比对，一旦被四舍五入成同一个，就要按字符串传递。",
+      "speech": "把两个只在末位不同的长编号传给手机，再从客服页面复制回来比对，一旦被四舍五入成同一个，就要按字符串传递。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "长编",
+          "phones": "ㄔ ㄤ 2 ㄅ 言 1"
+        },
+        {
+          "word": "传",
+          "phones": "ㄔ 万 2"
+        },
+        {
+          "word": "传递",
+          "phones": "ㄔ 万 2 ㄉ ㄧ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 52,
+      "scene": 6,
+      "beat": 0,
+      "caption": "给客服一个不撞的短编号，要评估可读、隐私、稳定和容量。",
+      "speech": "给客服一个不撞的短编号，要评估可读、隐私、稳定和容量。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        },
+        {
+          "word": "容量",
+          "phones": "ㄖ 中 2 ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 53,
+      "scene": 6,
+      "beat": 1,
+      "caption": "给大规模写入选号段或雪花号，要额外验证重启和时钟变化。",
+      "speech": "给大规模写入选号段或雪花号，要额外验证重启和时钟变化。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "规模",
+          "phones": "ㄍ 为 1 ㄇ ㄛ 2"
+        },
+        {
+          "word": "重启",
+          "phones": "ㄔ 中 2 ㄑ ㄧ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 54,
+      "scene": 6,
+      "beat": 2,
+      "caption": "扣库存优先原子更新，建单优先唯一约束。",
+      "speech": "扣库存优先原子更新，建单优先唯一约束。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 55,
+      "scene": 6,
+      "beat": 3,
+      "caption": "只有确需跨机器协作时再评估 Redis 租约或一致性协调系统。",
+      "speech": "只有确需跨机器协作时再评估 Redis 租约或一致性协调系统。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "redis",
+          "phones": "ɹ ˈ ɛ d ɪ s"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "协调",
+          "phones": "ㄒ ㄝ 2 ㄊ 要 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 56,
+      "scene": 6,
+      "beat": 4,
+      "caption": "纸笔演练让甲停两分钟，乙接手并成功，最后让甲继续。",
+      "speech": "纸笔演练让甲停两分钟，乙接手并成功，最后让甲继续。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 57,
+      "scene": 6,
+      "beat": 5,
+      "caption": "指出哪一层能挡住旧写入。",
+      "speech": "指出哪一层能挡住旧写入。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "cue": 58,
+      "scene": 6,
+      "beat": 6,
+      "caption": "只回答“我们用了锁”还不够。",
+      "speech": "只回答我们用了锁还不够。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    }
+  ]
+}

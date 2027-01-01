@@ -1,0 +1,405 @@
+{
+  "tool": "sherpa-onnx paraformer zh small 2024-03-09",
+  "id": "ch06-06-retrospective",
+  "screening_only": true,
+  "human_listened": false,
+  "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
+  "edits": 59,
+  "chars": 1121,
+  "raw_character_error_rate": 0.0526,
+  "high_review_count": 1,
+  "cues": [
+    {
+      "cue": 1,
+      "caption": "把七年前和今天的店画在一张纸上。",
+      "recognized": "八七年前和今天的电话带一张纸上",
+      "chars": 15,
+      "edits": 4,
+      "review": true
+    },
+    {
+      "cue": 2,
+      "caption": "最早一个柜台就能收钱和配菜，当时要是硬建五个部门，可能连第一天都开不起来。",
+      "recognized": "最造一个柜台就能收钱和配菜当时要是硬建五个部门可能连第一天都开不起来",
+      "chars": 34,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 3,
+      "caption": "后来大家老问同一种菜有什么，才把介绍抄在柜台边。",
+      "recognized": "后来大家老问同一种菜有什么才把介绍抄在柜台边",
+      "chars": 22,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 4,
+      "caption": "收银员老在等配送回话，才把付过款的单子另外交出去。",
+      "recognized": "收银员老在等配送回话才把付过款的单子另外交出去",
+      "chars": 23,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 5,
+      "caption": "人到四十个，一间后厨里谁打翻锅，别人都不能开工，才分档口。",
+      "recognized": "人到四十个衣间后处理谁打翻锅别人都不能开工财分档口",
+      "chars": 25,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 6,
+      "caption": "大促挤不进门，又另想办法发号、停掉坏掉的通道。",
+      "recognized": "大促几步进门又另想办法发好停掉坏掉的通道",
+      "chars": 20,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 7,
+      "caption": "这不是从初级升级到高级的五级考试。",
+      "recognized": "这不是从初级升级到高级的五级考试",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 8,
+      "caption": "每一版都解决一件以前不值得为之增加复杂度的事，也把下一件麻烦带进店里。",
+      "recognized": "每一版都解决一键以前不值得为之增加复杂度的是别把下一键麻烦带进店里",
+      "chars": 33,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 9,
+      "caption": "第一年估算高峰每秒约十二次，团队只有三个后端。",
+      "recognized": "第一年估算高峰美秒约十二次团队只有三个后端",
+      "chars": 21,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 10,
+      "caption": "两件事合起来看，没必要一开店就养好几个独立服务。",
+      "recognized": "两件事合起来看没必要一开店就养熬几个独立服务",
+      "chars": 22,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 11,
+      "caption": "后来数据库高峰忙到八成半，热门菜读得多、改得少，才适合缓存。",
+      "recognized": "后来数据库高峰忙到八成半热门菜读得多改得少才适合换存",
+      "chars": 26,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 12,
+      "caption": "付款最慢那侧两秒半，细看是在等物流；",
+      "recognized": "付款最慢耐测两秒半细看是在等物流",
+      "chars": 16,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 13,
+      "caption": "再加缓存也不让物流回话。",
+      "recognized": "再家缓存也不让物流回话",
+      "chars": 11,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 14,
+      "caption": "把能稍后办的事留下可靠记录，请各部门各自领取。",
+      "recognized": "八能稍后办的事留下可靠记录请各部门各自领取",
+      "chars": 21,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 15,
+      "caption": "一季度六次一起回退，要改的是能否独立上线，不是每秒能查多少单。",
+      "recognized": "一季度六次一起回退要改的是能否独立上线不是每秒能查多少单",
+      "chars": 28,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 16,
+      "caption": "大促一口气涌进容量的四倍，问题变成保护还能办成的请求。",
+      "recognized": "大促一口气涌进容量的四倍问题变成保护还能办成的请求",
+      "chars": 25,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 17,
+      "caption": "问开发这三句就很管用：现在慢在哪一段，哪类人正受影响，做完以后看哪个数会变？",
+      "recognized": "问开发这三句就很管用现在慢在哪一段哪类人正受影响做完以后看哪个数会变",
+      "chars": 34,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 18,
+      "caption": "只报一个组件名字，算不上答案。",
+      "recognized": "只报一个组件名字算不上答案",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 19,
+      "caption": "假设数据库七成忙是警戒线。",
+      "recognized": "假设数据库七成盲式警戒线",
+      "chars": 12,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 20,
+      "caption": "若今天五成、每周还在涨，距离下次促销只有两周，就该先查热点、估工期，不是到七成那晚才开会。",
+      "recognized": "若今天五成每周还在涨距离下次促销值有两周就该先查热点误工期不是到七成那晚才开会",
+      "chars": 39,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 21,
+      "caption": "先在相同晚高峰记录几次，确认不是某晚的财务导出拖慢。",
+      "recognized": "先在相同晚高峰记录几次确认不是某晚的财务导出托曼",
+      "chars": 24,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 22,
+      "caption": "提前准备可以只意味着测一种办法，不必立刻购买或切流量。",
+      "recognized": "提前准备可以只意味着测一种办法不必立刻购买或切流量",
+      "chars": 25,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 23,
+      "caption": "人数也一样。",
+      "recognized": "人数也一样",
+      "chars": 5,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 24,
+      "caption": "三十个人是一条提醒；",
+      "recognized": "三十个人是一条提醒",
+      "chars": 9,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 25,
+      "caption": "若各组发版并不互相等，就不能只凭人数命令拆服务。",
+      "recognized": "若各组发版并不互相等就不能只凭人数命令拆服务",
+      "chars": 22,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 26,
+      "caption": "反过来，人少但票务开卖有固定尖峰，也可能先做入口保护。",
+      "recognized": "反过来人少但票务开卖有固定尖锋也可能先做入口保护",
+      "chars": 24,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 27,
+      "caption": "八个人分十五个服务，每人都要轮着部署、追网络问题。",
+      "recognized": "八个人分十五个服务每人都要轮着部署追网络问题",
+      "chars": 22,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 28,
+      "caption": "改一次优惠要四个服务一同发布，这是把原来的互相等待搬到了网络上。",
+      "recognized": "盖一次优惠要四个服务一同发布这是把原来的互相等待搬到了网络上",
+      "chars": 30,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 29,
+      "caption": "等太久的账单也有人付。",
+      "recognized": "等太久的账单也有人付",
+      "chars": 10,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 30,
+      "caption": "物流接口停半小时，顾客已经付款还要找客服；",
+      "recognized": "物流接口停半小时顾客已经付款还要找客服",
+      "chars": 19,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 31,
+      "caption": "高峰雪崩二十五分钟，连不抢购的邻居都买不了菜。",
+      "recognized": "高峰雪崩二十五分钟连不抢购的邻居都买不了菜",
+      "chars": 21,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 32,
+      "caption": "拿一个热门商品试缓存，关一次配送看付款能否照常确认，压一条活动路线算出容量。",
+      "recognized": "拿一个热门商品试换存观一次配送看付款能否照常确认压一条活动路线算出容量",
+      "chars": 35,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 33,
+      "caption": "每个实验都要说清结果不如预期，怎么退回去。",
+      "recognized": "每个实验都要说清洁果不如预期怎么退回去",
+      "chars": 19,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 34,
+      "caption": "不急着买整套工具，不表示什么都等以后。",
+      "recognized": "不急着买整套工具不表示什么都等以后",
+      "chars": 17,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 35,
+      "caption": "最初的请求量、慢在哪儿、每一步的订单号，现在不记，将来就没法证明哪个改动有用。",
+      "recognized": "最初的请求量慢在哪儿每一步的订单号现在不计将来就没法证明哪个改动有用",
+      "chars": 34,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 36,
+      "caption": "库存不能卖成负数、重复付款通知不再发一份货、对外调用别无限等，这些不是等到顾客多了才重要。",
+      "recognized": "库存不能卖成负数重复付款通知不再发一份货对外调用别无限等这些不是等到顾客多了才重要",
+      "chars": 41,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 37,
+      "caption": "数据有备份，还要找个隔离的位置恢复一次，才知道那份备份是否可用。",
+      "recognized": "数据有备份还要找个隔离的位置恢复依次才知道那份备份是否可用",
+      "chars": 29,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 38,
+      "caption": "给每块业务一个说得清的负责人，也比先决定未来有几台机器便宜。",
+      "recognized": "北美块业务一个说的轻的负责人也比先决定位来有几台机器便宜",
+      "chars": 28,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 39,
+      "caption": "第一份决定记单程序，第二份记共享缓存，第三份记付款事件，第四份记拆商品库存，第五份记大促保护。",
+      "recognized": "第一份决定寄单程序第二份计共享换存第三份计付款事件第四份即拆商品库存第五份计打粗保护",
+      "chars": 42,
+      "edits": 8,
+      "review": false
+    },
+    {
+      "cue": 40,
+      "caption": "把每份都连回当时的实测与备选方案。",
+      "recognized": "把每份都连回当时的执策与备选方案",
+      "chars": 16,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 41,
+      "caption": "不要因为后来改了，就把旧结论擦掉。",
+      "recognized": "不要因为后来改了就把旧结论擦掉",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 42,
+      "caption": "让接班人看出第一年为什么没选缓存，第二年哪条假设变了，这是能复用的判断，而不是产品名清单。",
+      "recognized": "让接班人看出第一年为什么没选缓存第二年哪条假设变了这是能复用的判断而不是产品明清单",
+      "chars": 41,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 43,
+      "caption": "现在请拿自己最近的项目，分成现在该做、接近要做、证据不足三栏。",
+      "recognized": "现在请拿自己最近的项目分成现在该做接近要做证据不足三揽",
+      "chars": 27,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 44,
+      "caption": "每条填上触发信号、准备花多久、谁回来验结果。",
+      "recognized": "每条填上处发信号准备花多久谁回来验结果",
+      "chars": 19,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 45,
+      "caption": "原课还有一个按输入指标给建议的练习。",
+      "recognized": "袁客还有一个按输入指标给建议的练习",
+      "chars": 17,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 46,
+      "caption": "先把发布冲突填成零，再只改这一项，看看拆服务的建议如何变化。",
+      "recognized": "先把发布冲突田成领再只改这一项看看拆服务的建议如何变化",
+      "chars": 27,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 47,
+      "caption": "最后把这页交给帮你写代码的助手。",
+      "recognized": "最后把这页交给帮你写代码的助手",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 48,
+      "caption": "它可以很快搭出一排柜台；",
+      "recognized": "他可以很快搭出一排柜台",
+      "chars": 11,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 49,
+      "caption": "决定这家店究竟该开哪一个，需要这张纸上的证据。",
+      "recognized": "决定这家店究竟该开哪一个需要这张纸上的证据",
+      "chars": 21,
+      "edits": 0,
+      "review": false
+    }
+  ]
+}

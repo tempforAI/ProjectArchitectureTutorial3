@@ -1,0 +1,900 @@
+{
+  "id": "ch04-11-tool-selection",
+  "schema": 1,
+  "all_cues": 57,
+  "model_sha256": "6ea79a9e7384721688b715d0fd4075a057559ca98e82b17760ead993918c777c",
+  "actual_oov_words_or_characters": 0,
+  "all_expected_han_covered": true,
+  "contextual_token_matches": 6,
+  "human_listened": false,
+  "cues": [
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 1,
+      "scene": 0,
+      "beat": 0,
+      "caption": "你和两个同事约好，下个月开一家团购店。",
+      "speech": "你和两个同事约好，下个月开一家团购店。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 2,
+      "scene": 0,
+      "beat": 1,
+      "caption": "如果采购单上写满缓存、消息系统、网关、集群，却没人说哪件事坏了，先不要签字。",
+      "speech": "如果采购单上写满缓存、消息系统、网关、集群，却没人说哪件事坏了，先不要签字。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 3,
+      "scene": 0,
+      "beat": 2,
+      "caption": "另一家每天几十万次看同几款菜，慢查询和缺货投诉都有记录，给它加共享缓存或异步通知就可能划算。",
+      "speech": "另一家每天几十万次看同几款菜，慢查询和缺货投诉都有记录，给它加共享缓存或异步通知就可能划算。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 4,
+      "scene": 0,
+      "beat": 3,
+      "caption": "工具安装完不是结账结束。",
+      "speech": "工具安装完不是结账结束。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结账",
+          "phones": "ㄐ ㄝ 2 ㄓ ㄤ 4"
+        },
+        {
+          "word": "结束",
+          "phones": "ㄐ ㄝ 2 ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 5,
+      "scene": 0,
+      "beat": 4,
+      "caption": "升级、监控、备份、事故和人员交接，都会从做业务的人手里拿时间。",
+      "speech": "升级、监控、备份、事故和人员交接，都会从做业务的人手里拿时间。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 6,
+      "scene": 1,
+      "beat": 0,
+      "caption": "第一个问题，能不能说一件具体的痛，例如晚七点订单最慢一成超过三秒，而不是抽象的“要高并发”？",
+      "speech": "第一个问题，能不能说一件具体的痛，例如晚七点订单最慢一成超过三秒，而不是抽象的要高并发？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 7,
+      "scene": 1,
+      "beat": 1,
+      "caption": "第二，现有数据库的索引、批量读取、本机小缓存是否够用？",
+      "speech": "第二，现有数据库的索引、批量读取、本机小缓存是否够用？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        },
+        {
+          "word": "批量",
+          "phones": "ㄆ ㄧ 1 ㄌ 阳 4"
+        },
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 8,
+      "scene": 1,
+      "beat": 2,
+      "caption": "第三，自建和托管谁更能接住半夜的故障？",
+      "speech": "第三，自建和托管谁更能接住半夜的故障？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 9,
+      "scene": 1,
+      "beat": 3,
+      "caption": "第四，同一类工具为什么需要再多养一种？",
+      "speech": "第四，同一类工具为什么需要再多养一种？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "为什么",
+          "phones": "为 4 ㄕ ㄣ 2 ㄇ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 10,
+      "scene": 1,
+      "beat": 4,
+      "caption": "少一些通常省心，但不是机械限制只能有两种。",
+      "speech": "少一些通常省心，但不是机械限制只能有两种。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 11,
+      "scene": 1,
+      "beat": 5,
+      "caption": "第五，两种都能做时，谁家团队更熟？",
+      "speech": "第五，两种都能做时，谁家团队更熟？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 12,
+      "scene": 1,
+      "beat": 6,
+      "caption": "第六，哪天要换，能否从自己的数据恢复，改一个接口，还是要翻遍整个程序？",
+      "speech": "第六，哪天要换，能否从自己的数据恢复，改一个接口，还是要翻遍整个程序？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4"
+        },
+        {
+          "word": "还是",
+          "phones": "ㄏ ㄞ 2 ㄕ 十 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 13,
+      "scene": 1,
+      "beat": 7,
+      "caption": "把这六句话记成一份决策记录。",
+      "speech": "把这六句话记成一份决策记录。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 14,
+      "scene": 2,
+      "beat": 0,
+      "caption": "接口慢不等于该上 Redis。",
+      "speech": "接口慢不等于该上 Redis。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "redis",
+          "phones": "ɹ ˈ ɛ d ɪ s"
+        }
+      ],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 15,
+      "scene": 2,
+      "beat": 1,
+      "caption": "先看慢查询、排队、索引和重复读。",
+      "speech": "先看慢查询、排队、索引和重复读。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "重复",
+          "phones": "ㄔ 中 2 ㄈ ㄨ 4"
+        },
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 16,
+      "scene": 2,
+      "beat": 2,
+      "caption": "相同结果被很多人反复读，且允许稍旧，副本才有价值。",
+      "speech": "相同结果被很多人反复读，且允许稍旧，副本才有价值。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        },
+        {
+          "word": "复读",
+          "phones": "ㄈ ㄨ 4 ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 17,
+      "scene": 2,
+      "beat": 3,
+      "caption": "积分、短信、统计排起很长的队，可以尝试把非关键动作挪到后台。",
+      "speech": "积分、短信、统计排起很长的队，可以尝试把非关键动作挪到后台。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "很长",
+          "phones": "ㄏ ㄣ 3 ㄔ ㄤ 2"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "很长",
+          "phones": "ㄏ ㄣ 3 ㄔ ㄤ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 18,
+      "scene": 2,
+      "beat": 4,
+      "caption": "少量任务用现有数据库待办表；",
+      "speech": "少量任务用现有数据库待办表；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "少量",
+          "phones": "ㄕ ㄠ 3 ㄌ 阳 4"
+        },
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 19,
+      "scene": 2,
+      "beat": 4,
+      "caption": "需要回放和多组独立消费才比较 Kafka。",
+      "speech": "需要回放和多组独立消费才比较 Kafka。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "kafka",
+          "phones": "k ˈ ɑ f k ə"
+        }
+      ],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 20,
+      "scene": 2,
+      "beat": 5,
+      "caption": "地址经常变化，先看现有容器平台的服务名。",
+      "speech": "地址经常变化，先看现有容器平台的服务名。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 21,
+      "scene": 2,
+      "beat": 6,
+      "caption": "前台规则到处重复，比较接口网关。",
+      "speech": "前台规则到处重复，比较接口网关。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "到处",
+          "phones": "ㄉ ㄠ 4 ㄔ ㄨ 4"
+        },
+        {
+          "word": "重复",
+          "phones": "ㄔ 中 2 ㄈ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 22,
+      "scene": 2,
+      "beat": 7,
+      "caption": "用户搜不到想买的菜，先评估数据库的全文搜索，再评估专门的引擎。",
+      "speech": "用户搜不到想买的菜，先评估数据库的全文搜索，再评估专门的引擎。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 23,
+      "scene": 2,
+      "beat": 8,
+      "caption": "没有足够观测时，最值得买的可能不是加速器，而是一条能说明顾客究竟等在哪儿的记录。",
+      "speech": "没有足够观测时，最值得买的可能不是加速器，而是一条能说明顾客究竟等在哪儿的记录。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "值得",
+          "phones": "ㄓ 十 2 ㄉ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 24,
+      "scene": 3,
+      "beat": 0,
+      "caption": "原版用十七条规则做了一个小助手，Java 和 Python 读同一份规则表。",
+      "speech": "原版用十七条规则做了一个小助手，Java 和 Python 读同一份规则表。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 25,
+      "scene": 3,
+      "beat": 1,
+      "caption": "不是让程序替团队拍板，而是检查有没有漏问条件。",
+      "speech": "不是让程序替团队拍板，而是检查有没有漏问条件。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 26,
+      "scene": 3,
+      "beat": 2,
+      "caption": "输入系统已有几个服务，读压力大、订单会超时、配置改动必须发版等现象。",
+      "speech": "输入系统已有几个服务，读压力大、订单会超时、配置改动必须发版等现象。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 27,
+      "scene": 3,
+      "beat": 3,
+      "caption": "程序只考虑确实出现的症状，再看现阶段是否值当。",
+      "speech": "程序只考虑确实出现的症状，再看现阶段是否值当。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 28,
+      "scene": 3,
+      "beat": 4,
+      "caption": "原练习勾了七个问题，六条建议能现在做，一条先缓缓。",
+      "speech": "原练习勾了七个问题，六条建议能现在做，一条先缓缓。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 29,
+      "scene": 3,
+      "beat": 4,
+      "caption": "前两条都指向 Redis，所以六条建议也不是买六种工具。",
+      "speech": "前两条都指向 Redis，所以六条建议也不是买六种工具。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "redis",
+          "phones": "ɹ ˈ ɛ d ɪ s"
+        }
+      ],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 30,
+      "scene": 3,
+      "beat": 5,
+      "caption": "相反，“跨服务慢在哪”是真问题，如果只有两个服务，统一请求号也许已经能查出。",
+      "speech": "相反，跨服务慢在哪是真问题，如果只有两个服务，统一请求号也许已经能查出。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 31,
+      "scene": 3,
+      "beat": 6,
+      "caption": "两种语言输出相同只说明规则实现一致，不说明规则适用于你。",
+      "speech": "两种语言输出相同只说明规则实现一致，不说明规则适用于你。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 32,
+      "scene": 3,
+      "beat": 7,
+      "caption": "选一个条目，把团队人手减半，看建议是否应跟着变。",
+      "speech": "选一个条目，把团队人手减半，看建议是否应跟着变。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "应",
+          "phones": "应 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 33,
+      "scene": 4,
+      "beat": 0,
+      "caption": "试点先上一份程序、一套关系库，保住订单不重不漏。",
+      "speech": "试点先上一份程序、一套关系库，保住订单不重不漏。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "不重不漏",
+          "phones": "ㄅ ㄨ 4 ㄔ 中 2 ㄅ ㄨ 2 ㄌ ㄡ 4"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "不重不漏",
+          "phones": "ㄅ ㄨ 4 ㄔ 中 2 ㄅ ㄨ 2 ㄌ ㄡ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 34,
+      "scene": 4,
+      "beat": 1,
+      "caption": "并不妨碍先做监控、备份、约束和模块分界。",
+      "speech": "并不妨碍先做监控、备份、约束和模块分界。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "模",
+          "phones": "ㄇ ㄛ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 35,
+      "scene": 4,
+      "beat": 2,
+      "caption": "热门商品把库读满，增加缓存；",
+      "speech": "热门商品把库读满，增加缓存；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 36,
+      "scene": 4,
+      "beat": 2,
+      "caption": "支付回调要同步通知太多人，单独安排消息。",
+      "speech": "支付回调要同步通知太多人，单独安排消息。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "调",
+          "phones": "ㄉ 要 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 37,
+      "scene": 4,
+      "beat": 3,
+      "caption": "不是日历翻到第二年就得照做。",
+      "speech": "不是日历翻到第二年就得照做。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "就得",
+          "phones": "ㄐ 又 4 ㄉ ㄟ 3"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "就得",
+          "phones": "ㄐ 又 4 ㄉ ㄟ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 38,
+      "scene": 4,
+      "beat": 4,
+      "caption": "服务数量增加、调用链已经能用证据证明难排查，才考虑更完整的追踪；",
+      "speech": "服务数量增加、调用链已经能用证据证明难排查，才考虑更完整的追踪；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数量",
+          "phones": "ㄕ ㄨ 4 ㄌ 阳 4"
+        },
+        {
+          "word": "调用",
+          "phones": "ㄉ 要 4 用 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 39,
+      "scene": 4,
+      "beat": 4,
+      "caption": "部署和弹性收益盖过维护时，才轮到容器调度。",
+      "speech": "部署和弹性收益盖过维护时，才轮到容器调度。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "调度",
+          "phones": "ㄉ 要 4 ㄉ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 40,
+      "scene": 4,
+      "beat": 5,
+      "caption": "写决策要留撤退条件：目标少等多少、能承受多少钱、谁值班、两周后若没改善怎样撤掉。",
+      "speech": "写决策要留撤退条件：目标少等多少、能承受多少钱、谁值班、两周后若没改善怎样撤掉。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 41,
+      "scene": 4,
+      "beat": 6,
+      "caption": "变更前后用相同请求和窗口看证据。",
+      "speech": "变更前后用相同请求和窗口看证据。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 42,
+      "scene": 5,
+      "beat": 0,
+      "caption": "问缓存停十分钟会怎样。",
+      "speech": "问缓存停十分钟会怎样。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 43,
+      "scene": 5,
+      "beat": 1,
+      "caption": "热销榜可以标注更新时间，晚些再刷新；",
+      "speech": "热销榜可以标注更新时间，晚些再刷新；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 44,
+      "scene": 5,
+      "beat": 1,
+      "caption": "不是所有请求都要立刻挤回数据库。",
+      "speech": "不是所有请求都要立刻挤回数据库。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 45,
+      "scene": 5,
+      "beat": 2,
+      "caption": "再问如果订单确认从成功变成不确定，会不会有人付两次。",
+      "speech": "再问如果订单确认从成功变成不确定，会不会有人付两次。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 46,
+      "scene": 5,
+      "beat": 3,
+      "caption": "把保护核心交易的办法列进预算，别只算平时省下的机器费。",
+      "speech": "把保护核心交易的办法列进预算，别只算平时省下的机器费。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 47,
+      "scene": 6,
+      "beat": 0,
+      "caption": "托管消息服务每月要交钱，自己搭好像不要钱。",
+      "speech": "托管消息服务每月要交钱，自己搭好像不要钱。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 48,
+      "scene": 6,
+      "beat": 1,
+      "caption": "负责人请两组各报一张账：高峰留多少余量，故障谁来接，修复花几小时。",
+      "speech": "负责人请两组各报一张账：高峰留多少余量，故障谁来接，修复花几小时。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "余量",
+          "phones": "ㄩ 2 ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 49,
+      "scene": 6,
+      "beat": 2,
+      "caption": "若没人会从备份恢复，把恢复演练与培训工期也算进去。",
+      "speech": "若没人会从备份恢复，把恢复演练与培训工期也算进去。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 50,
+      "scene": 6,
+      "beat": 3,
+      "caption": "反过来，团队已维护同类系统，旧方案的额外成本就会低得多。",
+      "speech": "反过来，团队已维护同类系统，旧方案的额外成本就会低得多。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "得",
+          "phones": "ㄉ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 51,
+      "scene": 6,
+      "beat": 4,
+      "caption": "拿同一轮高峰和同一恢复目标比，才知道省下机器费，是否只是换成某位同事的周末。",
+      "speech": "拿同一轮高峰和同一恢复目标比，才知道省下机器费，是否只是换成某位同事的周末。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 52,
+      "scene": 7,
+      "beat": 0,
+      "caption": "别问“给我最先进的架构”。",
+      "speech": "别问给我最先进的架构。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 53,
+      "scene": 7,
+      "beat": 1,
+      "caption": "把用户规模、读写比例、团队能力、容忍延迟和最怕出错的动作交代明白，再让它给两个方案。",
+      "speech": "把用户规模、读写比例、团队能力、容忍延迟和最怕出错的动作交代明白，再让它给两个方案。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "规模",
+          "phones": "ㄍ 为 1 ㄇ ㄛ 2"
+        },
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 54,
+      "scene": 7,
+      "beat": 2,
+      "caption": "要求它明确哪个条件一变，原先较便宜的方案就不再合适。",
+      "speech": "要求它明确哪个条件一变，原先较便宜的方案就不再合适。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 55,
+      "scene": 7,
+      "beat": 3,
+      "caption": "然后自己挑一个最不确定的假设去测，比如真实热点比例。",
+      "speech": "然后自己挑一个最不确定的假设去测，比如真实热点比例。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 56,
+      "scene": 7,
+      "beat": 4,
+      "caption": "写下先做什么，也写下刻意不做什么。",
+      "speech": "写下先做什么，也写下刻意不做什么。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "cue": 57,
+      "scene": 7,
+      "beat": 5,
+      "caption": "能说出为什么今天不买，比背出十个工具名字更像一个架构决定。",
+      "speech": "能说出为什么今天不买，比背出十个工具名字更像一个架构决定。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "为什么",
+          "phones": "为 4 ㄕ ㄣ 2 ㄇ ㄜ 5"
+        },
+        {
+          "word": "背",
+          "phones": "ㄅ ㄟ 4"
+        }
+      ],
+      "possible_overlaps": []
+    }
+  ]
+}

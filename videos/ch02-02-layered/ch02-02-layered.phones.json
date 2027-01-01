@@ -1,0 +1,1048 @@
+{
+  "id": "ch02-02-layered",
+  "schema": 1,
+  "all_cues": 65,
+  "model_sha256": "6ea79a9e7384721688b715d0fd4075a057559ca98e82b17760ead993918c777c",
+  "actual_oov_words_or_characters": 0,
+  "all_expected_han_covered": true,
+  "contextual_token_matches": 3,
+  "human_listened": false,
+  "cues": [
+    {
+      "id": "ch02-02-layered",
+      "cue": 1,
+      "scene": 0,
+      "beat": 0,
+      "caption": "顾客在手机上下单，原来所有逻辑都写在点按钮触发的那段程序里。",
+      "speech": "顾客在手机上下单，原来所有逻辑都写在点按钮触发的那段程序里。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 2,
+      "scene": 0,
+      "beat": 1,
+      "caption": "查菜、算优惠、扣库存、写单，一口气做完。",
+      "speech": "查菜、算优惠、扣库存、写单，一口气做完。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 3,
+      "scene": 0,
+      "beat": 2,
+      "caption": "现在团长要在夜里为老人代下单。",
+      "speech": "现在团长要在夜里为老人代下单。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "团长",
+          "phones": "ㄊ 万 2 ㄓ ㄤ 3"
+        },
+        {
+          "word": "为",
+          "phones": "为 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 4,
+      "scene": 0,
+      "beat": 3,
+      "caption": "定时任务没有手机页面，也就没有那段入口代码。",
+      "speech": "定时任务没有手机页面，也就没有那段入口代码。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 5,
+      "scene": 0,
+      "beat": 4,
+      "caption": "难道再抄一份满减规则？",
+      "speech": "难道再抄一份满减规则？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 6,
+      "scene": 0,
+      "beat": 5,
+      "caption": "抄了很快换来怪事：手机算满三百减三十，代下单忘了减。",
+      "speech": "抄了很快换来怪事：手机算满三百减三十，代下单忘了减。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 7,
+      "scene": 0,
+      "beat": 6,
+      "caption": "这不是算法太难，是同一条生意规矩没人统一负责。",
+      "speech": "这不是算法太难，是同一条生意规矩没人统一负责。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 8,
+      "scene": 1,
+      "beat": 0,
+      "caption": "想象饭馆的服务员接单，厨师决定菜能不能做，仓管负责存取食材。",
+      "speech": "想象饭馆的服务员接单，厨师决定菜能不能做，仓管负责存取食材。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 9,
+      "scene": 1,
+      "beat": 1,
+      "caption": "三层按责任分，不按人头、房间或机器数分。",
+      "speech": "三层按责任分，不按人头、房间或机器数分。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数",
+          "phones": "ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 10,
+      "scene": 1,
+      "beat": 2,
+      "caption": "表现层就是门口的人，把手机送来的商品号、数量读出来，检查格式，再递给后面。",
+      "speech": "表现层就是门口的人，把手机送来的商品号、数量读出来，检查格式，再递给后面。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数量",
+          "phones": "ㄕ ㄨ 4 ㄌ 阳 4"
+        },
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 11,
+      "scene": 1,
+      "beat": 3,
+      "caption": "它不裁定到底该减多少钱。",
+      "speech": "它不裁定到底该减多少钱。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 12,
+      "scene": 1,
+      "beat": 4,
+      "caption": "业务层回答这笔买卖能不能成，需不需要一起扣掉两件商品的库存。",
+      "speech": "业务层回答这笔买卖能不能成，需不需要一起扣掉两件商品的库存。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 13,
+      "scene": 1,
+      "beat": 5,
+      "caption": "就算入口换成夜间任务，答案也应相同。",
+      "speech": "就算入口换成夜间任务，答案也应相同。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "应",
+          "phones": "应 1"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 14,
+      "scene": 1,
+      "beat": 6,
+      "caption": "数据访问层把查商品、存订单、更新库存这些动作落实到数据库。",
+      "speech": "数据访问层把查商品、存订单、更新库存这些动作落实到数据库。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4"
+        },
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 15,
+      "scene": 1,
+      "beat": 7,
+      "caption": "明天换存储方式，尽量只在这一层改。",
+      "speech": "明天换存储方式，尽量只在这一层改。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "尽量",
+          "phones": "ㄐ 阴 3 ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 16,
+      "scene": 2,
+      "beat": 0,
+      "caption": "顾客说要两盒鸡蛋。",
+      "speech": "顾客说要两盒鸡蛋。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 17,
+      "scene": 2,
+      "beat": 1,
+      "caption": "入口先把“二”变成程序理解的数量。",
+      "speech": "入口先把二变成程序理解的数量。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "解",
+          "phones": "ㄐ ㄝ 3"
+        },
+        {
+          "word": "数量",
+          "phones": "ㄕ ㄨ 4 ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 18,
+      "scene": 2,
+      "beat": 2,
+      "caption": "文字都读不懂，别拿去占库存。",
+      "speech": "文字都读不懂，别拿去占库存。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 19,
+      "scene": 2,
+      "beat": 3,
+      "caption": "业务层拿到商品号和数量，找数据层询问当前可卖数。",
+      "speech": "业务层拿到商品号和数量，找数据层询问当前可卖数。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "和数",
+          "phones": "ㄏ ㄜ 2 ㄕ ㄨ 4"
+        },
+        {
+          "word": "量",
+          "phones": "ㄌ 阳 4"
+        },
+        {
+          "word": "数据",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4"
+        },
+        {
+          "word": "数",
+          "phones": "ㄕ ㄨ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 20,
+      "scene": 2,
+      "beat": 4,
+      "caption": "货够，算优惠；",
+      "speech": "货够，算优惠；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 21,
+      "scene": 2,
+      "beat": 4,
+      "caption": "不够，就回一个业务上的冲突。",
+      "speech": "不够，就回一个业务上的冲突。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 22,
+      "scene": 2,
+      "beat": 5,
+      "caption": "扣库存和写订单得一起成功，所以从哪一步开始提交，由业务用例决定。",
+      "speech": "扣库存和写订单得一起成功，所以从哪一步开始提交，由业务用例决定。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "得一起",
+          "phones": "ㄉ ㄟ 3 ㄧ 4 ㄑ ㄧ 3"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "得一起",
+          "phones": "ㄉ ㄟ 3 ㄧ 4 ㄑ ㄧ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 23,
+      "scene": 2,
+      "beat": 6,
+      "caption": "底层还要有安全的条件更新，不能只读出数字就假定别人没买。",
+      "speech": "底层还要有安全的条件更新，不能只读出数字就假定别人没买。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        },
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        },
+        {
+          "word": "数字",
+          "phones": "ㄕ ㄨ 4 ㄗ ㄭ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 24,
+      "scene": 2,
+      "beat": 7,
+      "caption": "返回的时候，业务层说“库存不足”。",
+      "speech": "返回的时候，业务层说库存不足。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 25,
+      "scene": 2,
+      "beat": 8,
+      "caption": "手机入口把它翻译成一次冲突响应，常见号码是四百零九；",
+      "speech": "手机入口把它翻译成一次冲突响应，常见号码是四百零九；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "响应",
+          "phones": "ㄒ 阳 3 应 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 26,
+      "scene": 2,
+      "beat": 8,
+      "caption": "夜间任务则把它记入待处理清单。",
+      "speech": "夜间任务则把它记入待处理清单。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "处理",
+          "phones": "ㄔ ㄨ 2 ㄌ ㄧ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 27,
+      "scene": 3,
+      "beat": 0,
+      "caption": "三层先是在说哪个人负责哪件事，不是在画机房。",
+      "speech": "三层先是在说哪个人负责哪件事，不是在画机房。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 28,
+      "scene": 3,
+      "beat": 1,
+      "caption": "收表、算价、存单，可以在同一个程序里完成，不多走一次网络。",
+      "speech": "收表、算价、存单，可以在同一个程序里完成，不多走一次网络。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 29,
+      "scene": 3,
+      "beat": 2,
+      "caption": "明天团长打电话来，客服也能录一篮菜。",
+      "speech": "明天团长打电话来，客服也能录一篮菜。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "团长",
+          "phones": "ㄊ 万 2 ㄓ ㄤ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 30,
+      "scene": 3,
+      "beat": 3,
+      "caption": "换的是填表那一步，不是凭空多出一套客服专用满减。",
+      "speech": "换的是填表那一步，不是凭空多出一套客服专用满减。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 31,
+      "scene": 3,
+      "beat": 4,
+      "caption": "取同一篮满三百的菜，分别从手机和客服入口下单。",
+      "speech": "取同一篮满三百的菜，分别从手机和客服入口下单。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 32,
+      "scene": 3,
+      "beat": 5,
+      "caption": "两张收据若差了三十，去找是哪条入口私自算过一回。",
+      "speech": "两张收据若差了三十，去找是哪条入口私自算过一回。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "差",
+          "phones": "ㄔ ㄚ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 33,
+      "scene": 4,
+      "beat": 0,
+      "caption": "不用背类名。",
+      "speech": "不用背类名。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "背",
+          "phones": "ㄅ ㄟ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 34,
+      "scene": 4,
+      "beat": 1,
+      "caption": "把手机换成团长批量上传表格，问：“这段逻辑还需要吗？”",
+      "speech": "把手机换成团长批量上传表格，问：这段逻辑还需要吗？",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "团长",
+          "phones": "ㄊ 万 2 ㄓ ㄤ 3"
+        },
+        {
+          "word": "批量",
+          "phones": "ㄆ ㄧ 1 ㄌ 阳 4"
+        },
+        {
+          "word": "传",
+          "phones": "ㄔ 万 2"
+        },
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 35,
+      "scene": 4,
+      "beat": 2,
+      "caption": "解析手机请求不用了，订单规则还得要。",
+      "speech": "解析手机请求不用了，订单规则还得要。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "还得",
+          "phones": "ㄏ ㄞ 2 ㄉ ㄟ 3"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "解析",
+          "phones": "ㄐ ㄝ 3 ㄒ ㄧ 1"
+        },
+        {
+          "word": "还得",
+          "phones": "ㄏ ㄞ 2 ㄉ ㄟ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 36,
+      "scene": 4,
+      "beat": 3,
+      "caption": "七天后不能无条件退货，放在业务层。",
+      "speech": "七天后不能无条件退货，放在业务层。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 37,
+      "scene": 4,
+      "beat": 4,
+      "caption": "否则手机能挡住的退款，批量入口没挡住，财务账就错了。",
+      "speech": "否则手机能挡住的退款，批量入口没挡住，财务账就错了。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "批量",
+          "phones": "ㄆ ㄧ 1 ㄌ 阳 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 38,
+      "scene": 4,
+      "beat": 5,
+      "caption": "按商品号怎样查库，是数据层的事。",
+      "speech": "按商品号怎样查库，是数据层的事。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 39,
+      "scene": 4,
+      "beat": 6,
+      "caption": "规则到处拼数据库查询，换个存储就得搜遍全店。",
+      "speech": "规则到处拼数据库查询，换个存储就得搜遍全店。",
+      "all_han_covered": true,
+      "contextual_tokens": [
+        {
+          "word": "就得",
+          "phones": "ㄐ 又 4 ㄉ ㄟ 3"
+        }
+      ],
+      "polyphone_tokens": [
+        {
+          "word": "到处",
+          "phones": "ㄉ ㄠ 4 ㄔ ㄨ 4"
+        },
+        {
+          "word": "数据库",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4 ㄎ ㄨ 4"
+        },
+        {
+          "word": "就得",
+          "phones": "ㄐ 又 4 ㄉ ㄟ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 40,
+      "scene": 4,
+      "beat": 7,
+      "caption": "反过来也一样：存储层别自己决定满减比例，更不该去调用手机页面。",
+      "speech": "反过来也一样：存储层别自己决定满减比例，更不该去调用手机页面。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "调用",
+          "phones": "ㄉ 要 4 用 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 41,
+      "scene": 4,
+      "beat": 8,
+      "caption": "依赖是说一段代码要认识谁，不是数据只能向下流。",
+      "speech": "依赖是说一段代码要认识谁，不是数据只能向下流。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "认识",
+          "phones": "ㄖ ㄣ 4 ㄕ 十 5"
+        },
+        {
+          "word": "数据",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 42,
+      "scene": 5,
+      "beat": 0,
+      "caption": "给自己做个不用写代码的验收表。",
+      "speech": "给自己做个不用写代码的验收表。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 43,
+      "scene": 5,
+      "beat": 1,
+      "caption": "两件指定商品总价刚好三百元，手机下单后需要付二百七十元。",
+      "speech": "两件指定商品总价刚好三百元，手机下单后需要付二百七十元。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 44,
+      "scene": 5,
+      "beat": 2,
+      "caption": "把同样的两件交给团长夜间代下单，换的是入口，不是优惠。",
+      "speech": "把同样的两件交给团长夜间代下单，换的是入口，不是优惠。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "团长",
+          "phones": "ㄊ 万 2 ㄓ ㄤ 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 45,
+      "scene": 5,
+      "beat": 3,
+      "caption": "再把总价改成二百九十九元。",
+      "speech": "再把总价改成二百九十九元。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 46,
+      "scene": 5,
+      "beat": 4,
+      "caption": "两个入口都不该减三十。",
+      "speech": "两个入口都不该减三十。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 47,
+      "scene": 5,
+      "beat": 5,
+      "caption": "若结果不同，去找是不是有一层自己多算了一遍，而不是把两个答案改成看着相同。",
+      "speech": "若结果不同，去找是不是有一层自己多算了一遍，而不是把两个答案改成看着相同。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 48,
+      "scene": 6,
+      "beat": 0,
+      "caption": "画一张图很容易，守一年才难。",
+      "speech": "画一张图很容易，守一年才难。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 49,
+      "scene": 6,
+      "beat": 1,
+      "caption": "某次赶进度，入口跳过业务直接改表，优惠校验也就跟着被绕开了。",
+      "speech": "某次赶进度，入口跳过业务直接改表，优惠校验也就跟着被绕开了。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 50,
+      "scene": 6,
+      "beat": 2,
+      "caption": "严格分层每次走相邻层。",
+      "speech": "严格分层每次走相邻层。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 51,
+      "scene": 6,
+      "beat": 3,
+      "caption": "有些简单只读清单允许按约定跨层查询，这是有意的例外，不是所有写入都能走捷径。",
+      "speech": "有些简单只读清单允许按约定跨层查询，这是有意的例外，不是所有写入都能走捷径。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "读",
+          "phones": "ㄉ ㄨ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 52,
+      "scene": 6,
+      "beat": 4,
+      "caption": "原例在代码检查里故意从入口直接引用库存仓储。",
+      "speech": "原例在代码检查里故意从入口直接引用库存仓储。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 53,
+      "scene": 6,
+      "beat": 5,
+      "caption": "Java和Python各有检查依赖的工具，改动还没上线，就指出哪条边越过了层。",
+      "speech": "Java和Python各有检查依赖的工具，改动还没上线，就指出哪条边越过了层。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 54,
+      "scene": 6,
+      "beat": 6,
+      "caption": "产品同学不用装工具，只看两份结果就好。",
+      "speech": "产品同学不用装工具，只看两份结果就好。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 55,
+      "scene": 6,
+      "beat": 7,
+      "caption": "手机和定时任务算同一批单，金额相同；",
+      "speech": "手机和定时任务算同一批单，金额相同；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 56,
+      "scene": 6,
+      "beat": 7,
+      "caption": "故意绕开中间层，检查就会报警。",
+      "speech": "故意绕开中间层，检查就会报警。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 57,
+      "scene": 7,
+      "beat": 0,
+      "caption": "现在不启动手机服务，也能把一份试单交给业务层测试。",
+      "speech": "现在不启动手机服务，也能把一份试单交给业务层测试。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 58,
+      "scene": 7,
+      "beat": 1,
+      "caption": "数据层换成测试用的存取方式，满减和缺货结果仍该一样。",
+      "speech": "数据层换成测试用的存取方式，满减和缺货结果仍该一样。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "数据",
+          "phones": "ㄕ ㄨ 4 ㄐ ㄩ 4"
+        },
+        {
+          "word": "结果",
+          "phones": "ㄐ ㄝ 2 ㄍ 我 3"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 59,
+      "scene": 7,
+      "beat": 2,
+      "caption": "代价也直观，原来跳一次能看到的逻辑，现在要翻三个文件。",
+      "speech": "代价也直观，原来跳一次能看到的逻辑，现在要翻三个文件。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 60,
+      "scene": 7,
+      "beat": 3,
+      "caption": "简单名单的每层若只转交参数，未必值得。",
+      "speech": "简单名单的每层若只转交参数，未必值得。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "转交",
+          "phones": "ㄓ 万 3 ㄐ 要 1"
+        },
+        {
+          "word": "参数",
+          "phones": "ㄘ ㄢ 1 ㄕ ㄨ 4"
+        },
+        {
+          "word": "值得",
+          "phones": "ㄓ 十 2 ㄉ ㄜ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 61,
+      "scene": 7,
+      "beat": 4,
+      "caption": "而且大家还在一个程序里，报表挤占资源、通知拖慢订单，这些问题并不会因画了三层自动消失。",
+      "speech": "而且大家还在一个程序里，报表挤占资源、通知拖慢订单，这些问题并不会因画了三层自动消失。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "还",
+          "phones": "ㄏ ㄞ 2"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 62,
+      "scene": 7,
+      "beat": 5,
+      "caption": "横着分的是技术职责。",
+      "speech": "横着分的是技术职责。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 63,
+      "scene": 7,
+      "beat": 6,
+      "caption": "订单能否直接修改库存表，是另一道纵向的边界题。",
+      "speech": "订单能否直接修改库存表，是另一道纵向的边界题。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 64,
+      "scene": 7,
+      "beat": 7,
+      "caption": "一次性脚本先不折腾；",
+      "speech": "一次性脚本先不折腾；",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "折腾",
+          "phones": "ㄓ ㄜ 1 ㄊ ㄥ 5"
+        }
+      ],
+      "possible_overlaps": []
+    },
+    {
+      "id": "ch02-02-layered",
+      "cue": 65,
+      "scene": 7,
+      "beat": 7,
+      "caption": "多入口共享规则就先分层，等业务边界需要保护再划模块。",
+      "speech": "多入口共享规则就先分层，等业务边界需要保护再划模块。",
+      "all_han_covered": true,
+      "contextual_tokens": [],
+      "polyphone_tokens": [
+        {
+          "word": "模",
+          "phones": "ㄇ ㄛ 2"
+        }
+      ],
+      "possible_overlaps": []
+    }
+  ]
+}

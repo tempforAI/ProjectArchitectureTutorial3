@@ -1,0 +1,413 @@
+{
+  "tool": "sherpa-onnx paraformer zh small 2024-03-09",
+  "id": "ch04-06-mongodb",
+  "screening_only": true,
+  "human_listened": false,
+  "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
+  "edits": 79,
+  "chars": 1099,
+  "raw_character_error_rate": 0.0719,
+  "high_review_count": 2,
+  "cues": [
+    {
+      "cue": 1,
+      "caption": "运营点开草莓，想填产地和每盒几克。",
+      "recognized": "运营点开草莓想甜产地和美和即可",
+      "chars": 15,
+      "edits": 5,
+      "review": true
+    },
+    {
+      "cue": 2,
+      "caption": "点开咖啡豆，关心的是日晒还是水洗。",
+      "recognized": "并开咖啡豆关心的是日晒还是水洗",
+      "chars": 15,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 3,
+      "caption": "要不要给全店每种货都加烘焙度？",
+      "recognized": "要不要给全店每种货都加烘焙度",
+      "chars": 14,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 4,
+      "caption": "统一表格好处是规矩明确，坏处是某些稀奇属性要占一大堆空栏，也可能拆到很多相关表里。",
+      "recognized": "统一表格好处是规矩明确坏处是某些稀奇属性要占一大堆空栏也可能拆到 n 多相关表里",
+      "chars": 38,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 5,
+      "caption": "文档数据库像一个货品一个档案袋。",
+      "recognized": "文档数据库像一个货品一个档案袋",
+      "chars": 15,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 6,
+      "caption": "共同字段还在，袋子里可以附不同属性卡。",
+      "recognized": "共同字段还在袋子里可以腹部同属性卡",
+      "chars": 17,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 7,
+      "caption": "许多这样的袋子归到一个集合。",
+      "recognized": "许多这样的袋子回到一个集合",
+      "chars": 13,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 8,
+      "caption": "MongoDB 就是这种数据库。",
+      "recognized": "mango db 就是这种数据库",
+      "chars": 14,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 9,
+      "caption": "它不是网盘里的文档，而是程序能查、能改、能建索引的结构化记录。",
+      "recognized": "它不是网盘里的文档而是程序能查能改能见索引的结构化记录",
+      "chars": 27,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 10,
+      "caption": "一盒、两盒是同一商品下的几种规格，数量有上限，顾客看详情时总想一起看。",
+      "recognized": "一盒两盒是同一商品下的几种规格数量有上限顾客看详情时总想一起看",
+      "chars": 31,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 11,
+      "caption": "把它们放进同一个文档，叫嵌入。",
+      "recognized": "把他们放进同一个文档叫嵌入",
+      "chars": 13,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 12,
+      "caption": "单个文档里的改动可以一起完成，不必让页面拼四份结果。",
+      "recognized": "单个文档里的改动可以一起完成不必让页面拼四份结果",
+      "chars": 24,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 13,
+      "caption": "关系库也能用关联查询，并不是用了表就必然往返四次。",
+      "recognized": "关系库也能用关联查询并不是用了表就必然往返四次",
+      "chars": 23,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 14,
+      "caption": "评论今天十条，明年也许五万条。",
+      "recognized": "评论今天十条明年也许五万条",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 15,
+      "caption": "全塞进商品详情，不看评论的人也要搬大包，而且单份 BSON 文档有十六兆字节上限。",
+      "recognized": "全塞进商品详情不看评论的人也要搬大包而且单份 b s o 边文档有十六兆字节上线",
+      "chars": 36,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 16,
+      "caption": "把完整评论放在别的集合，只记它属于哪个商品，叫引用。",
+      "recognized": "把完整评论放在别的集合只记它属于哪个商品较饮用",
+      "chars": 23,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 17,
+      "caption": "详情先带最新三条，大列表另外分页。",
+      "recognized": "详情先代最新三条大列表另外分页",
+      "chars": 15,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 18,
+      "caption": "不同品类都把属性写成成对的名字和值，例如“产地、云南”。",
+      "recognized": "不同品类都把属性写成成对的名字和值例如产地云南",
+      "chars": 23,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 19,
+      "caption": "这样能沿相似路径建索引，不是给每种豆子写一种程序。",
+      "recognized": "这样能言相似路竞见索引不是给每种豆子写一种程序",
+      "chars": 23,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 20,
+      "caption": "一袋豆子同时有“产地、云南”和“风味、柑橘”。",
+      "recognized": "一袋豆子同时有产地云南和风味柑橘",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 21,
+      "caption": "查产地是柑橘时必须保证名字和值出自同一张卡，不能各命中一半就算数。",
+      "recognized": "查产地是柑橘时必须保证明字盒直出自同一张看不能各命中一半就算数",
+      "chars": 31,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 22,
+      "caption": "评分事先合计，读详情就不用临时翻完所有评论。",
+      "recognized": "评分是先合计读详情就不用临时翻碗所有评论",
+      "chars": 20,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 23,
+      "caption": "可差评后来撤回时，合计和次数也要跟着改，不能只在增加时维护。",
+      "recognized": "可差评后来撤回时合计核次数也要跟着改不能只再增加时维护",
+      "chars": 27,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 24,
+      "caption": "保留最新三条是子集，预存评分是计算，统一属性卡是属性模式。",
+      "recognized": "保留最新三条式子级预存屏分式计算统一属性卡式属性模式",
+      "chars": 26,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 25,
+      "caption": "三者省的是不同工，付出的都是写入时多一点维护。",
+      "recognized": "三者省的是不同工付出的都是写入十多一点维护",
+      "chars": 21,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 26,
+      "caption": "第十一条评论存好了，程序还没把评分改过来就断电。",
+      "recognized": "b 十一条评论存好了程序还没把评分改过来就断电",
+      "chars": 22,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 27,
+      "caption": "详情说十条，点进去却看到十一条。",
+      "recognized": "想请说十条点进去却看到十亿条",
+      "chars": 14,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 28,
+      "caption": "如果规则要求两边立即对上，分别放在两个集合中的修改就要一起提交。",
+      "recognized": "如果规则要求两边立即对上分别放在两个集合中的修改就要一起提交",
+      "chars": 30,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 29,
+      "caption": "原演示用支持事务的副本集，不是任意独立单机都能照搬。",
+      "recognized": "远眼是用支持事物的副本级不是任意独立单机都能照搬",
+      "chars": 24,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 30,
+      "caption": "另一种约定是汇总允许稍晚。",
+      "recognized": "另一种约定是汇总允许稍晚",
+      "chars": 12,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 31,
+      "caption": "那就记下待更新事项、补算并测出最长延迟，不能无声地少算一天。",
+      "recognized": "那就系下代更新事项不算病测出最长延迟不能无声的少算一天",
+      "chars": 27,
+      "edits": 5,
+      "review": false
+    },
+    {
+      "cue": 32,
+      "caption": "索引方面也要实测。",
+      "recognized": "索引方面也要实测",
+      "chars": 8,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 33,
+      "caption": "原例有三千款商品。",
+      "recognized": "原丽有三千款商品",
+      "chars": 8,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 34,
+      "caption": "要找某款芯片、三千元以内的手机，不用目录要检查三千份商品档案；",
+      "recognized": "要找某款芯片三千元以内的手机不用目录要检查三千份商品档案",
+      "chars": 28,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 35,
+      "caption": "有了目录，只检查二百二十八份。",
+      "recognized": "有了目录只检查二百二十八份",
+      "chars": 13,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 36,
+      "caption": "这个数不是找到了二百二十八部手机。",
+      "recognized": "这个数不是找到了二百二十八部手机",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 37,
+      "caption": "你的查询是否命中，看执行计划，不凭品牌猜。",
+      "recognized": "你的查询是否命中看执行计划不平品牌猜",
+      "chars": 18,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 38,
+      "caption": "如果只是把保质期设成新商品的必填项，原有的冷冻青豆怎么办？",
+      "recognized": "如果只是把保质期设成新商品的必填项原有的冷冻清豆怎么办",
+      "chars": 27,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 39,
+      "caption": "缺一栏不是已经过期，也不是永远不过期。",
+      "recognized": "却依兰不是已经过期也不是永远不过期",
+      "chars": 17,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 40,
+      "caption": "先约好页面怎样显示未知，再补有凭据的旧记录。",
+      "recognized": "签约好页面怎样显示位置在不有凭据的旧记录",
+      "chars": 20,
+      "edits": 5,
+      "review": true
+    },
+    {
+      "cue": 41,
+      "caption": "只有确认旧数据也能通过，才收紧校验。",
+      "recognized": "只有确认旧数据也能通过才收紧校验",
+      "chars": 16,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 42,
+      "caption": "拿一款老商品和一款新品分别走一遍上架、筛选、详情，才知道所谓灵活有没有把麻烦推给顾客。",
+      "recognized": "拿一款老商品和一款新品分别走一遍上架筛选详情才知道所谓灵活有没有把麻烦推给顾客",
+      "chars": 39,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 43,
+      "caption": "新品咖啡豆多一个烘焙度，一份文档便可带上。",
+      "recognized": "新品咖啡豆多一个烘焙度一份文档便可戴上",
+      "chars": 19,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 44,
+      "caption": "旧商品读不到这个字段时，前端要显示未知，而不是擅自补成“深烘”。",
+      "recognized": "就商品读不到这个字段时前端要显示未知而不是善自补成深红",
+      "chars": 27,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 45,
+      "caption": "给集合写验证规则，缺商品号、价格不是数字，就不应进正式商品目录。",
+      "recognized": "被集合写验证规则缺商品号价格不是数字就不应进正式商品目录",
+      "chars": 28,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 46,
+      "caption": "能自由加属性不等于允许任意质量的数据。",
+      "recognized": "能自由家属性不等于允许任 e 质量的数据",
+      "chars": 18,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 47,
+      "caption": "现在只是品类不同，已有关系库的 JSON 列也可能足够；",
+      "recognized": "现在只是品类不同已有关系库的 j 三列也可能足够",
+      "chars": 24,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 48,
+      "caption": "如果总是读整袋、多变属性是系统主体，再对比专门的文档库。",
+      "recognized": "如果总是独整带多变属性是系统主体在对比专门的文档库",
+      "chars": 25,
+      "edits": 3,
+      "review": false
+    },
+    {
+      "cue": 49,
+      "caption": "真正的订单、支付、库存要先明确事务和一致性，不要为了一袋草莓的字段灵活，把账本也一股脑搬走。",
+      "recognized": "真正的订单支付库存要签明确事物何一致性不要为了一代草莓的字段灵活把账本也一股脑搬走",
+      "chars": 41,
+      "edits": 4,
+      "review": false
+    },
+    {
+      "cue": 50,
+      "caption": "拿纸画一个详情页：一起读且有上限的嵌入，越长越多的引用，汇总若必须立即准确就把更新边界一并画出来。",
+      "recognized": "哪只画一个详情页一起读且有上限的嵌入越长越多的引用汇总若必须立即准确就把更新边界一并画出来",
+      "chars": 45,
+      "edits": 2,
+      "review": false
+    }
+  ]
+}
