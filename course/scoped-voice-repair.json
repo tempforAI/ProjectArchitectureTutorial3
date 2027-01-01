@@ -109,5 +109,9 @@
         "20270103": "b5bffe0287d01b8b229edc994b01a93b129cf0b3c1936ae64a5f5f4731f58363"
       }
     }
-  ]
+  ],
+  "tool_retry": {
+    "previous_run": 53216734899,
+    "reason": "Only the downloader progress summary shadowed its batch string with verified source bytes; no rendering or new PCM occurred. Preserve the exact previous input archives and source group split unchanged."
+  }
 }

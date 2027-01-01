@@ -30,9 +30,9 @@ def download(cfg,out):
   req(set(extra)=={'tools/natural_voice_batch.py','tools/strict_group_recovery.py'},'this is not the fixed public strict selector source set')
   for rel,vh in extra.items():
    u='https://raw.githubusercontent.com/'+REPO+'/'+src+'/'+rel
-   with request.build_opener(NoRedirect).open(request.Request(u,headers={'User-Agent':'v3-actual-prior-selector-source'}),timeout=45) as f:b=f.read(220001)
-   req(len(b)<=220000 and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==vh['git_blob'] and hashlib.sha256(b).hexdigest()==vh['sha256'],'fixed prior selector source differs')
-   op=out/rel;op.parent.mkdir(exist_ok=True);op.write_bytes(b)
+   with request.build_opener(NoRedirect).open(request.Request(u,headers={'User-Agent':'v3-actual-prior-selector-source'}),timeout=45) as f:source_bytes=f.read(220001)
+   req(len(source_bytes)<=220000 and hashlib.sha1(b'blob '+str(len(source_bytes)).encode()+b'\0'+source_bytes).hexdigest()==vh['git_blob'] and hashlib.sha256(source_bytes).hexdigest()==vh['sha256'],'fixed prior selector source differs')
+   op=out/rel;op.parent.mkdir(exist_ok=True);op.write_bytes(source_bytes)
  for kind,lock in locks.items():
   req(lock['name']=='natural-voice-v3-repair-'+kind,'different scoped artifact class')
   chosen=[a for a in m['artifacts'] if a['id']==lock['id']];req(len(chosen)==1,'missing exact official artifact id')
