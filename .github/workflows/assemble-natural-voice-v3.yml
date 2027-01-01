@@ -1,0 +1,46 @@
+name: Assemble verified original and scoped recovery narration batches
+'on':
+  push:
+    branches: [edition/natural-voice-v3]
+    paths: [course/voice-assembly-request.json]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  assemble:
+    if: github.repository == 'tempforAI/ProjectArchitectureTutorial3' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Read exact accepted original and repaired batch ZIP files from official immutable receipts
+        env:
+          READ_ACTIONS_TOKEN: ${{ github.token }}
+        run: python -B tools/download_accepted_voice_batches.py --request course/voice-assembly-request.json --out _rendered
+      - name: Verify all 42 actual films, 336 media and validation files, exact content and origin
+        run: python -B tools/assemble_retained_voice.py --artifacts _rendered --bundle _release-tree --request course/voice-assembly-request.json
+      - name: Retain the exact entire checked publication bundle
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: natural-voice-v3-recovered-complete
+          path: _release-tree/
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 0
+      - name: Stage Git objects only and confirm complete tree, no public ref
+        env:
+          OBJECT_TOKEN: ${{ github.token }}
+        run: python -B tools/stage_natural_voice.py --bundle _release-tree --out _object_receipt
+      - name: Retain exact candidate Git object receipt
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: natural-voice-v3-recovered-object-receipt
+          path: _object_receipt/
+          if-no-files-found: error
+          retention-days: 14

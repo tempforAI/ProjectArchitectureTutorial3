@@ -1,0 +1,450 @@
+{
+  "schema": 1,
+  "voice_lock_sha256": "b385e847afa94d1c5cbf3ebc0fb744579f0f5030ac0c844362b2fea098837672",
+  "original_production_run": 53205759817,
+  "original_production_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+  "batches": [
+    {
+      "batch": "00",
+      "run": 53217177584,
+      "source": "f8141e6fb2c6a14fcc331502d64f6ae0ab7538f5",
+      "artifact_id": 18433240836,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 21963759,
+      "artifact_digest": "sha256:ec983183cf17597f20b23796ee4c49f93bf98954294f38937510fdfec95002f9",
+      "prior_media": {
+        "ch01-methodology": {
+          "run": 53210849055,
+          "source": "f02236eafb0d7a0ef9ab1fae53d57c55e29c9708",
+          "artifact_id": 18431687075,
+          "artifact_digest": "sha256:5b99b6c88ca4c7f5a19e988af81c2c4dd2325f68105af1a40e630bf4d98843ef",
+          "files": {
+            "ch01-methodology.mp4": {
+              "bytes": 12395832,
+              "sha256": "22373abe67a03b1b11340628d013586ead8bec2c4e1edc7417281406a1987803"
+            },
+            "ch01-methodology.srt": {
+              "bytes": 10598,
+              "sha256": "5f74433688558e050fcb6c4a534717c20a7ecb3f71a0a8e0fd2a650c3ef8499d"
+            },
+            "ch01-methodology.timing.json": {
+              "bytes": 42478,
+              "sha256": "27ea9bf3a70934c36eb6966d826cd7f2d0ed10ba5ab27ddc75c90dfec32547e8"
+            },
+            "ch01-methodology.qa.json": {
+              "bytes": 35776,
+              "sha256": "83d486e79f7f45a6c739d00e95d1b71dc524c9f842988c0830a0e75e0aadc8d2"
+            },
+            "ch01-methodology.contact.png": {
+              "bytes": 385770,
+              "sha256": "d6ce981f9ff6adb8b0d133bc6994d5386f9a7b6ea477f024fd973d2caefeb5d5"
+            },
+            "ch01-methodology-poster.png": {
+              "bytes": 82548,
+              "sha256": "39b94a7eeb9d7a748e7a2aafffe7987ad9492a313ee5fe6881bc8abe4ab0c343"
+            },
+            "ch01-methodology.asr.json": {
+              "bytes": 28591,
+              "sha256": "29affe7321d3441a94c84b9c6e6efcd48e57087ba6d0d417f2e7f60d4648c39b"
+            },
+            "ch01-methodology.speech.json": {
+              "bytes": 379987,
+              "sha256": "c389a789ad636c4536141a40bb7a600db06964967273e60e8f2e8effb7e1cfb1"
+            }
+          }
+        }
+      }
+    },
+    {
+      "batch": "01",
+      "run": 53213476482,
+      "source": "42b90684f4051bd8aca1c7ae4fc86a4bbe4ffc1f",
+      "artifact_id": 18431582744,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 18193096,
+      "artifact_digest": "sha256:f4b35fbc6ac2bc696d55a2eff6dcf39869f60b2a429bfc270d4c2849fb468675",
+      "prior_media": {
+        "ch02-03-modular-monolith": {
+          "run": 53208491442,
+          "source": "ddf48520f59d25043b8336213b24bc51151af727",
+          "artifact_id": 18429679922,
+          "artifact_digest": "sha256:17b3bd68eeda7ca11a77012fd067d9715ce6d37b5186c410be2f91519a10033c",
+          "files": {
+            "ch02-03-modular-monolith.mp4": {
+              "bytes": 8740605,
+              "sha256": "b64ef6268be6011d6fd06fb9a13802b808031a22c446d354fe8d19f811e26bbe"
+            },
+            "ch02-03-modular-monolith.srt": {
+              "bytes": 6943,
+              "sha256": "883dbeee23a134fe4891d5bdeeed7fa8c575f891c73047c9d19f620c0b734b5a"
+            },
+            "ch02-03-modular-monolith.timing.json": {
+              "bytes": 27711,
+              "sha256": "2d5d0a6c5e8fb827519e81597e98a4eea69033ef90126a934047704cb5b9b99e"
+            },
+            "ch02-03-modular-monolith.qa.json": {
+              "bytes": 25626,
+              "sha256": "5f5b23081e92546c49e4f9be5e1554181a0ac23a8db8fadf33d39a169195b9f4"
+            },
+            "ch02-03-modular-monolith.contact.png": {
+              "bytes": 429010,
+              "sha256": "1b9dbc8b23f6c62daa3a00b9664e9af56e2e1768660a7db45cc905fc123cd6a4"
+            },
+            "ch02-03-modular-monolith-poster.png": {
+              "bytes": 82349,
+              "sha256": "cdf009f79789597c4ad6d06866a076d1463b459ca1bf4128f9dd8db95994d464"
+            },
+            "ch02-03-modular-monolith.asr.json": {
+              "bytes": 19032,
+              "sha256": "7dbc776939eab5b5e6ae1a6274c14638bfd4348f3d90ca91cf3fe59fd6b4e4b8"
+            },
+            "ch02-03-modular-monolith.speech.json": {
+              "bytes": 214500,
+              "sha256": "96d4c8f9bddda29ac3e346cc9c364acd2225bbc54c2042f2ad09605908047414"
+            }
+          }
+        }
+      }
+    },
+    {
+      "batch": "02",
+      "run": 53210660403,
+      "source": "6e4881c17d68eba92f0e1f490cbf22d995904548",
+      "artifact_id": 18431478288,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 19239495,
+      "artifact_digest": "sha256:1ebe6c9f68ef6f008d1d0c5bec9fd3e77ce6ea5293fc59a19cf92699d8e667b3"
+    },
+    {
+      "batch": "03",
+      "run": 53214402692,
+      "source": "32a62253d29bff4e8de8a5d4742ab528d801efe2",
+      "artifact_id": 18430933710,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 18501783,
+      "artifact_digest": "sha256:c92b78934e3e47b29f04ab34cdeddedbefc6f88f5e123b4e78272457521f2930"
+    },
+    {
+      "batch": "04",
+      "run": 53210862593,
+      "source": "42e4d76d22ef9f69c4194b4bc71fbde0437bf774",
+      "artifact_id": 18431204463,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 18295243,
+      "artifact_digest": "sha256:53a7bb7c6e58edb98f865e9264466f91f2cf5a73693b82ca9203d04cbe3fa13d"
+    },
+    {
+      "batch": "05",
+      "run": 53210822272,
+      "source": "e8fee9b2cfce930605180b925cb56b3837817b2a",
+      "artifact_id": 18431458641,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 18569354,
+      "artifact_digest": "sha256:1d0d6169adcc12e7fc1bb7822a0b5dfab64268bf40eea7a197cc048c331a9765"
+    },
+    {
+      "batch": "06",
+      "run": 53210880803,
+      "source": "492d21a5ec804bef4bc7cceefc6ba7bf11dc0704",
+      "artifact_id": 18430442842,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 17815745,
+      "artifact_digest": "sha256:629c1c24fce9d8ede4a650d0abecf5d6461e11ce5a1832bfced5bdd13a8b53dd"
+    },
+    {
+      "batch": "07",
+      "run": 53210982481,
+      "source": "04f3382bcb537b8bb10bebf77a4eb8145c39b1fd",
+      "artifact_id": 18431808923,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 17733170,
+      "artifact_digest": "sha256:d396347977a65e04adf2084b99aed956634abfc221832a5869d1f02d070b442d"
+    },
+    {
+      "batch": "08",
+      "run": 53207812731,
+      "source": "8b0f153650e97d0322526358fe15db2227b1b5b5",
+      "artifact_id": 18429762947,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 17726030,
+      "artifact_digest": "sha256:51c60b291cb3b6fb3bcb179717cc665d8d7163a207f4b5930263aa8d46ab1d70"
+    },
+    {
+      "batch": "09",
+      "run": 53215768859,
+      "source": "1ec26bf710a72dcd54fd91a4b2916f01c8da8cc4",
+      "artifact_id": 18432171383,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 20608714,
+      "artifact_digest": "sha256:73a48c830961fb5fb8b4ae66dc5003ef1acf45145f95c6c8da7f7f9bb5c74c11",
+      "prior_media": {
+        "ch03-07-decision-tree": {
+          "run": 53208617685,
+          "source": "3c4ada6e4e814ab5382896d62d49f550b5b0fd1f",
+          "artifact_id": 18431632203,
+          "artifact_digest": "sha256:fbca87a0f9ded88f0cd55b540608b9c3dfef4a5b2405e9ea5be87597d4198fa1",
+          "files": {
+            "ch03-07-decision-tree.mp4": {
+              "bytes": 6959033,
+              "sha256": "06746f99752785177eb9d00f7dcb23284afe34260a0aa7bd529b999bc5670d40"
+            },
+            "ch03-07-decision-tree.srt": {
+              "bytes": 5520,
+              "sha256": "b372ae10f55432ee24939123b2fe9c001c506f9c9f5041eb00a529352cb3524a"
+            },
+            "ch03-07-decision-tree.timing.json": {
+              "bytes": 21499,
+              "sha256": "534ea0cddcd553dd8a34e2d86ef02d6d7c3a5cf334d3a88a79826f71bd68fac3"
+            },
+            "ch03-07-decision-tree.qa.json": {
+              "bytes": 20944,
+              "sha256": "80996f19e70c9548eacf832a30e064816999e90ec923285545d4037ac98e82e8"
+            },
+            "ch03-07-decision-tree.contact.png": {
+              "bytes": 363016,
+              "sha256": "d11acac12528f8b097ed2a435fb691e053312d434474b6bf805733d60a4b6606"
+            },
+            "ch03-07-decision-tree-poster.png": {
+              "bytes": 93467,
+              "sha256": "62e2b478600974aa7db0089b12ab212fdaac6cc4581950859ab67a91a15ec41a"
+            },
+            "ch03-07-decision-tree.asr.json": {
+              "bytes": 15162,
+              "sha256": "bade252c1fa9e0367d57287f820589ac9b09fca6ca3a58f8d39ffad8442d80a0"
+            },
+            "ch03-07-decision-tree.speech.json": {
+              "bytes": 174901,
+              "sha256": "2dc01087b664ccb3bb188c0ee15e9322cb88edc6576d4d88574afd48253d9afc"
+            }
+          }
+        }
+      }
+    },
+    {
+      "batch": "10",
+      "run": 53205759817,
+      "source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+      "artifact_id": 18429522485,
+      "artifact_name": "natural-voice-v3-render-10",
+      "artifact_bytes": 15767572,
+      "artifact_digest": "sha256:9fd86cf0624408c8eb2e81afc6f3e62ce3be82c72c63a94171f0b6f04da65b7c"
+    },
+    {
+      "batch": "11",
+      "run": 53212184692,
+      "source": "4f6414f7e2b708988b6b96e160a1fbf59c0af04e",
+      "artifact_id": 18430093871,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 13924389,
+      "artifact_digest": "sha256:9913d30389008a2fca5e18768cc859f44d98f02d9e60a8a836ae2ab2852b9c44",
+      "prior_media": {
+        "ch04-05-elasticsearch": {
+          "run": 53208624582,
+          "source": "acb8ebc7c2a280b166eb9c1cd5c49c002c71a582",
+          "artifact_id": 18428679887,
+          "artifact_digest": "sha256:ba71620220c74d1d8b541337115030513eea0ddc4a2257ffd0e17633313fcd7b",
+          "files": {
+            "ch04-05-elasticsearch.mp4": {
+              "bytes": 6003012,
+              "sha256": "2c394a3ab2e246b3ecaa6907b3c6e550d6b9d6d5a804522335f09fe05e2526ac"
+            },
+            "ch04-05-elasticsearch.srt": {
+              "bytes": 5188,
+              "sha256": "62241091e8aafedccad7e934a0cb31be34a491a1b3bdbc3a6553d75d8af20c28"
+            },
+            "ch04-05-elasticsearch.timing.json": {
+              "bytes": 20661,
+              "sha256": "9cdfd4f2d0fd544d82dcba9b5775c998640e1b73e69b2cf26354e9ea19b6729f"
+            },
+            "ch04-05-elasticsearch.qa.json": {
+              "bytes": 20209,
+              "sha256": "46272c6c49d234cd134dda7cbfe504766f50737dae90b187c272ded4ff7c735f"
+            },
+            "ch04-05-elasticsearch.contact.png": {
+              "bytes": 307912,
+              "sha256": "c608eee6c091390da62cc9e60eb3982367d1e65bf99dfaffde974032f0e6d77d"
+            },
+            "ch04-05-elasticsearch-poster.png": {
+              "bytes": 107279,
+              "sha256": "71245552811b17cc07cd552653d375560137abbab2b761599bf871c74a271b70"
+            },
+            "ch04-05-elasticsearch.asr.json": {
+              "bytes": 14483,
+              "sha256": "09f82c9f202567ffcc89eb8af77c369e86129999b10f3fd751bad9b29d603d95"
+            },
+            "ch04-05-elasticsearch.speech.json": {
+              "bytes": 155514,
+              "sha256": "19f22c4ca2722e0970c59206a7eb139c8bd296be507727aa24a4e1c8fae4f730"
+            }
+          }
+        }
+      }
+    },
+    {
+      "batch": "12",
+      "run": 53211521399,
+      "source": "62ab526c39f4fc31ba2ead6201d226612756a90b",
+      "artifact_id": 18429863467,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 16852336,
+      "artifact_digest": "sha256:e6a39b3c347f065cdde516fe1dc204f3ae1d7d4961c0486e8cdcae6929bd8570"
+    },
+    {
+      "batch": "13",
+      "run": 53210964213,
+      "source": "449b9633eac6f36e5289d8acbaa61da7d57b3052",
+      "artifact_id": 18431790675,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 17744246,
+      "artifact_digest": "sha256:91b83897aa3e3a3d523024565048443eaa222c2472d27d131f406b3532c0a035"
+    },
+    {
+      "batch": "14",
+      "run": 53208485654,
+      "source": "17e9f423e61ea66da2056385e2752f7be4790ab7",
+      "artifact_id": 18430306658,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 17613229,
+      "artifact_digest": "sha256:87b919a701019a362c2b05cc79fd6c56528cd83fa63bf447a4951e6a04f66243"
+    },
+    {
+      "batch": "15",
+      "run": 53210969921,
+      "source": "6ffcafd7b9c14d5fa3cc812514a935cf1465db7f",
+      "artifact_id": 18431013929,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 15706605,
+      "artifact_digest": "sha256:44ff48154efa14789c390233f8c023eea0e220daea8bdf36fa561e341b6079b9"
+    },
+    {
+      "batch": "16",
+      "run": 53211051662,
+      "source": "be524d01e6b6666b5cf66de2fe5fc045f35f5108",
+      "artifact_id": 18429693981,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 18338501,
+      "artifact_digest": "sha256:6e296a430b37f5d24179f8a59e6a270e5fff7e8e5734a334d89c8d49b1f1a657",
+      "prior_media": {
+        "ch05-03-idempotency": {
+          "run": 53208676854,
+          "source": "484025839a9cb11f6676f47a46b2e9d8fe6dc569",
+          "artifact_id": 18429294781,
+          "artifact_digest": "sha256:58d5fae481fe25d19932ea42f0b0a9ae068fa3d171ebcb2e77827f03f97b7a69",
+          "files": {
+            "ch05-03-idempotency.mp4": {
+              "bytes": 8736041,
+              "sha256": "fb289482ff62f3feb046bd0d1cbef3067f9c84a8369a7fe1c4cc255ae13a3456"
+            },
+            "ch05-03-idempotency.srt": {
+              "bytes": 7193,
+              "sha256": "e4edb857c6ea8bd05d4e80c4eecd7c828c06174da363d1432bbe4232796be285"
+            },
+            "ch05-03-idempotency.timing.json": {
+              "bytes": 28096,
+              "sha256": "1dfc2a6ccc57b07ca965586f9960bb04e0cb85162a8563042e6812687c99631f"
+            },
+            "ch05-03-idempotency.qa.json": {
+              "bytes": 25593,
+              "sha256": "1b584268968c8e68f8acde9565a3c536fb40bcaa7085b27fde97cec70dd90afd"
+            },
+            "ch05-03-idempotency.contact.png": {
+              "bytes": 396294,
+              "sha256": "3cf6aacee725975cf8d7f93dc1923d0e3a7e567d038570659e64eadf18a7fa69"
+            },
+            "ch05-03-idempotency-poster.png": {
+              "bytes": 75981,
+              "sha256": "12deda036fb52c52d0c2fa2d7dc21c928d183c4673da483094524b8abfb5ec53"
+            },
+            "ch05-03-idempotency.asr.json": {
+              "bytes": 19546,
+              "sha256": "ac688e88596ce1d81e3d9a5950900e84a770a59b75d09b3bfda2ed23ccc61b20"
+            },
+            "ch05-03-idempotency.speech.json": {
+              "bytes": 222548,
+              "sha256": "0b292933fe635694d77e81147816179c8d5a82cd53056355e2d25010e8b3d8f1"
+            }
+          }
+        }
+      }
+    },
+    {
+      "batch": "17",
+      "run": 53210923676,
+      "source": "3dc51567533f86f2d5591aef6b2e18f43daba442",
+      "artifact_id": 18430048239,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 17921557,
+      "artifact_digest": "sha256:39c6e6ce1f191afb3040c894ad4f8c1acdc2c5f5c6691eacff3390e8b0541b06"
+    },
+    {
+      "batch": "18",
+      "run": 53205759817,
+      "source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+      "artifact_id": 18429859041,
+      "artifact_name": "natural-voice-v3-render-18",
+      "artifact_bytes": 16163106,
+      "artifact_digest": "sha256:2ccd3d6814b426c690f95f0b4e086618d58c01c633738c554a102d4f63bc41b1"
+    },
+    {
+      "batch": "19",
+      "run": 53208816814,
+      "source": "8eaf0a171c3932b66e22dbfcb37fd1f35a6eb536",
+      "artifact_id": 18430563070,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 17099027,
+      "artifact_digest": "sha256:81ce86987cfd551d207096df39188f13a154251eede374a8022474e9b78edeef"
+    },
+    {
+      "batch": "20",
+      "run": 53211031148,
+      "source": "5cd2be2e39123ca9b53b408c9f9c43de67765b3d",
+      "artifact_id": 18430492418,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 15813511,
+      "artifact_digest": "sha256:3faed8489055741dbd328bc1f6a7cb40bb8a3828241243a2ec42f5eefd6ab3fe"
+    }
+  ],
+  "selected_actual_erp_narration": {
+    "official_pilot_run": 53203091941,
+    "artifact_id": 18427716021,
+    "wav_sha256": "4adb084d02f0e317984048ad7620104fb215ae3bf91323a32de8f732e39530da",
+    "native_samples": 1082664,
+    "course_cues": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "actual_final_mp4_source": "6e4881c17d68eba92f0e1f490cbf22d995904548",
+    "actual_final_decoded_correlation": 0.9978035012058741
+  },
+  "actual_scoped_monolith_recovery": {
+    "run": 53217177584,
+    "original_cues": [
+      8,
+      9,
+      10
+    ],
+    "original_units": 71,
+    "parts": [
+      [
+        8
+      ],
+      [
+        9,
+        10
+      ]
+    ],
+    "actual_combined_seconds": 21.92,
+    "original_pace_bounds": [
+      2.65,
+      6.5
+    ],
+    "unchanged_words_captions": true
+  },
+  "independent_quality_scope": "Final independent exact-file, actual sample-clock and conservative adjacent-repetition checks; not human listening of every lesson."
+}

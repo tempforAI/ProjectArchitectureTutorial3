@@ -55,9 +55,16 @@ def main():
         v=[s for s in probe["streams"] if s["codec_type"]=="video"];a=[s for s in probe["streams"] if s["codec_type"]=="audio"]
         check(len(v)==len(a)==1 and (v[0]["width"],v[0]["height"],v[0]["r_frame_rate"],v[0]["codec_name"],a[0]["codec_name"])==(1280,720,"24/1","h264","aac"),i+" codec")
         duration=float(probe["format"]["duration"]);check(abs(duration-r["seconds"])<.02 and duration>=r["original_seconds"],i+" duration or compression")
-        subprocess.run(["ffmpeg","-nostdin","-v","error","-threads","1","-i",vv,"-map","0:v:0","-map","0:a:0","-f","null","-"],stdin=subprocess.DEVNULL,check=True)
+        subprocess.run(["ffmpeg","-nostdin","-v","error","-xerror","-threads","1","-i",vv,"-map","0:v:0","-map","0:a:0","-f","null","-"],stdin=subprocess.DEVNULL,check=True)
         decoded=subprocess.check_output(["ffmpeg","-v","error","-nostdin","-xerror","-i",vv,"-map","0:a:0","-ac","1","-ar","24000","-f","s16le","-"])
         check(len(decoded)%2==0 and len(decoded)//2>=speech["terminal_guard"]["native_generated_samples"] and meta["terminal_guard_check"]["original_native_clock_covered"] is True and meta["terminal_guard_check"]["active_tail_pcm_aac_correlation"]>=.95,i+" actual encoded speech tail clipped")
+        check(r.get("same_exact_adjacent_repetitions")==0,i+" independent exact adjacent repetition screen missing")
+        if i=="ch02-01-monolith":
+            sp=speech.get("scoped_semantic_split",[])
+            check(len(sp)==1 and sp[0].get("original_cues")==[8,9,10] and sp[0].get("combined_source_units")==71 and sp[0].get("no_source_word_or_caption_changed") is True and sp[0].get("unchanged_original_bounds")==[2.65,6.5] and 2.65<=sp[0].get("combined_units_per_second",0)<=6.5 and [q.get("cues") for q in sp[0].get("actual_parts",[])]==[[8],[9,10]] and all(2.65<=q.get("units_per_second",0)<=6.5 for q in sp[0]["actual_parts"]),i+" scoped original words and pace proof missing")
+        if i=="ch02-05-soa-esb":
+            pr=speech.get("approved_erp_excerpt",{});qr=meta.get("approved_erp_excerpt_aac",{})
+            check(pr.get("approved_excerpt_wav_sha256")=="4adb084d02f0e317984048ad7620104fb215ae3bf91323a32de8f732e39530da" and pr.get("approved_excerpt_pcm16_sha256")=="afaa93bab01a50b31c37da710b975f0b6fc1f35e487667ba2ea97285ad522aba" and pr.get("native_samples_bit_identical")==1082664 and pr.get("remapped_subtitle_times_identical") is True and qr.get("actual_source_clock_covered") is True and qr.get("decoded_correlation",0)>=.95 and len(decoded)//2>=pr["end_sample_in_course"],i+" user-approved sample exact native clock and decoded coverage proof missing")
         rec={"id":i,"title":r["title"],"files_downloaded_and_sha256_verified":len(names),"downloaded_bytes":total,"seconds":duration,"original_seconds":r["original_seconds"],"subtitle_cues":cues,"measured_checks_passed":len(meta["checks"]),"full_av_decode":True,"sha256":r["files"][i+".mp4"]["sha256"]}
         print(i,duration,cues,flush=True);return rec
     with ThreadPoolExecutor(max_workers=4) as ex: rows=list(ex.map(one,items))
