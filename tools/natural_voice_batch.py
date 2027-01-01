@@ -156,19 +156,26 @@ def checked_qa(path,lid,seconds):
     require(math.isclose(float(qa["media"]["original_seconds"]),seconds,abs_tol=1e-6),lid+" changed original duration")
     require(bool(qa.get("unverified")),lid+" missing review limitations")
     return qa
-def render_batch(root,batch,model_dir,asr_model,work,dist):
+def render_batch(root,batch,model_dir,asr_model,work,dist,resume=None,repair_request=None):
     source=source_identity();lessons,seconds=load_course(root);cfg,locksha=voice_lock(root)
     require(re.fullmatch("[0-9]{2}",batch) and 0<=int(batch)<N_BATCHES,"batch must be 00 through 20")
     selected=lessons[int(batch)*BATCH_SIZE:(int(batch)+1)*BATCH_SIZE]
     require(len(selected)==BATCH_SIZE and not work.exists() and not dist.exists(),"render directories must be fresh")
     work.mkdir(parents=True);dist.mkdir(parents=True)
+    repair=None
+    if resume is not None:
+        repair=read_json(repair_request);rr=read_json(resume/"cache-restore.json")
+        require(repair["batch"]==batch==rr["batch"] and repair["original_source"]==rr["source_sha"] and repair["original_run"]==rr["source_run"],"invalid restored source/batch identity")
+        for name in ("paragraph-cache","candidate-take-cache"):
+            if (resume/name).is_dir():shutil.copytree(resume/name,work/name)
+    else:require(repair_request is None,"repair requires verified raw-cache restore")
     sys.path.insert(0,str(root/"tools"))
     from continuous_voice import narrate,ParaformerAnchorAligner,cue_rows,group_plan,cached_synthesizer
     from natural_voice_provider import create,reduce_excess_quiet
     from dual_speech_screen import screen
     from paragraph_recovery import ParagraphBank,key
-    from retry_window_alignment import with_local_retry
-    from adaptive_cadence import choose,pcmsha,POLICY as CADENCE_POLICY
+    from resegment_alignment import with_strict_segmented_retry as with_local_retry
+    from adaptive_cadence import choose,pcmsha,profile,violation,POLICY as CADENCE_POLICY
     from terminal_guard import apply_terminal_guard
     from verify_terminal_guard import verify_encoded_terminal_guard
     from draw import render,make_plate
@@ -176,7 +183,7 @@ def render_batch(root,batch,model_dir,asr_model,work,dist):
     aligner=with_local_retry(ParaformerAnchorAligner(aligner_dir,threads=2));records=[]
     voice_files=["tools/natural_worker.cpp","tools/natural_voice_provider.py","tools/adaptive_cadence.py","course/natural-voice-request.json"]
     voice_identity=key({p:digest(root/p) for p in voice_files})
-    alignment_identity=key({p:digest(root/p) for p in ["tools/continuous_voice.py","tools/retry_window_alignment.py","course/natural-voice-request.json"]})
+    alignment_identity=key({p:digest(root/p) for p in ["tools/continuous_voice.py","tools/retry_window_alignment.py","tools/resegment_alignment.py","course/natural-voice-request.json"]})
     actual_calls=[]
     def measured_generate(text,ctx):
         x,rate=synth(text,ctx)
@@ -184,66 +191,107 @@ def render_batch(root,batch,model_dir,asr_model,work,dist):
         return x,rate
     take_cache=cached_synthesizer(measured_generate,work/"candidate-take-cache",voice_identity)
     require(cfg["cadence_policy"]==CADENCE_POLICY,"unapproved cadence selection parameters")
+    failed=[]
     for lesson in selected:
-        lid=lesson["id"];folder=work/lid
-        print(json.dumps({"id":lid,"phase":"continuous-paragraph-synthesis","source":source}),flush=True)
-        pause_receipts=[];cadence_receipts=[];calls_before=len(actual_calls)
-        bank=ParagraphBank(work/"paragraph-cache",lid,voice_identity,alignment_identity)
-        bank.check_plan(group_plan(cue_rows(lesson,pair_fn)))
-        raw_synth=bank.synthesizer(take_cache)
-        checked_aligner=bank.aligner(aligner)
-        def final_synth(text,ctx):
-            choice_id=key({"voice_identity":voice_identity,"text_sha256":ctx["capture_text_sha256"],"cues":ctx["cues"],"policy":CADENCE_POLICY})
-            choice_path=bank.root/("choice-"+choice_id+".json")
-            if not choice_path.exists():choose(take_cache,aligner,text,ctx,choice_path)
-            choice=read_json(choice_path)
-            raw,rate=raw_synth(text,{**ctx,"seed":choice["selected_seed"]})
-            require(choice["policy"]==CADENCE_POLICY and choice["selected_raw_pcm16_sha256"]==pcmsha(raw) and choice["text_sha256"]==ctx["capture_text_sha256"],lid+" selected take receipt mismatch")
-            cadence_receipts.append(choice)
-            final,pause=reduce_excess_quiet(raw,rate)
-            pause_receipts.append({"group":ctx["group"],"cues":ctx["cues"],**pause})
-            return final,rate
-        narrate(lesson,final_synth,checked_aligner,folder,model=model_info,speaker=speaker,pair_fn=pair_fn)
-        bank.attach_receipt(folder,checked_aligner)
-        speech_value=read_json(folder/(lid+".speech.json"))
-        speech_value["pause_processing"]=pause_receipts
-        speech_value["cadence_selection"]=cadence_receipts
-        speech_value["synthesis_calls_scope"]="Accepted continuous speech paragraphs; actual model calls, selected alternative takes and cache reuse are reported separately."
-        speech_value["historical_candidate_takes"]=sum(len(r["candidates"]) for r in cadence_receipts)
-        speech_value["actual_fresh_provider_calls"]=actual_calls[calls_before:]
-        speech_value["recovery"]["new_provider_calls_scope"]="New selected raw checkpoints, not necessarily fresh model calls; see actual_fresh_provider_calls."
-        speech_value["extreme_pace_review_groups"]=[r["group"] for r in cadence_receipts if r["extreme_pace_review"]]
-        write_json(folder/(lid+".speech.json"),speech_value)
-        apply_terminal_guard(folder,lid)
-        speech_value=read_json(folder/(lid+".speech.json"))
-        timing=read_json(folder/"timing.json")
-        validate_speech(speech_value,lid,timing,guard_required=True)
-        require(not speech_value["extreme_pace_review_groups"],lid+" unresolved extreme contextual-pacing candidates; raw audio retained for scoped repair")
-        for line in timing["lines"]:make_plate(lesson,line["scene"],line["beat"],line["caption"])
-        print(json.dumps({"id":lid,"phase":"render"}),flush=True)
-        render(lesson,folder,24,poster=False);render(lesson,folder,24,poster=True)
-        subprocess.run([sys.executable,str(root/"tools/check_render_natural.py"),"--out",str(folder),"--id",lid,"--source-seconds",str(seconds[lid])],cwd=root,check=True)
-        qa=checked_qa(folder/(lid+".qa.json"),lid,seconds[lid])
-        qa["terminal_guard_check"]=verify_encoded_terminal_guard(folder,lid)
-        qa["checks"]["actual_encoded_audio_covers_complete_native_tail"]=True
-        write_json(folder/(lid+".qa.json"),qa)
-        subprocess.run([sys.executable,str(root/"tools/asr.py"),"--out",str(folder),"--id",lid,"--model",str(asr_model)],cwd=root,check=True)
-        asr=read_json(folder/(lid+".asr.json"));require(asr.get("id")==lid and asr.get("screening_only") is True and asr.get("human_listened") is False and len(asr.get("cues",[]))==qa["subtitles"]["cues"],lid+" incomplete independent ASR")
-        dual=screen(timing,speech_value,asr);asr["dual_content_screen"]=dual
-        write_json(folder/(lid+".asr.json"),asr)
-        print(json.dumps({"id":lid,"dual_high_priority_flags":dual["high_priority_flags"],"other_review_flags":dual["other_review_flags"]},ensure_ascii=False),flush=True)
-        require(dual["high_priority_flags"]==0,lid+" high-confidence dual-ASR candidate, retained for diagnosis; no automatic approval")
-        for fname,qkey in [(lid+".mp4","video"),(lid+".srt","srt"),("timing.json","timing")]:
-            require(digest(folder/fname)==qa["inputs"][qkey]["sha256"],lid+" changed after QA")
-        destination=dist/lid;destination.mkdir()
-        shutil.copyfile(folder/"timing.json",destination/(lid+".timing.json"))
-        for name in public_names(lid):
-            if name!=lid+".timing.json": shutil.copyfile(folder/name,destination/name)
-        validate_speech(read_json(folder/(lid+".speech.json")),lid,read_json(folder/"timing.json"),guard_required=True)
-        records.append({"id":lid,"source":source,"measured_qa_passed":True,"duration_seconds":qa["media"]["durations_seconds"]["format"],
-                        "files":{n:{"sha256":digest(destination/n),"bytes":(destination/n).stat().st_size} for n in public_names(lid)}})
-        print(json.dumps({"id":lid,"phase":"verified","outputs":8}),flush=True)
+        try:
+            lid=lesson["id"];folder=work/lid
+            prior=resume/"prior-dist"/lid if resume is not None else None
+            if prior is not None and prior.is_dir():
+                require(not any(z["lesson"]==lid for z in repair.get("variants",[])),"cannot reuse a lesson with explicitly targeted speech")
+                names=public_names(lid);require(set(x.name for x in prior.iterdir())==set(names),"missing previous accepted media")
+                q=checked_qa(prior/(lid+".qa.json"),lid,seconds[lid])
+                validate_speech(read_json(prior/(lid+".speech.json")),lid,read_json(prior/(lid+".timing.json")),guard_required=True)
+                a=read_json(prior/(lid+".asr.json"));require(a["dual_content_screen"]["high_priority_flags"]==0 and q["terminal_guard_check"]["original_native_clock_covered"] is True,"prior media not accepted")
+                destination=dist/lid;shutil.copytree(prior,destination)
+                records.append({"id":lid,"source":source,"media_source":repair["original_source"],"measured_qa_passed":True,"duration_seconds":q["media"]["durations_seconds"]["format"],"reused_exact_original_course":True,"files":{n:{"sha256":digest(destination/n),"bytes":(destination/n).stat().st_size} for n in names}})
+                print(json.dumps({"id":lid,"phase":"reuse exact previously accepted media","original_source":repair["original_source"]}),flush=True)
+                continue
+            print(json.dumps({"id":lid,"phase":"continuous-paragraph-synthesis","source":source}),flush=True)
+            pause_receipts=[];cadence_receipts=[];calls_before=len(actual_calls)
+            variants={}
+            if repair:
+                for item in repair.get("variants",[]):
+                    if item["lesson"]==lid:
+                        ids=tuple(item["cues"]);require(ids not in variants and item["seed"] in (20270101,20270102,20270103),"bad scoped redo")
+                        variants[ids]=item
+            bank=ParagraphBank(work/"paragraph-cache",lid,voice_identity,alignment_identity,variants={ids:{"settings_sha256":x["settings_sha256"],"prior_pcm_sha256":x["prior_pcm_sha256"]} for ids,x in variants.items()})
+            bank.check_plan(group_plan(cue_rows(lesson,pair_fn)))
+            raw_synth=bank.synthesizer(take_cache)
+            checked_aligner=bank.aligner(aligner)
+            def final_synth(text,ctx):
+                variant=variants.get(tuple(ctx["cues"]))
+                identity={"voice_identity":voice_identity,"text_sha256":ctx["capture_text_sha256"],"cues":ctx["cues"],"policy":CADENCE_POLICY}
+                if variant:identity["repair_variant"]=variant["settings_sha256"]
+                choice_path=bank.root/("choice-"+key(identity)+".json")
+                if not choice_path.exists():
+                    if variant:
+                        require(variant["text_sha256"]==ctx["capture_text_sha256"],"targeted spoken text differs")
+                        attempted={**ctx,"seed":variant["seed"],"recovery_variant":variant["settings_sha256"]}
+                        take,rate=take_cache(text,attempted);prof=profile(take,rate,text,aligner,True)
+                        require(prof["raw_pcm16_sha256"]!=variant["prior_pcm_sha256"],"alternate produced the same rejected audio")
+                        choice={"schema":"actual-cadence-selection/1","group":ctx["group"],"cue_ids":ctx["cues"],"text_sha256":ctx["capture_text_sha256"],"policy":CADENCE_POLICY,
+                                "selected_seed":variant["seed"],"selected_raw_pcm16_sha256":prof["raw_pcm16_sha256"],"candidates":[{"seed":variant["seed"],**prof}],
+                                "outside_preferred_pace":violation(prof["units_per_second"])>0,"extreme_pace_review":prof["source_units"]>=CADENCE_POLICY["minimum_units_for_retry"] and not CADENCE_POLICY["review_min_units_per_second"]<=prof["units_per_second"]<=CADENCE_POLICY["review_max_units_per_second"],"human_listened":False,
+                                "repair_reason":variant["reason"],"repair_variant":variant["settings_sha256"]}
+                        write_json(choice_path,choice)
+                    else:choose(take_cache,aligner,text,ctx,choice_path)
+                choice=read_json(choice_path)
+                raw,rate=raw_synth(text,{**ctx,"seed":choice["selected_seed"]})
+                require(choice["policy"]==CADENCE_POLICY and choice["selected_raw_pcm16_sha256"]==pcmsha(raw) and choice["text_sha256"]==ctx["capture_text_sha256"],lid+" selected take receipt mismatch")
+                cadence_receipts.append(choice)
+                final,pause=reduce_excess_quiet(raw,rate)
+                pause_receipts.append({"group":ctx["group"],"cues":ctx["cues"],**pause})
+                return final,rate
+            narrate(lesson,final_synth,checked_aligner,folder,model=model_info,speaker=speaker,pair_fn=pair_fn)
+            bank.attach_receipt(folder,checked_aligner)
+            speech_value=read_json(folder/(lid+".speech.json"))
+            speech_value["pause_processing"]=pause_receipts
+            speech_value["cadence_selection"]=cadence_receipts
+            speech_value["synthesis_calls_scope"]="Accepted continuous speech paragraphs; actual model calls, selected alternative takes and cache reuse are reported separately."
+            speech_value["historical_candidate_takes"]=sum(len(r["candidates"]) for r in cadence_receipts)
+            speech_value["actual_fresh_provider_calls"]=actual_calls[calls_before:]
+            speech_value["recovery"]["new_provider_calls_scope"]="New selected raw checkpoints, not necessarily fresh model calls; see actual_fresh_provider_calls."
+            speech_value["extreme_pace_review_groups"]=[r["group"] for r in cadence_receipts if r["extreme_pace_review"]]
+            write_json(folder/(lid+".speech.json"),speech_value)
+            apply_terminal_guard(folder,lid)
+            speech_value=read_json(folder/(lid+".speech.json"))
+            timing=read_json(folder/"timing.json")
+            validate_speech(speech_value,lid,timing,guard_required=True)
+            require(not speech_value["extreme_pace_review_groups"],lid+" unresolved extreme contextual-pacing candidates; raw audio retained for scoped repair")
+            for line in timing["lines"]:make_plate(lesson,line["scene"],line["beat"],line["caption"])
+            print(json.dumps({"id":lid,"phase":"render"}),flush=True)
+            render(lesson,folder,24,poster=False);render(lesson,folder,24,poster=True)
+            subprocess.run([sys.executable,str(root/"tools/check_render_natural.py"),"--out",str(folder),"--id",lid,"--source-seconds",str(seconds[lid])],cwd=root,check=True)
+            qa=checked_qa(folder/(lid+".qa.json"),lid,seconds[lid])
+            qa["terminal_guard_check"]=verify_encoded_terminal_guard(folder,lid)
+            qa["checks"]["actual_encoded_audio_covers_complete_native_tail"]=True
+            write_json(folder/(lid+".qa.json"),qa)
+            subprocess.run([sys.executable,str(root/"tools/asr.py"),"--out",str(folder),"--id",lid,"--model",str(asr_model)],cwd=root,check=True)
+            asr=read_json(folder/(lid+".asr.json"));require(asr.get("id")==lid and asr.get("screening_only") is True and asr.get("human_listened") is False and len(asr.get("cues",[]))==qa["subtitles"]["cues"],lid+" incomplete independent ASR")
+            dual=screen(timing,speech_value,asr);asr["dual_content_screen"]=dual
+            write_json(folder/(lid+".asr.json"),asr)
+            print(json.dumps({"id":lid,"dual_high_priority_flags":dual["high_priority_flags"],"other_review_flags":dual["other_review_flags"]},ensure_ascii=False),flush=True)
+            require(dual["high_priority_flags"]==0,lid+" high-confidence dual-ASR candidate, retained for diagnosis; no automatic approval")
+            for fname,qkey in [(lid+".mp4","video"),(lid+".srt","srt"),("timing.json","timing")]:
+                require(digest(folder/fname)==qa["inputs"][qkey]["sha256"],lid+" changed after QA")
+            destination=dist/lid;destination.mkdir()
+            shutil.copyfile(folder/"timing.json",destination/(lid+".timing.json"))
+            for name in public_names(lid):
+                if name!=lid+".timing.json": shutil.copyfile(folder/name,destination/name)
+            validate_speech(read_json(folder/(lid+".speech.json")),lid,read_json(folder/"timing.json"),guard_required=True)
+            records.append({"id":lid,"source":source,"original_production_source":repair["original_source"] if repair else source,"measured_qa_passed":True,"duration_seconds":qa["media"]["durations_seconds"]["format"],
+                            "files":{n:{"sha256":digest(destination/n),"bytes":(destination/n).stat().st_size} for n in public_names(lid)}})
+            print(json.dumps({"id":lid,"phase":"verified","outputs":8}),flush=True)
+        except Exception as e:
+            problem={"id":lesson["id"],"error_type":type(e).__name__,"error":str(e)}
+            failed.append(problem);print(json.dumps(problem,ensure_ascii=False),flush=True)
+            # One failed paragraph does not consume the other lesson's opportunity to run.
+            continue
     synth.close()
+    if failed:
+        write_json(work/"batch-failure.json",{"batch":batch,"failed":failed,"accepted_lessons":[r["id"] for r in records]})
+        raise ValueError("scoped batch still has failed lesson(s): "+json.dumps(failed,ensure_ascii=False))
+    require(len(records)==BATCH_SIZE,"scoped batch incomplete")
     write_json(dist/("batch-"+batch+".json"),{"schema":1,"batch":batch,"source":source,"ids":[x["id"] for x in selected],"voice_lock_sha256":locksha,"records":records})
 
 def minutes(value):
@@ -330,11 +378,11 @@ def main():
     sub=parser.add_subparsers(dest="action",required=True)
     p=sub.add_parser("plan");p.add_argument("--github-output",type=Path)
     p=sub.add_parser("model");p.add_argument("--destination",type=Path,required=True)
-    p=sub.add_parser("render");p.add_argument("--batch",required=True);p.add_argument("--model",type=Path,required=True);p.add_argument("--asr-model",type=Path,required=True);p.add_argument("--work",type=Path,required=True);p.add_argument("--dist",type=Path,required=True)
+    p=sub.add_parser("render");p.add_argument("--batch",required=True);p.add_argument("--model",type=Path,required=True);p.add_argument("--asr-model",type=Path,required=True);p.add_argument("--work",type=Path,required=True);p.add_argument("--dist",type=Path,required=True);p.add_argument("--resume",type=Path);p.add_argument("--repair",type=Path)
     p=sub.add_parser("assemble");p.add_argument("--artifacts",type=Path,required=True);p.add_argument("--bundle",type=Path,required=True)
     args=parser.parse_args();root=args.root.resolve(strict=True)
     if args.action=="plan":plan(root,args.github_output)
     elif args.action=="model":model(root,args.destination)
-    elif args.action=="render":render_batch(root,args.batch,args.model,args.asr_model,args.work,args.dist)
+    elif args.action=="render":render_batch(root,args.batch,args.model,args.asr_model,args.work,args.dist,args.resume,args.repair)
     else:assemble(root,args.artifacts,args.bundle)
 if __name__=="__main__":main()

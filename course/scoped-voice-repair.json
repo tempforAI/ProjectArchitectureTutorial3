@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "original_run": 53205759817,
+  "original_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+  "batch": "09",
+  "artifacts": {
+    "cache": {
+      "id": 18428308398,
+      "name": "natural-voice-v3-cache-09",
+      "bytes": 12604624,
+      "digest": "sha256:651a94efa1f879489ddf0035ae12472246c83794e672172723afd5a72367d192"
+    },
+    "debug": {
+      "id": 18428393151,
+      "name": "natural-voice-v3-debug-09",
+      "bytes": 38927286,
+      "digest": "sha256:3b393e7b0068f17c5f79aba2063032641a1de2bbd7f1af22f6229558906f4960"
+    }
+  },
+  "variants": [
+    {
+      "lesson": "ch03-07-decision-tree",
+      "cues": [
+        25,
+        26,
+        27
+      ],
+      "seed": 20270103,
+      "prior_pcm_sha256": "8405c13b74107ee1cf7f4dd5ab248dd9f2476571b1d863a3eada886b393f5b8a",
+      "text_sha256": "94b942ccf72eeaecf452346be63e2a51d13566b807f6685a62aea00eb72acfcc",
+      "reason": "Re-test just this exact original semantic group using the existing stock Serena/style and approved seed 20270103; both original archived takes fall below the locked 2.65 units/s. Do not globally speed up, splice speech, or waive final content and cadence gates.",
+      "settings_sha256": "223b7f81fca909112434fc9fe970cf500b2bf62cccccd45e8689ecadada6d796"
+    }
+  ],
+  "diagnosis": "Measured slow 76-unit paragraph; both original seeds ~2.465 units/s."
+}
