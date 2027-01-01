@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "original_run": 53205759817,
+  "original_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+  "batch": "06",
+  "artifacts": {
+    "cache": {
+      "id": 18427829800,
+      "name": "natural-voice-v3-cache-06",
+      "bytes": 27974102,
+      "digest": "sha256:73b9d415cdb9ae939b1fc1a37328d4d06dbc5edadcbed95ea03342020a0c2989"
+    },
+    "debug": {
+      "id": 18427829801,
+      "name": "natural-voice-v3-debug-06",
+      "bytes": 100226231,
+      "digest": "sha256:fef4f74f26b3bb42be50361c7a24b96e2b22b446967380de6cf111110c35aa07"
+    }
+  },
+  "variants": [
+    {
+      "lesson": "ch03-02-solid",
+      "cues": [
+        62,
+        63,
+        64
+      ],
+      "seed": 20270102,
+      "prior_pcm_sha256": "92798fc5715011834bf6756ae127b7a39f351cd0eccfd5b497c0d931dabfd195",
+      "text_sha256": "d1d2a291dca211965f44dfec550d00ac3da64e9215fe8edb0bec129789331b1a",
+      "reason": "All three independent observations of the original 20.96 s PCM contain a duplicated four-character phrase 业务同事 in cue 64 at 14.3 s and 15.86 s, not in the source. Two real word-clock paths can align it but cannot repair stuttering. Keep all other groups, stock style and gates unchanged; re-take this one original 62-64 paragraph only.",
+      "settings_sha256": "4d7b52cd811fe6ea3c0abdf940d63c725383f930b9b9e5b86e2fc0ad72aa08b3"
+    }
+  ],
+  "diagnosis": "Reuse all verified original PCM/media; retry only failed contextual paragraphs with fixed user-approved same stock voice, enforce actual acoustic time, independent content and pace checks."
+}
