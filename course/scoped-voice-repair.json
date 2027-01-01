@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "original_run": 53205759817,
+  "original_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+  "batch": "15",
+  "artifacts": {
+    "cache": {
+      "id": 18429595444,
+      "name": "natural-voice-v3-cache-15",
+      "bytes": 12942180,
+      "digest": "sha256:0e406f385b08d6279a0f0e3f67d6e8da2bd646d245578ffb687c6ffb9d642e4e"
+    },
+    "debug": {
+      "id": 18429081412,
+      "name": "natural-voice-v3-debug-15",
+      "bytes": 46754276,
+      "digest": "sha256:6474a76f5f431b73dbde82ebcc0372a76ef662e4523019656842d9b37dd22132"
+    }
+  },
+  "variants": [
+    {
+      "lesson": "ch05-01-cap-base",
+      "cues": [
+        39,
+        40,
+        41,
+        42
+      ],
+      "seed": 20270102,
+      "prior_pcm_sha256": "78d0ca5d741a55bc932cc6a65b8a34387bc69bb17470cbcdaf62c877683bafc8",
+      "text_sha256": "544bfb54e8c2890376bf0bb0adbd7696c52779a447c5793dd472ed22541b294f",
+      "reason": "Three independent recognition families render 完全不同 as 和光谷光 or 何光顾光 in final AAC; preserve all other paragraphs and retry the same voice with seed 20270102.",
+      "settings_sha256": "1b4be894724c3d4ced12862793a4bcf6e2a45c5fb09dd108e5a4ce3e38761e33"
+    },
+    {
+      "lesson": "ch05-01-cap-base",
+      "cues": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "seed": 20270102,
+      "prior_pcm_sha256": "b67feaf9d5920f8f02dfd385c96c9ef5956b3632255c08ef5c403c108ab001d6",
+      "text_sha256": "d0683505a0dfc4a34fd1a3ec2d4741ffd2a5fc60d0775867f16ea206941e6765",
+      "reason": "Both Paraformer models observe an unrequested 啊 at the colon; preserve exact script and retry the same full contextual paragraph with seed 20270102.",
+      "settings_sha256": "8e4e8e441044c89bc164cab87167bc79c5fd7f7a4009791b0f6db6c81958ea01"
+    },
+    {
+      "lesson": "ch05-01-cap-base",
+      "cues": [
+        43,
+        44,
+        45
+      ],
+      "seed": 20270102,
+      "prior_pcm_sha256": "dfc73fdd3295f59a7c5c53968a8ba251945eb6823ea806cdd44457438970cc89",
+      "text_sha256": "3e88bcdf3715a67543fc74896395ffce41680656aece06a945fdbcef333144ad",
+      "reason": "Narrow spoken spelling of BASE in verified unclear term; preserve source caption, knowledge and all other voice parameters.",
+      "settings_sha256": "5d47c08607b81ccbf9af037df7e11554331edf00f4e09ce061f00e6d95317e1a"
+    }
+  ],
+  "speech_overrides": [
+    {
+      "lesson": "ch05-01-cap-base",
+      "cue": 45,
+      "caption": "常说的 BASE，是基本可用、允许中间状态，并在没有新冲突且故障修复后让各方收敛。",
+      "old_speech": "常说的 BASE，是基本可用、允许中间状态，并在没有新冲突且故障修复后让各方收敛。",
+      "new_speech": "常说的 B A S E，是基本可用、允许中间状态，并在没有新冲突且故障修复后让各方收敛。"
+    }
+  ],
+  "diagnosis": "Reuse all verified original PCM/media; retry only failed contextual paragraphs with fixed user-approved same stock voice, enforce actual acoustic time, independent content and pace checks."
+}
