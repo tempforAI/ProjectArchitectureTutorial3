@@ -58,5 +58,33 @@
     "internal_keep_ceiling_ms": 800,
     "edge_keep_floor_ms": 180,
     "edge_keep_ceiling_ms": 450
+  },
+  "pronunciation_policy": {
+    "id": "verified-v3-spoken-name-v1",
+    "remove_typographic_quotes": true,
+    "SOAP": "S O A P",
+    "Redis": "R E D I S",
+    "redis_primary_seed": 20270102,
+    "caption_text_unchanged": true
+  },
+  "cadence_policy": {
+    "id": "actual-cadence-select-v1",
+    "primary_seed": 20270101,
+    "alternate_seed": 20270102,
+    "redis_primary_seed": 20270102,
+    "preferred_min_units_per_second": 3.1,
+    "preferred_max_units_per_second": 5.5,
+    "review_min_units_per_second": 2.65,
+    "review_max_units_per_second": 6.5,
+    "minimum_units_for_retry": 35,
+    "lexical_coverage_floor": 0.78,
+    "max_coverage_loss": 0.035,
+    "retry_min_units_per_second": 2.8,
+    "retry_max_units_per_second": 6.1
+  },
+  "terminal_guard": {
+    "once_per_lesson": true,
+    "added_zero_samples": 4800,
+    "between_cue_added_samples": 0
   }
 }

@@ -104,22 +104,39 @@ def voice_lock(root):
     require(isinstance(cfg.get("provider"),dict) and bool(cfg["provider"].get("id")) and bool(cfg["provider"].get("speaker")),"unlocked provider")
     return cfg,digest(root/LOCK)
 
-def validate_speech(value,lid,timing):
+def validate_speech(value,lid,timing,guard_required=False):
+    guard=value.get("terminal_guard")
+    gap_ok=(value.get("inserted_silence_samples")==0 and guard is None and not guard_required)
+    if guard is not None:
+        gap_ok=(value.get("inserted_silence_samples")==4800 and value.get("between_cue_inserted_silence_samples")==0
+                and guard.get("added_zero_samples")==4800 and guard.get("application_count")==1
+                and guard.get("native_prefix_preserved_sample_exact") is True
+                and guard.get("all_original_cue_ends_preserved") is True
+                and guard.get("source_caption_bytes_preserved") is True
+                and guard.get("native_generated_samples")+4800==timing["total_samples"]
+                and timing.get("terminal_guard")==guard)
+    require(gap_ok,lid+" invalid continuous narration or terminal-only export guard")
     require(value.get("schema")=="v3-continuous-narration-evidence/1" and value.get("id")==lid and timing.get("id")==lid
             and value.get("all_cues")==len(timing["lines"])
             and value.get("all_cues_aligned") is True and value.get("all_spoken_text_retained") is True
-            and value.get("human_listened") is False and value.get("inserted_silence_samples")==0
+            and value.get("human_listened") is False
             and value.get("per_cue_audio_trimming") is False
             and 0<value.get("continuous_paragraphs",0)==value.get("synthesis_calls")<value["all_cues"]
             and value.get("groups_with_multiple_cues",0)>0
             and value.get("alignment_basis")==timing.get("alignment_basis")
             and value.get("model")==timing.get("model") and value.get("speaker")==timing.get("speaker")
-            and isinstance(value.get("groups"),list) and len(value["groups"])==value["continuous_paragraphs"],
+            and isinstance(value.get("groups"),list) and len(value["groups"])==value["continuous_paragraphs"]
+            and (value.get("pause_processing") is None or len(value["pause_processing"])==value["continuous_paragraphs"]),
             lid+" incomplete actual continuous speech and alignment evidence")
     return value
 
 def plan(root,output):
     source=source_identity();lessons,_=load_course(root);cfg,locksha=voice_lock(root)
+    if os.environ.get("GITHUB_REF")=="refs/heads/edition/natural-voice-v3":
+        prod=read_json(root/"course/production-voice-request.json")
+        require(prod.get("baseline")==BASELINE and prod.get("voice_lock_sha256")==locksha
+                and prod.get("approved_for_full_production") is True and len(prod.get("verified_pilots",[]))>=2,
+                "no locked actual pilot production authorization")
     matrix={"include":[{"batch":f"{i//BATCH_SIZE:02}","ids":[x["id"] for x in lessons[i:i+BATCH_SIZE]]} for i in range(0,42,BATCH_SIZE)]}
     if output:
         with output.open("a",encoding="utf-8") as stream:
@@ -146,31 +163,83 @@ def render_batch(root,batch,model_dir,asr_model,work,dist):
     require(len(selected)==BATCH_SIZE and not work.exists() and not dist.exists(),"render directories must be fresh")
     work.mkdir(parents=True);dist.mkdir(parents=True)
     sys.path.insert(0,str(root/"tools"))
-    from continuous_voice import narrate,ParaformerAnchorAligner,raw_pairs
-    from natural_voice_provider import create
+    from continuous_voice import narrate,ParaformerAnchorAligner,cue_rows,group_plan,cached_synthesizer
+    from natural_voice_provider import create,reduce_excess_quiet
+    from dual_speech_screen import screen
+    from paragraph_recovery import ParagraphBank,key
+    from retry_window_alignment import with_local_retry
+    from adaptive_cadence import choose,pcmsha,POLICY as CADENCE_POLICY
+    from terminal_guard import apply_terminal_guard
+    from verify_terminal_guard import verify_encoded_terminal_guard
     from draw import render,make_plate
     synth,model_info,speaker,aligner_dir,pair_fn=create(root,cfg,model_dir)
-    aligner=ParaformerAnchorAligner(aligner_dir,threads=2);records=[]
+    aligner=with_local_retry(ParaformerAnchorAligner(aligner_dir,threads=2));records=[]
+    voice_files=["tools/natural_worker.cpp","tools/natural_voice_provider.py","tools/adaptive_cadence.py","course/natural-voice-request.json"]
+    voice_identity=key({p:digest(root/p) for p in voice_files})
+    alignment_identity=key({p:digest(root/p) for p in ["tools/continuous_voice.py","tools/retry_window_alignment.py","course/natural-voice-request.json"]})
+    actual_calls=[]
+    def measured_generate(text,ctx):
+        x,rate=synth(text,ctx)
+        actual_calls.append({"lesson":ctx["id"],"group":ctx["group"],"seed":ctx.get("seed",20270101),"raw_samples":int(len(x))})
+        return x,rate
+    take_cache=cached_synthesizer(measured_generate,work/"candidate-take-cache",voice_identity)
+    require(cfg["cadence_policy"]==CADENCE_POLICY,"unapproved cadence selection parameters")
     for lesson in selected:
         lid=lesson["id"];folder=work/lid
         print(json.dumps({"id":lid,"phase":"continuous-paragraph-synthesis","source":source}),flush=True)
-        narrate(lesson,synth,aligner,folder,model=model_info,speaker=speaker,pair_fn=pair_fn)
+        pause_receipts=[];cadence_receipts=[];calls_before=len(actual_calls)
+        bank=ParagraphBank(work/"paragraph-cache",lid,voice_identity,alignment_identity)
+        bank.check_plan(group_plan(cue_rows(lesson,pair_fn)))
+        raw_synth=bank.synthesizer(take_cache)
+        checked_aligner=bank.aligner(aligner)
+        def final_synth(text,ctx):
+            choice_id=key({"voice_identity":voice_identity,"text_sha256":ctx["capture_text_sha256"],"cues":ctx["cues"],"policy":CADENCE_POLICY})
+            choice_path=bank.root/("choice-"+choice_id+".json")
+            if not choice_path.exists():choose(take_cache,aligner,text,ctx,choice_path)
+            choice=read_json(choice_path)
+            raw,rate=raw_synth(text,{**ctx,"seed":choice["selected_seed"]})
+            require(choice["policy"]==CADENCE_POLICY and choice["selected_raw_pcm16_sha256"]==pcmsha(raw) and choice["text_sha256"]==ctx["capture_text_sha256"],lid+" selected take receipt mismatch")
+            cadence_receipts.append(choice)
+            final,pause=reduce_excess_quiet(raw,rate)
+            pause_receipts.append({"group":ctx["group"],"cues":ctx["cues"],**pause})
+            return final,rate
+        narrate(lesson,final_synth,checked_aligner,folder,model=model_info,speaker=speaker,pair_fn=pair_fn)
+        bank.attach_receipt(folder,checked_aligner)
+        speech_value=read_json(folder/(lid+".speech.json"))
+        speech_value["pause_processing"]=pause_receipts
+        speech_value["cadence_selection"]=cadence_receipts
+        speech_value["synthesis_calls_scope"]="Accepted continuous speech paragraphs; actual model calls, selected alternative takes and cache reuse are reported separately."
+        speech_value["historical_candidate_takes"]=sum(len(r["candidates"]) for r in cadence_receipts)
+        speech_value["actual_fresh_provider_calls"]=actual_calls[calls_before:]
+        speech_value["recovery"]["new_provider_calls_scope"]="New selected raw checkpoints, not necessarily fresh model calls; see actual_fresh_provider_calls."
+        speech_value["extreme_pace_review_groups"]=[r["group"] for r in cadence_receipts if r["extreme_pace_review"]]
+        write_json(folder/(lid+".speech.json"),speech_value)
+        apply_terminal_guard(folder,lid)
+        speech_value=read_json(folder/(lid+".speech.json"))
         timing=read_json(folder/"timing.json")
-        validate_speech(read_json(folder/(lid+".speech.json")),lid,timing)
+        validate_speech(speech_value,lid,timing,guard_required=True)
+        require(not speech_value["extreme_pace_review_groups"],lid+" unresolved extreme contextual-pacing candidates; raw audio retained for scoped repair")
         for line in timing["lines"]:make_plate(lesson,line["scene"],line["beat"],line["caption"])
         print(json.dumps({"id":lid,"phase":"render"}),flush=True)
         render(lesson,folder,24,poster=False);render(lesson,folder,24,poster=True)
         subprocess.run([sys.executable,str(root/"tools/check_render_natural.py"),"--out",str(folder),"--id",lid,"--source-seconds",str(seconds[lid])],cwd=root,check=True)
         qa=checked_qa(folder/(lid+".qa.json"),lid,seconds[lid])
+        qa["terminal_guard_check"]=verify_encoded_terminal_guard(folder,lid)
+        qa["checks"]["actual_encoded_audio_covers_complete_native_tail"]=True
+        write_json(folder/(lid+".qa.json"),qa)
         subprocess.run([sys.executable,str(root/"tools/asr.py"),"--out",str(folder),"--id",lid,"--model",str(asr_model)],cwd=root,check=True)
         asr=read_json(folder/(lid+".asr.json"));require(asr.get("id")==lid and asr.get("screening_only") is True and asr.get("human_listened") is False and len(asr.get("cues",[]))==qa["subtitles"]["cues"],lid+" incomplete independent ASR")
+        dual=screen(timing,speech_value,asr);asr["dual_content_screen"]=dual
+        write_json(folder/(lid+".asr.json"),asr)
+        print(json.dumps({"id":lid,"dual_high_priority_flags":dual["high_priority_flags"],"other_review_flags":dual["other_review_flags"]},ensure_ascii=False),flush=True)
+        require(dual["high_priority_flags"]==0,lid+" high-confidence dual-ASR candidate, retained for diagnosis; no automatic approval")
         for fname,qkey in [(lid+".mp4","video"),(lid+".srt","srt"),("timing.json","timing")]:
             require(digest(folder/fname)==qa["inputs"][qkey]["sha256"],lid+" changed after QA")
         destination=dist/lid;destination.mkdir()
         shutil.copyfile(folder/"timing.json",destination/(lid+".timing.json"))
         for name in public_names(lid):
             if name!=lid+".timing.json": shutil.copyfile(folder/name,destination/name)
-        validate_speech(read_json(folder/(lid+".speech.json")),lid,read_json(folder/"timing.json"))
+        validate_speech(read_json(folder/(lid+".speech.json")),lid,read_json(folder/"timing.json"),guard_required=True)
         records.append({"id":lid,"source":source,"measured_qa_passed":True,"duration_seconds":qa["media"]["durations_seconds"]["format"],
                         "files":{n:{"sha256":digest(destination/n),"bytes":(destination/n).stat().st_size} for n in public_names(lid)}})
         print(json.dumps({"id":lid,"phase":"verified","outputs":8}),flush=True)
@@ -217,7 +286,8 @@ def assemble(root,artifacts,bundle):
             p=folder/name;entry=rec["files"][name]
             require(p.is_file() and not p.is_symlink() and 0<p.stat().st_size<95000000 and p.stat().st_size==entry["bytes"] and digest(p)==entry["sha256"],lid+" file size/hash mismatch")
         qa=checked_qa(folder/(lid+".qa.json"),lid,seconds[lid])
-        speech=validate_speech(read_json(folder/(lid+".speech.json")),lid,read_json(folder/(lid+".timing.json")))
+        speech=validate_speech(read_json(folder/(lid+".speech.json")),lid,read_json(folder/(lid+".timing.json")),guard_required=True)
+        require(qa.get("terminal_guard_check",{}).get("original_native_clock_covered") is True,lid+" incomplete actual AAC tail proof")
         require(rec["duration_seconds"]>=seconds[lid],lid+" shorter than original")
         for suffix,qkey in [(".mp4","video"),(".srt","srt"),(".timing.json","timing")]:
             require(rec["files"][lid+suffix]["sha256"]==qa["inputs"][qkey]["sha256"],lid+" checked input does not match delivered output")
@@ -225,8 +295,8 @@ def assemble(root,artifacts,bundle):
         destination=bundle/"videos"/lid;destination.mkdir()
         for name in names:shutil.copyfile(folder/name,destination/name)
         (bundle/"chapters"/(lid+".md")).write_text(lesson_notes(lesson),encoding="utf-8")
-        asr=read_json(folder/(lid+".asr.json"));require(asr.get("id")==lid and len(asr.get("cues",[]))==qa["subtitles"]["cues"] and asr.get("screening_only") is True,lid+" invalid ASR report")
-        index.append({"asr_review_count":asr["high_review_count"],"continuous_paragraphs":speech["continuous_paragraphs"],"cues":speech["all_cues"],"id":lid,"title":lesson["title"],"question":lesson["question"],"seconds":rec["duration_seconds"],"original_seconds":seconds[lid],
+        asr=read_json(folder/(lid+".asr.json"));require(asr.get("id")==lid and len(asr.get("cues",[]))==qa["subtitles"]["cues"] and asr.get("screening_only") is True and asr.get("dual_content_screen",{}).get("high_priority_flags")==0,lid+" invalid ASR or unresolved content review")
+        index.append({"asr_review_count":asr["high_review_count"],"continuous_paragraphs":speech["continuous_paragraphs"],"cues":speech["all_cues"],"extreme_pace_review_groups":speech["extreme_pace_review_groups"],"id":lid,"title":lesson["title"],"question":lesson["question"],"seconds":rec["duration_seconds"],"original_seconds":seconds[lid],
                       "video":f"videos/{lid}/{lid}.mp4","subtitles":f"videos/{lid}/{lid}.srt","notes":f"chapters/{lid}.md","files":rec["files"]})
     total=sum(x["seconds"] for x in index);original=sum(seconds.values());require(total>=original,"course overall runtime overcompressed")
     overview={"schema":1,"duration_seconds_total":total,"original_seconds_total":original,"edition":"no-code-v3-natural-voice","lessons":42,"render_source":source,"original_repository":"tempforAI/ProjectArchitectureTutorial","original_commit":SOURCE_COMMIT,
@@ -245,13 +315,13 @@ def assemble(root,artifacts,bundle):
         lines.append(f'| {no} | [{item["title"]}]({item["video"]}) | {minutes(item["seconds"])} | [图文]({item["notes"]}) / [字幕]({item["subtitles"]}) |')
     lines+=["","## 原课程和代码","",f"[原版图文与 Java / Python 例子](https://github.com/tempforAI/ProjectArchitectureTutorial/tree/{SOURCE_COMMIT})按固定版本保留；本仓库没有改动原仓。",
             "本版是零代码学习者的独立重构，不以压缩为目标。每课的来源及知识覆盖核对见图文结尾；课程的程序只是示范，不是生产架构保证。","","## 声音与检查","",
-            "本轮针对原来的逐句机械停顿和韵律重置，改用连贯语义段合成，不再逐字幕裁剪或插固定空白；字幕及动画按实际音轨声学时间标记重新对齐。旁白是合成语音，不是真人录音。制作中未加入音乐。",
+            "本轮针对原来的逐句机械停顿和韵律重置，改用连贯语义段合成，不再逐字幕裁剪或插固定空白；字幕及动画按实际音轨声学时间标记重新对齐。只在整集末尾加一次200毫秒编码保护，不在每句间插固定静音。旁白是合成语音，不是真人录音。制作中未加入音乐。",
             f"本次声音来源：{cfg['provider']['id']} / {cfg['provider']['speaker']}。公开模型来源、固定版本与摘要见 course/natural-voice-request.json。",
             "全部四十二集通过本次源版本的完整解码、音画时长、静音与削波、字幕时序和画面抽样检查。",
             "**这些自动检查不等于真人逐句试听，不保证多音字和自然度全对。** 每课 QA 文件保留实际测量和限制；contact 检查图从成片本身解码，ASR 逐条从最终音轨独立机器转写；另附真实语义段与声学时间对齐报告，未用字数猜字幕时刻。",
             "[完整成片清单和文件摘要](videos/index.json)可用于复核，不把未做的检查写成通过。","","## 复现","",
             "见 tools/natural_voice_batch.py --help 和 .github/workflows/render-natural-voice-v3.yml。源稿在 course/lessons.json，原片时长在 course/source-seconds.json。",
-            f"本次实际渲染的源提交：{source}。实际全部成片验收后才公开。",""]
+            f"本次实际渲染的源提交：{source}。声线与生产参数以实际[ERP连贯试音](https://github.com/tempforAI/ProjectArchitectureTutorial3/actions/runs/53203091941)为基准；实际[Redis专名短段测试](https://github.com/tempforAI/ProjectArchitectureTutorial3/actions/runs/53204353981)验证明确口播词名。它们不是整集真人试听证明。实际全部成片验收后才公开。",""]
     (bundle/"README.md").write_text("\n".join(lines),encoding="utf-8")
     print(json.dumps({"source":source,"lessons":42,"verified_files":336,"bundle":str(bundle),"human_listening_verified":False},separators=(",",":")))
 

@@ -156,8 +156,16 @@ def reduce_excess_quiet(samples,rate):
 
 def create(root,cfg,destination):
     from continuous_voice import raw_pairs
+    import re
+    require(cfg.get("pronunciation_policy")==json.loads(r'''{"id":"verified-v3-spoken-name-v1","remove_typographic_quotes":true,"SOAP":"S O A P","Redis":"R E D I S","redis_primary_seed":20270102,"caption_text_unchanged":true}'''),"unreviewed spoken name policy")
+    def spoken_pairs(beat):
+        def normalize(s):
+            s=s.translate(str.maketrans("", "", "“”‘’「」『』"))
+            s=re.sub(r"(?<![A-Za-z])SOAP(?![A-Za-z])","S O A P",s)
+            return re.sub(r"(?<![A-Za-z])Redis(?![A-Za-z])","R E D I S",s)
+        return [(caption,normalize(speech)) for caption,speech in raw_pairs(beat)]
     validate_lock(cfg);destination=Path(destination)
     for key in ("talker","codec"):
         obj=EXPECTED[key];verified(destination/obj["file"],obj["bytes"],obj["sha256"])
     for obj in ALIGNER["files"]:verified(destination/"aligner"/obj["file"],obj["bytes"],obj["sha256"])
-    return PersistentVoice(destination),EXPECTED["id"],EXPECTED["speaker"],destination/"aligner",raw_pairs
+    return PersistentVoice(destination),EXPECTED["id"],EXPECTED["speaker"],destination/"aligner",spoken_pairs
