@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "original_run": 53205759817,
+  "original_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+  "batch": "14",
+  "artifacts": {
+    "cache": {
+      "id": 18429167179,
+      "name": "natural-voice-v3-cache-14",
+      "bytes": 15913092,
+      "digest": "sha256:d065ea43cb6c7549ee7902b3da9b0020c4ae5d7b24efc3dd6a3d60142c357655"
+    },
+    "debug": {
+      "id": 18428597486,
+      "name": "natural-voice-v3-debug-14",
+      "bytes": 48983779,
+      "digest": "sha256:6237b4e696232a206d960728bbf3b0fcbbc04866bcb7b2c986cbc8a0cdfd7b89"
+    }
+  },
+  "variants": [
+    {
+      "lesson": "ch04-10-observability",
+      "cues": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "seed": 20270103,
+      "prior_pcm_sha256": "5085d501ff86b29895a22646a0f5ab0ca794f33a34fce2933141d587a1814d66",
+      "text_sha256": "d237e7aaf57717676e3947437c9f1fb3f05392aae0f2bc5728169ab18613f650",
+      "reason": "Re-test just this exact original semantic group using the existing stock Serena/style and approved seed 20270103; both original archived takes fall below the locked 2.65 units/s. Do not globally speed up, splice speech, or waive final content and cadence gates.",
+      "settings_sha256": "e60e57cfed03ce73e095676fa406330ccd384e762edc519f676487f7baf8b202"
+    }
+  ],
+  "diagnosis": {
+    "lesson": "ch04-10-observability",
+    "group": 3,
+    "cues": [
+      16,
+      17,
+      18,
+      19
+    ],
+    "original_seed1_seconds": 36.238,
+    "original_seed2_seconds": 38.759,
+    "reason": "real measured pause proportion and slow pace; try only this group on seed3 without changing voice"
+  }
+}
