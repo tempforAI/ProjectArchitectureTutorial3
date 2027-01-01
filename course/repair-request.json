@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "edition": "no-code-v3-dechu-repair",
+  "baseline_run": 53135056607,
+  "baseline_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
+  "baseline_attempt": 1,
+  "artifact_name": "no-code-v3-complete",
+  "artifact_id": 18400829923,
+  "artifact_bytes": 321565092,
+  "artifact_digest": "sha256:5e4298e6df4c90b0117b03584e8118df9ae867748631e5ad49d3fed8e37e4051",
+  "affected_ids": [
+    "ch02-04-hexagonal-clean",
+    "ch02-10-evolution",
+    "ch03-05-ddd-tactical",
+    "ch04-07-nginx-gateway",
+    "ch04-09-docker-kubernetes",
+    "ch04-10-observability"
+  ]
+}

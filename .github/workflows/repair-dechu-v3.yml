@@ -1,0 +1,126 @@
+name: Repair six neutral-tone lessons and verify 36 unchanged films
+'on':
+  push:
+    branches: [edition/no-code-decisions]
+    paths: [course/repair-request.json]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: architecture-v3-production
+  cancel-in-progress: false
+jobs:
+  plan:
+    if: github.repository == 'tempforAI/ProjectArchitectureTutorial3' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      source: ${{ steps.plan.outputs.source }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Verify exact source delta, complete baseline run, jobs and official artifact lock
+        id: plan
+        env:
+          READ_ACTIONS_TOKEN: ${{ github.token }}
+        run: python -B tools/repair_dechu.py plan --github-output "$GITHUB_OUTPUT"
+  render:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        batch: ['00','01']
+    env:
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONNOUSERSITE: '1'
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ needs.plan.outputs.source }}
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Install fixed rendering libraries, codecs and Chinese fonts
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-noto-cjk fonts-dejavu-core
+          python -m venv "$RUNNER_TEMP/v3-venv"
+          "$RUNNER_TEMP/v3-venv/bin/python" -m pip --disable-pip-version-check install --only-binary=:all: --no-cache-dir numpy==2.3.5 pillow==13.0.0 sherpa-onnx==2.0.4 sherpa-onnx-core==2.0.4
+      - name: Verify public speech and ASR model archives
+        run: '"$RUNNER_TEMP/v3-venv/bin/python" -B tools/batch_render.py model --destination "$RUNNER_TEMP/v3-model"'
+      - name: Generate actual speech, diagrams, captions and independent recognition
+        id: render
+        env:
+          BATCH: ${{ matrix.batch }}
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/v3-venv/bin/python" -B tools/repair_dechu.py render --batch "$BATCH" --model "$RUNNER_TEMP/v3-model/kokoro-int8-multi-lang-v1_1" --asr-model "$RUNNER_TEMP/v3-model/sherpa-onnx-paraformer-zh-small-2024-03-09" --work "$RUNNER_TEMP/v3-render" --dist "$GITHUB_WORKSPACE/dist"
+      - name: Retain completed batch with eight files per lesson
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: steps.render.outcome == 'success'
+        with:
+          name: no-code-v3-dechu-${{ matrix.batch }}
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 0
+  assemble:
+    needs: [plan, render]
+    if: needs.render.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ needs.plan.outputs.source }}
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          pattern: no-code-v3-dechu-??
+          path: _rendered
+          merge-multiple: true
+      - name: Verify all 42 videos and their complete media and content inventory
+        env:
+          READ_ACTIONS_TOKEN: ${{ github.token }}
+        run: python -B tools/repair_dechu.py assemble --baseline _verified_baseline --artifacts _rendered --bundle _release-tree
+      - name: Retain the exact fully checked publication bundle
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: no-code-v3-repaired-complete
+          path: _release-tree/
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 0
+      - name: Stage Git objects only and confirm complete tree, no public ref
+        env:
+          OBJECT_TOKEN: ${{ github.token }}
+        run: python -B tools/stage_objects.py --bundle _release-tree --out _object_receipt
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: no-code-v3-repaired-object-receipt
+          path: _object_receipt/
+          if-no-files-found: error
+          retention-days: 14
