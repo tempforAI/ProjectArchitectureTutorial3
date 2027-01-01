@@ -1,0 +1,66 @@
+"""Verify an explicitly identified public release at immutable URLs.
+Only reads the public tutorial repository. Writes into a new audit directory.
+Usage: python verify_public.py RELEASE_COMMIT RENDER_SOURCE NEW_DIR SOURCE_IDS_JSON
+Needs only the Python standard library, ffprobe and ffmpeg.
+"""
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime,timezone
+from pathlib import Path
+from urllib import request
+import hashlib,json,math,os,re,subprocess,sys,tempfile,time
+REPO="tempforAI/ProjectArchitectureTutorial3"
+
+def check(v,why):
+    if not v: raise ValueError(why)
+def get(url,cap,output):
+    for attempt in range(3):
+        try:
+            h=hashlib.sha256();count=0
+            with request.urlopen(request.Request(url,headers={"User-Agent":"architecture-tutorial-public-acceptance/3"}),timeout=75) as r, output.open("wb") as f:
+                check(r.status==200,"not a public 200")
+                check(r.geturl().split("/")[:3] in (["https:","","raw.githubusercontent.com"],["https:","","media.githubusercontent.com"]),"unexpected publication CDN")
+                while buf:=r.read(524288):
+                    count+=len(buf);check(count<=cap,"public file exceeds declared budget");h.update(buf);f.write(buf)
+            return count,h.hexdigest()
+        except Exception:
+            if attempt==2: raise
+            time.sleep(2**attempt)
+def main():
+    sha,SOURCE,folder,ids_path=sys.argv[1:]
+    check(re.fullmatch('[a-f0-9]{40}',SOURCE),'require exact render source')
+    check(re.fullmatch("[a-f0-9]{40}",sha),"require immutable release SHA")
+    root=Path(folder);root.mkdir(mode=0o700,parents=False,exist_ok=False)
+    ids0=json.loads(Path(ids_path).read_text());ids=[x["id"] if isinstance(x,dict) else x for x in ids0]
+    check(len(ids)==len(set(ids))==42 and all(re.fullmatch(r"ch[0-9]{2}(?:-[a-z0-9]+)+",i) for i in ids),"not 42 reviewed safe ids")
+    base=f"https://raw.githubusercontent.com/{REPO}/{sha}/"
+    ib,ih=get(base+"videos/index.json",2000000,root/"index.json");idx=json.loads((root/"index.json").read_text());items=idx["items"]
+    check(idx["render_source"]==SOURCE and idx["original_commit"]=="1f9e492ddf603499b701d7b5c8834b1b366a485a" and idx["all_measured_checks_passed"] is True and idx["human_listening_verified"] is False,"wrong source or unsupported acceptance claim")
+    check(idx["lessons"]==42 and ids==[r["id"] for r in items],"release identities differ")
+    def one(r):
+        i=r["id"];path=root/i;path.mkdir();suffixes=(".mp4",".srt",".timing.json",".qa.json",".contact.png","-poster.png",".asr.json",".phones.json")
+        names={i+s for s in suffixes};check(set(r["files"])==names,i+" file set")
+        check(r["video"]=="videos/"+i+"/"+i+".mp4" and r["subtitles"]=="videos/"+i+"/"+i+".srt",i+" routes")
+        total=0
+        for name in sorted(names):
+            expected=r["files"][name];size=expected["bytes"];sh=expected["sha256"]
+            check(type(size)==int and 0<size<95000000 and re.fullmatch("[a-f0-9]{64}",sh),i+" incorrect declared size/hash")
+            n,h=get(base+"videos/"+i+"/"+name,size,path/name);check((n,h)==(size,sh),i+"/"+name+" content mismatch");total+=n
+        meta=json.loads((path/(i+".qa.json")).read_text());tm=json.loads((path/(i+".timing.json")).read_text());srt=(path/(i+".srt")).read_text()
+        check(meta["id"]==tm["id"]==i and meta["passed"] and len(meta["checks"])>=36 and all(x is True for x in meta["checks"].values()),i+" failed objective checks")
+        check(meta["inputs"]["video"]["sha256"]==r["files"][i+".mp4"]["sha256"] and meta["inputs"]["srt"]["sha256"]==r["files"][i+".srt"]["sha256"],i+" inconsistent checked media")
+        asr=json.loads((path/(i+".asr.json")).read_text());check(asr["id"]==i and asr["screening_only"] is True and asr["human_listened"] is False and len(asr["cues"])==len(tm["lines"]),i+" independent ASR missing")
+        phones=json.loads((path/(i+".phones.json")).read_text());check(phones["id"]==i and phones["actual_oov_words_or_characters"]==0 and phones["all_expected_han_covered"] is True and phones["all_cues"]==len(tm["lines"]),i+" frontend proof missing")
+        cues=len(tm["lines"]);check(cues==len(srt.strip().split("\n\n")),i+" public caption count")
+        vv=str(path/(i+".mp4"));probe=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration,size:stream=codec_type,codec_name,width,height,r_frame_rate","-of","json",vv]))
+        v=[s for s in probe["streams"] if s["codec_type"]=="video"];a=[s for s in probe["streams"] if s["codec_type"]=="audio"]
+        check(len(v)==len(a)==1 and (v[0]["width"],v[0]["height"],v[0]["r_frame_rate"],v[0]["codec_name"],a[0]["codec_name"])==(1280,720,"24/1","h264","aac"),i+" codec")
+        duration=float(probe["format"]["duration"]);check(abs(duration-r["seconds"])<.02 and duration>=.85*r["original_seconds"],i+" duration or compression")
+        subprocess.run(["ffmpeg","-nostdin","-v","error","-threads","1","-i",vv,"-map","0:v:0","-map","0:a:0","-f","null","-"],stdin=subprocess.DEVNULL,check=True)
+        rec={"id":i,"title":r["title"],"files_downloaded_and_sha256_verified":len(names),"downloaded_bytes":total,"seconds":duration,"original_seconds":r["original_seconds"],"subtitle_cues":cues,"measured_checks_passed":len(meta["checks"]),"full_av_decode":True,"sha256":r["files"][i+".mp4"]["sha256"]}
+        print(i,duration,cues,flush=True);return rec
+    with ThreadPoolExecutor(max_workers=4) as ex: rows=list(ex.map(one,items))
+    check(len({r["sha256"] for r in rows})==42,"release repeats an encoded file")
+    check(sum(x["seconds"] for x in rows)>=.95*sum(x["original_seconds"] for x in rows),"overall duration overcompressed")
+    rep={"verified_utc":datetime.now(timezone.utc).isoformat(),"repository":REPO,"release_commit":sha,"render_source":SOURCE,"index_sha256":ih,"downloaded_media_files":sum(x["files_downloaded_and_sha256_verified"] for x in rows),"downloaded_media_bytes":sum(x["downloaded_bytes"] for x in rows),"full_av_decodes":len(rows),"subtitle_cues":sum(x["subtitle_cues"] for x in rows),"duration_seconds":round(sum(x["seconds"] for x in rows),3),"original_duration_seconds":round(sum(x["original_seconds"] for x in rows),3),"human_listening_verified":False,"limitations":["Decoded footage, real subtitle timings and SHA-256 are tested. They do not prove human naturalness or assert perfect word pronunciation."],"items":rows}
+    (root/"public-acceptance.json").write_text(json.dumps(rep,ensure_ascii=False,indent=2)+"\n");print(json.dumps({k:v for k,v in rep.items() if k not in ("items","limitations")},ensure_ascii=False),flush=True)
+if __name__=="__main__":main()

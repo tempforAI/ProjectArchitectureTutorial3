@@ -47,6 +47,7 @@ def main():
             f=folder/n;require(f.stat().st_size==value["bytes"] and digest(f)==value["sha256"],"media inventory mismatch")
         require(read(folder/(lid+".qa.json")).get("passed") is True,"measured QA failed")
         require(read(folder/(lid+".asr.json")).get("screening_only") is True,"no independent ASR")
+        p=read(folder/(lid+".phones.json"));require(p.get("actual_oov_words_or_characters")==0 and p.get("all_expected_han_covered") is True,"no actual frontend proof")
     token=os.environ["OBJECT_TOKEN"];parent=api(token,"GET","/git/commits/"+source)
     require(parent["sha"]==source,"parent identity mismatch")
     base=parent["tree"]["sha"];original=tree_map(api(token,"GET","/git/trees/"+base+"?recursive=1"))
@@ -66,7 +67,7 @@ def main():
     actual=api(token,"GET","/git/commits/"+commit)
     require(actual["sha"]==commit and actual["tree"]["sha"]==new and [p["sha"] for p in actual["parents"]]==[source],"actual commit identity differs")
     receipt={"commit_sha":commit,"tree_sha":new,"parent_sha":source,"paths":len(expected),"publication_paths":len(allowed),
-        "verified_media":42*7,"refs_written":False,"run_id":int(os.environ["GITHUB_RUN_ID"])}
+        "verified_media":42*8,"refs_written":False,"run_id":int(os.environ["GITHUB_RUN_ID"])}
     a.out.mkdir();(a.out/"object-receipt.json").write_text(json.dumps(receipt,indent=2)+"\n")
     print(json.dumps(receipt),flush=True)
 if __name__=="__main__":main()

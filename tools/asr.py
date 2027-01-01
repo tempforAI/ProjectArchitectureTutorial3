@@ -27,5 +27,7 @@ def run(out,id,model):
     total=sum(v['chars'] for v in outrows);edits=sum(v['edits'] for v in outrows);record={'tool':'sherpa-onnx paraformer zh small 2024-03-09','id':id,'screening_only':True,'human_listened':False,'note':'同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。','edits':edits,'chars':total,'raw_character_error_rate':round(edits/max(1,total),4),'high_review_count':sum(v['review'] for v in outrows),'cues':outrows}
     (out/(id+'.asr.json')).write_text(json.dumps(record,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps({k:record[k] for k in ['id','edits','chars','raw_character_error_rate','high_review_count']},ensure_ascii=False),flush=True)
+    for row in outrows:
+        if row["review"]: print("V3_ASR_REVIEW "+json.dumps({"id":id,**row},ensure_ascii=False),flush=True)
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--out',type=Path,required=True);p.add_argument('--id',required=True);p.add_argument('--model',type=Path,required=True);a=p.parse_args();run(a.out,a.id,a.model)

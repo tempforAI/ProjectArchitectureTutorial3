@@ -158,6 +158,27 @@ def shape(d,kind,items,focus,ac,acbg,transfer=None):
     if transfer and transfer[0]!=transfer[1]:
         route_arrow(d,route_points(cent[transfer[0]],cent[transfer[1]],kind),ac)
     return cent
+
+def evidence_cards(d,scene,focus,ac,pale,transfer):
+    items=scene['items'];evidence=scene['evidence'];n=len(items)
+    assert len(evidence)==n and 2<=n<=4
+    cent=coords('flow',n);half=1164/n/2-12
+    for i,(it,rows,(x,y)) in enumerate(zip(items,evidence,cent)):
+        assert isinstance(rows,list) and 1<=len(rows)<=5
+        col=ac if i==focus else MUTED
+        rounded(d,(x-half+3,274,x+half+3,497),LIGHT,None,15)
+        rounded(d,(x-half,270,x+half,493),pale if i==focus else PANEL,col if i==focus else LINE,15,3 if i==focus else 1)
+        fit(d,(x-half+16,297),it['label'],24,2*half-32,INK,True)
+        line(d,[(x-half+15,319),(x+half-15,319)],col,2)
+        gap=min(29,90/max(1,len(rows)-1));first_y=383-(len(rows)-1)*gap/2
+        for k,row in enumerate(rows):
+            assert isinstance(row,str) and row
+            fit(d,(x,first_y+gap*k),row,20,2*half-25,INK if i==focus else MUTED,k==0,'mm',floor=12)
+        text_rows(d,it['detail'],x,469,17,2*half-27,2,col)
+    if transfer and transfer[0]!=transfer[1]:
+        route_arrow(d,route_points(cent[transfer[0]],cent[transfer[1]],'flow'),ac)
+    return cent
+
 def make_plate(lesson,si,bi,cap):
     scene=lesson['scenes'][si];beat=scene['beats'][bi];ac,pale=colorpair(lesson)
     im=Image.new('RGB',(W,H),PAPER);d=ImageDraw.Draw(im)
@@ -174,12 +195,18 @@ def make_plate(lesson,si,bi,cap):
     txt(d,(55,233),'这一幕',15,MUTED,True)
     txt(d,(1222,233),f'{bi+1} / {len(scene["beats"])}',15,MUTED,False,'rm',True)
     transfer=(beat['from'],beat['to']) if 'from' in beat else None
-    cent=shape(d,scene['kind'],scene['items'],beat['focus'],ac,pale,transfer)
+    cent=evidence_cards(d,scene,beat['focus'],ac,pale,transfer) if scene.get('evidence') else shape(d,scene['kind'],scene['items'],beat['focus'],ac,pale,transfer)
+    if beat.get('joint') and scene.get('evidence'):
+        first,last=beat['joint'];assert 0<=first<last<len(cent) and transfer is None
+        x,y=cent[first];u,v=cent[last]
+        line(d,[(x,266),(x,246),(u,246),(u,266)],ac,4)
+        rounded(d,((x+u)/2-65,238,(x+u)/2+65,257),PANEL,ac,6,1)
+        txt(d,((x+u)/2,247),'同一次提交',13,ac,True,'mm')
     active=scene['items'][beat['focus']]['label']
     fit(d,(49,516),'看这里：'+active,15,480,ac,True)
     if transfer and transfer[0]!=transfer[1]:
         s=scene['items'][transfer[0]]['label'];t=scene['items'][transfer[1]]['label']
-        fit(d,(1225,516),s+' → '+t,15,700,ac,True,'rm')
+        fit(d,(1225,516),s+' → '+t+(' · '+beat.get('payload','') if beat.get('payload') else ''),15,700,ac,True,'rm')
     elif scene['kind'] in ('compare','decision'):
         txt(d,(1225,516),'并列对照 · 不是先后关系',14,MUTED,False,'rm')
     rounded(d,(32,546,1248,673),NAVY,None,16)
@@ -223,7 +250,7 @@ def render(lesson,out,fps,poster=False):
                 if sample>=c['end_sample']:d.rectangle((63,556,1230,663),fill=NAVY)
                 if c['transfer'] and (idx==0 or (ls[idx-1]['scene'],ls[idx-1]['beat'])!=(c['scene'],c['beat'])):
                     i,j=c['transfer'];span=(c['end_sample']-c['start_sample'])/rate
-                    dot_at(d,cent[i],cent[j],(delta-.21)/max(.6,min(2.4,span-.62)),ac,lesson['scenes'][c['scene']]['beats'][c['beat']].get('payload',''),lesson['scenes'][c['scene']]['kind'],(i,j))
+                    dot_at(d,cent[i],cent[j],(delta-.21)/max(.6,min(2.4,span-.62)),ac,lesson['scenes'][c['scene']]['beats'][c['beat']].get('payload',''),('flow' if lesson['scenes'][c['scene']].get('evidence') else lesson['scenes'][c['scene']]['kind']),(i,j))
                 elif .18<delta<1.4:
                     i=c['focus'];x,y=cent[i];p=(delta-.18)/1.22;rr=9+14*p
                     d.arc((x-rr,y-rr,x+rr,y+rr),250,250+round(110*(1-p)),fill=ac,width=2)

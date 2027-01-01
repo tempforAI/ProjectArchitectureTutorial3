@@ -27,6 +27,21 @@ jobs:
       - name: Check 42 complete lessons against original length, sources and structure
         id: plan
         run: python -B tools/batch_render.py plan --github-output "$GITHUB_OUTPUT"
+      - name: Install fixed layout dependencies and Chinese fonts
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends fonts-noto-cjk fonts-dejavu-core
+          python -m pip --disable-pip-version-check install --only-binary=:all: --no-cache-dir numpy==2.3.5 pillow==13.0.0 sherpa-onnx==2.0.4 sherpa-onnx-core==2.0.4
+      - name: Pre-render every actual caption and the 42 concrete evidence diagrams
+        run: python -B tools/layout_check.py --out layout-preflight
+      - name: Retain layout evidence, not rendered movies
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: v3-layout-preflight
+          path: layout-preflight/
+          if-no-files-found: error
+          retention-days: 14
   render:
     needs: plan
     runs-on: ubuntu-24.04
@@ -66,7 +81,7 @@ jobs:
         run: |
           set -euo pipefail
           "$RUNNER_TEMP/v3-venv/bin/python" -B tools/batch_render.py render --batch "$BATCH" --model "$RUNNER_TEMP/v3-model/kokoro-int8-multi-lang-v1_1" --asr-model "$RUNNER_TEMP/v3-model/sherpa-onnx-paraformer-zh-small-2024-03-09" --work "$RUNNER_TEMP/v3-render" --dist "$GITHUB_WORKSPACE/dist"
-      - name: Retain completed batch with seven files per lesson
+      - name: Retain completed batch with eight files per lesson
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: steps.render.outcome == 'success'
         with:

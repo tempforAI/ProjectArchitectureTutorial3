@@ -1,0 +1,1004 @@
+{
+  "edition": "no-code-v3",
+  "source_repository": "tempforAI/ProjectArchitectureTutorial",
+  "source_commit": "1f9e492ddf603499b701d7b5c8834b1b366a485a",
+  "original_lessons": 42,
+  "reviewed_lessons": 42,
+  "original_han": 46792,
+  "reviewed_han": 56212,
+  "scenes": 311,
+  "spoken_beats": 2415,
+  "source_paths_verified": 126,
+  "previous_draft_frontend_review": {
+    "cues_observed": 2617,
+    "first_19_actual_oov": 0,
+    "last_23_initial_actual_oov": 11,
+    "last_23_fixed_recheck_actual_oov": 0,
+    "human_listened": false,
+    "scope": "original reviewed text only; final production reruns actual frontend before rendering"
+  },
+  "pilot": {
+    "run_id": 53132433068,
+    "independent_review_run_id": 53134186578,
+    "preview_commit": "f462881843304736b3d66e006bc20318b7211c9f",
+    "status": "original draft, non-final",
+    "lessons": [
+      "ch01-methodology",
+      "ch04-01-redis"
+    ]
+  },
+  "review_priorities": [
+    "真实冷链样例35元、原示例模拟器与实测的区别",
+    "ERP请求与回执方向及SOAP协议和XML格式区别",
+    "缓存由应用查账及回填、扣款不是订单本地待付、对账不能丢已付款取消单",
+    "事务同次提交、事件编号与外部幂等限制",
+    "支付渠道与结果区分、分位数实际定义、重试次数与首次尝试区分",
+    "多音字按真实前端语境词修正、英语词漏读实际复核、ASR差异只作线索"
+  ],
+  "items": [
+    {
+      "id": "ch01-methodology",
+      "original_han": 1761,
+      "reviewed_han": 2063,
+      "ratio": 1.1714934696195343,
+      "original_seconds": 402.25,
+      "scenes": 8,
+      "spoken_beats": 53,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/01-methodology/README.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch01-methodology.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/01-methodology"
+      },
+      "coverage": [
+        "难改决定与可逆选择",
+        "单体与模块化单体和微服务",
+        "六项质量属性和代价",
+        "阶段团队流量预算",
+        "估峰与敏感性分析",
+        "整体与模块两层决策",
+        "决策记录和重新评估",
+        "五种误区与纸笔练习"
+      ]
+    },
+    {
+      "id": "ch02-01-monolith",
+      "original_han": 1072,
+      "reviewed_han": 1280,
+      "ratio": 1.1940298507462686,
+      "original_seconds": 243.291667,
+      "scenes": 8,
+      "spoken_beats": 61,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/02-macro/01-monolith.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch02-01-monolith.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/02-macro/monolith"
+      },
+      "coverage": [
+        "整体部署与多副本",
+        "部署和代码边界不同",
+        "本地事务与满减",
+        "通知失败和报表争用",
+        "水平扩容前提",
+        "分层和模块化邻居",
+        "适用信号与成本"
+      ]
+    },
+    {
+      "id": "ch02-02-layered",
+      "original_han": 1075,
+      "reviewed_han": 1258,
+      "ratio": 1.170232558139535,
+      "original_seconds": 261.2,
+      "scenes": 8,
+      "spoken_beats": 61,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/02-macro/02-layered.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch02-02-layered.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/02-macro/layered"
+      },
+      "coverage": [
+        "三层及依赖方向",
+        "严格与宽松",
+        "两入口共享满减",
+        "事务边界、库存冲突翻译",
+        "不依赖网页的测试",
+        "自动检查",
+        "何时叠加业务模块"
+      ]
+    },
+    {
+      "id": "ch02-03-modular-monolith",
+      "original_han": 1123,
+      "reviewed_han": 1378,
+      "ratio": 1.2270703472840605,
+      "original_seconds": 257.25,
+      "scenes": 8,
+      "spoken_beats": 63,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/02-macro/03-modular-monolith.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch02-03-modular-monolith.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/02-macro/modular-monolith"
+      },
+      "coverage": [
+        "横切层与纵切模块",
+        "四个业务模块与公开私有表",
+        "同步调用与事实通知",
+        "本地事务",
+        "可靠事件登记与重试",
+        "自动模块检查",
+        "成本和演进"
+      ]
+    },
+    {
+      "id": "ch02-04-hexagonal-clean",
+      "original_han": 1112,
+      "reviewed_han": 1337,
+      "ratio": 1.2023381294964028,
+      "original_seconds": 264.125,
+      "scenes": 8,
+      "spoken_beats": 61,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/02-macro/04-hexagonal-clean.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch02-04-hexagonal-clean.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/02-macro/hexagonal"
+      },
+      "coverage": [
+        "六边形、洋葱与整洁",
+        "入站出站端口适配",
+        "依赖倒置与调用方向",
+        "事务是业务需求",
+        "组装和两套适配器",
+        "合约测试与依赖检查",
+        "使用条件"
+      ]
+    },
+    {
+      "id": "ch02-05-soa-esb",
+      "original_han": 1083,
+      "reviewed_han": 1578,
+      "ratio": 1.4570637119113574,
+      "original_seconds": 265.5,
+      "scenes": 9,
+      "spoken_beats": 69,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/02-macro/05-soa-esb.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch02-05-soa-esb.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/02-macro/soa-esb"
+      },
+      "coverage": [
+        "服务能力与总线区别",
+        "SOAP和XML的准确关系",
+        "路由转换监控治理",
+        "请求回执",
+        "补偿可失败",
+        "工位排队和集中故障",
+        "同微服务目标差异和选型"
+      ]
+    },
+    {
+      "id": "ch02-06-microservices",
+      "original_han": 1170,
+      "reviewed_han": 1369,
+      "ratio": 1.1700854700854701,
+      "original_seconds": 264,
+      "scenes": 8,
+      "spoken_beats": 61,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/02-macro/06-microservices.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch02-06-microservices.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/02-macro/microservices"
+      },
+      "coverage": [
+        "四种单体痛",
+        "按业务划界与独立交付/数据负责",
+        "网关和追踪",
+        "预留及补偿",
+        "三种网络结果",
+        "幂等过期和对账",
+        "雪崩熔断与准备度"
+      ]
+    },
+    {
+      "id": "ch02-07-event-driven",
+      "original_han": 1152,
+      "reviewed_han": 1365,
+      "ratio": 1.1848958333333333,
+      "original_seconds": 265.4,
+      "scenes": 8,
+      "spoken_beats": 59,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/02-macro/07-event-driven.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch02-07-event-driven.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/02-macro/event-driven"
+      },
+      "coverage": [
+        "事件、命令、消息",
+        "同步链慢脆紧",
+        "主题分区偏移量消费组与顺序",
+        "协同与编排",
+        "至少一次、幂等和发件箱",
+        "积压和回放",
+        "按需求选择队列"
+      ]
+    },
+    {
+      "id": "ch02-08-cqrs-event-sourcing",
+      "original_han": 1250,
+      "reviewed_han": 1511,
+      "ratio": 1.2088,
+      "original_seconds": 284.5,
+      "scenes": 8,
+      "spoken_beats": 64,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/02-macro/08-cqrs-event-sourcing.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch02-08-cqrs-event-sourcing.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/02-macro/cqrs-es"
+      },
+      "coverage": [
+        "CQRS和事件溯源可各自使用",
+        "三种读写/历史压力",
+        "事件决定与应用",
+        "带版本追加和冲突",
+        "投影落后和重建",
+        "快照、兼容、隐私与副作用",
+        "普通CRUD对比"
+      ]
+    },
+    {
+      "id": "ch02-09-serverless",
+      "original_han": 992,
+      "reviewed_han": 1241,
+      "ratio": 1.251008064516129,
+      "original_seconds": 237.166667,
+      "scenes": 7,
+      "spoken_beats": 50,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/02-macro/09-serverless.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch02-09-serverless.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/02-macro/serverless"
+      },
+      "coverage": [
+        "FaaS/BaaS和触发器",
+        "三函数链路",
+        "冷启动与热复用、外部状态",
+        "弹性和时间约束",
+        "批次逐项失败/幂等",
+        "按次加资源时间计费",
+        "短时与长连接取舍"
+      ]
+    },
+    {
+      "id": "ch02-10-evolution",
+      "original_han": 1319,
+      "reviewed_han": 1518,
+      "ratio": 1.150871872630781,
+      "original_seconds": 299.208333,
+      "scenes": 8,
+      "spoken_beats": 64,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/02-macro/10-evolution.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch02-10-evolution.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/02-macro/evolution-signals"
+      },
+      "coverage": [
+        "分层模块化到局部拆分",
+        "信号与伪信号",
+        "压力和准备度分开",
+        "三团队示例",
+        "绞杀式路由、抽象分支、并行对照与防腐",
+        "数据归属同步对账",
+        "逆向合并"
+      ]
+    },
+    {
+      "id": "ch02-11-decision-tree",
+      "original_han": 1036,
+      "reviewed_han": 1248,
+      "ratio": 1.2046332046332047,
+      "original_seconds": 245.208333,
+      "scenes": 7,
+      "spoken_beats": 50,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/02-macro/11-decision-tree.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch02-11-decision-tree.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/02-macro/decision-tree"
+      },
+      "coverage": [
+        "部署组织通信三维",
+        "团队、压力、准备度",
+        "九种方案组合",
+        "三团队选型",
+        "读写分离和CQRS、审计与溯源",
+        "决策脚本和理由",
+        "ADR复评"
+      ]
+    },
+    {
+      "id": "ch03-01-cohesion-coupling",
+      "original_han": 1084,
+      "reviewed_han": 1376,
+      "ratio": 1.2693726937269372,
+      "original_seconds": 249.666667,
+      "scenes": 9,
+      "spoken_beats": 58,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/03-module/01-cohesion-coupling.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch03-01-cohesion-coupling.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/03-module/cohesion-coupling"
+      },
+      "coverage": [
+        "内聚按变化理由",
+        "耦合方式、共享内部与接口",
+        "坏代码真实副作用",
+        "抽纯计算、接口与注入",
+        "领班编排",
+        "LCOM4体检非诊断",
+        "重构信号、过拆和依赖测试"
+      ]
+    },
+    {
+      "id": "ch03-02-solid",
+      "original_han": 1036,
+      "reviewed_han": 1305,
+      "ratio": 1.2596525096525097,
+      "original_seconds": 237.75,
+      "scenes": 8,
+      "spoken_beats": 58,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/03-module/02-solid.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch03-02-solid.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/03-module/solid"
+      },
+      "coverage": [
+        "单一职责的独立变更源",
+        "开闭与扩展点",
+        "替换必须守语义承诺",
+        "接口隔离",
+        "依赖倒置和固定汇率测试",
+        "框架与过度设计的边界"
+      ]
+    },
+    {
+      "id": "ch03-03-design-patterns",
+      "original_han": 1347,
+      "reviewed_han": 1575,
+      "ratio": 1.1692650334075725,
+      "original_seconds": 302.166667,
+      "scenes": 9,
+      "spoken_beats": 67,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/03-module/03-design-patterns.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch03-03-design-patterns.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/03-module/design-patterns"
+      },
+      "coverage": [
+        "策略、工厂、模板方法",
+        "观察者与责任链",
+        "状态机及并发",
+        "装饰器次序和Python语法区别",
+        "适配器单位翻译",
+        "相邻模式与过度设计"
+      ]
+    },
+    {
+      "id": "ch03-04-when-to-use-patterns",
+      "original_han": 897,
+      "reviewed_han": 1130,
+      "ratio": 1.2597547380156076,
+      "original_seconds": 200.541667,
+      "scenes": 7,
+      "spoken_beats": 48,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/03-module/04-when-to-use-patterns.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch03-04-when-to-use-patterns.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/03-module/when-patterns"
+      },
+      "coverage": [
+        "两类判断变八类",
+        "修改和重复证据",
+        "特征测试与边界",
+        "逐步提取、策略和查表",
+        "修旧行为另交",
+        "枚举/配置/规则引擎的代价"
+      ]
+    },
+    {
+      "id": "ch03-05-ddd-tactical",
+      "original_han": 1023,
+      "reviewed_han": 1416,
+      "ratio": 1.3841642228739004,
+      "original_seconds": 224.166667,
+      "scenes": 7,
+      "spoken_beats": 54,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/03-module/05-ddd-tactical.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch03-05-ddd-tactical.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/03-module/ddd-tactical"
+      },
+      "coverage": [
+        "值对象和类型安全",
+        "实体和聚合",
+        "六项不变量",
+        "小聚合与ID引用",
+        "领域事件与保存顺序",
+        "领域服务、仓储和应用服务",
+        "适用边界"
+      ]
+    },
+    {
+      "id": "ch03-06-module-layers",
+      "original_han": 1118,
+      "reviewed_han": 1299,
+      "ratio": 1.161896243291592,
+      "original_seconds": 253.875,
+      "scenes": 7,
+      "spoken_beats": 53,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/03-module/06-module-layers.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch03-06-module-layers.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/03-module/module-layers"
+      },
+      "coverage": [
+        "入口应用领域基础设施四层",
+        "请求命令领域响应DTO",
+        "格式与跨行校验",
+        "真实事务范围与代理陷阱",
+        "提交后通知",
+        "贫血和富行为模型适用条件"
+      ]
+    },
+    {
+      "id": "ch03-07-decision-tree",
+      "original_han": 969,
+      "reviewed_han": 1128,
+      "ratio": 1.1640866873065014,
+      "original_seconds": 222,
+      "scenes": 7,
+      "spoken_beats": 47,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/chapters/03-module/07-decision-tree.md",
+        "srt": "https://github.com/tempforAI/ProjectArchitectureTutorial/blob/1f9e492ddf603499b701d7b5c8834b1b366a485a/videos/ch03-07-decision-tree.srt",
+        "code": "https://github.com/tempforAI/ProjectArchitectureTutorial/tree/1f9e492ddf603499b701d7b5c8834b1b366a485a/code/03-module/decision-tree"
+      },
+      "coverage": [
+        "三项前提",
+        "七个入口",
+        "分支关系到模式",
+        "状态与外部适配",
+        "改动扩散、规则三档",
+        "核心同步与附带异步",
+        "四层判断",
+        "共享树和23个例子"
+      ]
+    },
+    {
+      "id": "ch04-01-redis",
+      "original_han": 1563,
+      "reviewed_han": 1994,
+      "ratio": 1.2757517594369803,
+      "original_seconds": 384.791667,
+      "scenes": 9,
+      "spoken_beats": 104,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/04-tools/01-redis.md",
+        "srt": "videos/ch04-01-redis.srt",
+        "code": "code/04-tools/redis/"
+      },
+      "coverage": [
+        "读热点与网络",
+        "键值、哈希、集合等结构",
+        "旁路缓存",
+        "改库删缓存",
+        "穿透、击穿、雪崩",
+        "内存淘汰、持久化和横向扩容",
+        "库存、计数、锁的边界"
+      ]
+    },
+    {
+      "id": "ch04-02-kafka",
+      "original_han": 1015,
+      "reviewed_han": 1323,
+      "ratio": 1.303448275862069,
+      "original_seconds": 240.625,
+      "scenes": 6,
+      "spoken_beats": 67,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/04-tools/02-kafka.md",
+        "srt": "videos/ch04-02-kafka.srt",
+        "code": "code/04-tools/kafka/"
+      },
+      "coverage": [
+        "解耦与留存",
+        "主题、分区、位点",
+        "消费组和组内并行",
+        "按业务键保序",
+        "提交位点时机",
+        "去重、重试和失败处理"
+      ]
+    },
+    {
+      "id": "ch04-03-rabbitmq-rocketmq",
+      "original_han": 949,
+      "reviewed_han": 1127,
+      "ratio": 1.1875658587987354,
+      "original_seconds": 229.166667,
+      "scenes": 6,
+      "spoken_beats": 52,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/04-tools/03-rabbitmq-rocketmq.md",
+        "srt": "videos/ch04-03-rabbitmq-rocketmq.srt",
+        "code": "code/04-tools/rabbitmq/"
+      },
+      "coverage": [
+        "交换机与四种路由",
+        "发布确认、持久与消费确认",
+        "延迟消息与超时取消",
+        "半消息与事务回查",
+        "队列和日志的选型"
+      ]
+    },
+    {
+      "id": "ch04-04-mysql-postgresql",
+      "original_han": 882,
+      "reviewed_han": 1063,
+      "ratio": 1.2052154195011338,
+      "original_seconds": 214.25,
+      "scenes": 6,
+      "spoken_beats": 50,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/04-tools/04-mysql-postgresql.md",
+        "srt": "videos/ch04-04-mysql-postgresql.srt",
+        "code": "code/04-tools/rdbms/"
+      },
+      "coverage": [
+        "查询、事务与索引执行计划",
+        "读快照与隔离",
+        "悲观锁、版本和条件更新",
+        "关系表与灵活字段",
+        "读写分离和分片的代价"
+      ]
+    },
+    {
+      "id": "ch04-05-elasticsearch",
+      "original_han": 814,
+      "reviewed_han": 1038,
+      "ratio": 1.2751842751842752,
+      "original_seconds": 197.166667,
+      "scenes": 5,
+      "spoken_beats": 44,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/04-tools/05-elasticsearch.md",
+        "srt": "videos/ch04-05-elasticsearch.srt",
+        "code": "code/04-tools/elasticsearch/"
+      },
+      "coverage": [
+        "倒排索引与中文分词",
+        "文本与精确字段",
+        "相关性、筛选、聚合",
+        "目录同步不是原子改价",
+        "日志检索边界"
+      ]
+    },
+    {
+      "id": "ch04-06-mongodb",
+      "original_han": 862,
+      "reviewed_han": 1084,
+      "ratio": 1.25754060324826,
+      "original_seconds": 205.875,
+      "scenes": 6,
+      "spoken_beats": 46,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/04-tools/06-mongodb.md",
+        "srt": "videos/ch04-06-mongodb.srt",
+        "code": "code/04-tools/mongodb/"
+      },
+      "coverage": [
+        "商品属性与文档",
+        "嵌入和引用",
+        "属性、计算、子集模式",
+        "索引筛选、评论事务、校验与兼容",
+        "关系库的替代方案"
+      ]
+    },
+    {
+      "id": "ch04-07-nginx-gateway",
+      "original_han": 1266,
+      "reviewed_han": 1437,
+      "ratio": 1.1350710900473933,
+      "original_seconds": 305.333333,
+      "scenes": 8,
+      "spoken_beats": 63,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/04-tools/07-nginx-gateway.md",
+        "srt": "videos/ch04-07-nginx-gateway.srt",
+        "code": "code/04-tools/gateway/"
+      },
+      "coverage": [
+        "反向代理与负载均衡",
+        "云入口、Nginx、业务网关分工",
+        "路由、匹配与过滤",
+        "统一认证和业务授权",
+        "跨实例限额、重试与追踪"
+      ]
+    },
+    {
+      "id": "ch04-08-nacos-consul",
+      "original_han": 1089,
+      "reviewed_han": 1278,
+      "ratio": 1.1735537190082646,
+      "original_seconds": 253.208333,
+      "scenes": 7,
+      "spoken_beats": 56,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/04-tools/08-nacos-consul.md",
+        "srt": "videos/ch04-08-nacos-consul.srt",
+        "code": "code/04-tools/registry-config/"
+      },
+      "coverage": [
+        "服务登记、发现、健康检查与摘除",
+        "注册vs配置",
+        "配置动态更新、范围和版本",
+        "分区时的取舍",
+        "现有平台及选型"
+      ]
+    },
+    {
+      "id": "ch04-09-docker-kubernetes",
+      "original_han": 1145,
+      "reviewed_han": 1387,
+      "ratio": 1.211353711790393,
+      "original_seconds": 279.416667,
+      "scenes": 8,
+      "spoken_beats": 58,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/04-tools/09-docker-kubernetes.md",
+        "srt": "videos/ch04-09-docker-kubernetes.srt",
+        "code": "code/04-tools/docker-k8s/"
+      },
+      "coverage": [
+        "镜像、容器和环境",
+        "多阶段构建",
+        "声明与控制循环",
+        "稳定服务名",
+        "三类健康探针、滚动发布",
+        "自动扩缩和数据持久"
+      ]
+    },
+    {
+      "id": "ch04-10-observability",
+      "original_han": 1195,
+      "reviewed_han": 1403,
+      "ratio": 1.1740585774058578,
+      "original_seconds": 287.291667,
+      "scenes": 8,
+      "spoken_beats": 59,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/04-tools/10-observability.md",
+        "srt": "videos/ch04-10-observability.srt",
+        "code": "code/04-tools/observability/"
+      },
+      "coverage": [
+        "指标、日志、链路",
+        "时间窗口与慢分位",
+        "上下文传递与分段耗时",
+        "采样限制与基数",
+        "可控故障演练与工具选择"
+      ]
+    },
+    {
+      "id": "ch04-11-tool-selection",
+      "original_han": 1041,
+      "reviewed_han": 1248,
+      "ratio": 1.1988472622478386,
+      "original_seconds": 251.541667,
+      "scenes": 8,
+      "spoken_beats": 52,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/04-tools/11-tool-selection.md",
+        "srt": "videos/ch04-11-tool-selection.srt",
+        "code": "code/04-tools/tool-selector/"
+      },
+      "coverage": [
+        "选择原则、已有方案与总成本",
+        "从现实症状出发",
+        "规则表的Java和Python示例",
+        "按真实阶段演进",
+        "验收、回退与明确不做什么"
+      ]
+    },
+    {
+      "id": "ch05-01-cap-base",
+      "original_han": 1038,
+      "reviewed_han": 1160,
+      "ratio": 1.117533718689788,
+      "original_seconds": 244.25,
+      "scenes": 6,
+      "spoken_beats": 49,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/05-distributed/01-cap-base.md",
+        "srt": "videos/ch05-01-cap-base.srt",
+        "code": "code/05-distributed/cap-base/"
+      },
+      "coverage": [
+        "分区期间一致与可用定义",
+        "两仓冲突",
+        "多数与少数副本",
+        "按业务操作选择",
+        "基本可用、软状态、最终收敛和对账"
+      ]
+    },
+    {
+      "id": "ch05-02-cache-consistency",
+      "original_han": 1075,
+      "reviewed_han": 1227,
+      "ratio": 1.1413953488372093,
+      "original_seconds": 246.75,
+      "scenes": 7,
+      "spoken_beats": 57,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/05-distributed/02-cache-consistency.md",
+        "srt": "videos/ch05-02-cache-consistency.srt",
+        "code": "code/05-distributed/cache-consistency/"
+      },
+      "coverage": [
+        "旁路缓存两种顺序及并发窗口",
+        "延迟双删的适用边界",
+        "漏删重试",
+        "可靠变更与失效",
+        "展示和结算的不同约束"
+      ]
+    },
+    {
+      "id": "ch05-03-idempotency",
+      "original_han": 1339,
+      "reviewed_han": 1464,
+      "ratio": 1.0933532486930546,
+      "original_seconds": 294.875,
+      "scenes": 8,
+      "spoken_beats": 63,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/05-distributed/03-idempotency.md",
+        "srt": "videos/ch05-03-idempotency.srt",
+        "code": "code/05-distributed/idempotency/"
+      },
+      "coverage": [
+        "重复的原因与业务意图",
+        "唯一约束及原子兑现",
+        "一次性票据、稳定订单号",
+        "状态机、消费去重、凭据保留边界"
+      ]
+    },
+    {
+      "id": "ch05-04-distributed-transactions",
+      "original_han": 1227,
+      "reviewed_han": 1360,
+      "ratio": 1.1083944580277099,
+      "original_seconds": 285.083333,
+      "scenes": 7,
+      "spoken_beats": 57,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/05-distributed/04-distributed-transactions.md",
+        "srt": "videos/ch05-04-distributed-transactions.srt",
+        "code": "code/05-distributed/distributed-tx/"
+      },
+      "coverage": [
+        "共同提交与跨库代价",
+        "两阶段、预留确认取消、业务补偿",
+        "本地消息表与最终一致",
+        "选择和对账"
+      ]
+    },
+    {
+      "id": "ch05-05-rate-limit-circuit-breaker",
+      "original_han": 1303,
+      "reviewed_han": 1455,
+      "ratio": 1.1166538756715272,
+      "original_seconds": 289.3,
+      "scenes": 8,
+      "spoken_beats": 60,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/05-distributed/05-rate-limit-circuit-breaker.md",
+        "srt": "videos/ch05-05-rate-limit-circuit-breaker.srt",
+        "code": "code/05-distributed/resilience/"
+      },
+      "coverage": [
+        "雪崩与等待预算",
+        "超时与有代价的重试",
+        "固定/滑动窗口、漏桶、令牌桶",
+        "熔断三状态",
+        "隔离、降级、演练与监控"
+      ]
+    },
+    {
+      "id": "ch05-06-distributed-id-lock",
+      "original_han": 1166,
+      "reviewed_han": 1281,
+      "ratio": 1.0986277873070327,
+      "original_seconds": 271.666667,
+      "scenes": 7,
+      "spoken_beats": 57,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/05-distributed/06-distributed-id-lock.md",
+        "srt": "videos/ch05-06-distributed-id-lock.srt",
+        "code": "code/05-distributed/id-lock/"
+      },
+      "coverage": [
+        "唯一编号与重复意图区别",
+        "号段、时钟与机器编号",
+        "数据库条件、分布式锁、过期和续租",
+        "所有者与防旧写",
+        "连续性和排序限制"
+      ]
+    },
+    {
+      "id": "ch06-01-day-one-monolith",
+      "original_han": 1108,
+      "reviewed_han": 1276,
+      "ratio": 1.151624548736462,
+      "original_seconds": 253.375,
+      "scenes": 8,
+      "spoken_beats": 60,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/06-evolution/01-day-one-monolith.md",
+        "srt": "videos/ch06-01-day-one-monolith.srt",
+        "code": "code/06-evolution/v1-monolith/"
+      },
+      "coverage": [
+        "三人团队与两个月",
+        "日活换算峰值及基准边界",
+        "五种开店方案与加权分",
+        "模块化单体",
+        "条件扣减、事务和支付幂等",
+        "ADR与升级触发"
+      ]
+    },
+    {
+      "id": "ch06-02-add-redis",
+      "original_han": 1079,
+      "reviewed_han": 1227,
+      "ratio": 1.1371640407784986,
+      "original_seconds": 250.958333,
+      "scenes": 7,
+      "spoken_beats": 54,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/06-evolution/02-add-redis.md",
+        "srt": "videos/ch06-02-add-redis.srt",
+        "code": "code/06-evolution/v2-redis/"
+      },
+      "coverage": [
+        "第二年热点证据与读写比",
+        "升配、读写分离、本地和共享缓存",
+        "商品/预留/排行榜三用途",
+        "负缓存与过期错峰",
+        "同载压测、故障与对账"
+      ]
+    },
+    {
+      "id": "ch06-03-add-kafka",
+      "original_han": 1085,
+      "reviewed_han": 1277,
+      "ratio": 1.176958525345622,
+      "original_seconds": 254.458333,
+      "scenes": 7,
+      "spoken_beats": 55,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/06-evolution/03-add-kafka.md",
+        "srt": "videos/ch06-03-add-kafka.srt",
+        "code": "code/06-evolution/v3-kafka/"
+      },
+      "coverage": [
+        "重复回调和物流故障",
+        "同步与异步边界",
+        "对比线程、表、队列与可回放日志",
+        "付款事件与分组、分区",
+        "可靠发送、幂等、积压和重放"
+      ]
+    },
+    {
+      "id": "ch06-04-microservices",
+      "original_han": 1116,
+      "reviewed_han": 1296,
+      "ratio": 1.1612903225806452,
+      "original_seconds": 255.666667,
+      "scenes": 7,
+      "spoken_beats": 54,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/06-evolution/04-microservices.md",
+        "srt": "videos/ch06-04-microservices.srt",
+        "code": "code/06-evolution/v4-microservices/"
+      },
+      "coverage": [
+        "发版与故障成本",
+        "商品和库存渐进拆分",
+        "网关逐路替换",
+        "全量、变更、影子核对、切读切写",
+        "历史快照和最新读取",
+        "Saga预留、补偿、回退"
+      ]
+    },
+    {
+      "id": "ch06-05-big-sale",
+      "original_han": 998,
+      "reviewed_han": 1311,
+      "ratio": 1.313627254509018,
+      "original_seconds": 234.6,
+      "scenes": 7,
+      "spoken_beats": 54,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/06-evolution/05-big-sale.md",
+        "srt": "videos/ch06-05-big-sale.srt",
+        "code": "code/06-evolution/v5-resilience/"
+      },
+      "coverage": [
+        "流量超容量与拥塞链",
+        "限流、熔断、降级、预留排队",
+        "令牌桶补充",
+        "试探恢复与业务错误",
+        "预留不等于成交、验证与对账"
+      ]
+    },
+    {
+      "id": "ch06-06-retrospective",
+      "original_han": 818,
+      "reviewed_han": 1121,
+      "ratio": 1.3704156479217604,
+      "original_seconds": 194.6,
+      "scenes": 6,
+      "spoken_beats": 43,
+      "evidence_diagrams": 1,
+      "sources": {
+        "chapter": "chapters/06-evolution/06-retrospective.md",
+        "srt": "videos/ch06-06-retrospective.srt",
+        "code": "code/06-evolution/retrospective/"
+      },
+      "coverage": [
+        "五次ADR和不同瓶颈",
+        "提前监测与处置工期",
+        "过早和过晚的代价",
+        "应从第一天做的事",
+        "通过交互练习比较条件、记录决策"
+      ]
+    }
+  ]
+}

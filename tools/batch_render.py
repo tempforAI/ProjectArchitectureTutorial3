@@ -85,6 +85,7 @@ def load_course(root):
                     require(isinstance(beat["speech"],str) and beat["speech"].strip(),lid+" empty speech override")
         original=counts[lid]["han"];actual=len(re.findall(r"[\u3400-\u9fff]","".join(b["say"] for scene in scenes for b in scene["beats"])))
         require(actual>=original,lid+f" narrated content compressed: {actual} < {original}")
+        require(any(s.get("evidence") for s in scenes),lid+" no concrete business visualization")
     return lessons,seconds
 
 def plan(root,output):
@@ -132,7 +133,7 @@ def model(destination):
     print(json.dumps({"asr_model":asr_name,"archive_bytes":size,"hash_verified":True}))
 
 def public_names(lid):
-    return [lid+s for s in (".mp4",".srt",".timing.json",".qa.json",".contact.png","-poster.png",".asr.json")]
+    return [lid+s for s in (".mp4",".srt",".timing.json",".qa.json",".contact.png","-poster.png",".asr.json",".phones.json")]
 def checked_qa(path,lid,seconds):
     qa=read_json(path);checks=qa.get("checks",{})
     require(qa.get("schema")==1 and qa.get("id")==lid and qa.get("passed") is True,lid+" failed measured QA")
@@ -149,6 +150,7 @@ def render_batch(root,batch,model_dir,asr_model,work,dist):
     sys.path.insert(0,str(root/"tools"))
     from voice import make_tts,narrate,paired
     from draw import render,make_plate
+    subprocess.run([sys.executable,str(root/"tools/phone_audit.py"),"--lessons",str(root/"course/lessons.json"),"--model",str(model_dir),"--ids",*[x["id"] for x in selected],"--out",str(work),"--strict"],cwd=root,check=True)
     tts=make_tts(str(model_dir),2);records=[]
     for lesson in selected:
         lid=lesson["id"];folder=work/lid
@@ -169,9 +171,10 @@ def render_batch(root,batch,model_dir,asr_model,work,dist):
         shutil.copyfile(folder/"timing.json",destination/(lid+".timing.json"))
         for name in public_names(lid):
             if name!=lid+".timing.json": shutil.copyfile(folder/name,destination/name)
+        phones=read_json(folder/(lid+".phones.json"));require(phones.get("id")==lid and phones.get("actual_oov_words_or_characters")==0 and phones.get("all_expected_han_covered") is True and phones.get("all_cues")==qa["subtitles"]["cues"],lid+" actual frontend evidence is incomplete")
         records.append({"id":lid,"source":source,"measured_qa_passed":True,"duration_seconds":qa["media"]["durations_seconds"]["format"],
                         "files":{n:{"sha256":digest(destination/n),"bytes":(destination/n).stat().st_size} for n in public_names(lid)}})
-        print(json.dumps({"id":lid,"phase":"verified","outputs":7}),flush=True)
+        print(json.dumps({"id":lid,"phase":"verified","outputs":8}),flush=True)
     write_json(dist/("batch-"+batch+".json"),{"schema":1,"batch":batch,"source":source,"ids":[x["id"] for x in selected],"model_sha256":MODEL_SHA256,"records":records})
 
 def minutes(value):
@@ -230,10 +233,10 @@ def assemble(root,artifacts,bundle):
               "model":{"id":MODEL,"sha256":MODEL_SHA256,"speaker":14},"items":index}
     write_json(bundle/"videos/index.json",overview)
     lines=["# 一笔订单，学会做架构决定（第三版）","","给产品经理、数据分析师、初入门和用 AI 写应用的人：不用先学代码。",
-           "四十二课保留原版知识量和前置背景，再加上可跟着走的业务故障、系统机制、选择代价与纸笔练习。","",f"实际成片总长 {minutes(total)}，原版 {minutes(original)}。","","## 从哪里开始","",
+           "四十二课保留原版知识量和前置背景，再加上可跟着走的业务故障、系统机制、选择代价与纸笔练习。","",f"实际成片总长 {round(total)//3600} 小时 {round(total)%3600//60} 分 {round(total)%60} 秒，原版 {round(original)//3600} 小时 {round(original)%3600//60} 分 {round(original)%60} 秒。","","## 从哪里开始","",
            "- 第一次看：按目录走；只想解决眼前的问题：直接点课名。",
            "- 视频不能在 GitHub 页面内播放时，点原文件或下载后播放。",
-           "- 每课都有字幕、对应图文和实际解码检查记录。","","## 目录","",
+           "- 每课都有字幕、对应图文和实际解码检查记录。","- [先从一张订单开始：零代码学习方法与AI需求单](START-HERE.md)","","## 目录","",
            "| 课号 | 这一课问什么 | 成片 | 图文 / 字幕 |","| --- | --- | --- | --- |"]
     for item in index:
         p=item["id"].split("-",2);no=p[0][2:]+("."+p[1] if p[1].isdigit() else "")
@@ -243,12 +246,12 @@ def assemble(root,artifacts,bundle):
             "旁白使用公开中文合成模型，不是真人录音，也没有克隆任何人的声音。制作中没有加入音乐。字幕起止来自实际语音采样点，不按字数猜时间。",
             "[Kokoro v1.1 中文模型](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh)为 Apache 2.0 许可；本仓库不打包模型权重。推理使用 sherpa-onnx 2.0.4。",
             "全部四十二集通过本次源版本的完整解码、音画时长、静音与削波、字幕时序和画面抽样检查。",
-            "**这些自动检查不等于真人逐句试听，不保证多音字和自然度全对。** 每课 QA 文件保留实际测量和限制；contact 检查图从成片本身解码，ASR 逐条从最终音轨独立机器转写。",
+            "**这些自动检查不等于真人逐句试听，不保证多音字和自然度全对。** 每课 QA 文件保留实际测量和限制；contact 检查图从成片本身解码，ASR 逐条从最终音轨独立机器转写；另附固定模型实际词法/音素追踪，核对没有跳字，不宣称人耳确认。",
             "[完整成片清单和文件摘要](videos/index.json)可用于复核，不把未做的检查写成通过。","","## 复现","",
             "见 tools/batch_render.py --help 和 .github/workflows/render-no-code-v3.yml。源稿在 course/lessons.json，原片时长在 course/source-seconds.json。",
             f"本次实际渲染的源提交：{source}。实际全部成片验收后才公开。",""]
     (bundle/"README.md").write_text("\n".join(lines),encoding="utf-8")
-    print(json.dumps({"source":source,"lessons":42,"verified_files":294,"bundle":str(bundle),"human_listening_verified":False},separators=(",",":")))
+    print(json.dumps({"source":source,"lessons":42,"verified_files":336,"bundle":str(bundle),"human_listening_verified":False},separators=(",",":")))
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument("--root",type=Path,default=Path("."))
