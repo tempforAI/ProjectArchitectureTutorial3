@@ -156,7 +156,7 @@ def checked_qa(path,lid,seconds):
     require(math.isclose(float(qa["media"]["original_seconds"]),seconds,abs_tol=1e-6),lid+" changed original duration")
     require(bool(qa.get("unverified")),lid+" missing review limitations")
     return qa
-def render_batch(root,batch,model_dir,asr_model,work,dist,resume=None,repair_request=None):
+def render_batch(root,batch,model_dir,asr_model,work,dist,resume=None,repair_request=None,locked=None,approved_dir=None):
     source=source_identity();lessons,seconds=load_course(root);cfg,locksha=voice_lock(root)
     require(re.fullmatch("[0-9]{2}",batch) and 0<=int(batch)<N_BATCHES,"batch must be 00 through 20")
     selected=lessons[int(batch)*BATCH_SIZE:(int(batch)+1)*BATCH_SIZE]
@@ -176,11 +176,18 @@ def render_batch(root,batch,model_dir,asr_model,work,dist,resume=None,repair_req
     from paragraph_recovery import ParagraphBank,key
     from resegment_alignment import with_strict_segmented_retry as with_local_retry
     from adaptive_cadence import choose,pcmsha,profile,violation,POLICY as CADENCE_POLICY
+    from strict_group_recovery import PreflightAligner,ProvisionalRecognizer,select_verified,GroupRecoveryFailed
+    from official_acoustic_replay import OfficialAcousticIndex
+    from approved_erp_excerpt import ApprovedERP
     from terminal_guard import apply_terminal_guard
     from verify_terminal_guard import verify_encoded_terminal_guard
     from draw import render,make_plate
     synth,model_info,speaker,aligner_dir,pair_fn=create(root,cfg,model_dir)
     aligner=with_local_retry(ParaformerAnchorAligner(aligner_dir,threads=2));records=[]
+    preflight=PreflightAligner(aligner);aligner.align=preflight.align
+    small=ProvisionalRecognizer(asr_model)
+    ix=OfficialAcousticIndex.from_zip(locked/"cache.zip",read_json(locked/"artifacts.json")["artifacts"],repair,root/"course/lessons.json",(locked/"previous-request.json").read_bytes() if (locked/"previous-request.json").is_file() else None) if locked is not None else None
+    approved=ApprovedERP(approved_dir/"approved-erp.zip",read_json(approved_dir/"artifacts.json")["artifacts"],root/"course/lessons.json") if approved_dir is not None else None
     voice_files=["tools/natural_worker.cpp","tools/natural_voice_provider.py","tools/adaptive_cadence.py","course/natural-voice-request.json"]
     voice_identity=key({p:digest(root/p) for p in voice_files})
     alignment_identity=key({p:digest(root/p) for p in ["tools/continuous_voice.py","tools/retry_window_alignment.py","tools/resegment_alignment.py","course/natural-voice-request.json"]})
@@ -189,7 +196,7 @@ def render_batch(root,batch,model_dir,asr_model,work,dist,resume=None,repair_req
         x,rate=synth(text,ctx)
         actual_calls.append({"lesson":ctx["id"],"group":ctx["group"],"seed":ctx.get("seed",20270101),"raw_samples":int(len(x))})
         return x,rate
-    take_cache=cached_synthesizer(measured_generate,work/"candidate-take-cache",voice_identity)
+    take_cache=cached_synthesizer(approved.wrap_raw(measured_generate) if approved else measured_generate,work/"candidate-take-cache",voice_identity)
     require(cfg["cadence_policy"]==CADENCE_POLICY,"unapproved cadence selection parameters")
     failed=[]
     for lesson in selected:
@@ -197,56 +204,133 @@ def render_batch(root,batch,model_dir,asr_model,work,dist,resume=None,repair_req
             lid=lesson["id"];folder=work/lid
             prior=resume/"prior-dist"/lid if resume is not None else None
             if prior is not None and prior.is_dir():
-                require(not any(z["lesson"]==lid for z in repair.get("variants",[])),"cannot reuse a lesson with explicitly targeted speech")
+                from restore_voice_partial_media import previous_media_proof
+                proof=previous_media_proof(resume,lid,repair)
                 names=public_names(lid);require(set(x.name for x in prior.iterdir())==set(names),"missing previous accepted media")
                 q=checked_qa(prior/(lid+".qa.json"),lid,seconds[lid])
                 validate_speech(read_json(prior/(lid+".speech.json")),lid,read_json(prior/(lid+".timing.json")),guard_required=True)
                 a=read_json(prior/(lid+".asr.json"));require(a["dual_content_screen"]["high_priority_flags"]==0 and q["terminal_guard_check"]["original_native_clock_covered"] is True,"prior media not accepted")
                 destination=dist/lid;shutil.copytree(prior,destination)
-                records.append({"id":lid,"source":source,"media_source":repair["original_source"],"measured_qa_passed":True,"duration_seconds":q["media"]["durations_seconds"]["format"],"reused_exact_original_course":True,"files":{n:{"sha256":digest(destination/n),"bytes":(destination/n).stat().st_size} for n in names}})
-                print(json.dumps({"id":lid,"phase":"reuse exact previously accepted media","original_source":repair["original_source"]}),flush=True)
+                records.append({"id":lid,"source":source,"media_source":proof["source_of_accepted_artifact"],"previous_media_provenance":proof,"measured_qa_passed":True,"duration_seconds":q["media"]["durations_seconds"]["format"],"reused_exact_verified_media":True,"reused_exact_original_course":proof["original_or_repair"]=="original-production","files":{n:{"sha256":digest(destination/n),"bytes":(destination/n).stat().st_size} for n in names}})
+                print(json.dumps({"id":lid,"phase":"reuse exact previously accepted media","media_source":proof["source_of_accepted_artifact"]}),flush=True)
                 continue
             print(json.dumps({"id":lid,"phase":"continuous-paragraph-synthesis","source":source}),flush=True)
-            pause_receipts=[];cadence_receipts=[];calls_before=len(actual_calls)
+            pause_receipts=[];cadence_receipts=[];strict_receipts=[];calls_before=len(actual_calls)
             variants={}
             if repair:
                 for item in repair.get("variants",[]):
                     if item["lesson"]==lid:
                         ids=tuple(item["cues"]);require(ids not in variants and item["seed"] in (20270101,20270102,20270103),"bad scoped redo")
                         variants[ids]=item
-            bank=ParagraphBank(work/"paragraph-cache",lid,voice_identity,alignment_identity,variants={ids:{"settings_sha256":x["settings_sha256"],"prior_pcm_sha256":x["prior_pcm_sha256"]} for ids,x in variants.items()})
-            bank.check_plan(group_plan(cue_rows(lesson,pair_fn)))
-            raw_synth=bank.synthesizer(take_cache)
-            checked_aligner=bank.aligner(aligner)
+            active_pairs=pair_fn
+            overrides=[x for x in (repair or {}).get("speech_overrides",[]) if x["lesson"]==lid]
+            if overrides:
+                initial=cue_rows(lesson,pair_fn)
+                for z in overrides:
+                    rr=initial[z["cue"]-1]
+                    require(rr["caption"]==z["caption"] and rr["speech"]==z["old_speech"],"narrow spoken override differs")
+                def active_pairs(beat):
+                    return [(c,next((z["new_speech"] for z in overrides if c==z["caption"] and t==z["old_speech"]),t)) for c,t in pair_fn(beat)]
+            rows=cue_rows(lesson,active_pairs);planned=group_plan(rows)
+            if approved and lid=="ch02-05-soa-esb":
+                require([[r["cue"] for r in g] for g in planned[:2]]==[list(range(1,6)),list(range(6,11))],"approved ERP scene plan differs")
+                planned=[rows[:1],rows[1:5],rows[5:9],rows[9:10]]+planned[2:]
+                require(not any(ids in variants for ids in ((2,3,4,5),(6,7,8,9))),"approved user-heard groups must not be regenerated")
+            bank=ParagraphBank(work/"paragraph-cache",lid,voice_identity,alignment_identity,variants={ids:{"settings_sha256":z["settings_sha256"],"prior_pcm_sha256":z["prior_pcm_sha256"]} for ids,z in variants.items()})
+            bank.check_plan(planned)
+            held={}
+            def restored_or_take(text,ctrl):
+                # Group ordinals may shift, but exact prior cue/text/seed PCM is reusable.
+                import numpy as np,hashlib
+                ids=tuple(ctrl["cues"]);controls={k:z for k,z in ctrl.items() if k not in {"id","group","cues","scene","capture_text_sha256","recovery_variant"}}
+                ident={"schema":"raw-paragraph-pcm/1","lesson":lid,"cues":list(ids),"scene":ctrl["scene"],"voice_lock":voice_identity,"text_sha256":ctrl["capture_text_sha256"],"generation_controls":controls,"variant":bank.variants.get(ids)}
+                sig=key(ident);q=bank.root/(sig+".raw.npz")
+                if q.is_file():
+                    with np.load(q,allow_pickle=False) as zz:
+                        meta=json.loads(str(zz["meta"]));pcm=zz["pcm"]
+                    require(meta["identity"]==ident and meta["key"]==sig and pcm.dtype==np.int16 and pcm.ndim==1 and len(pcm)==meta["samples"] and meta["rate"]==24000 and hashlib.sha256(pcm.tobytes()).hexdigest()==meta["pcm_sha256"],"restored candidate identity mismatch")
+                    return pcm.astype(np.float32)/32768,24000
+                return take_cache(text,ctrl)
+            def banked_generate(text,ctx):
+                chosen=held.get(tuple(ctx["cues"]))
+                if chosen is not None:
+                    raw,rate,chosen_seed,chosen_text=chosen
+                    require(chosen_seed==ctx["seed"] and chosen_text==ctx["capture_text_sha256"],"preflight selected take identity differs")
+                    return raw,rate
+                return take_cache(text,ctx)
+            raw_synth=bank.synthesizer(banked_generate)
+            checked_aligner=ix.for_bank(bank,aligner) if ix else bank.aligner(aligner)
+            if approved:checked_aligner=approved.wrap_alignment(bank,checked_aligner)
+            def exact_candidate(variant,text,ctx):
+                import numpy as np,hashlib
+                controls={**ctx,"seed":variant["seed"]}
+                tag=key([voice_identity,text,controls])
+                require(tag==variant["candidate_take_key"],"approved archived candidate context differs")
+                path=work/"candidate-take-cache"/(tag+".npz")
+                require(path.is_file(),"archived candidate missing: no substitution")
+                with np.load(path,allow_pickle=False) as z:
+                    take=z["samples"];rate=int(z["rate"])
+                    require(str(z["key"])==tag and str(z["sha256"])==hashlib.sha256(take.tobytes()).hexdigest() and rate==24000 and take.ndim==1,"corrupt archived candidate")
+                require(pcmsha(take)==variant["target_raw_pcm_sha256"],"approved archived PCM differs")
+                return take,rate
             def final_synth(text,ctx):
-                variant=variants.get(tuple(ctx["cues"]))
+                ids=tuple(ctx["cues"]);variant=variants.get(ids);group=[rows[i-1] for i in ids]
+                immutable_approved=bool(approved and lid=="ch02-05-soa-esb" and ids in ((2,3,4,5),(6,7,8,9)))
                 identity={"voice_identity":voice_identity,"text_sha256":ctx["capture_text_sha256"],"cues":ctx["cues"],"policy":CADENCE_POLICY}
                 if variant:identity["repair_variant"]=variant["settings_sha256"]
                 choice_path=bank.root/("choice-"+key(identity)+".json")
                 if not choice_path.exists():
-                    if variant:
-                        require(variant["text_sha256"]==ctx["capture_text_sha256"],"targeted spoken text differs")
-                        attempted={**ctx,"seed":variant["seed"],"recovery_variant":variant["settings_sha256"]}
-                        take,rate=take_cache(text,attempted);prof=profile(take,rate,text,aligner,True)
-                        require(prof["raw_pcm16_sha256"]!=variant["prior_pcm_sha256"],"alternate produced the same rejected audio")
+                    if variant or immutable_approved:
+                        if variant:require(variant["text_sha256"]==ctx["capture_text_sha256"],"targeted spoken text differs")
+                        seed=variant["seed"] if variant else 20270101
+                        attempted={**ctx,"seed":seed}
+                        if variant:attempted["recovery_variant"]=variant["settings_sha256"]
+                        take,rate=exact_candidate(variant,text,ctx) if variant and variant.get("reuse_existing_candidate") else take_cache(text,attempted);prof=profile(take,rate,text,aligner,not immutable_approved)
+                        if variant:require(prof["raw_pcm16_sha256"]!=variant["prior_pcm_sha256"],"alternate produced the same rejected audio")
                         choice={"schema":"actual-cadence-selection/1","group":ctx["group"],"cue_ids":ctx["cues"],"text_sha256":ctx["capture_text_sha256"],"policy":CADENCE_POLICY,
-                                "selected_seed":variant["seed"],"selected_raw_pcm16_sha256":prof["raw_pcm16_sha256"],"candidates":[{"seed":variant["seed"],**prof}],
-                                "outside_preferred_pace":violation(prof["units_per_second"])>0,"extreme_pace_review":prof["source_units"]>=CADENCE_POLICY["minimum_units_for_retry"] and not CADENCE_POLICY["review_min_units_per_second"]<=prof["units_per_second"]<=CADENCE_POLICY["review_max_units_per_second"],"human_listened":False,
-                                "repair_reason":variant["reason"],"repair_variant":variant["settings_sha256"]}
+                                "selected_seed":seed,"selected_raw_pcm16_sha256":prof["raw_pcm16_sha256"],"candidates":[{"seed":seed,**prof}],
+                                "outside_preferred_pace":violation(prof["units_per_second"])>0,"extreme_pace_review":prof["source_units"]>=CADENCE_POLICY["minimum_units_for_retry"] and not CADENCE_POLICY["review_min_units_per_second"]<=prof["units_per_second"]<=CADENCE_POLICY["review_max_units_per_second"],"human_listened":False}
+                        if variant:choice.update(repair_reason=variant["reason"],repair_variant=variant["settings_sha256"])
+                        if immutable_approved:choice["approved_erp_exact_origin"]=True
                         write_json(choice_path,choice)
                     else:choose(take_cache,aligner,text,ctx,choice_path)
                 choice=read_json(choice_path)
-                raw,rate=raw_synth(text,{**ctx,"seed":choice["selected_seed"]})
+                if immutable_approved:
+                    require(choice["selected_seed"]==20270101,"approved ERP seed changed")
+                    raw,rate=take_cache(text,{**ctx,"seed":20270101})
+                    strict_receipts.append({"group":ctx["group"],"cue_ids":ctx["cues"],"approved_erp_exact":True})
+                    selected_seed=20270101
+                else:
+                    controls=dict(ctx)
+                    if variant:controls["recovery_variant"]=variant["settings_sha256"]
+                    try:
+                        raw_provider=(lambda t,c:exact_candidate(variant,t,ctx)) if variant and variant.get("reuse_existing_candidate") else restored_or_take
+                        raw,rate,selected_seed,strict=select_verified(raw_provider,aligner,preflight,small,bank.root,text,controls,group,choice["selected_seed"],locked_variant=bool(variant and variant.get("reuse_existing_candidate")),prior_rejected=[variant["prior_pcm_sha256"]] if variant else [])
+                    except GroupRecoveryFailed as e:
+                        write_json(folder/("strict-failure-"+str(ctx["group"])+".json"),{"cue_ids":ctx["cues"],"trials":e.trials});raise
+                    strict_receipts.append(strict)
+                    if selected_seed!=choice["selected_seed"]:
+                        prior=variant["prior_pcm_sha256"] if variant else choice["selected_raw_pcm16_sha256"]
+                        settings=key({"scope":"strict actual same-voice recovery","lesson":lid,"cues":list(ids),"prior":prior,"seed":selected_seed,"text":ctx["capture_text_sha256"]})
+                        bank.variants[ids]={"settings_sha256":settings,"prior_pcm_sha256":prior}
+                        prof=profile(raw,rate,text,aligner,True)
+                        choice={"schema":"actual-cadence-selection/1","group":ctx["group"],"cue_ids":ctx["cues"],"text_sha256":ctx["capture_text_sha256"],"policy":CADENCE_POLICY,"selected_seed":selected_seed,"selected_raw_pcm16_sha256":prof["raw_pcm16_sha256"],"candidates":[{"seed":selected_seed,**prof}],"outside_preferred_pace":violation(prof["units_per_second"])>0,"extreme_pace_review":False,"human_listened":False,"repair_variant":settings,"reason":"strict real alignment/provisional content/pace selection"}
+                        newid=key({"voice_identity":voice_identity,"text_sha256":ctx["capture_text_sha256"],"cues":ctx["cues"],"policy":CADENCE_POLICY,"repair_variant":settings})
+                        newpath=bank.root/("choice-"+newid+".json")
+                        if not newpath.exists():write_json(newpath,choice)
+                held[ids]=(raw,rate,selected_seed,ctx["capture_text_sha256"])
+                raw,rate=raw_synth(text,{**ctx,"seed":selected_seed})
                 require(choice["policy"]==CADENCE_POLICY and choice["selected_raw_pcm16_sha256"]==pcmsha(raw) and choice["text_sha256"]==ctx["capture_text_sha256"],lid+" selected take receipt mismatch")
                 cadence_receipts.append(choice)
                 final,pause=reduce_excess_quiet(raw,rate)
                 pause_receipts.append({"group":ctx["group"],"cues":ctx["cues"],**pause})
                 return final,rate
-            narrate(lesson,final_synth,checked_aligner,folder,model=model_info,speaker=speaker,pair_fn=pair_fn)
+            narrate(lesson,final_synth,checked_aligner,folder,model=model_info,speaker=speaker,pair_fn=active_pairs,planned_groups=planned)
             bank.attach_receipt(folder,checked_aligner)
             speech_value=read_json(folder/(lid+".speech.json"))
             speech_value["pause_processing"]=pause_receipts
             speech_value["cadence_selection"]=cadence_receipts
+            speech_value["strict_group_recovery"]=strict_receipts
             speech_value["synthesis_calls_scope"]="Accepted continuous speech paragraphs; actual model calls, selected alternative takes and cache reuse are reported separately."
             speech_value["historical_candidate_takes"]=sum(len(r["candidates"]) for r in cadence_receipts)
             speech_value["actual_fresh_provider_calls"]=actual_calls[calls_before:]
@@ -256,6 +340,9 @@ def render_batch(root,batch,model_dir,asr_model,work,dist,resume=None,repair_req
             apply_terminal_guard(folder,lid)
             speech_value=read_json(folder/(lid+".speech.json"))
             timing=read_json(folder/"timing.json")
+            if approved and lid=="ch02-05-soa-esb":
+                speech_value["approved_erp_excerpt"]=approved.verify_native(folder/"speech.wav",timing)
+                write_json(folder/(lid+".speech.json"),speech_value)
             validate_speech(speech_value,lid,timing,guard_required=True)
             require(not speech_value["extreme_pace_review_groups"],lid+" unresolved extreme contextual-pacing candidates; raw audio retained for scoped repair")
             for line in timing["lines"]:make_plate(lesson,line["scene"],line["beat"],line["caption"])
@@ -265,6 +352,17 @@ def render_batch(root,batch,model_dir,asr_model,work,dist,resume=None,repair_req
             qa=checked_qa(folder/(lid+".qa.json"),lid,seconds[lid])
             qa["terminal_guard_check"]=verify_encoded_terminal_guard(folder,lid)
             qa["checks"]["actual_encoded_audio_covers_complete_native_tail"]=True
+            if approved and lid=="ch02-05-soa-esb":
+                import wave,numpy as np
+                pr=speech_value["approved_erp_excerpt"];start=pr["start_sample_in_course"];end=pr["end_sample_in_course"]
+                actual=np.frombuffer(subprocess.check_output(["ffmpeg","-v","error","-nostdin","-xerror","-i",str(folder/(lid+".mp4")),"-map","0:a:0","-ac","1","-ar","24000","-f","f32le","-"]),dtype="<f4")
+                with wave.open(str(folder/"speech.wav"),"rb") as w:
+                    w.setpos(start);native=np.frombuffer(w.readframes(end-start),dtype="<i2").astype(np.float64)/32768
+                require(len(actual)>=end and len(native)==1082664,"approved excerpt does not fit actual AAC")
+                corr=float(np.corrcoef(native,actual[start:end])[0,1])
+                require(math.isfinite(corr) and corr>=.95,"actual AAC approved excerpt differs in timing or voiced content")
+                qa["approved_erp_excerpt_aac"]={"native_approved_pcm16_sha256":pr["approved_excerpt_pcm16_sha256"],"native_samples":len(native),"decoded_correlation":corr,"actual_source_clock_covered":True,"no_claim_lossy_aac_bit_identity":True}
+                qa["checks"]["encoded_approved_erp_excerpt_preserves_source_clock"]=True
             write_json(folder/(lid+".qa.json"),qa)
             subprocess.run([sys.executable,str(root/"tools/asr.py"),"--out",str(folder),"--id",lid,"--model",str(asr_model)],cwd=root,check=True)
             asr=read_json(folder/(lid+".asr.json"));require(asr.get("id")==lid and asr.get("screening_only") is True and asr.get("human_listened") is False and len(asr.get("cues",[]))==qa["subtitles"]["cues"],lid+" incomplete independent ASR")
@@ -378,11 +476,11 @@ def main():
     sub=parser.add_subparsers(dest="action",required=True)
     p=sub.add_parser("plan");p.add_argument("--github-output",type=Path)
     p=sub.add_parser("model");p.add_argument("--destination",type=Path,required=True)
-    p=sub.add_parser("render");p.add_argument("--batch",required=True);p.add_argument("--model",type=Path,required=True);p.add_argument("--asr-model",type=Path,required=True);p.add_argument("--work",type=Path,required=True);p.add_argument("--dist",type=Path,required=True);p.add_argument("--resume",type=Path);p.add_argument("--repair",type=Path)
+    p=sub.add_parser("render");p.add_argument("--batch",required=True);p.add_argument("--model",type=Path,required=True);p.add_argument("--asr-model",type=Path,required=True);p.add_argument("--work",type=Path,required=True);p.add_argument("--dist",type=Path,required=True);p.add_argument("--resume",type=Path);p.add_argument("--repair",type=Path);p.add_argument("--locked",type=Path);p.add_argument("--approved-dir",type=Path)
     p=sub.add_parser("assemble");p.add_argument("--artifacts",type=Path,required=True);p.add_argument("--bundle",type=Path,required=True)
     args=parser.parse_args();root=args.root.resolve(strict=True)
     if args.action=="plan":plan(root,args.github_output)
     elif args.action=="model":model(root,args.destination)
-    elif args.action=="render":render_batch(root,args.batch,args.model,args.asr_model,args.work,args.dist,args.resume,args.repair)
+    elif args.action=="render":render_batch(root,args.batch,args.model,args.asr_model,args.work,args.dist,args.resume,args.repair,args.locked,args.approved_dir)
     else:assemble(root,args.artifacts,args.bundle)
 if __name__=="__main__":main()

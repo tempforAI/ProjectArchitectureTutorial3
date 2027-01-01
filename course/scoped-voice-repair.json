@@ -30,7 +30,47 @@
       "text_sha256": "94b942ccf72eeaecf452346be63e2a51d13566b807f6685a62aea00eb72acfcc",
       "reason": "Re-test just this exact original semantic group using the existing stock Serena/style and approved seed 20270103; both original archived takes fall below the locked 2.65 units/s. Do not globally speed up, splice speech, or waive final content and cadence gates.",
       "settings_sha256": "223b7f81fca909112434fc9fe970cf500b2bf62cccccd45e8689ecadada6d796"
+    },
+    {
+      "lesson": "ch04-01-redis",
+      "cues": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "seed": 20270102,
+      "prior_pcm_sha256": "23ddbe57fc9f09e858d1bde5b70110effc897ee0c061854ba685671e0644644b",
+      "text_sha256": "aa3dbf865bec894cb7c1f35732646fa4369df524b4914bdff286f5e9fb7a0c72",
+      "reason": "The original single-take semantic paragraph audibly inserts an isolated voiced syllable after 榜首 and before 不用 at 20.58 seconds in the actual native paragraph and final AAC. Both independent production reads identify 嗯; retain all other paragraphs and regenerate only the same original cues with the second fixed stock-Serena seed, without trimming speech or relaxing gates.",
+      "settings_sha256": "f9548540413f094117927a0831a8e5858b43cdd53b9b20afcaa4c4ee7a774d7f"
     }
   ],
-  "diagnosis": "Measured slow 76-unit paragraph; both original seeds ~2.465 units/s."
+  "diagnosis": "Measured slow 76-unit paragraph; both original seeds ~2.465 units/s.",
+  "resume_from": {
+    "run_id": 53208617685,
+    "source_sha": "3c4ada6e4e814ab5382896d62d49f550b5b0fd1f",
+    "batch": "09",
+    "voice_identity": "974a4c7f5191d409108d41b6c4889fa3b0513ab7a636898ea6dc34426f514f25",
+    "previous_request_git_blob": "045b53edb2601b8da5bdeae9e9b97d8534ebedb1",
+    "previous_request_sha256": "eee7ef9236b7c100a7e5911f5b3445299fcce633bf57bf76aab55925985ee391",
+    "verified_alignment_locks": [
+      "7595641804bcb5dad4d9985714e39a9fe9c51ea1854df9c2e55b3ae556b0c558",
+      "e9da167a421c0c118a149a07208aafaa77531c2762079ba2c66919ee2ec7dd25"
+    ],
+    "artifacts": {
+      "cache": {
+        "id": 18431632199,
+        "name": "natural-voice-v3-repair-cache",
+        "bytes": 35820758,
+        "digest": "sha256:f3d81fe03fdb8d78706a863656017c83b04775fbeefb0be3bb7e5d38309c6b15"
+      },
+      "debug": {
+        "id": 18431632203,
+        "name": "natural-voice-v3-repair-debug",
+        "bytes": 138642644,
+        "digest": "sha256:fbca87a0f9ded88f0cd55b540608b9c3dfef4a5b2405e9ea5be87597d4198fa1"
+      }
+    }
+  }
 }
