@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "original_run": 53205759817,
+  "original_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+  "batch": "02",
+  "artifacts": {
+    "cache": {
+      "id": 18428132478,
+      "name": "natural-voice-v3-cache-02",
+      "bytes": 3553856,
+      "digest": "sha256:c28a77ab86403fdf3dd5d90fc7e784d19c723b3b62bce4623e2cb5cb2eb96fe4"
+    },
+    "debug": {
+      "id": 18428147439,
+      "name": "natural-voice-v3-debug-02",
+      "bytes": 8969830,
+      "digest": "sha256:981759319a159804d72de13c20785049caa72506d43f082b2c60148fc4c6f213"
+    }
+  },
+  "variants": [],
+  "diagnosis": {
+    "lesson": "ch02-04-hexagonal-clean",
+    "cues": [
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "cue": 15,
+    "pcm": "75b796b5b54e9cd375e8410a871d454556c40fb6b9063124284808c8feaf310c",
+    "measured_recovery_sha256": "8615b2aa8cd953307a8fff26d5669a4b501dd3d9ee2f579faf7a12737de9855b"
+  },
+  "recovery": "Original speech not discarded: two independently anchored shorter ASR views of the exact same PCM passed the strict lexical/time-boundary checks; use the actual validated fallback and preserve raw source. Continue other lesson separately."
+}
