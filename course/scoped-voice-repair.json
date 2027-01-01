@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "original_run": 53205759817,
+  "original_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+  "batch": "03",
+  "artifacts": {
+    "cache": {
+      "id": 18427059901,
+      "name": "natural-voice-v3-cache-03",
+      "bytes": 7230483,
+      "digest": "sha256:08a0e4522a780ec0d2f8acb532691e20000dd19aba11289593e2a46c3081ac8c"
+    },
+    "debug": {
+      "id": 18428087543,
+      "name": "natural-voice-v3-debug-03",
+      "bytes": 18922678,
+      "digest": "sha256:0aa36b87e5bc45d1c3558cd8ec47be5af56e5576037690f72dfbface1b9c6376"
+    }
+  },
+  "variants": [],
+  "diagnosis": {
+    "lesson": "ch02-06-microservices",
+    "cues": [
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "cue": 31,
+    "pcm": "c191e23df039350d8714cd2a85d7fc5369fee248858cca21c112140d0d5dbb41",
+    "measured_recovery_sha256": "6af6901b49f6418fed93ff6d5f346ab087d9cb53ef24cf45bdd784137a2ca653"
+  },
+  "recovery": "Original speech not discarded: two independently anchored shorter ASR views of the exact same PCM passed the strict lexical/time-boundary checks; use the actual validated fallback and preserve raw source. Continue other lesson separately."
+}
