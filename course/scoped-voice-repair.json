@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "original_run": 53205759817,
+  "original_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+  "batch": "13",
+  "artifacts": {
+    "cache": {
+      "id": 18429925526,
+      "name": "natural-voice-v3-cache-13",
+      "bytes": 15178521,
+      "digest": "sha256:e99f66e097fa1838164168ca1b681830dd969e9c20bdbf32b7e9f1be19a5888c"
+    },
+    "debug": {
+      "id": 18429362959,
+      "name": "natural-voice-v3-debug-13",
+      "bytes": 53415550,
+      "digest": "sha256:3c5404b4f99d0451969e8f56a48ba5372216fc97d78855d1aae58c26dbbe7475"
+    }
+  },
+  "variants": [
+    {
+      "lesson": "ch04-08-nacos-consul",
+      "cues": [
+        46,
+        47,
+        48
+      ],
+      "seed": 20270103,
+      "prior_pcm_sha256": "b21c8389b28b08d94b31715e24700418044b7a8d4508f89b090c75f0419d62fe",
+      "text_sha256": "c4d2867afaf6cd13f682e1b0ac773cbb14b76de8db88e114e0caf51c92ea4b41",
+      "reason": "Both archived stock-Serena takes of this exact paragraph are far slower than the user-approved ERP voice; preserve text and all other paragraphs, retry only this paragraph using the same voice/style and seed 20270103, and retain all original cadence and content gates.",
+      "settings_sha256": "e0b3ff8c67ce8a4a57c004345757bae0f534cd872e78e97c4a5c89660a7d855a"
+    }
+  ],
+  "diagnosis": "Reuse all verified original PCM/media; retry only failed contextual paragraphs with fixed user-approved same stock voice, enforce actual acoustic time, independent content and pace checks."
+}
