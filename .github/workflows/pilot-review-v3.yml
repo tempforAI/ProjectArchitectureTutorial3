@@ -1,0 +1,90 @@
+name: Review exactly two V3 pilot artifacts
+'on':
+  push:
+    branches: [preview/v3-pilot-review-241cd97]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    if: github.repository == 'tempforAI/ProjectArchitectureTutorial3' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Check out only the pilot review source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Download the exact original methodology artifact
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          repository: tempforAI/ProjectArchitectureTutorial3
+          run-id: 53132433068
+          artifact-ids: 18398398247
+          github-token: ${{ github.token }}
+          path: _pilot/ch01-methodology
+          merge-multiple: true
+      - name: Download the exact original Redis artifact
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          repository: tempforAI/ProjectArchitectureTutorial3
+          run-id: 53132433068
+          artifact-ids: 18398827676
+          github-token: ${{ github.token }}
+          path: _pilot/ch04-01-redis
+          merge-multiple: true
+      - name: Install media decoder only
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+      - name: Verify bytes, captions, actual clocks and complete decode; report ASR cases
+        env:
+          READ_TOKEN: ${{ github.token }}
+        run: python -I -B tools/pilot_review.py verify --inputs _pilot --bundle _review_bundle
+      - name: Keep only the verified two-pilot review bundle
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: v3-verified-pilot-review
+          path: _review_bundle/
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 0
+  objects:
+    needs: verify
+    if: needs.verify.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Read verified output from this same workflow run
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: v3-verified-pilot-review
+          path: _review_bundle
+      - name: Stage only the exact new pilot objects, never write refs
+        env:
+          OBJECT_TOKEN: ${{ github.token }}
+        run: python -I -B tools/pilot_review.py stage --bundle _review_bundle --out _receipt
+      - name: Retain exact nonpublic object receipt for coordinator review
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: v3-pilot-object-receipt
+          path: _receipt/
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 0
