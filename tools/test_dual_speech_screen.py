@@ -40,6 +40,25 @@ class Test(unittest.TestCase):
             self.assertFalse(any(x['kind']=='technical_term_surface_unconfirmed' for x in review(caption,spoken,b,spoken)))
         self.assertTrue(any(x['kind']=='technical_term_surface_unconfirmed' for x in cases('这种格式叫JSON。','这种格式叫JSONB。')))
         self.assertFalse(any(x['kind']=='technical_term_surface_unconfirmed' for x in cases('Redis干的是简单的活。','red斯干的是简单的活','redis g 的是简单的活。')))
+    def test_spoken_mandarin_name_does_not_bypass_term_screen(self):
+        r='Redis干的是更简单的活。';spoken='瑞迪斯干的是更简单的活。'
+        flags=review(r,spoken,'release干的是更简单的活','raders干的是更简单的活')
+        f=[x for x in flags if x['kind']=='technical_term_surface_unconfirmed'];self.assertEqual(len(f),1);self.assertEqual(f[0]['source_fragment'],'瑞迪斯')
+        self.assertFalse(any(x['kind']=='technical_term_surface_unconfirmed' for x in review(r,spoken,'release干的是更简单的活',spoken)))
+    def test_exact_localized_or_spelled_redis_does_not_approve_lookalikes(self):
+        for spoken,good in [('雷迪斯','雷迪斯'),('R E D I S','r e d i s'),('瑞迪斯','瑞迪斯')]:
+            source=f'这叫{spoken}。';cap='这叫Redis。'
+            for a,b in [('Ryris','raders'),('瑞丽丝','ladi四')]:
+                self.assertTrue(any(f['kind']=='technical_term_surface_unconfirmed' for f in review(cap,source,'这叫'+a,'这叫'+b)))
+            self.assertFalse(any(f['kind'].startswith('technical_term') for f in review(cap,source,'这叫'+good,'这叫raders')))
+        for spoken,bad in [('雷迪斯','瑞迪斯'),('R E D I S','雷迪斯')]:
+            self.assertTrue(any(f['kind']=='technical_term_surface_unconfirmed' for f in review('这叫Redis。','这叫'+spoken,'这叫'+bad,'这叫'+bad)))
+    def test_undocumented_input_alias_is_visible_without_forged_source_position(self):
+        f=review('再看看TiDB。','再看看 Tie D B。','再看看tidb','再看看泰弟比')
+        self.assertFalse([v for v in f if v['kind'].startswith('technical_term')])
+        f=review('再看看Redis。','再看看缓存。','再看看缓存','再看看缓存')
+        ft=[v for v in f if v['kind']=='technical_term_missing_synthesis_mapping']
+        self.assertTrue(ft);self.assertIsNone(ft[0]['source_unit_range']);self.assertEqual(ft[0]['caption_character_range'],[3,8])
     def test_complete_interface_and_validation(self):
         r="顾客不能再次扣款";wrong="顾客能再次扣款";tm={"id":"a","sample_rate":16000,"lines":[{"cue":1,"start_sample":0,"end_sample":32000,"caption":r,"speech":r}]}
         sp={"id":"a","all_cues":1,"human_listened":False,"groups":[{"cues":[1],"start_sample":0,"token_timestamps":[{"token":c,"onset":i*.14} for i,c in enumerate(wrong)]}]}

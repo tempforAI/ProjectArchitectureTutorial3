@@ -16,7 +16,7 @@ PAT=re.compile(r'百分之(?:[零〇一二两三四五六七八九十百千万�
 NUMUNITS=('毫秒','分钟','小时','个月','百分比','倍','成','秒','天','年','万','亿','人','台','次','笔','份','个','条','件','张','层','元','家','吨','行','列','页','种','块','套')
 NEG=set('不没无未非勿莫仅只')
 FILL={'嗯','呃','额','啊','呀','哦','哎','唉','哎呀','嗯嗯','呃呃'}
-ALIAS={'json':('jason',),'jsonb':('jasonb',),'nginx':('enginex',),'postgresql':('postgres',),'k8s':('kubernetes',)}
+ALIAS={'tidb':('tiedb',),'redis':('瑞迪斯','雷迪斯'),'json':('jason',),'jsonb':('jasonb',),'nginx':('enginex',),'postgresql':('postgres',),'k8s':('kubernetes',)}
 def req(v,e):
     if not v:raise ValueError(e)
 def numeric(s):
@@ -188,8 +188,25 @@ def review(caption,source,big,small):
                        paragraph_added_units=bix[p:p+k],aac_added_units=six[q:q+k],independently_aligned_boundaries=[bpos,spos])
     for term in sorted(set(re.findall(r'(?<![A-Za-z0-9])[A-Za-z][A-Za-z0-9]*(?:[./+-][A-Za-z0-9]+)*',caption))):
         key=tight_text(term);forms=(key,*ALIAS.get(key,()))
-        if len(key)<2 or next(surface_matches(big,br,forms),None) or next(surface_matches(small,sr,forms),None):continue
-        for matched,l,h in surface_matches(source,ref,forms):
+        if len(key)<2:continue
+        locations=list(surface_matches(source,ref,forms))
+        if not locations:
+            # A new Chinese alias may be intentional; unknown pronunciation mappings must
+            # not silently disappear from the audit or be given a made-up spoken index.
+            i=caption.find(term)
+            flags.append(dict(kind='technical_term_missing_synthesis_mapping',priority='review',term=term,
+                     source_unit_range=None,source_character_range=None,source_fragment=None,
+                     caption_character_range=[i,i+len(term)],warning='Caption term has no documented source pronunciation mapping; inspect the supplied speech text.'))
+            continue
+        for matched,l,h in locations:
+            source_spelling=source[ref[l][1]:ref[h-1][2]]
+            # If a distinct Chinese realization was explicitly requested, only its own
+            # surface (or the exact canonical Latin name) counts. Spelling out the name
+            # is likewise checked against actual letters, not any generic near-sounding name.
+            if re.search(r'[\u3400-\u9fff]',matched): accepted=tuple(dict.fromkeys((key,matched)))
+            elif re.fullmatch(r'(?i)[a-z](?:[ .,、-]+[a-z])+',source_spelling):accepted=(key,)
+            else:accepted=forms
+            if next(surface_matches(big,br,accepted),None) or next(surface_matches(small,sr,accepted),None):continue
             flag('technical_term_surface_unconfirmed',l,h,False,term=term,matched_synthesis_surface=matched,
                  warning='Approximate transliterations and separate letter names may be transcribed differently.')
     return flags

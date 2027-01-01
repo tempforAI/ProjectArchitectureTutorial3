@@ -23,6 +23,11 @@ class Cases(unittest.TestCase):
         # Sustained voice must not be cut at an invented pre-roll or a synthetic pause.
         cuts2,ev2=acoustic_boundaries(rows,tokens,times,len(x),fs,audio=np.full_like(x,.16))
         self.assertEqual(cuts2[1],round(1.15*fs));self.assertNotIn("voicing_onset_sample",ev2["boundary_evidence"][1])
+    def test_quiet_then_faint_onset_before_vowel(self):
+        fs=16000;x=np.full(2*fs,.16,np.float32);x[round(.69*fs):round(.94*fs)]=0.;x[round(.94*fs):round(.99*fs)]=.0085
+        rows=[dict(cue=1,speech='订单来了。'),dict(cue=2,speech='给顾客。')];tokens=list('订单来了给顾客')
+        cuts,ev=acoustic_boundaries(rows,tokens,[.15,.30,.42,.62,1.10,1.26,1.44],len(x),fs,x)
+        self.assertLess(abs(cuts[1]/fs-.94),.011)
     def test_reject_unrelated_audio(self):
         with self.assertRaises(ValueError):acoustic_boundaries([{"cue":1,"speech":"不要让人等五秒。"},{"cue":2,"speech":"顾客会重复点击。"}],list("苹果目录手写故事"),[.1,.2,.3,.4,.5,.6,.7,.8],16000,16000)
     def test_fail_no_timestamps(self):

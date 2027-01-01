@@ -99,9 +99,12 @@ class PersistentVoice:
             data.extend(block)
         return bytes(data)
     def __call__(self,text,context):
-        require(not self.closed and isinstance(text,str) and text.strip() and not any(x in text for x in ("\r","\n","\0")) and len(text.encode("utf-8"))<=2200,"invalid paragraph")
+        require(not self.closed and isinstance(text,str) and text.strip() and not any(x in text for x in ("\r","\n","\0","\t")) and len(text.encode("utf-8"))<=2200,"invalid paragraph")
         start=time.monotonic()
-        payload=text.encode("utf-8")+b"\n";self.process.stdin.write(payload);self.process.stdin.flush()
+        seed=context.get("seed",20270101)
+        require(seed in (20270101,20270102,20270103),"unreviewed alternative seed")
+        prefix=b"" if seed==20270101 else ("@seed="+str(seed)+"\t").encode("ascii")
+        payload=prefix+text.encode("utf-8")+b"\n";self.process.stdin.write(payload);self.process.stdin.flush()
         until=start+900
         require(self.receive(4,until)==b"QPCM","unexpected persistent voice frame")
         n=struct.unpack("<I",self.receive(4,until))[0]

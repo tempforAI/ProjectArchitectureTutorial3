@@ -202,7 +202,9 @@ def acoustic_boundaries(rows,tokens,times,n,rate,audio=None):
                     for k2,z in enumerate(np.r_[quiet,False]):
                         if z and begin is None:begin=k2
                         if not z and begin is not None:
-                            if k2-begin>=15 and k2+6<=len(levels) and np.max(levels[k2:k2+6])>=threshold*2.5:
+                            # Light initial consonants may last 35–65ms before the vowel.
+                            # Keep the measured onset, do not snap forward into the vowel.
+                            if k2-begin>=15 and k2+6<=len(levels) and np.max(levels[k2:min(k2+13,len(levels))])>=threshold*2.5:
                                 edge=low+k2*hop
                                 if boundary-round(.28*rate)<=edge<=boundary+round(.015*rate):
                                     spans.append((edge,k2-begin))

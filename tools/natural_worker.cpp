@@ -1,4 +1,4 @@
-// Persistent CPU worker method shared from the user's Tutorial2 experiment, ee6c9c7a133feec121709325f46b60518dcb411c.
+// Persistent CPU worker method shared from Tutorial2; optional fixed alternate seed for measured cadence retry.
 // Local continuous Mandarin TTS worker; public ABI of pinned qwentts.cpp.
 // Each stdin line is one complete semantic paragraph. Binary stdout frames:
 // "QPCM" + little-endian uint32 sample count + signed 16-bit mono PCM at 24 kHz.
@@ -24,7 +24,16 @@ int main(int argc,char **argv) {
     std::string paragraph;int status=0;
     while(std::getline(std::cin,paragraph)){
         if(paragraph.empty() || paragraph.size()>2200){status=4;break;}
-        qt_tts_params p{};qt_tts_default_params(&p);p.text=paragraph.c_str();p.lang="chinese";p.speaker=argv[3];p.instruct=style;p.seed=20270101;p.max_new_tokens=1100;
+        int64_t seed=20270101;
+        if(paragraph.rfind("@seed=",0)==0){
+            auto sep=paragraph.find('\t');
+            if(sep==std::string::npos){status=4;break;}
+            auto seed_text=paragraph.substr(6,sep-6);
+            if(seed_text!="20270101" && seed_text!="20270102" && seed_text!="20270103"){status=4;break;}
+            seed=std::stoll(seed_text);paragraph=paragraph.substr(sep+1);
+            if(paragraph.empty()||paragraph.size()>2200){status=4;break;}
+        }
+        qt_tts_params p{};qt_tts_default_params(&p);p.text=paragraph.c_str();p.lang="chinese";p.speaker=argv[3];p.instruct=style;p.seed=seed;p.max_new_tokens=1100;
         qt_audio a{};qt_status rc=qt_synthesize(q,&p,&a);
         if(rc!=QT_STATUS_OK || a.sample_rate!=24000 || a.channels!=1 || !a.samples || a.n_samples<2400 || a.n_samples>2170000){
             std::fprintf(stderr,"synthesis error: %s; status=%d, rate=%d, samples=%d\n",qt_last_error(),static_cast<int>(rc),a.sample_rate,a.n_samples);

@@ -1,21 +1,28 @@
 {
   "schema": 1,
   "baseline": "4d6997d9b8914699026dc7ece1696d1923ba6acc",
-  "previous_pilot_run": 53201101418,
-  "cases": [
+  "previous_pilot_run": 53203091941,
+  "case": "Redis verified targeted names and cadence",
+  "candidates": [
     [
-      "ch02-05-soa-esb",
-      2,
-      9
+      "redis-lei",
+      13,
+      16,
+      "雷迪斯"
     ],
     [
-      "ch04-01-redis",
+      "redis-letters",
       13,
-      20
+      16,
+      "R E D I S"
+    ],
+    [
+      "redis-tail",
+      17,
+      20,
+      "Redis"
     ]
   ],
-  "target": 95,
-  "cap": 152,
-  "max_cues": 7,
-  "purpose": "Production-sized continuous paragraphs; spoken quote and technical label correction; no publication"
+  "seed": 20270102,
+  "purpose": "same natural voice, alternate deterministic seed and explicit spoken name; no publication"
 }

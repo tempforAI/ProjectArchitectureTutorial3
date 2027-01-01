@@ -1,4 +1,4 @@
-name: Test production-length Mandarin cadence and corrected technical names
+name: Test two spoken Redis names and a fixed alternate cadence seed
 'on':
   push:
     branches: [edition/natural-voice-v3-pilot]
@@ -32,13 +32,13 @@ jobs:
           "$RUNNER_TEMP/v3-venv/bin/python" -B tools/natural_voice_batch.py plan
       - name: Build persistent CPU voice worker and verify public model weights by SHA256
         run: '"$RUNNER_TEMP/v3-venv/bin/python" -B tools/natural_voice_batch.py model --destination "$RUNNER_TEMP/v3-voice-model"'
-      - name: Generate two production-cadence passages and actual aligned visual samples
+      - name: Generate targeted same-text Redis pronunciation and pace alternatives
         run: '"$RUNNER_TEMP/v3-venv/bin/python" -B tools/natural_voice_pilot.py --out "$GITHUB_WORKSPACE/voice-pilot" --model "$RUNNER_TEMP/v3-voice-model"'
       - name: Retain actual comparison WAV, MP4, source cues and evidence, even on failure
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: v3-voice-cadence-comparison
+          name: v3-voice-redis-targeted-comparison
           path: voice-pilot/
           if-no-files-found: warn
           retention-days: 14
