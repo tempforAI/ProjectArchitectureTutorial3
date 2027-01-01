@@ -1,0 +1,46 @@
+name: Compare three complete spoken PostgreSQL examples without publishing
+'on':
+  push:
+    branches: ['review/postgres-spoken-v3-*']
+    paths: ['course/postgres-audit-request.json']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    if: github.repository == 'tempforAI/ProjectArchitectureTutorial3' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Install locked dependencies
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends cmake g++ curl ffmpeg
+          python -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/python" -m pip install --only-binary=:all: --no-cache-dir numpy==2.3.5 pillow==13.0.0 sherpa-onnx==2.0.4 sherpa-onnx-core==2.0.4 pypinyin==0.55.0
+      - name: Retrieve the fixed prior raw PCM
+        env:
+          READ_ACTIONS_TOKEN: ${{ github.token }}
+        run: '"$RUNNER_TEMP/venv/bin/python" -B tools/postgres_spoken_audit.py --download "$RUNNER_TEMP/pinned-a"'
+      - name: Install existing approved engine and two recognizers
+        run: '"$RUNNER_TEMP/venv/bin/python" -B tools/natural_voice_batch.py model --destination "$RUNNER_TEMP/v3-model"'
+      - name: Compare literal first-take audio against three full contexts with only one spoken name changed
+        run: |
+          "$RUNNER_TEMP/venv/bin/python" -B tools/postgres_spoken_audit.py \
+            --source-dir "$RUNNER_TEMP/pinned-a" --model "$RUNNER_TEMP/v3-model" --out "$RUNNER_TEMP/db-name-comparison"
+      - name: Keep actual PCM and complete word-clock diagnostics
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: v3-actual-postgres-context-comparison
+          path: ${{ runner.temp }}/db-name-comparison/
+          if-no-files-found: warn
+          retention-days: 14
