@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "baseline": "4d6997d9b8914699026dc7ece1696d1923ba6acc",
+  "cases": [
+    [
+      "ch01-methodology",
+      1,
+      8
+    ],
+    [
+      "ch04-01-redis",
+      13,
+      20
+    ],
+    [
+      "ch02-05-soa-esb",
+      2,
+      9
+    ]
+  ],
+  "purpose": "actual long-paragraph stock-voice comparison; no publication"
+}
