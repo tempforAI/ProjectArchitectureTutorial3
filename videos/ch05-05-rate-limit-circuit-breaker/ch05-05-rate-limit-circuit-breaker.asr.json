@@ -4,10 +4,10 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 104,
+  "edits": 55,
   "chars": 1455,
-  "raw_character_error_rate": 0.0715,
-  "high_review_count": 4,
+  "raw_character_error_rate": 0.0378,
+  "high_review_count": 0,
   "cues": [
     {
       "cue": 1,
@@ -20,9 +20,9 @@
     {
       "cue": 2,
       "caption": "忽然推荐服务查数据要十秒，商品详情里的“猜你喜欢”也跟着等十秒。",
-      "recognized": "突然推荐服务茶数据要十秒商品详情里的猜你喜欢也跟着等十秒",
+      "recognized": "忽然推荐服务查数据要十秒商品详情里的猜你喜欢也跟着等十秒",
       "chars": 28,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -36,7 +36,7 @@
     {
       "cue": 4,
       "caption": "每个请求占一个处理槽位、连接或内存，就像窗口被一位一直没办完的顾客占住。",
-      "recognized": "每个请求占一个处理槽位连接或内存就像窗口被衣位一直没办完的顾客站住",
+      "recognized": "每个请求占一个处理槽位连接或内存就像窗口被一位一直没办晚的顾客粘住",
       "chars": 33,
       "edits": 2,
       "review": false
@@ -44,9 +44,9 @@
     {
       "cue": 5,
       "caption": "当两百个槽位都在等推荐，后来只想查价格的人也没有位置。",
-      "recognized": "当两百个槽位都在等推荐后来只想查价格的人也没有位置",
+      "recognized": "当两百个槽位都在等推荐后来只想查价格的人也没有位持",
       "chars": 25,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -68,17 +68,17 @@
     {
       "cue": 8,
       "caption": "先算这个量级，再谈把机器再加一台。",
-      "recognized": "先算这个量级再弹把机器再加一台",
+      "recognized": "先算这个量级再谈把机器再加一台",
       "chars": 15,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 9,
       "caption": "页面承诺两秒回复，推荐最多能花多少？",
-      "recognized": "界面成诺两秒回复推荐最多能花多少",
+      "recognized": "页面承诺两秒回复推荐最多能花多少",
       "chars": 16,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -92,17 +92,17 @@
     {
       "cue": 11,
       "caption": "超时只表示没等到。",
-      "recognized": "超时值表示没等到",
+      "recognized": "超时只表示没等到",
       "chars": 8,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 12,
       "caption": "重复查推荐通常可行，重复扣款须有幂等保护。",
-      "recognized": "重复茶推荐通常客行重复扣款需有密等保护",
+      "recognized": "重复查推荐通常可行重复扣款需有密灯保护",
       "chars": 19,
-      "edits": 4,
+      "edits": 3,
       "review": false
     },
     {
@@ -116,15 +116,15 @@
     {
       "cue": 14,
       "caption": "只选一处负责，在总预算内有限重试，间隔逐渐拉开并错开时间。",
-      "recognized": "只选一处负责在总预算内有限重试间隔逐渐拉开并错开时间",
+      "recognized": "只选一处负责在总预算内有限城试间隔逐渐拉开并错开时间",
       "chars": 26,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 15,
       "caption": "依赖已被判定不可用时不要继续打它。",
-      "recognized": "依赖已被判定步可用时不要继续打他",
+      "recognized": "伊赖已被判定不可用时不要继续打他",
       "chars": 16,
       "edits": 2,
       "review": false
@@ -132,55 +132,55 @@
     {
       "cue": 16,
       "caption": "给推荐单独一排有限窗口，叫舱壁隔离。",
-      "recognized": "gay 推荐单独一排有线窗口较舱壁隔离",
+      "recognized": "给推荐单独一排有线窗口叫舱壁隔离",
       "chars": 16,
-      "edits": 5,
-      "review": true
+      "edits": 1,
+      "review": false
     },
     {
       "cue": 17,
       "caption": "推荐再慢也别让购物车、付款一起失业。",
-      "recognized": "推荐再慢也别让购物车货款一起失业",
+      "recognized": "推荐再慢也别让购物车付款一起失业",
       "chars": 16,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 18,
       "caption": "每秒最多放五人，若按整秒清零，上一秒最后一刻进五个，下一秒第一刻又进五个，两百毫秒里就进了十个。",
-      "recognized": "每秒最多放五人若按整秒清零上一秒最后一刻进五个下一秒第一课又进五个两百毫秒里就进了十个",
+      "recognized": "每秒最多放五人若按整秒清零上一秒最后一刻进五个下一秒第一刻又进五个两百毫秒里就进了十个",
       "chars": 43,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 19,
       "caption": "滑动窗口看最近一段时间而非只看整秒边界；",
-      "recognized": "滑动窗口看醉近一段时间而非止看整秒边界",
+      "recognized": "滑动窗口看最近一段时间而非只看整秒边界",
       "chars": 19,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 20,
       "caption": "漏桶像让请求按稳定节奏离开，排满就拒绝，能吸收多少取决于队列上限。",
-      "recognized": "都同向让请求按稳定节奏离开还慢就拒绝能吸收多少取决于队列上限",
+      "recognized": "漏桶像让请求按稳定节奏离开排满就拒绝能吸收多少取决于队列上限",
       "chars": 30,
-      "edits": 5,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 21,
       "caption": "令牌桶按固定速率补票，票有上限。",
-      "recognized": "并排痛按固定速率不票票有上限",
+      "recognized": "另牌桶按固定速率补票票有上限",
       "chars": 14,
-      "edits": 4,
-      "review": true
+      "edits": 1,
+      "review": false
     },
     {
       "cue": 22,
       "caption": "空闲时攒少量票，六点开团第一波可用积攒额度，之后回到补票速度。",
-      "recognized": "空闲时攒少量票六店开团递一波可用积攒额度之后回到补票速度",
+      "recognized": "空闲时攒赏粮票六点开团第一波可用积攒额度之后回到补票速度",
       "chars": 28,
       "edits": 2,
       "review": false
@@ -188,9 +188,9 @@
     {
       "cue": 23,
       "caption": "原例桶最多五张，十二个人同一刻到，五人当场通过，七人收到限额提示。",
-      "recognized": "原力痛最多五张十二个人统一刻到无人当场通过七人收到限额提示",
+      "recognized": "原粒桶最多五张十二个人同意刻到五人当场通过七人收到限额提示",
       "chars": 29,
-      "edits": 4,
+      "edits": 2,
       "review": false
     },
     {
@@ -204,9 +204,9 @@
     {
       "cue": 25,
       "caption": "熔断器平时让请求通过，统计一段窗口里的慢响应和系统错误。",
-      "recognized": "熔断气瓶时让请求通过统计一段窗口里的慢响应和系统错误",
+      "recognized": "熔断器屏上请求通过统计一段窗口里的慢响应和系统错误",
       "chars": 26,
-      "edits": 2,
+      "edits": 3,
       "review": false
     },
     {
@@ -220,7 +220,7 @@
     {
       "cue": 27,
       "caption": "原演示给推荐服务两秒延迟，调用方只等半秒。",
-      "recognized": "原演示给推荐服务两秒延迟调用方值等半秒",
+      "recognized": "原演是给推荐服务两秒延迟调用方只等半秒",
       "chars": 19,
       "edits": 1,
       "review": false
@@ -228,9 +228,9 @@
     {
       "cue": 28,
       "caption": "连续几次都超时，达到样本数和阈值后，后来的请求先不再打给推荐。",
-      "recognized": "连续几次都超时达到样本数和阈值后后来的请求先不再打给推荐",
+      "recognized": "连续几次都超时达到样本数和预值后后来的请求先不再打给推荐",
       "chars": 28,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -244,23 +244,23 @@
     {
       "cue": 30,
       "caption": "这个改善是减少无用等待，不是推荐数据库自己突然变快。",
-      "recognized": "这个改善事件少无用等待不是推荐数据不自己突然变快",
+      "recognized": "这个改善是减少无用等待不是推荐数据库自己突然变快",
       "chars": 24,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 31,
       "caption": "冷却时间过后放少量请求试探。",
-      "recognized": "冷却时间过后帮少量请求试探",
+      "recognized": "冷却时间过后放少量请求试探",
       "chars": 13,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 32,
       "caption": "恢复稳定再合上，仍坏就再次打开。",
-      "recognized": "恢复稳定在河上仍坏就在次打开",
+      "recognized": "恢复稳定在河上扔坏就再次打开",
       "chars": 14,
       "edits": 3,
       "review": false
@@ -268,25 +268,25 @@
     {
       "cue": 33,
       "caption": "别让所有等待者同时冲下去，把刚恢复的服务再挤垮。",
-      "recognized": "别让所有等待者同时冲下去大刚恢复的服务再即垮",
+      "recognized": "别让所有等待者同时冲下去把刚恢复的服务再击垮",
       "chars": 22,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 34,
       "caption": "熔断回答“还要不要调用”；",
-      "recognized": "熔断回答还要不要调用",
+      "recognized": "熔断回答还要不要调勇",
       "chars": 10,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 35,
       "caption": "降级回答“不调用时顾客看到什么”。",
-      "recognized": "降级回答不掉用时故各看到什么",
+      "recognized": "降级回答不调用时顾客看到什么",
       "chars": 14,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
@@ -300,15 +300,15 @@
     {
       "cue": 37,
       "caption": "展示价可附更新时间，结算价、实扣库存不能拿过期值伪装成交。",
-      "recognized": "展示架可付更新时间结算价十扣库存不能拿过七纸伪装成交",
+      "recognized": "展示架可付更新时间结算价实扣库存不能拿过期值伪装成交",
       "chars": 26,
-      "edits": 5,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 38,
       "caption": "关键依赖不确定，就明确请稍后确认或查原订单。",
-      "recognized": "关键依赖不确定就明确请稍后确认货查阅订单",
+      "recognized": "关键依赖不确定就明确请稍后确认获查员订单",
       "chars": 20,
       "edits": 2,
       "review": false
@@ -316,31 +316,31 @@
     {
       "cue": 39,
       "caption": "备用页若又依赖三家远程服务，就谈不上可靠兜底。",
-      "recognized": "被用业若 u 依赖三家远程服务就谈不上可靠兜底",
+      "recognized": "备用业若又依赖三家远程服务就谈不上可靠兜底",
       "chars": 21,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 40,
       "caption": "提前留开关和恢复步骤，演练时确认关掉推荐不会误关付款。",
-      "recognized": "提前留开关和恢复步骤验练时确认关掉推荐不会五关付款",
+      "recognized": "提前留开关和恢复步骤演练时确认关掉推荐不会无关付款",
       "chars": 25,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 41,
       "caption": "网关、应用库或服务网格都能承接部分保护，例如限流、超时和熔断；",
-      "recognized": "忘官应用库或服务网格都能承接部分保护例如限流超时核熔断",
+      "recognized": "网关应用库或服务网格都能承积部分保护例如限流超时和熔断等",
       "chars": 27,
-      "edits": 3,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 42,
       "caption": "哪一层有合适身份、哪一层看得见依赖错误，决定放哪。",
-      "recognized": "那一层有合适身份那一层看得见依赖错误决定放哪",
+      "recognized": "哪一层有合适身份哪一层看得见依赖错误确定放呢",
       "chars": 22,
       "edits": 2,
       "review": false
@@ -356,17 +356,17 @@
     {
       "cue": 44,
       "caption": "阈值要留出库存、支付等下游的余量，不要简单把机器能接的最多连接数设成能卖的最大订单数。",
-      "recognized": "阈值要留出库存支付等下游的余量不要简单把机器能接的最多连接数射程能卖的最大订单数",
+      "recognized": "阈值要留出库存支付等下游的余量不要简单把机器能接的最多连接数射成能卖的最大订单数",
       "chars": 40,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 45,
       "caption": "把预算分给高优先级付款和低优先级推荐，明确每类拒绝提示。",
-      "recognized": "把预算分给高优先级付款和低优先级推荐明确每类拒绝提示",
+      "recognized": "把预算分给高优先级付块和低优先级推荐明确美类拒绝提示",
       "chars": 26,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
@@ -388,18 +388,18 @@
     {
       "cue": 48,
       "caption": "窗口里只有两次调用，一次临时失败就开闸断流，会来回抖；",
-      "recognized": "窗口里只有两次调用一次临时失败就开闸断流会来回抖",
+      "recognized": "窗口里只有两次调用一次临时失败就开闸断流会来回退",
       "chars": 24,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 49,
       "caption": "要有最低样本数和合适观察窗，拒绝请求不应伪装成调用成功。",
-      "recognized": "标用最低样本数和和士关茶窗拒绝请求不应伪装成调用成功",
+      "recognized": "都要有最低样本数和合适观察窗制拒绝请求不应伪装成调用成功",
       "chars": 26,
-      "edits": 6,
-      "review": true
+      "edits": 2,
+      "review": false
     },
     {
       "cue": 50,
@@ -420,10 +420,10 @@
     {
       "cue": 52,
       "caption": "拿旧库存谎报买到，一样算事故。",
-      "recognized": "拿就库存谎报买到一样算是过",
+      "recognized": "拿旧裤从谎报买到一样算事故",
       "chars": 13,
-      "edits": 3,
-      "review": true
+      "edits": 2,
+      "review": false
     },
     {
       "cue": 53,
@@ -452,25 +452,25 @@
     {
       "cue": 56,
       "caption": "给推荐和下单各留独立的并发名额，就是把两类业务隔开。",
-      "recognized": "被推荐核下单个流独立的并发名额就是把两类业务隔开",
+      "recognized": "给推荐和下单各流独立的并发名额就是把两类业务隔开",
       "chars": 24,
-      "edits": 4,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 57,
       "caption": "推荐坐满了，就只让推荐走备用内容，不抢下单的椅子。",
-      "recognized": "推荐做满了就只让推荐走备用内容步抢下单的意思",
+      "recognized": "推荐做满了就只让推荐走备用内容不抢下单的椅子",
       "chars": 22,
-      "edits": 4,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 58,
       "caption": "核对时让推荐持续变慢，同时从另一部手机正常买菜。",
-      "recognized": "国对时让推荐持续变慢同时从另一部手机正常买菜",
+      "recognized": "核对时让推荐持续变慢同时从另一部手机正常买菜",
       "chars": 22,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -500,34 +500,54 @@
     {
       "cue": 62,
       "caption": "若核心下单率稳、预期被拒的人能明白何时再试，才达到了保生意的目的。",
-      "recognized": "若核心下单率稳预期被拒的人能明白和实在是才达到了保生意的目的",
+      "recognized": "若核心下大率稳预期被拒的人能明白何时在是才达到了保生意的目的",
       "chars": 30,
-      "edits": 4,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 63,
       "caption": "只把所有人挡在门外，错误率也可能看起来漂亮。",
-      "recognized": "只把所有人当在门外错误率也可能看起来漂亮",
-      "chars": 20,
-      "edits": 1,
-      "review": false
-    },
-    {
-      "cue": 64,
-      "caption": "故障恢复后逐步放开，观察延迟、积压和超额重试。",
-      "recognized": "故障恢复后逐步放开观察延迟积压和超额重试",
+      "recognized": "只把所有人挡在门外错误率也可能看起来漂亮",
       "chars": 20,
       "edits": 0,
       "review": false
     },
     {
+      "cue": 64,
+      "caption": "故障恢复后逐步放开，观察延迟、积压和超额重试。",
+      "recognized": "故障恢复后逐步放开观察延迟积压和超额重试再次",
+      "chars": 20,
+      "edits": 2,
+      "review": false
+    },
+    {
       "cue": 65,
       "caption": "再问被拒订单是否真的没扣款，有不确定结果便开放查询，而不是请顾客盲点。",
-      "recognized": "在问贝拒订单是偶真的没扣款又不确定结果便开放查询而不是请顾客忙点",
+      "recognized": "再问被拒订单是否真的没扣款有不确定结果便开放查询而不是请顾客忙点",
       "chars": 32,
-      "edits": 5,
+      "edits": 1,
       "review": false
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch05-05-rate-limit-circuit-breaker",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 65,
+    "flagged_cues": 0,
+    "high_priority_flags": 0,
+    "other_review_flags": 0,
+    "counts": {},
+    "items": []
+  }
 }

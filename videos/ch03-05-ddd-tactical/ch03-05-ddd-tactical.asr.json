@@ -4,25 +4,25 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 92,
+  "edits": 39,
   "chars": 1416,
-  "raw_character_error_rate": 0.065,
-  "high_review_count": 3,
+  "raw_character_error_rate": 0.0275,
+  "high_review_count": 0,
   "cues": [
     {
       "cue": 1,
       "caption": "顾客付完钱，购物车按钮已经变灰。",
-      "recognized": "故客户完钱购物车按钮已经变会",
+      "recognized": "顾客付完钱购物车按钮已经变灰",
       "chars": 14,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 2,
       "caption": "可是运营的赠品工具直接往订单的明细里插了一行，仓库多拣一件，财务却没看见金额变化。",
-      "recognized": "可是运营的赠品工具直接往订单的明细里插了 e 行仓库多减一件财务却没看见金额变化",
+      "recognized": "可是运营的赠品工具直接往订单的明细里插了一行仓库多捡一件财务却没看见金额变化",
       "chars": 38,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -36,17 +36,17 @@
     {
       "cue": 4,
       "caption": "每增加电话下单、补发或赠品入口，都得再想一遍“付款以后不能加东西”，必然有人忘记。",
-      "recognized": "没增加电话下单不发货赠品入口都得再想一遍付款以后不能加东西必然有人忘记",
+      "recognized": "每增加电话下单补发或赠品入口都得再想一遍付款以后不能加东西必然有人忘记",
       "chars": 35,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 5,
       "caption": "领域驱动设计先问业务叫这东西什么，再让它自己守规矩。",
-      "recognized": "并预驱动设即先问业务叫这东西什么再让他自己守规矩",
+      "recognized": "领域驱动设计先问业务叫这东西什么再让他自己守规矩",
       "chars": 24,
-      "edits": 4,
+      "edits": 1,
       "review": false
     },
     {
@@ -60,33 +60,33 @@
     {
       "cue": 7,
       "caption": "十元人民币和十美元，数字都写十，却不能直接相加。",
-      "recognized": "十元人民币和十美元数字都现实却不能直接相加",
+      "recognized": "十元人民币和十美元数字都写十却不能直接相加",
       "chars": 21,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 8,
       "caption": "两笔金额同是十元人民币，拿来算总价没有区别。",
-      "recognized": "两笔金额同事十元人民币拿来算总价没有区别",
+      "recognized": "两笔金额同是十元人民币拿来算总价没有区别",
       "chars": 20,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 9,
       "caption": "这样的东西按值判断相同，叫值对象。",
-      "recognized": "这样的东西按值判断相同较值对象",
+      "recognized": "这样的东西按值判断相同叫值对象",
       "chars": 15,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 10,
       "caption": "换成十美元就不是同一个值；",
-      "recognized": "换成十美元就不是同一个值",
+      "recognized": "换成十美元就不是同一个值这",
       "chars": 12,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -108,41 +108,41 @@
     {
       "cue": 13,
       "caption": "退款另有方向和业务记录，不能用一个负数躲过售后的规则。",
-      "recognized": "退款另有方向而业务记录不能用一个复数躲过售后的规则",
+      "recognized": "退款另有方向和业务记录不能用一个复数躲过售后的规则",
       "chars": 25,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 14,
       "caption": "订单则不同。",
-      "recognized": "订单则不同",
+      "recognized": "订单则不得红",
       "chars": 5,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 15,
       "caption": "今天待付的单和明天已经付款的单，只要是同一个订单号，还是那一笔生意。",
-      "recognized": "今天代付的单和名天已经付款的单只要是同一个订单好还是那一笔生意",
+      "recognized": "今天代付的单和明天已经付款的单只要是同一个订单号还是那一笔生意",
       "chars": 31,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 16,
       "caption": "它有自己的身份，叫实体。",
-      "recognized": "他有自己的身份教实体",
+      "recognized": "他有自己的身份叫实体",
       "chars": 10,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 17,
       "caption": "原例还有一行挂耳咖啡：两份改三份，还是原来那一行；",
-      "recognized": "原里还有一行挂耳咖啡两份改三份还是原来那一行",
+      "recognized": "园里还有一行挂耳咖啡两份改三份还是原来那一行",
       "chars": 22,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
@@ -156,31 +156,31 @@
     {
       "cue": 19,
       "caption": "顾客编号和商品编号都是一串数字，也别混着递过去。",
-      "recognized": "顾客编号和商品编号都是一串数字也别混着 d 过去",
+      "recognized": "顾客编号和商品编号都是一串数字也别混着递过去",
       "chars": 22,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 20,
       "caption": "接头能辨出哪种编号，便少一次把人号当菜号的事故。",
-      "recognized": "街头能变出哪种编号编少依次把人号当菜号的事故",
+      "recognized": "街头能变出哪种编号便少一次把人号当蔡号的事故",
       "chars": 22,
-      "edits": 4,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 21,
       "caption": "想象一份纸质订单钉着几行商品，任何人改数量必须先把整张单递给收银员。",
-      "recognized": "想象一份纸质订单盯着几行商品任何人改数量必须先把整张单地给收银员",
+      "recognized": "想象一份纸质订单订着几行商品任何人改数量必须先把整张单递给收银员",
       "chars": 32,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 22,
       "caption": "订单和这些明细构成一组要一起正确的资料，叫聚合；",
-      "recognized": "订单和这些明细构成一组要一起正确的资料较聚合",
+      "recognized": "订单和这些明细构成一组要一起正确的资料叫聚合这",
       "chars": 22,
       "edits": 1,
       "review": false
@@ -188,15 +188,15 @@
     {
       "cue": 23,
       "caption": "对外把关的订单叫聚合根。",
-      "recognized": "对外把关的订单教具何根",
+      "recognized": "对外把关的订单叫去何根",
       "chars": 11,
-      "edits": 3,
-      "review": true
+      "edits": 2,
+      "review": false
     },
     {
       "cue": 24,
       "caption": "原例最多二十种商品。",
-      "recognized": "原力最多二十种商品",
+      "recognized": "原丽最多二十种商品",
       "chars": 9,
       "edits": 1,
       "review": false
@@ -220,25 +220,25 @@
     {
       "cue": 27,
       "caption": "只有草稿准改，付款金额必须吻合，同一笔取消不能反复生效。",
-      "recognized": "只有草稿准改部款金额必须问和同一笔取消不能反复生效",
+      "recognized": "只有草稿整改付款金额必须吻合同一笔取消不能反复生效",
       "chars": 25,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 28,
       "caption": "改之前检查所有条件，不留改到一半的状态。",
-      "recognized": "在之前检查所有条件物流改到一半的状态",
+      "recognized": "改之前检查所有条件不留改到一半的状态",
       "chars": 18,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 29,
       "caption": "库存不属于某一张订单，许多订单都要用它。",
-      "recognized": "库存部署于某一张订单许多订单都要用它",
+      "recognized": "库存不属于某一张订单许多订单都要用它",
       "chars": 18,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -252,17 +252,17 @@
     {
       "cue": 31,
       "caption": "不同聚合用编号相互指认。",
-      "recognized": "不同句和用边好相互指认",
+      "recognized": "不同聚合用编号相互指认",
       "chars": 11,
-      "edits": 4,
-      "review": true
+      "edits": 0,
+      "review": false
     },
     {
       "cue": 32,
       "caption": "需要跨账协作时，另行定义预留、释放和确认，不把本不属于一家的数据硬绑成一个对象。",
-      "recognized": "需要跨账协作时另行定义预留释放和确认不把本不属于一家的数据硬绑成一个对象",
+      "recognized": "需要跨账协作时另行定义预留释放和确认不把本部属于宜家的数据应绑成一个对象",
       "chars": 36,
-      "edits": 0,
+      "edits": 3,
       "review": false
     },
     {
@@ -284,65 +284,65 @@
     {
       "cue": 35,
       "caption": "如果还没存好订单，先发一条付款成功的短信，随后存储又失败呢？",
-      "recognized": "如果还没存好订单先发一条付款成功的短信随后存储又失败呢",
+      "recognized": "如果还没存好订单先发一条付款成功的短信随后存储又失败了",
       "chars": 27,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 36,
       "caption": "顾客拿着一条假回执来取菜，现场谁也讲不清。",
-      "recognized": "顾客拿着一条假回直来取菜现场谁也讲不清",
+      "recognized": "顾客拿着一条假回执来取菜现场谁也讲不清",
       "chars": 19,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 37,
       "caption": "因此先把状态和待交付的事实可靠落下；",
-      "recognized": "因此先把状态核带交付的致使可靠落下",
+      "recognized": "因此先把状态和待交付的事实可靠落下因为",
       "chars": 17,
-      "edits": 4,
-      "review": true
+      "edits": 2,
+      "review": false
     },
     {
       "cue": 38,
       "caption": "要跨服务可靠传递，就一起登记待发，再由后台送。",
-      "recognized": "要跨服务可靠传递就一起登记代发再由后台送",
+      "recognized": "要跨服务可靠传递就一起登记代发再有后台送",
       "chars": 20,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 39,
       "caption": "每个已发生的动作要有自己的事件编号。",
-      "recognized": "每个已发生的动作 a 有自己的事件编号",
+      "recognized": "每个已发生的动作要有自己的事件编号",
       "chars": 17,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 40,
       "caption": "接收方凭这个号防重，不能只记订单号：同一笔单可以先付款，再取消，需要分别处理。",
-      "recognized": "接收方评这个号房宠不能置既订单号同一笔单可以先付款再取消需要分别处理",
+      "recognized": "接收方平这个号防重不能只记订单号同一笔单可以先付款再取消需要分别处理",
       "chars": 34,
-      "edits": 5,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 41,
       "caption": "订单取消时可以说明是否需要退款，但不该自己假装银行已经退了。",
-      "recognized": "订单取消时可以说明是否需要退款但不该自己假装隐昂已经退了",
+      "recognized": "订单取消时可以说明是否需要退款但不该自己假装银行已经退了",
       "chars": 28,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 42,
       "caption": "支付方处理完再给明确回执，两件事的负责人不同。",
-      "recognized": "支付方处理完再给明确回执两件事的负责人不同",
+      "recognized": "支傅方处理完再给明确回执两件事的负责人不同",
       "chars": 21,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -356,7 +356,7 @@
     {
       "cue": 44,
       "caption": "把这条纯业务算法交给领域服务算建议优惠，不等于让它直接改订单总额。",
-      "recognized": "把这条纯业务算法交给领域服务算建议优惠不等于让它直接改定单总额",
+      "recognized": "把这条纯业务算法交给领域服务算建议优惠不等于让他直接改订单总额",
       "chars": 31,
       "edits": 1,
       "review": false
@@ -372,23 +372,23 @@
     {
       "cue": 46,
       "caption": "仓储按订单这整个单位取和存，不能另开一个随便改订单行的后门。",
-      "recognized": "仓储按订单这整个单位取何存不能另开一个随便改定单行的后门",
+      "recognized": "仓储按订单这整个单位取和存不能另开一个随便改订单行的后门",
       "chars": 28,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 47,
       "caption": "应用服务安排这次办事的次序：取出订单，调用业务动作，保存再交接事件。",
-      "recognized": "应用服务安排这次办事的次序去出订单调用业务动作保存在交接事件",
+      "recognized": "应用服务安排这次办事的次序取出订单调用业务动作保存在交接事件",
       "chars": 30,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 48,
       "caption": "这次事务何时开始、何时结束，也由用例统筹。",
-      "recognized": "这次事务何时开始核时结束也由用力统筹",
+      "recognized": "这次事务何时开始何时结束也由用力统筹说",
       "chars": 18,
       "edits": 2,
       "review": false
@@ -396,17 +396,17 @@
     {
       "cue": 49,
       "caption": "数据库适配器实现所需约定，核心规则不必认识网页或存储。",
-      "recognized": "数据库是配契时线索需约定核心规则不必认识网页或存储",
+      "recognized": "数据库适配器实现所需约定核心规则不必认识网页或存储这",
       "chars": 25,
-      "edits": 5,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 50,
       "caption": "直接建一张草稿单就能试算优惠和付款金额，不用真的连收款系统。",
-      "recognized": "直接建一张草稿单就能试算优惠和付款金额不用真的连收款系统",
+      "recognized": "实际建一张草稿单就能试算优惠和付款金额不用真的连收款系统",
       "chars": 28,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
@@ -420,15 +420,15 @@
     {
       "cue": 52,
       "caption": "建议写在试算纸上，可以重算，不能拿这张纸当收据。",
-      "recognized": "建议写在是算纸上可以重算不能拿这张纸当收据",
+      "recognized": "建议写在试算纸上可以重算不能拿这张纸当收据",
       "chars": 21,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 53,
       "caption": "若顾客随后删掉一袋菜，订单要按实际总额重新审这二十元。",
-      "recognized": "若顾客随后删掉一袋菜订单要按实际总额重新省这二十元",
+      "recognized": "若顾客随后删掉一袋菜订单要按实际总额重新审账二十元",
       "chars": 25,
       "edits": 1,
       "review": false
@@ -444,41 +444,41 @@
     {
       "cue": 55,
       "caption": "客服问钱对不对时，把成交单、优惠事实和付款回执对在一起。",
-      "recognized": "客服问钱对不对时 r 成交单优惠事实和付款回执对在一起",
+      "recognized": "客服问钱对不对时把成交单优惠事实和付款回执对在一起",
       "chars": 25,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 56,
       "caption": "金额相同也要看是不是同一笔、同一币种。",
-      "recognized": "金额相同也要看是不是同一比同一币种了",
+      "recognized": "金额相同也要看是不是同一笔同一币种",
       "chars": 17,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 57,
       "caption": "拿一张已付的订单，分别从购物车和赠品入口试图多加一件商品。",
-      "recognized": "拿一张已付的订单分别从购物车和赠品入口市无多家一件商品",
+      "recognized": "拿一张已付的订单分别从购物车和赠品入口试图多加一件商品",
       "chars": 27,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 58,
       "caption": "两个入口都该被同一条规矩挡住，哪边也不能改出负数或超额优惠。",
-      "recognized": "两个入口都该被同一条规矩挡住那边也不能改出负数或超额优惠",
+      "recognized": "两个入口都该被同一条规矩挡住哪边也不能改出负数或超额优惠",
       "chars": 28,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 59,
       "caption": "积分不是订单总额，可以稍晚到账，但要能查和补。",
-      "recognized": "积分不是订单总额可以稍晚到账但要能查何补",
+      "recognized": "积分不是订单总额可以稍晚到账但要能查和补",
       "chars": 20,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -492,26 +492,46 @@
     {
       "cue": 61,
       "caption": "要长期维护、状态多、同一规则已在几个入口漏过，这套设计就值。",
-      "recognized": "要长期维护状态多统一规则已在几个入口露过这套设计旧职",
+      "recognized": "要长期维护状态多同一规则已在几个入口露过这套设计就职",
       "chars": 26,
-      "edits": 4,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 62,
       "caption": "维护团长电话或做一个活动报表，薄薄的存取逻辑足够。",
-      "recognized": "维护团长电话我做一个活动报表包包的存取逻辑足够",
+      "recognized": "维护团长电话或做一个活动报表薄薄的存取逻辑足够",
       "chars": 23,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 63,
       "caption": "用它解决真实矛盾，不是给每项资料发七个新名词。",
-      "recognized": "用它解决真实矛盾不是给每项资料八七个新名词",
+      "recognized": "用它解决真实矛盾不是给每项资料发七个新名词",
       "chars": 21,
-      "edits": 1,
+      "edits": 0,
       "review": false
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch03-05-ddd-tactical",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 63,
+    "flagged_cues": 0,
+    "high_priority_flags": 0,
+    "other_review_flags": 0,
+    "counts": {},
+    "items": []
+  }
 }

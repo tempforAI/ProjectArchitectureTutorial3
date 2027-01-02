@@ -4,17 +4,17 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 72,
+  "edits": 42,
   "chars": 1296,
-  "raw_character_error_rate": 0.0556,
-  "high_review_count": 2,
+  "raw_character_error_rate": 0.0324,
+  "high_review_count": 0,
   "cues": [
     {
       "cue": 1,
       "caption": "第五年，人从八个变成四十个，分成五组。",
-      "recognized": "第五年仍从八个变成四十个分成五组",
+      "recognized": "第五年人从八个变成四十个分成五组",
       "chars": 16,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -28,33 +28,33 @@
     {
       "cue": 3,
       "caption": "一次完整构建测三十五分钟，一周才轮到一次发版。",
-      "recognized": "一次完整构建个三十五分钟一周才轮到一次发版",
+      "recognized": "一次完整构建测三十五分钟一周才轮到一次发版",
       "chars": 21,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 4,
       "caption": "一个季度六次回退，别人的修复还没来得及用就跟着退回去了。",
-      "recognized": "一个季度六次回退别人的修复还没来的急用就跟着退回去了",
+      "recognized": "一个季度六次回退别人的修复还没来得及用就跟着退回去了",
       "chars": 26,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 5,
       "caption": "有一回推荐代码不断占用内存，整个程序重启，下单跟着停了四分钟。",
-      "recognized": "又一回推荐代码不断占用内存整个程序重启下单跟着停了四分钟",
+      "recognized": "有一回推荐代码不断占用内存整个程序重启下单跟着停了四分钟",
       "chars": 28,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 6,
       "caption": "少个推荐位和没法买菜，顾客付的代价完全不同。",
-      "recognized": "少哥推荐为何没法买菜顾客服的代价完全不同",
+      "recognized": "少个推荐位和没法买菜顾客付的代价完全不同这",
       "chars": 20,
-      "edits": 4,
+      "edits": 1,
       "review": false
     },
     {
@@ -68,17 +68,17 @@
     {
       "cue": 8,
       "caption": "真正花钱的是每次上线五组人互等，故障也关不在出问题的那一间屋子。",
-      "recognized": "真正花钱的是每次上线五组人户等故障也关不再出问题的那一间屋子",
+      "recognized": "真正花钱的是每次上线无组人户等故长也关不再出问题的那一间屋子",
       "chars": 30,
-      "edits": 2,
+      "edits": 4,
       "review": false
     },
     {
       "cue": 9,
       "caption": "人少且协作顺畅时，把同一程序里的模块管严就够。",
-      "recognized": "人少且斜作顺畅时八同一程序里的模块管严就够",
+      "recognized": "人少且协作顺畅时把同一程序里的模块管严就够",
       "chars": 21,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -92,10 +92,10 @@
     {
       "cue": 11,
       "caption": "共用库也不是原罪，可以是过渡；",
-      "recognized": "共用裤也不是圆嘴可以是过渡",
+      "recognized": "公用库也不是原罪可以是过度",
       "chars": 13,
-      "edits": 3,
-      "review": true
+      "edits": 2,
+      "review": false
     },
     {
       "cue": 12,
@@ -108,9 +108,9 @@
     {
       "cue": 13,
       "caption": "也别让五组人停业务重写一年。",
-      "recognized": "也别让吴组人停业务重写一年",
+      "recognized": "也别让无组人听业务重写一年",
       "chars": 13,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
@@ -132,9 +132,9 @@
     {
       "cue": 16,
       "caption": "下一次加服务，必须能说出哪个组负责、哪种变化能从此独立。",
-      "recognized": "下一次加服务必须能说出奶各组负责哪种变化能从此独立",
+      "recognized": "下一次加服务必须能说出哪个组负责哪种变化能从此独立",
       "chars": 25,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -148,7 +148,7 @@
     {
       "cue": 18,
       "caption": "买家仍到原来的门，由门口的人把看商品的人慢慢引过去。",
-      "recognized": "卖家仍到原来的门由门口的人把看商品的人慢慢引过去",
+      "recognized": "买家扔到原来的门由门口的人把看商品的人慢慢引过去",
       "chars": 24,
       "edits": 1,
       "review": false
@@ -156,25 +156,25 @@
     {
       "cue": 19,
       "caption": "软件里这扇门叫网关。",
-      "recognized": "软件里这扇门教网关",
+      "recognized": "软件里这扇门叫网关",
       "chars": 9,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 20,
       "caption": "先保持手机端的地址和回包不变，再按路径把一小批商品详情请求送出去。",
-      "recognized": "先保持手机端的地址和回包不变再按路径把一小批商品详情请求送出去",
+      "recognized": "先保持手机端的地址和回包不变再安路径把一小批商品详情请求送出去",
       "chars": 31,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 21,
       "caption": "新柜台先接少量读流量，看慢端耗时、价格是否一致、找不到的商品是否一样处理。",
-      "recognized": "新柜台先接少量读流量看慢端耗时价格是否一致找不到的商品是否一样处理",
+      "recognized": "新柜台先接少量度流量看慢端耗时价格是否一致找不到的商品是否一样处理",
       "chars": 33,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -196,7 +196,7 @@
     {
       "cue": 24,
       "caption": "一次只改一条可观察的路线，退回去范围也小，不能让五个组同一晚换门。",
-      "recognized": "一次只改一条可观察的路线退回去范围也小不能让五个组同一碗换门",
+      "recognized": "一次只敢一条可观察的路线退回去范围也小不能让五个组同一晚换门",
       "chars": 30,
       "edits": 1,
       "review": false
@@ -204,25 +204,25 @@
     {
       "cue": 25,
       "caption": "新商品库先拷贝一份旧数据，同时留好与这个快照对应的变更位置。",
-      "recognized": "新商品库先拷贝一份旧数据同时留好与这个快照对应的变更位置",
+      "recognized": "新商品库先拷贝一份旧数据同时刘豪与这个快照对应的变更位置",
       "chars": 28,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 26,
       "caption": "要不然复制半小时内店员改的价，可能哪边都没补进去。",
-      "recognized": "要不然复制半小时内电原改的价可能哪边都没补进去",
+      "recognized": "要不然复制半小时内电员改的价可能哪边都没补进去",
       "chars": 23,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 27,
       "caption": "接下来沿旧库的变更日志追后面的改动。",
-      "recognized": "接下来研究库的变更日志追后面的改动",
+      "recognized": "接下来研旧库的变更日志追后面的改动",
       "chars": 17,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -236,81 +236,81 @@
     {
       "cue": 29,
       "caption": "同一商品悄悄查两边，仍把旧结果给用户。",
-      "recognized": "同一商品悄悄查两遍仍把旧结果给用户",
+      "recognized": "同一商品悄悄查两边仍把旧结果给用户",
       "chars": 17,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 30,
       "caption": "这叫影子读，专门用来发现价格、小数位、甚至已下架的菜在两边是否一样。",
-      "recognized": "这叫影子读专门用来发现价格叫数位甚至已下架的猜在两边是否一样",
+      "recognized": "这叫影子毒专门用来发现价格小数位甚至已下架的菜在两边是否一样",
       "chars": 30,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 31,
       "caption": "差异解释清楚且同步追平，先切读、不切写。",
-      "recognized": "他异解释清楚且同步追评先窃读不窃写",
+      "recognized": "差异解释清楚且同步追评先切读不切写",
       "chars": 17,
-      "edits": 4,
-      "review": true
+      "edits": 1,
+      "review": false
     },
     {
       "cue": 32,
       "caption": "此时读出问题还可以回旧库，不会出现两边同时发号施令。",
-      "recognized": "此时读出问题还可以回旧库不会出现两边同时发号失令",
+      "recognized": "此时独出问题还可以回救库不会出现两边同时发号失令",
       "chars": 24,
-      "edits": 1,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 33,
       "caption": "切写可以先短暂停写，确认最后一笔变更赶到新库，再让新库接写入。",
-      "recognized": "谢谢可以先短暂停写确认最后一笔便更改到新库再让新库接写入",
+      "recognized": "切血可以先短暂停写确认最后一笔变更赶到新库再让新库接血入",
       "chars": 28,
-      "edits": 4,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 34,
       "caption": "此刻要记清哪块牌子写着唯一权威。",
-      "recognized": "此刻要记清哪块牌子解着唯一权位",
+      "recognized": "此刻要记清哪块牌子写着唯一权威",
       "chars": 15,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 35,
       "caption": "新库已经收了十笔新改价，若只把网址拨回旧库，这十笔就像没发生过。",
-      "recognized": "新库已经收了十笔新改价这只把网址拨回旧库这十笔就像没发生过",
+      "recognized": "新库已经收了十笔新改价若只把网址拨回旧库这十笔就像没发生过",
       "chars": 29,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 36,
       "caption": "回退先追平反向变更，留下验证窗口，别急着删旧表。",
-      "recognized": "回退先追评反向变更留下验证窗口别急着删就表",
+      "recognized": "回退先追平反向变更留下验证窗口别急着删就表",
       "chars": 21,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 37,
       "caption": "商品和订单分家后，财务查上个月成交价，不必远程问今天卖多少。",
-      "recognized": "商品核订单分家后财务查上个月成交价不必远程问今天卖多少",
+      "recognized": "商品和订单分家后财务查上个月成交价不必远程问今天卖多少",
       "chars": 27,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 38,
       "caption": "下单时留一份名称、成交单价的快照，它就是历史事实。",
-      "recognized": "下单时留一份名称成交单价的快照它就是历史事实",
+      "recognized": "下单时留一份名称成交单下的快照它就是历史事",
       "chars": 22,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
@@ -324,25 +324,25 @@
     {
       "cue": 40,
       "caption": "二十条订单别逐条远程问二十次，每多一次网络来回就多一次等候和失败的机会。",
-      "recognized": "二十调定单别主条远程温二十次为多一次网络来回就多一次等候和失败的机会",
+      "recognized": "二十条订单别逐条远程问二十次每多一次网络来回就多一次等候和失败的机会",
       "chars": 34,
-      "edits": 5,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 41,
       "caption": "以前库存和订单在同一库；",
-      "recognized": "以前库存核定单在同一库",
+      "recognized": "以前库存和订单在同一库",
       "chars": 11,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 42,
       "caption": "分家以后，订单页先给出处理中，并记下这次预留的唯一编号。",
-      "recognized": "搬家以后订单页先给出处理中并记下这次预留的唯一编号",
+      "recognized": "分家以后订单页先给出处理中并记下这次预留的唯一编号",
       "chars": 25,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -364,25 +364,25 @@
     {
       "cue": 45,
       "caption": "库存确实留到了，订单才进入待支付；",
-      "recognized": "库存确实流到了订单才进入待支付",
+      "recognized": "库存确实流导了订单才进入待支付",
       "chars": 15,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 46,
       "caption": "网络没回话，说明结果未知，不是肯定没扣。",
-      "recognized": "网络没回话说明结果位置不是肯定没扣",
+      "recognized": "网络没回话说明结果未知不是肯定没扣",
       "chars": 17,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 47,
       "caption": "先查同一编号，查明要取消，再补偿这次预留。",
-      "recognized": "先查统一编号查明要取消再补偿这次预留",
+      "recognized": "先查同一编号查明要取消再补偿这次预留",
       "chars": 18,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -412,17 +412,17 @@
     {
       "cue": 51,
       "caption": "原例把三十人抢十件和中途失败各跑一遍，检查成功数和最终余量，而不是只看响应码。",
-      "recognized": "原力把三十人抢十件俄中途失败各跑一遍检查成功数额最终余量而不是只看响应码",
+      "recognized": "原力把三十人抢实践和中途失败各跑一遍检查成功数和最终预料而不是只看响应码",
       "chars": 36,
-      "edits": 3,
+      "edits": 5,
       "review": false
     },
     {
       "cue": 52,
       "caption": "有了三个服务，先问交易新版本能否自己上，推荐故障能否只少一个位置；",
-      "recognized": "有了三个服务先问交易新版本能否自己上推荐故障能否只少一个位置",
+      "recognized": "有了三个服务先问交易新版本能否自己上推荐故障能否只少一位置",
       "chars": 30,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -444,9 +444,9 @@
     {
       "cue": 55,
       "caption": "各服务怎么找彼此、怎么设超时、怎么看一次请求走过谁，都要补齐；",
-      "recognized": "各服务怎么着彼此怎么设超时怎么看依次请求走过水都要不齐",
+      "recognized": "各服务怎么找彼此怎么设超时怎么看一次请求走过谁都要补齐",
       "chars": 27,
-      "edits": 4,
+      "edits": 0,
       "review": false
     },
     {
@@ -460,34 +460,54 @@
     {
       "cue": 57,
       "caption": "库存失联时详情还能展示基本资料，但库存应明说暂时查不到。",
-      "recognized": "库存失联时详情 i 能展示基本资料但库存英名说暂时查不到",
+      "recognized": "库存失联时详情还能展示基本资料但库存又明说暂时查不到",
       "chars": 26,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 58,
       "caption": "下单不能装作成功，该核实的预留必须核实。",
-      "recognized": "下单不能装作成功该核时的预留必须核实",
+      "recognized": "下单不能装作成功该何时的预留必须核时",
       "chars": 18,
-      "edits": 1,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 59,
       "caption": "轮到你的团队，先记录最近三次被谁拖回滚、改一次商品要协调几组。",
-      "recognized": "轮到你这团队先记录最近三次被谁拖回滚盖一次商品要协调机组",
+      "recognized": "轮到你的团队先记录最近三次被谁拖回滚来一次商品要协调几组我",
       "chars": 28,
-      "edits": 3,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 60,
       "caption": "八个人还没这些痛点，留在一栋楼里，往往比忙着分家更好。",
-      "recognized": "把个人还没这些痛点留在一栋楼里往往比忙着分家更好",
+      "recognized": "八个人还没这些痛点留在一栋楼里往往比忙着分家更好",
       "chars": 24,
-      "edits": 1,
+      "edits": 0,
       "review": false
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch06-04-microservices",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 60,
+    "flagged_cues": 0,
+    "high_priority_flags": 0,
+    "other_review_flags": 0,
+    "counts": {},
+    "items": []
+  }
 }

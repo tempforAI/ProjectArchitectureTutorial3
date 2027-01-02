@@ -4,31 +4,31 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 67,
+  "edits": 32,
   "chars": 1337,
-  "raw_character_error_rate": 0.0501,
-  "high_review_count": 3,
+  "raw_character_error_rate": 0.0239,
+  "high_review_count": 0,
   "cues": [
     {
       "cue": 1,
       "caption": "假设一道菜的说明是“三号电磁炉调到七档”。",
-      "recognized": "假设一道菜的说明至三号电磁炉调到七档",
+      "recognized": "假设一道菜的说明是三号电磁炉调到七档",
       "chars": 18,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 2,
       "caption": "分店只有燃气炉，明明也会做这道菜，照说明却做不下去。",
-      "recognized": "本店只有燃气炉明明也会做这道菜照说明却做不下去",
+      "recognized": "分店只有燃气炉明明也会做这道菜照说明却做不下去",
       "chars": 23,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 3,
       "caption": "菜谱真正需要的是大火和三百克肉。",
-      "recognized": "菜谱真正需要的是大火鹅三百克肉",
+      "recognized": "菜谱真正需要的是大火和三百颗肉",
       "chars": 15,
       "edits": 1,
       "review": false
@@ -52,7 +52,7 @@
     {
       "cue": 6,
       "caption": "如果满减规则里到处写着某种数据库的查询格式，每次换存储、测优惠都要先把设备搬齐。",
-      "recognized": "如果满减规则里到处写着某种数据库的查询格日每次换存储测优惠都要先把设备搬齐",
+      "recognized": "如果满减规则里到处写着某种数据库的查询格式每次换存储测优惠但要先把设备搬齐",
       "chars": 37,
       "edits": 1,
       "review": false
@@ -60,9 +60,9 @@
     {
       "cue": 7,
       "caption": "不是规则难，是规则被设备绑住了。",
-      "recognized": "不是规则难是规则被设备绑住了",
+      "recognized": "不是规则哪儿是规则被设备绑住了",
       "chars": 14,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
@@ -76,10 +76,10 @@
     {
       "cue": 9,
       "caption": "中心是一笔买卖必须遵守的规矩，和完成一次下单到底要做哪些事。",
-      "recognized": "中心市 e 比买卖必须遵守的规矩都完成依次下单的你要做哪些事",
+      "recognized": "中心是一笔买卖必须遵守的规矩和完成一次下单到底要做哪些事买",
       "chars": 28,
-      "edits": 7,
-      "review": true
+      "edits": 1,
+      "review": false
     },
     {
       "cue": 10,
@@ -100,9 +100,9 @@
     {
       "cue": 12,
       "caption": "另一扇门上写“给这笔订单留两份货”，这是出站端口。",
-      "recognized": "并一扇门上写给这笔订单留两份货这是出站端口",
+      "recognized": "另一扇门上写给这笔订单留两份货这是出站端口",
       "chars": 21,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -116,31 +116,31 @@
     {
       "cue": 14,
       "caption": "负责这种翻译的东西叫适配器。",
-      "recognized": "负责这种翻译的东西教室配气",
+      "recognized": "负责这种翻译的东西叫适配气",
       "chars": 13,
-      "edits": 3,
-      "review": true
+      "edits": 1,
+      "review": false
     },
     {
       "cue": 15,
       "caption": "端口讲期望，适配器做对接。",
-      "recognized": "端口讲期望适配气作对接",
+      "recognized": "端口讲期望适配器做对接现",
       "chars": 11,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 16,
       "caption": "对着实物看，比记“入站”“出站”容易得多。",
-      "recognized": "对着食物看比计入战出占容易得多",
+      "recognized": "对着食物看比计入站出站容易的多",
       "chars": 15,
-      "edits": 4,
-      "review": true
+      "edits": 3,
+      "review": false
     },
     {
       "cue": 17,
       "caption": "下单时，业务当然还是从里向外去问库存。",
-      "recognized": "下单时业务当然还是同理向外去问库存",
+      "recognized": "下单时业务当然还是从李箱外去问库存",
       "chars": 17,
       "edits": 2,
       "review": false
@@ -156,31 +156,31 @@
     {
       "cue": 19,
       "caption": "区别在于谁来起草那张交接单。",
-      "recognized": "区别在于谁来起草那张娇接单",
+      "recognized": "区别在于谁来起草那张交接单",
       "chars": 13,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 20,
       "caption": "核心写“查询可卖数、保存留货结果”，不用填哪台服务器、哪张表。",
-      "recognized": "核心写查询可卖数保存留货结果不用填哪台服务器那张表",
+      "recognized": "核心写查询可曼数保存流货结果不用填哪台服务器哪张表",
       "chars": 25,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 21,
       "caption": "数据库适配器要看懂核心定下的约定，核心却不认识这个数据库。",
-      "recognized": "数据库是配七要看懂核心定下的约定俄心却不认识这个数据库",
+      "recognized": "数据库适配器要看懂核心定下的约定核心却不认识这个数据库",
       "chars": 27,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 22,
       "caption": "此刻的箭头指的是代码依赖，不是请求往哪儿送。",
-      "recognized": "此刻的箭头指的是代码依赖不是请求往哪送",
+      "recognized": "此刻的箭头指的是大码依赖不是请求往哪儿送",
       "chars": 20,
       "edits": 1,
       "review": false
@@ -188,9 +188,9 @@
     {
       "cue": 23,
       "caption": "换成内存适配器，也照同样的约定答复。",
-      "recognized": "换成内存适配器也照同样的约定答复",
+      "recognized": "完成内存适配器也照同样的约定答复",
       "chars": 16,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -204,9 +204,9 @@
     {
       "cue": 25,
       "caption": "代码里的认识关系从外向内；",
-      "recognized": "代马里的认识关系从外向内",
+      "recognized": "代码里的认识关系从外向内",
       "chars": 12,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -220,15 +220,15 @@
     {
       "cue": 27,
       "caption": "把这两个箭头分开，整洁架构和洋葱架构的核心就不神秘了。",
-      "recognized": "把这两个箭头分开正洁架构和洋葱架构的核心就不神秘了",
+      "recognized": "把这两个箭头分开整洁架构和洋葱架构的核心就不神秘了",
       "chars": 25,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 28,
       "caption": "还是原例的鼠标和显示器。",
-      "recognized": "白是原理的鼠标和显示器",
+      "recognized": "还是圆力的鼠标和显示器",
       "chars": 11,
       "edits": 2,
       "review": false
@@ -252,17 +252,17 @@
     {
       "cue": 31,
       "caption": "核心让外界提供一个“把这些动作一起完成”的约定。",
-      "recognized": "核心让外界提供一个把这些动作一起完成的约定了",
+      "recognized": "核心让外界提供一个把这些动作一起完成的约定",
       "chars": 21,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 32,
       "caption": "入口只翻译结果：冲突时告诉手机货不够。",
-      "recognized": "入口只翻译结果冲突时告诉手机或不够",
+      "recognized": "入口只翻译结果冲突时告诉手机货不够",
       "chars": 17,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "cue": 35,
       "caption": "要查第一件货的库存有没有还原、应付金额有没有变化。",
-      "recognized": "调查第一件货的库存有没有还原应付金额有没有变化",
+      "recognized": "要查第一件货的库存有没有还原应付金额有没有变化",
       "chars": 23,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -308,33 +308,33 @@
     {
       "cue": 38,
       "caption": "先插内存替身和不会真发短信的记录器。",
-      "recognized": "间插内存替身而不会真发短信的记录器",
+      "recognized": "先插内存替身和不会真发短信的记录器",
       "chars": 17,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 39,
       "caption": "测规则时不必启动网页、联络顾客，试错很快。",
-      "recognized": "测规则时不必启动网页联络顾客试错很快",
+      "recognized": "测规则时不必启动望页联络顾客试错很快",
       "chars": 18,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 40,
       "caption": "再插真正的数据库适配器，重复同一组案例。",
-      "recognized": "在叉真正的数据库适配器重复同一组案例",
+      "recognized": "再插真正的数据库适配器重复同一组案例",
       "chars": 18,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 41,
       "caption": "范例两种存储都算出应付五百六十八元；",
-      "recognized": "办例两种存储都算出应付五百六十八元",
+      "recognized": "返利两种存储都算出应付五百六十八元",
       "chars": 17,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
@@ -348,9 +348,9 @@
     {
       "cue": 43,
       "caption": "重启再查，差别才显出：内存那份没了，数据库里还在。",
-      "recognized": "重启再查差别才显出内存那份没了数据库里还在",
+      "recognized": "重启再查差别才显出内存那份没了数据库里还在这个",
       "chars": 21,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
@@ -380,89 +380,89 @@
     {
       "cue": 47,
       "caption": "每算一次都真的发短信，费用和误通知都成了问题。",
-      "recognized": "每算一次都真的发短信被用和物通知都成了问题",
+      "recognized": "每算一次都真的发短信费用和误通知都成了问题",
       "chars": 21,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 48,
       "caption": "替身可以只记下发给谁、发哪一笔，团队能快速看到规则有没有走错。",
-      "recognized": "替生壳以只记下发给谁巴纳伊比团队能快速看到规则有没有走错",
+      "recognized": "替身可以只记下发给谁发哪一笔团队能快速看到规则有没有走错",
       "chars": 28,
-      "edits": 6,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 49,
       "caption": "这能证明办单人在正确时刻提出通知，不证明短信已经送达。",
-      "recognized": "这能证明办单人在正确时刻提出通知故证明短信已经送达",
+      "recognized": "这能证明办单人在正确时刻提出通知不证明短信已经送达",
       "chars": 25,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 50,
       "caption": "如果替身总会成功，真实仓库却可能拒绝预留，测试就太乐观了。",
-      "recognized": "如果 t 身总会成功真实仓库却可能拒绝预留测试就太乐观了",
+      "recognized": "如果替身总会成功真实仓库却可能拒绝预留测试就太乐观了",
       "chars": 26,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 51,
       "caption": "让两种适配器都接一张缺货的单，再核对返回结果与库存，这样接口的意思才不会各说各话。",
-      "recognized": "让两种适配器 oj 一张缺货的单在核对返回结果与库存这样接口的意思还不会各说各话",
+      "recognized": "让两种适配器都接一张缺货的单再核对返回结果与库存这样接口的意思才不会各说各话",
       "chars": 38,
-      "edits": 4,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 52,
       "caption": "先在练习本上约定动作：一笔单要两袋米和三盒鸡蛋。",
-      "recognized": "先在练习本上约定动作 eb 单要两袋米俄三盒鸡蛋",
+      "recognized": "先在练习本上约定动作一笔单要两袋米和三盒鸡蛋",
       "chars": 22,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 53,
       "caption": "两样都有，就按单号留好；",
-      "recognized": "两样都有就按单号留好",
+      "recognized": "两样都有就按单号留好这后",
       "chars": 10,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 54,
       "caption": "鸡蛋少一盒，米也不能被占住。",
-      "recognized": "鸡蛋少一盒米也不能被占住",
+      "recognized": "鸡蛋少一盒米也不能被蘸住",
       "chars": 12,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 55,
       "caption": "让简化仓库和真实仓库各接一遍这两种单。",
-      "recognized": "让简化仓库和真实仓库各接一变这两种单",
+      "recognized": "让简化仓库和真实仓库各接一遍这两种单",
       "chars": 18,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 56,
       "caption": "简化版本可能一次把清单写进去，真库却要分两次更新，可能只留下半单。",
-      "recognized": "简化版本可能依次把清单写进去真库却要分两次更新可能只留下半单",
+      "recognized": "简化版本可能一次把清单写进去真库却要分两次更新可能只留下半单",
       "chars": 30,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 57,
       "caption": "同一组例子都过了，才有理由相信这两个接头能换用。",
-      "recognized": "同一组例子都过了才有理由相信这两个接头能换用",
+      "recognized": "同一组例子都过了才有理由相信这两个街头能换用",
       "chars": 22,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -476,7 +476,7 @@
     {
       "cue": 59,
       "caption": "同一套计价要在网页、门店、电话代客下单跑，还常换支付和物流，多个接头能省很多重复工作。",
-      "recognized": "同一套计价要灾网页门店电话代客下单跑还常换支付和物流多个街头能省很多重复工作",
+      "recognized": "同一套计价要在网页门店电话代客下单跑还偿换支付和物流多个街头能省很多重复工作",
       "chars": 38,
       "edits": 2,
       "review": false
@@ -484,7 +484,7 @@
     {
       "cue": 60,
       "caption": "反过来，团长电话簿只有新增、修改、查看三件事。",
-      "recognized": "反过来团长电话不只有新增修改查看三件事",
+      "recognized": "反过来团长电话部只有新增修改查看三件事",
       "chars": 19,
       "edits": 1,
       "review": false
@@ -492,17 +492,17 @@
     {
       "cue": 61,
       "caption": "做两套端口和四套转换，改个号码要翻十个文件，未必划算。",
-      "recognized": "做两套端口和四套转换改革号码要翻十个文件未必划算",
+      "recognized": "做两套端口和四套转换改个号码要翻十个文件未必划算",
       "chars": 24,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 62,
       "caption": "请团队展示一个自动检查：核心一旦直接引用网页框架或数据库工具，这次改动能不能被拦住？",
-      "recognized": "请团队展示一个自动检查核心一旦直接用网页框架或数据库工具这次改动能不能被拦住",
+      "recognized": "请团队展示一个自动检查核心一旦直接引用网页框架或数据库工具这次改动能不能被拦住",
       "chars": 39,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -529,5 +529,25 @@
       "edits": 0,
       "review": false
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch02-04-hexagonal-clean",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 65,
+    "flagged_cues": 0,
+    "high_priority_flags": 0,
+    "other_review_flags": 0,
+    "counts": {},
+    "items": []
+  }
 }

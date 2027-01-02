@@ -4,9 +4,9 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 113,
+  "edits": 99,
   "chars": 1136,
-  "raw_character_error_rate": 0.0995,
+  "raw_character_error_rate": 0.0871,
   "high_review_count": 6,
   "cues": [
     {
@@ -20,25 +20,25 @@
     {
       "cue": 2,
       "caption": "关系型数据库像多本有共同编号的账。",
-      "recognized": "关系型数据库像多本有共同编号的账",
+      "recognized": "关系型数据库像多本有共同编号的章如",
       "chars": 16,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 3,
       "caption": "每张表记一类事实，用顾客号、订单号把相关事实接起来。",
-      "recognized": "为张表记一类事实用顾客号订单号把相关事实接起来",
+      "recognized": "每张表记一类事实用顾客号订单号把相关事实接起来",
       "chars": 23,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 4,
       "caption": "查明细主要问快不快；",
-      "recognized": "查明系主要问快不快",
+      "recognized": "查明细主要问快不快",
       "chars": 9,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -60,9 +60,9 @@
     {
       "cue": 7,
       "caption": "事务是给若干改动划一道边界：要么一起记成，要么撤回。",
-      "recognized": "事务室给若干改动画一道边界要么一起继承要么撤回",
+      "recognized": "事物是给若干改动花一到边界要么一起继承要么撤回",
       "chars": 23,
-      "edits": 4,
+      "edits": 5,
       "review": false
     },
     {
@@ -76,15 +76,15 @@
     {
       "cue": 9,
       "caption": "三十万笔订单里找四十二号顾客付过款的最近十笔，没有合适目录，就可能逐张找再排序。",
-      "recognized": "三十万笔订单里找四十二号顾客付过款的最近设 b 没有合适目录就可能主张找再排序",
+      "recognized": "三十万笔订单里找四十二号顾客付过款的最近识别没有合适目录就可能逐张潮在排序",
       "chars": 37,
-      "edits": 3,
+      "edits": 4,
       "review": false
     },
     {
       "cue": 10,
       "caption": "按顾客号、付款状态、下单时间顺序做一份联合目录。",
-      "recognized": "但顾客号付款状态下单时间顺序做一份联合目录",
+      "recognized": "按顾客好付款状态下单时间顺序做一份联合目录",
       "chars": 21,
       "edits": 1,
       "review": false
@@ -108,25 +108,25 @@
     {
       "cue": 13,
       "caption": "原例里，这条查询在 MySQL 从约九十一毫秒降到不到一毫秒；",
-      "recognized": "袁丽丽这条查询在 mysql 从约九十一毫秒降到不到一毫秒",
+      "recognized": "原理里这条查询在 my sq 从约九十一毫秒降了不到一毫秒换",
       "chars": 27,
-      "edits": 3,
+      "edits": 4,
       "review": false
     },
     {
       "cue": 14,
       "caption": "换 PostgreSQL 测，是约四十毫秒降到两毫秒。",
-      "recognized": "半 p o s t g r s 测制约四十毫秒降到两毫秒",
+      "recognized": "hosppress cua 侧是约四十毫秒降到两毫秒",
       "chars": 23,
-      "edits": 5,
-      "review": false
+      "edits": 9,
+      "review": true
     },
     {
       "cue": 15,
       "caption": "不是每条查询都有这样的收益。",
-      "recognized": "不是每条查询都有这样的收益",
+      "recognized": "不是每条查询都有这样的生意",
       "chars": 13,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
@@ -140,79 +140,79 @@
     {
       "cue": 17,
       "caption": "目录占空间，写账时也要维护。",
-      "recognized": "目录占空间写账时也要维护",
+      "recognized": "目录占空间写让时要维护",
       "chars": 12,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 18,
       "caption": "客服看见一百袋，仓库另一个人卖掉十袋并提交。",
-      "recognized": "客服看见一百袋仓库另一个人脉调十袋并提交",
+      "recognized": "客服看见一百袋仓库另一个人卖掉十袋并提交",
       "chars": 20,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 19,
       "caption": "客服这次事务里再查，是一百还是九十？",
-      "recognized": "客服这次是物理再查是 e 败还是九十",
+      "recognized": "客服这次事物里再查是一百还是九十",
       "chars": 16,
-      "edits": 5,
-      "review": true
+      "edits": 1,
+      "review": false
     },
     {
       "cue": 20,
       "caption": "这取决于隔离级别。",
-      "recognized": "这取决于隔离级别",
+      "recognized": "这取决于格里级别",
       "chars": 8,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 21,
       "caption": "可重复读常让普通查询继续看到同一幅快照，客服不至于读半份旧报表、半份新报表。",
-      "recognized": "课重复读常让普通查询继续看到红衣服快照客服不至于读半份就报表半份新报表",
+      "recognized": "可重复读常让普通查询继续看到同一幅快照客服不至于读半份旧报表半份新报表",
       "chars": 35,
-      "edits": 5,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 22,
       "caption": "不要误以为看的是旧图就能拿旧图直接改。",
-      "recognized": "不要误以为看的是就图就能拿就图直接改",
+      "recognized": "不要误以为看的是救徒就能拿救徒直接改",
       "chars": 18,
-      "edits": 2,
-      "review": false
+      "edits": 4,
+      "review": true
     },
     {
       "cue": 23,
       "caption": "在原演示的并发时序里，MySQL 更新以新值九十减一；",
-      "recognized": "在元演示的并发时序里 mysql 更新以新值九十减一",
+      "recognized": "在原眼市的并发时序里 m i s k s i l 更新已新值九十减一",
       "chars": 24,
-      "edits": 1,
-      "review": false
+      "edits": 7,
+      "review": true
     },
     {
       "cue": 24,
       "caption": "PostgreSQL 的可重复读会要求重试。",
-      "recognized": "p o s t g s t a 可重复读会要求重试",
+      "recognized": "post graps kill 的可重复读会要求重试这个",
       "chars": 20,
-      "edits": 5,
+      "edits": 7,
       "review": true
     },
     {
       "cue": 25,
       "caption": "这是特定隔离级别和写法的结果，不是两种库只能这么办。",
-      "recognized": "这是特定隔理级别和写法的结果不是两种裤子能这么办",
+      "recognized": "这是特定隔离级别和写法的结果不是两种库只能这么办",
       "chars": 24,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 26,
       "caption": "应用要知道什么时候必须从头读、重新判断，而不是只把最后一句再发一次。",
-      "recognized": "应用要知道什么时候必须从头读重新判断而不是只把最后依据再发一次",
+      "recognized": "英勇要知道什么时候必须从头读重新判断而不是只把最后一句再发一次",
       "chars": 31,
       "edits": 2,
       "review": false
@@ -220,23 +220,23 @@
     {
       "cue": 27,
       "caption": "还剩五十袋，甲乙同时读到五十，各写回四十九。",
-      "recognized": "排圣武时代甲乙同时独到务时各谢回四十九",
+      "recognized": "还剩五十袋甲乙同时读到五十各写回四十九",
       "chars": 19,
-      "edits": 9,
-      "review": true
+      "edits": 0,
+      "review": false
     },
     {
       "cue": 28,
       "caption": "明明卖出两袋，账却只少一袋。",
-      "recognized": "明明卖出两代账却只少一袋",
+      "recognized": "明明卖出两袋账却只少一袋",
       "chars": 12,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 29,
       "caption": "悲观锁是在读的时候先拿住该条记录的修改权，别人等你办完。",
-      "recognized": "悲观琐事在读的时候先拿住该条记录的修改权别人等你办完",
+      "recognized": "悲关所是在读的时候先拿住该条记录的修改权别人等你办完",
       "chars": 26,
       "edits": 2,
       "review": false
@@ -252,9 +252,9 @@
     {
       "cue": 31,
       "caption": "乐观锁给每条记录带版本，提交时要求版本没变。",
-      "recognized": "乐观所给每条记录带版本递交时要求版本没变",
+      "recognized": "乐观所给每条记录带版本提交时要求版本没变",
       "chars": 20,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -276,10 +276,10 @@
     {
       "cue": 34,
       "caption": "单纯扣库存，数据库可在一条更新里写“仅当库存足够才减”。",
-      "recognized": "单纯 co 库存数据库可在一条更新里捷景当库存足够裁剪",
+      "recognized": "单纯扣库存数据库可在一条更新里写仅当库存足够才钱",
       "chars": 24,
-      "edits": 6,
-      "review": true
+      "edits": 1,
+      "review": false
     },
     {
       "cue": 35,
@@ -300,7 +300,7 @@
     {
       "cue": 37,
       "caption": "还得与订单创建同一事务，并按同一次购买去重；",
-      "recognized": "还得与订单创建同一事物并按同一次购买去虫",
+      "recognized": "还得与订单创建同一事物并按同一次购买去中",
       "chars": 20,
       "edits": 2,
       "review": false
@@ -308,7 +308,7 @@
     {
       "cue": 38,
       "caption": "否则同一个人点两下还是可能各买一份。",
-      "recognized": "否则统一个人点两下还是可能各买一份",
+      "recognized": "否则同一个人点两下还是可能够买一份",
       "chars": 17,
       "edits": 1,
       "review": false
@@ -324,63 +324,63 @@
     {
       "cue": 40,
       "caption": "每个品类都加几十列，很多格永远空着。",
-      "recognized": "每个品类都加急十烈很多格永远空着",
+      "recognized": "每个品类都加几十列很多格永远空",
       "chars": 16,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 41,
       "caption": "可把变化的属性写成一组有名字的键和值，也就是 JSON。",
-      "recognized": "可把变化的属性写成一组有名字的键合值也就是 jason",
+      "recognized": "可把变化的属性写成一组有名字的倩和值也就是 jason 这",
       "chars": 25,
-      "edits": 2,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 42,
       "caption": "正式金额、订单号仍保留明确类型、约束和索引。",
-      "recognized": "正式金额并单号仍保留明确类型约束和索引",
+      "recognized": "正式金额订单号仍保留明确类型约束和索引",
       "chars": 19,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 43,
       "caption": "MySQL 可针对常查的属性设计生成列或合适索引。",
-      "recognized": "myscua 可针对长茶的属性设计增成列或合适索引",
+      "recognized": "买一次 l 可针对长茶的属性设计生成列或合适缩引",
       "chars": 23,
-      "edits": 6,
+      "edits": 7,
       "review": true
     },
     {
       "cue": 44,
       "caption": "PostgreSQL 的 JSONB 也能配通用倒排索引，支持一类包含查询。",
-      "recognized": "p o s t r s jason b 也能配通用到排索引支持一类包含查询",
+      "recognized": "p o s t g r s l u 的 jason b 也能配通用倒排索引支持一类包含查询",
       "chars": 33,
-      "edits": 7,
+      "edits": 4,
       "review": false
     },
     {
       "cue": 45,
       "caption": "别以为塞成一团就什么都查得快。",
-      "recognized": "别以为塞成一团就什么都查得快",
+      "recognized": "别以为塞成一团就什么都差的快",
       "chars": 14,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 46,
       "caption": "拿“品牌等于某牌、容量在某范围”这条真实查询，看计划是否用得上。",
-      "recognized": "拿品牌等于某牌容量在某范围这条真实查询看计划是否用得上",
+      "recognized": "拿品牌等于某牌容量在某范围这条真实查询看计划是否用得少",
       "chars": 27,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 47,
       "caption": "先查慢在哪。",
-      "recognized": "先查慢再拿",
+      "recognized": "仙查曼在哪",
       "chars": 5,
       "edits": 2,
       "review": false
@@ -396,9 +396,9 @@
     {
       "cue": 49,
       "caption": "热门详情查了太多次，才看缓存。",
-      "recognized": "热门详情查了太多次才看换存",
+      "recognized": "热门详情查了太多次才看缓存",
       "chars": 13,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -412,9 +412,9 @@
     {
       "cue": 51,
       "caption": "可刚付款的订单未必已经复制过去，需要立即看见的请求仍要走合适的读路径。",
-      "recognized": "客刚付款的订单位 b 已经复制过去需要立即看见的请求仍要走合适的读路径",
+      "recognized": "可刚付款的订单未必已经复制过去需要立即看见的请求仍要走合适的读路径",
       "chars": 33,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
@@ -428,50 +428,535 @@
     {
       "cue": 53,
       "caption": "按顾客号分，按门店汇总可能需要跨很多片，扩容还要搬数据。",
-      "recognized": "an 顾客号分安门店汇总可能需要跨很多片扩容还要搬数据",
+      "recognized": "按顾客好分按门店汇总可能需要跨很多片扩容还要搬数据",
       "chars": 25,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 54,
       "caption": "团队熟悉 MySQL 或 PostgreSQL，先比较真实负载和维护能力。",
-      "recognized": "团队熟悉 mysql 或 p o s t g s s 先 b 较真实负载额维护能力",
+      "recognized": "团队熟悉 mysql 和 p o s t r e s q l 先比较真实负载和维护能力负载",
       "chars": 32,
-      "edits": 6,
+      "edits": 4,
       "review": false
     },
     {
       "cue": 55,
       "caption": "复杂文档查询、地理扩展可评估后者；",
-      "recognized": "不杂文档查询意力扩展可评估后者",
+      "recognized": "杂文档查询地理扩展可评估后者",
       "chars": 15,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 56,
       "caption": "确需水平扩展再评估 TiDB 等。",
-      "recognized": "却需水平阔展在评估台 db 等",
+      "recognized": "缺虚水平扩展在评估 t i d b 等",
       "chars": 14,
-      "edits": 5,
-      "review": true
+      "edits": 3,
+      "review": false
     },
     {
       "cue": 57,
       "caption": "请把“换一种数据库”换成两个可验问题：最忙那分钟能否不超卖？",
-      "recognized": "请把换一种数据库换成两个可验问题最忙那分钟能否不超卖",
+      "recognized": "请把换一种数据库换成两个可言问题最忙的分钟能否不超卖这",
       "chars": 26,
-      "edits": 0,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 58,
       "caption": "查一人的十笔单到底扫了多少页？",
-      "recognized": "茶一人的事比单到底扫了多少页",
+      "recognized": "茶艺人的湿比丹到底扫了多少页",
       "chars": 14,
-      "edits": 3,
-      "review": false
+      "edits": 5,
+      "review": true
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch04-04-mysql-postgresql",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 58,
+    "flagged_cues": 8,
+    "high_priority_flags": 0,
+    "other_review_flags": 8,
+    "counts": {
+      "technical_term_surface_unconfirmed": 7,
+      "single_decoder_numeric_uncertainty": 1
+    },
+    "items": [
+      {
+        "cue": 13,
+        "at_seconds": 67.568,
+        "caption": "原例里，这条查询在 MySQL 从约九十一毫秒降到不到一毫秒；",
+        "synthesis_text": "原例里，这条查询在 MySQL 从约九十一毫秒降到不到一毫秒；",
+        "paragraph_asr": "袁丽丽这条查询在misq从约九十一毫秒降了不到一毫秒",
+        "final_aac_cue_asr": "原理里这条查询在 my sq 从约九十一毫秒降了不到一毫秒换",
+        "para_token_index_range": [
+          0,
+          26
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              8,
+              13
+            ],
+            "source_character_range": [
+              10,
+              15
+            ],
+            "source_fragment": "MySQL",
+            "left_right_matched_units": [
+              [
+                5,
+                6,
+                7
+              ],
+              [
+                13,
+                14,
+                15
+              ]
+            ],
+            "large_unit_positions": [
+              8,
+              9,
+              10,
+              11,
+              null
+            ],
+            "small_unit_positions": [
+              8,
+              9,
+              10,
+              11,
+              null
+            ],
+            "term": "MySQL",
+            "matched_synthesis_surface": "mysql",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      },
+      {
+        "cue": 14,
+        "at_seconds": 73.948,
+        "caption": "换 PostgreSQL 测，是约四十毫秒降到两毫秒。",
+        "synthesis_text": "换 PostgreSQL 测，是约四十毫秒降到两毫秒。",
+        "paragraph_asr": "换posppressq测是约四十毫秒降到两毫秒",
+        "final_aac_cue_asr": "hosppress cua 侧是约四十毫秒降到两毫秒",
+        "para_token_index_range": [
+          26,
+          44
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              1,
+              11
+            ],
+            "source_character_range": [
+              2,
+              12
+            ],
+            "source_fragment": "PostgreSQL",
+            "left_right_matched_units": [
+              [],
+              [
+                11,
+                12,
+                13
+              ]
+            ],
+            "large_unit_positions": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "small_unit_positions": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              10,
+              11
+            ],
+            "term": "PostgreSQL",
+            "matched_synthesis_surface": "postgresql",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      },
+      {
+        "cue": 23,
+        "at_seconds": 118.77,
+        "caption": "在原演示的并发时序里，MySQL 更新以新值九十减一；",
+        "synthesis_text": "在原演示的并发时序里，MySQL 更新以新值九十减一；",
+        "paragraph_asr": "在圆演示的并发时序里myskill更新以新值九十减一",
+        "final_aac_cue_asr": "在原眼市的并发时序里 m i s k s i l 更新已新值九十减一",
+        "para_token_index_range": [
+          0,
+          24
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              10,
+              15
+            ],
+            "source_character_range": [
+              11,
+              16
+            ],
+            "source_fragment": "MySQL",
+            "left_right_matched_units": [
+              [
+                7,
+                8,
+                9
+              ],
+              [
+                15,
+                16,
+                17
+              ]
+            ],
+            "large_unit_positions": [
+              10,
+              11,
+              12,
+              15,
+              16
+            ],
+            "small_unit_positions": [
+              10,
+              13,
+              14,
+              15,
+              16
+            ],
+            "term": "MySQL",
+            "matched_synthesis_surface": "mysql",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      },
+      {
+        "cue": 24,
+        "at_seconds": 126.02,
+        "caption": "PostgreSQL 的可重复读会要求重试。",
+        "synthesis_text": "PostgreSQL 的可重复读会要求重试。",
+        "paragraph_asr": "postgraabskill的可重复读会要求重试",
+        "final_aac_cue_asr": "post graps kill 的可重复读会要求重试这个",
+        "para_token_index_range": [
+          24,
+          41
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              0,
+              10
+            ],
+            "source_character_range": [
+              0,
+              10
+            ],
+            "source_fragment": "PostgreSQL",
+            "left_right_matched_units": [
+              [],
+              [
+                10,
+                11,
+                12
+              ]
+            ],
+            "large_unit_positions": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              12,
+              13
+            ],
+            "small_unit_positions": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              11,
+              12
+            ],
+            "term": "PostgreSQL",
+            "matched_synthesis_surface": "postgresql",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      },
+      {
+        "cue": 43,
+        "at_seconds": 235.424,
+        "caption": "MySQL 可针对常查的属性设计生成列或合适索引。",
+        "synthesis_text": "MySQL 可针对常查的属性设计生成列或合适索引。",
+        "paragraph_asr": "myezl可针对常查的属性设计生成列或合适索引",
+        "final_aac_cue_asr": "买一次 l 可针对长茶的属性设计生成列或合适缩引",
+        "para_token_index_range": [
+          72,
+          94
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              0,
+              5
+            ],
+            "source_character_range": [
+              0,
+              5
+            ],
+            "source_fragment": "MySQL",
+            "left_right_matched_units": [
+              [],
+              [
+                5,
+                6,
+                7
+              ]
+            ],
+            "large_unit_positions": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "small_unit_positions": [
+              null,
+              0,
+              1,
+              2,
+              3
+            ],
+            "term": "MySQL",
+            "matched_synthesis_surface": "mysql",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      },
+      {
+        "cue": 44,
+        "at_seconds": 241.124,
+        "caption": "PostgreSQL 的 JSONB 也能配通用倒排索引，支持一类包含查询。",
+        "synthesis_text": "PostgreSQL 的 JSONB 也能配通用倒排索引，支持一类包含查询。",
+        "paragraph_asr": "postgrexlo的jjssonenb也能配通用倒排索引持一类包含查询",
+        "final_aac_cue_asr": "p o s t g r s l u 的 jason b 也能配通用倒排索引支持一类包含查询",
+        "para_token_index_range": [
+          0,
+          31
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              0,
+              10
+            ],
+            "source_character_range": [
+              0,
+              10
+            ],
+            "source_fragment": "PostgreSQL",
+            "left_right_matched_units": [
+              [],
+              [
+                10,
+                11,
+                12
+              ]
+            ],
+            "large_unit_positions": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "small_unit_positions": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              null,
+              6,
+              7,
+              8
+            ],
+            "term": "PostgreSQL",
+            "matched_synthesis_surface": "postgresql",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      },
+      {
+        "cue": 54,
+        "at_seconds": 297.116,
+        "caption": "团队熟悉 MySQL 或 PostgreSQL，先比较真实负载和维护能力。",
+        "synthesis_text": "团队熟悉 MySQL 或 PostgreSQL，先比较真实负载和维护能力。",
+        "paragraph_asr": "团队熟悉misql或posesql相比较真实复杂和维护能力",
+        "final_aac_cue_asr": "团队熟悉 mysql 和 p o s t r e s q l 先比较真实负载和维护能力负载",
+        "para_token_index_range": [
+          0,
+          28
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              10,
+              20
+            ],
+            "source_character_range": [
+              13,
+              23
+            ],
+            "source_fragment": "PostgreSQL",
+            "left_right_matched_units": [
+              [
+                7,
+                8,
+                9
+              ],
+              [
+                21,
+                22
+              ]
+            ],
+            "large_unit_positions": [
+              10,
+              11,
+              12,
+              null,
+              null,
+              null,
+              13,
+              14,
+              15,
+              16
+            ],
+            "small_unit_positions": [
+              10,
+              11,
+              12,
+              13,
+              null,
+              14,
+              15,
+              16,
+              17,
+              18
+            ],
+            "term": "PostgreSQL",
+            "matched_synthesis_surface": "postgresql",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      },
+      {
+        "cue": 58,
+        "at_seconds": 318.496,
+        "caption": "查一人的十笔单到底扫了多少页？",
+        "synthesis_text": "查一人的十笔单到底扫了多少页？",
+        "paragraph_asr": "查一人的识笔单到底扫了多少页",
+        "final_aac_cue_asr": "茶艺人的湿比丹到底扫了多少页",
+        "para_token_index_range": [
+          83,
+          97
+        ],
+        "flags": [
+          {
+            "kind": "single_decoder_numeric_uncertainty",
+            "priority": "review",
+            "source_unit_range": [
+              4,
+              5
+            ],
+            "source_character_range": [
+              4,
+              5
+            ],
+            "source_fragment": "十",
+            "left_right_matched_units": [
+              [
+                2,
+                3
+              ],
+              [
+                5,
+                6,
+                7
+              ]
+            ],
+            "large_unit_positions": [
+              4
+            ],
+            "small_unit_positions": [
+              4
+            ],
+            "measure": "笔",
+            "canonical_quantity": "#10"
+          }
+        ]
+      }
+    ]
+  }
 }

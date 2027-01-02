@@ -4,9 +4,9 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 60,
+  "edits": 36,
   "chars": 1130,
-  "raw_character_error_rate": 0.0531,
+  "raw_character_error_rate": 0.0319,
   "high_review_count": 1,
   "cues": [
     {
@@ -20,7 +20,7 @@
     {
       "cue": 2,
       "caption": "产品问同城满多少包邮，开发打开一个页面就能指给你看，改门槛也不过改一个数字。",
-      "recognized": "产品问同城满多少包邮开发打开一个页面就能指给你看该门槛也不过改一个数字",
+      "recognized": "产品问同城满多少包邮开发打开一个页面就能只给你看改门槛也不过改一个数字",
       "chars": 35,
       "edits": 1,
       "review": false
@@ -28,17 +28,17 @@
     {
       "cue": 3,
       "caption": "若第一天就把两条判断拆成五个对象，看懂一笔十块运费要翻五个文件，可能比原来更贵。",
-      "recognized": "若第一天就把两条判断拆成五个对象看懂一比十块运费要翻五个文件可能比原来更贵",
+      "recognized": "若第一天就把两条判断拆成五个对象看懂一笔十块运费要翻五个文件可能比原来更贵",
       "chars": 37,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 4,
       "caption": "收银员问刚好到门槛怎么算，最好沿一条例子就能查清。",
-      "recognized": "收银员问刚好到门槛怎么算最后沿一条例子就能查清",
+      "recognized": "收银员问刚好到门槛怎么算最好沿一条例子就能查清",
       "chars": 23,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -68,9 +68,9 @@
     {
       "cue": 8,
       "caption": "后来有经济快递、次日达、冷链、大件、海外、到店自提，还叠会员和偏远地区规则。",
-      "recognized": "后来有经济快递次日达愣链大件海外斗电自提还叠会员和偏远地区规则",
+      "recognized": "后来有经济快递次日达冷链大件海外到店自提还叠会员和偏远地区规则",
       "chars": 31,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
@@ -84,26 +84,26 @@
     {
       "cue": 10,
       "caption": "按公斤向上取整的算法写了四遍，却有两种版本。",
-      "recognized": "半公巾向上取整的算法写了四遍却有两种版本",
+      "recognized": "按公斤向上取整的算法写了四遍却有两种版本",
       "chars": 20,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 11,
       "caption": "刚好到包邮门槛时，冷链跟其他渠道用了不同的判断。",
-      "recognized": "刚好到包由门槛时更练根其他渠道用了不同的判断",
+      "recognized": "刚好到包邮门槛时冷链跟其他渠道用了不同的判断",
       "chars": 22,
-      "edits": 4,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 12,
       "caption": "物流组改重量，会员组改包邮，两人互相覆盖。",
-      "recognized": "物流阻盖重量为元组改包邮两人互相覆盖",
+      "recognized": "物流组改重量会员组改包邮两人互相覆盖",
       "chars": 18,
-      "edits": 4,
-      "review": true
+      "edits": 0,
+      "review": false
     },
     {
       "cue": 13,
@@ -124,9 +124,9 @@
     {
       "cue": 15,
       "caption": "怎么证明没误伤顾客？",
-      "recognized": "怎么证明没误伤顾客",
+      "recognized": "怎么证明没误伤顾客这",
       "chars": 9,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -140,15 +140,15 @@
     {
       "cue": 17,
       "caption": "每种配送至少挑一个正常订单，再挑边界的两边。",
-      "recognized": "每种配送至少挑一个正常订单再挑边借得两边",
+      "recognized": "每种配送至少挑一个正常订单再挑边界的两边",
       "chars": 20,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 18,
       "caption": "比如刚好九十九元、差一分、多一分；",
-      "recognized": "例如刚好九十九元差一分多一分",
+      "recognized": "比如刚好九十九元差一分多一分哎",
       "chars": 14,
       "edits": 1,
       "review": false
@@ -156,9 +156,9 @@
     {
       "cue": 19,
       "caption": "冷链刚好二百九十九元却仍收费，也先记原样。",
-      "recognized": "等链刚好二百九十九元确认收费也先寄原样",
+      "recognized": "冷链刚好二百九十九元却仍收费也先计原样",
       "chars": 19,
-      "edits": 4,
+      "edits": 1,
       "review": false
     },
     {
@@ -172,9 +172,9 @@
     {
       "cue": 21,
       "caption": "它证明老行为有没有变，不证明老行为一定合理。",
-      "recognized": "怕证明老行为有没有变不证明老行为一定合理",
+      "recognized": "他证明老行为有没有变不证明老行为一定合理在",
       "chars": 20,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
@@ -188,25 +188,25 @@
     {
       "cue": 23,
       "caption": "第一步，把真正相同的重量取整提成一个函数。",
-      "recognized": "第一步把真正相同的重量去正提成一个函数",
+      "recognized": "第一步把真正相同的重量取整提成一个函数",
       "chars": 19,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 24,
       "caption": "先别把本来不同的两种结果硬合并。",
-      "recognized": "先别把本来不同的两种结果硬合并",
+      "recognized": "先别把本来不同的两种结果应合并",
       "chars": 15,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 25,
       "caption": "用刚才的试单全部重算，出现差额立即定位。",
-      "recognized": "用刚才的是单全部重算出现差额立即定位",
+      "recognized": "用刚才的试单全部重算出现差额立即定位",
       "chars": 18,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -220,17 +220,17 @@
     {
       "cue": 27,
       "caption": "若到这里已经清楚、改起来不痛，就可以停。",
-      "recognized": "若到这里已经清楚改起来不痛就可以停",
+      "recognized": "说到这里已经清楚嗯",
       "chars": 17,
-      "edits": 0,
-      "review": false
+      "edits": 10,
+      "review": true
     },
     {
       "cue": 28,
       "caption": "确实还常加渠道，再抽出“给这张单算运费”的共同约定，各种算法自己实现，入口用名称查到规则。",
-      "recognized": "确实还厂家渠道再抽出给这张单算运费的共同约定各种算法自己实现入口用名称查道规则",
+      "recognized": "确实还常加渠道再抽出给这张单算运费的共同约定各种算法自己实现入口用名称查到规则",
       "chars": 39,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
@@ -244,15 +244,15 @@
     {
       "cue": 30,
       "caption": "最后才单独谈冷链边界。",
-      "recognized": "最后才单独谈冷链边界",
+      "recognized": "最后才单独谈冷链边界是",
       "chars": 10,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 31,
       "caption": "先给产品确认，留一条新的期望结果再改判断，账单变化就能明确追到这个决定。",
-      "recognized": "先给产品确认留一条心的期望结果再改判断账单变化就能明确追到这个决定",
+      "recognized": "先给产品确认有一条新的期望结果再改判断账单变化就能明确追到这个决定",
       "chars": 33,
       "edits": 1,
       "review": false
@@ -260,9 +260,9 @@
     {
       "cue": 32,
       "caption": "如果各家都用重量乘单价，只是每公斤费用有区别，一张费用表就够了。",
-      "recognized": "如果各家都用重量承单价只是每公斤费用有区别一张费用表就够了",
+      "recognized": "如果各家都用重量承担价只是每公斤费用有区别一张费用表就够了",
       "chars": 29,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
@@ -276,7 +276,7 @@
     {
       "cue": 34,
       "caption": "冷链要算冰袋、大件要看体积，处理步骤真不同，换成策略才值。",
-      "recognized": "冷链要算冰袋大件要看体积处理步骤真不同换成策略材值",
+      "recognized": "冷链要算冰袋大件要看体积处理步骤真不同换成策略才知",
       "chars": 25,
       "edits": 1,
       "review": false
@@ -284,17 +284,17 @@
     {
       "cue": 35,
       "caption": "种类固定又简单时，枚举或几个清楚的小函数就够用。",
-      "recognized": "种类固定又简单时每举或几个清楚的叫函数就够用",
+      "recognized": "手雷固定又简单时每举或几个清楚的小函数就够用",
       "chars": 22,
-      "edits": 2,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 36,
       "caption": "若运营必须在后台频繁配置复杂组合，可以评估规则引擎。",
-      "recognized": "若运营必须在后还频繁配置复杂组合可以评估规则引擎",
+      "recognized": "若运营必须在后台频繁配置复杂组合可以评估规则引擎",
       "chars": 24,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -308,15 +308,15 @@
     {
       "cue": 38,
       "caption": "原例里有一张寄往南京的冷链单，两公斤，货款正好二百九十九元，旧程序仍收三十五元运费。",
-      "recognized": "袁丽丽有一张寄往南京的冷链单两公斤货款正好二百九十九元就成旭仍收三十五元运费",
+      "recognized": "原理里有一张寄往南京的冷链单两公斤货款正好二百九十九元旧程序仍收三十五元运费",
       "chars": 38,
-      "edits": 6,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 39,
       "caption": "先在测试里记下这三十五元，是为了发现整理代码时有没有改价，不是在说这笔钱就该收。",
-      "recognized": "先在测试里记下这三十五元是为了发现整理代码时有没有改价不是再说这笔钱就该收",
+      "recognized": "现在测试里记下这三十五元是为了发现整理代码时有没有改价不是在说这笔钱就该收",
       "chars": 37,
       "edits": 1,
       "review": false
@@ -324,17 +324,17 @@
     {
       "cue": 40,
       "caption": "运营若决定下月开始免收，让新规则有生效日期。",
-      "recognized": "运营若决定下月开始免售让新规则有生效日期",
+      "recognized": "运营若决定下月开始免收让新规则有生效日期",
       "chars": 20,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 41,
       "caption": "上月的售后补退另有决定，不能让程序今天重新算一次就把旧账改掉。",
-      "recognized": "上月的售后补退另由决定不能让程序今天重新算一次就把旧账改掉",
+      "recognized": "上月的售后补退另有决定不能让程序今天重新算一次就把旧账改掉",
       "chars": 29,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -348,17 +348,17 @@
     {
       "cue": 43,
       "caption": "如果运营批准新规，生效前这单仍收三十五元，生效后才是零。",
-      "recognized": "如果运营批准新轨生效前这单仍收三十五元生效后才是零",
+      "recognized": "如果运营批准新规生效前这单仍收三十五元生效后才是零",
       "chars": 25,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 44,
       "caption": "两张报价一起验，才知道切换日期对不对。",
-      "recognized": "两张报价一起验才知道切换日期对不对",
+      "recognized": "两张报价一起研才知道切换日期对不对",
       "chars": 17,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -372,50 +372,129 @@
     {
       "cue": 46,
       "caption": "好的结构可以单测“夜间、两公斤、刚好到门槛”这一单，再检查其他渠道报价仍与原来一致。",
-      "recognized": "好的结构可以单侧夜间两公斤刚好到门槛这一单在检查其他渠道报价仍与原来一致",
+      "recognized": "好的结构可以单测夜间两公斤刚好到门槛这一单再检查其他渠道报价仍与原来一致",
       "chars": 36,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 47,
       "caption": "让研发演示加一条规则要改哪几处，让财务核对边界上的金额。",
-      "recognized": "让研发演示加一条规额要改哪几处让财务和对边借上的金额",
+      "recognized": "让研发演示加一条规则要改哪几处让财务核对边界上的金额",
       "chars": 26,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 48,
       "caption": "类的数量和代码行数，证明不了报价改对了。",
-      "recognized": "lid 数量和代码行数证明不了报价改对了",
+      "recognized": "类的数量和代码行数证明不了报价改对了",
       "chars": 18,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 49,
       "caption": "给你一道题：明天只把普通快递每公斤加一元，还是增加一类要看温度和时限的配送？",
-      "recognized": "给你一道题明天只把普通快递每公斤加一元还是增加一类要看温度和实现的配送",
+      "recognized": "给你一道题明天只把普通快递每公斤加意愿还是增加一类要看温度和时间的配送",
       "chars": 35,
-      "edits": 2,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 50,
       "caption": "前者改资料，后者可能要新算法。",
-      "recognized": "前者改资料 o 者可能要新算法",
+      "recognized": "前者改资料后者可能要新算法",
       "chars": 13,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 51,
       "caption": "先辨别变化性质，再谈选哪种模式。",
-      "recognized": "先辨别变化性质再谈选哪种模式",
+      "recognized": "先辨别变化性质再探选哪一种模式",
       "chars": 14,
-      "edits": 0,
+      "edits": 2,
       "review": false
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch03-04-when-to-use-patterns",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 51,
+    "flagged_cues": 1,
+    "high_priority_flags": 0,
+    "other_review_flags": 1,
+    "counts": {
+      "shared_contiguous_deletion": 1
+    },
+    "items": [
+      {
+        "cue": 27,
+        "at_seconds": 152.007,
+        "caption": "若到这里已经清楚、改起来不痛，就可以停。",
+        "synthesis_text": "若到这里已经清楚、改起来不痛，就可以停。",
+        "paragraph_asr": "若到这里已经清楚嗯",
+        "final_aac_cue_asr": "说到这里已经清楚嗯",
+        "para_token_index_range": [
+          81,
+          90
+        ],
+        "flags": [
+          {
+            "kind": "shared_contiguous_deletion",
+            "priority": "review",
+            "source_unit_range": [
+              8,
+              16
+            ],
+            "source_character_range": [
+              9,
+              18
+            ],
+            "source_fragment": "改起来不痛，就可以",
+            "left_right_matched_units": [
+              [
+                5,
+                6,
+                7
+              ],
+              []
+            ],
+            "large_unit_positions": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "small_unit_positions": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "han_count": 8
+          }
+        ]
+      }
+    ]
+  }
 }

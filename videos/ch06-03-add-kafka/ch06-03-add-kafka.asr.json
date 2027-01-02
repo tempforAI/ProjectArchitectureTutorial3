@@ -4,25 +4,25 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 80,
+  "edits": 52,
   "chars": 1282,
-  "raw_character_error_rate": 0.0624,
-  "high_review_count": 4,
+  "raw_character_error_rate": 0.0406,
+  "high_review_count": 2,
   "cues": [
     {
       "cue": 1,
       "caption": "第三年，每天有一百万人来逛。",
-      "recognized": "第三年每天有一百万人来逛",
+      "recognized": "第三年每天由一百万人来逛",
       "chars": 12,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 2,
       "caption": "晚上九点，邻居已经看见支付扣款，回订单页却还是待支付。",
-      "recognized": "晚上九点邻居已经看见支付扣款回订单页却还是待支付",
+      "recognized": "晚上九点邻居已经看见支付扣款回订单页却还是在支付",
       "chars": 24,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -36,7 +36,7 @@
     {
       "cue": 4,
       "caption": "沿一笔交易往回走。",
-      "recognized": "点一笔交易往回走",
+      "recognized": "言一笔交易往回走",
       "chars": 8,
       "edits": 1,
       "review": false
@@ -44,9 +44,9 @@
     {
       "cue": 5,
       "caption": "店里收到付款通知，不光记账，还加积分、发短信、让配送公司接单，最后才给支付平台回话。",
-      "recognized": "便利收到付款通知不光记账还加积分发短信让配送公司接单最后才给支付平台回话",
+      "recognized": "店里收到付款通知不光记账才还加积分发短信让配送公司接单最后才给支付平台回话",
       "chars": 36,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -68,7 +68,7 @@
     {
       "cue": 8,
       "caption": "有次物流接口停了半小时，这条确认链也跟着停。",
-      "recognized": "六次物流接口停了半小时这条确认链也跟着停",
+      "recognized": "有次物流接口停了半小时这条确认链也跟着停停",
       "chars": 20,
       "edits": 1,
       "review": false
@@ -76,39 +76,39 @@
     {
       "cue": 9,
       "caption": "钱没有退回顾客手里，是店里负责确认的人一直在等隔壁接电话。",
-      "recognized": "钱没有退回顾客手里是店里负责确认的仁意一直在等隔壁接电话",
+      "recognized": "钱没有退回顾客手里是店里负责确认的人一直在等隔壁接电话",
       "chars": 27,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 10,
       "caption": "让客服坐到桌边，问一句：如果只能先办一件，顾客现在最需要知道什么？",
-      "recognized": "让客服坐到桌边问依据如果只能先办意见顾客现在最需要知道什么",
+      "recognized": "让客服坐到桌边问一句如果只能先办一件顾客现在最需要知道什么",
       "chars": 29,
-      "edits": 4,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 11,
       "caption": "是这笔钱认下来了，不是司机已经出发。",
-      "recognized": "是这笔钱认下来了不是司机已经处罚",
+      "recognized": "是这笔钱认下来了不是司机已经出发",
       "chars": 16,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 12,
       "caption": "先验交易号、金额和通知真伪，只允许同一笔钱把待支付改成已支付一次。",
-      "recognized": "先验交易号金额和通知真伪只允许同一笔钱把贷支付改成已支付依次",
+      "recognized": "先验交易号金额和通知真伪只允许同一笔钱把待支付改成已支付一次",
       "chars": 30,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 13,
       "caption": "积分可以晚一会儿，短信也可以稍后到。",
-      "recognized": "积分可以晚一会儿短信也可以稍后道",
+      "recognized": "积分可以晚一会儿短信也可以稍后等",
       "chars": 16,
       "edits": 1,
       "review": false
@@ -116,7 +116,7 @@
     {
       "cue": 14,
       "caption": "配送当然重要，但要另外告诉买家已接单还是待安排，别把已支付说成已送出。",
-      "recognized": "配送当然重要但要另外告诉买家已接单还是待安排也把已支付说成已送出",
+      "recognized": "配送当然重要但要另外告诉买家已接单还是个安排别把已支付说成已送出",
       "chars": 32,
       "edits": 1,
       "review": false
@@ -124,17 +124,17 @@
     {
       "cue": 15,
       "caption": "热销榜在原例里顺手加分，因为操作很短；",
-      "recognized": "热销榜在园力里顺手加分因为操作很短",
+      "recognized": "任小榜在园里里顺手加分因为操作很短",
       "chars": 17,
-      "edits": 2,
-      "review": false
+      "edits": 4,
+      "review": true
     },
     {
       "cue": 16,
       "caption": "快不是可以漏的理由。",
-      "recognized": "快不是可以漏得利由",
+      "recognized": "快不是可以漏的理由",
       "chars": 9,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -156,34 +156,34 @@
     {
       "cue": 19,
       "caption": "让程序在后台另找人打呢？",
-      "recognized": "让程序在后还令找人打呢",
+      "recognized": "让程序在后台另找人打呢这",
       "chars": 11,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 20,
       "caption": "重启时没打完的活若只记在内存里，关机就忘了。",
-      "recognized": "重启时没打完的活弱只记在内存里关机就忘了",
+      "recognized": "重启时没打完的活若只记在内存里关机就忘了",
       "chars": 20,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 21,
       "caption": "任务少时，数据库一张待办表加定时领取就能起步。",
-      "recognized": "任务少时数据库一张袋办表加定时里取就能起步",
+      "recognized": "任务少时数据库一张代办表加定时领取就能起步",
       "chars": 21,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 22,
       "caption": "专门的队列也合适，适合一个岗位接一份活。",
-      "recognized": "专门到对烈野合适适合一个岗位接一份活",
+      "recognized": "专门的队列也合适适合一个岗位接一份活",
       "chars": 18,
-      "edits": 4,
-      "review": true
+      "edits": 0,
+      "review": false
     },
     {
       "cue": 23,
@@ -196,23 +196,23 @@
     {
       "cue": 24,
       "caption": "选能保留一串事件供不同人独立翻看的 Kafka，不是因为只有它能发消息。",
-      "recognized": "却能保留一串事件供不同人独立翻看的 kafka 不是因为只有他能发消息",
+      "recognized": "路血能保留一串事件供不同人独立翻看的 kafka 不是因为只有他能发消息",
       "chars": 33,
-      "edits": 2,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 25,
       "caption": "记下事件，不是命令配送马上完成，而是公布某笔订单已经支付这个事实。",
-      "recognized": "记下事件不是命令配送马上完成而是公布某笔订单已经支付这个事实",
+      "recognized": "机械事件不是命令配送马上完成而是公布某笔订单已经支付这个事实",
       "chars": 30,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 26,
       "caption": "给它一个不会随重试变化的编号。",
-      "recognized": "给他一个不会随从式变化的编号",
+      "recognized": "给他一个不会随冲式变化的编号",
       "chars": 14,
       "edits": 3,
       "review": false
@@ -228,31 +228,31 @@
     {
       "cue": 28,
       "caption": "原例演示了往消息系统发；",
-      "recognized": "原理演示了网消息系统法",
+      "recognized": "原理演示了往消息系统发",
       "chars": 11,
-      "edits": 3,
-      "review": true
+      "edits": 1,
+      "review": false
     },
     {
       "cue": 29,
       "caption": "要把空档封住，可以把付款和待发表记在同一次数据库事务里。",
-      "recognized": "要把空档封主可以把付款核袋发表记哎同一次数据库是物理",
+      "recognized": "要把空档封住可以把付款和单发表记在同一次数据库事物里",
       "chars": 26,
-      "edits": 7,
-      "review": true
+      "edits": 2,
+      "review": false
     },
     {
       "cue": 30,
       "caption": "另一个小程序把待发表送进事件日志，成功后标记。",
-      "recognized": "另一个小程序把待发表送进事件日志成功后标记",
+      "recognized": "另一个小程序把代发表送进事件日志成功后标记",
       "chars": 21,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 31,
       "caption": "要是确认丢了，下次会再送，宁可重复，不让一笔付款悄悄消失。",
-      "recognized": "要是确认丢了下次会再送宁刻重复不让一笔付款悄悄消失",
+      "recognized": "要是确认丢了下次会再送宁可重复不让一笔付款悄悄消失这",
       "chars": 25,
       "edits": 1,
       "review": false
@@ -276,9 +276,9 @@
     {
       "cue": 34,
       "caption": "同一个岗位多人分工，才分摊这份工作。",
-      "recognized": "同一个岗位多人分工财富摊这份工作",
+      "recognized": "同一个岗位多人分工才分摊这份工作",
       "chars": 16,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -292,33 +292,33 @@
     {
       "cue": 36,
       "caption": "用不可重复的凭据，把记作已处理和加分放在同一笔账里。",
-      "recognized": "用布客重复的凭据把记座以处理和加分放在同一笔账里",
+      "recognized": "用不可重复的凭据把记座已处理和加分放在同一笔账里",
       "chars": 24,
-      "edits": 4,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 37,
       "caption": "发货跨了公司，店里的数据库管不到对方。",
-      "recognized": "发货快了公司店里的数据库管不到对方",
+      "recognized": "发货跨了公司店里的数据库管不到对方",
       "chars": 17,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 38,
       "caption": "发货请求号要固定，重试带同一个号；",
-      "recognized": "发货请求号要固定重试带同一个号",
+      "recognized": "发货请求号要固定重试的同一个号",
       "chars": 15,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 39,
       "caption": "拿不到答复，先向物流查有没有接单。",
-      "recognized": "拿不到答复兼向物流查有没有接单",
+      "recognized": "拿不到答复先向物流查有没有接单",
       "chars": 15,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -332,15 +332,15 @@
     {
       "cue": 41,
       "caption": "同一单分两次发货，不是同一次发货；",
-      "recognized": "同意单分两次发货不是同一次发货",
+      "recognized": "同一单分两次发货不是同一次发货",
       "chars": 15,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 42,
       "caption": "凭据必须对应你真正想避免重复的那件事。",
-      "recognized": "凭据必须对嗯你真正想避免重复的那件事",
+      "recognized": "凭据必须对应你真正想避免重复的那件事还",
       "chars": 18,
       "edits": 1,
       "review": false
@@ -356,17 +356,17 @@
     {
       "cue": 44,
       "caption": "原例把一个主题分成三段，组内可以分头读；",
-      "recognized": "袁力把一个主题分成三段组内可以分投毒",
+      "recognized": "原理把一个主题分成三段组内可以分头读",
       "chars": 18,
-      "edits": 4,
-      "review": true
+      "edits": 1,
+      "review": false
     },
     {
       "cue": 45,
       "caption": "同一订单用稳定的分配依据，别凭流量临时打乱先后。",
-      "recognized": "同一订单用稳定的分配依据别凭流量临时打乱先后",
+      "recognized": "同意订单又稳定的分配依据别凭流量临时大乱先后",
       "chars": 22,
-      "edits": 0,
+      "edits": 3,
       "review": false
     },
     {
@@ -388,39 +388,39 @@
     {
       "cue": 48,
       "caption": "原例演示短间隔重试；",
-      "recognized": "原厉演示短间隔重试",
+      "recognized": "原力掩饰短间隔重试这个",
+      "chars": 9,
+      "edits": 5,
+      "review": true
+    },
+    {
+      "cue": 49,
+      "caption": "真店要给重试定上限。",
+      "recognized": "真店要给重事定上限",
       "chars": 9,
       "edits": 1,
       "review": false
     },
     {
-      "cue": 49,
-      "caption": "真店要给重试定上限。",
-      "recognized": "针店要给重试定上线",
-      "chars": 9,
-      "edits": 2,
-      "review": false
-    },
-    {
       "cue": 50,
       "caption": "超限后进入单独的失败名单，通知负责人，保留原事件号，修好后才能准确补发。",
-      "recognized": "超限后进入单独的失败名单通知负责人报留原事件好修好后才能准确补发",
+      "recognized": "超限后进入单独的失败名单通知负责人保留原事件号修好后才能准确补发",
       "chars": 32,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 51,
       "caption": "监控不能只统计积了多少条，还要看最老的一条等多久、消息保留多久。",
-      "recognized": "监控不能直筒计机了多少条还要看最老的一条等多久消息保留多久",
+      "recognized": "监控不能只统计接了多少条还要看最老的一条等多久消息保留多久",
       "chars": 29,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 52,
       "caption": "下午承诺两小时送达，积压量再小，也别让最早那单无人接。",
-      "recognized": "下午乘诺两小时送达鸡压量再小也别让最早那单无人接",
+      "recognized": "下午承诺两小时送达积压量再小也别让最早那当无人街",
       "chars": 24,
       "edits": 2,
       "review": false
@@ -444,41 +444,41 @@
     {
       "cue": 55,
       "caption": "原来的受控示例连做十笔回调，平均八百多毫秒；",
-      "recognized": "原来的受控是历联做十笔回调平均八百多毫秒",
+      "recognized": "原来的受控势力连做十笔回调平均八百多毫秒",
       "chars": 20,
-      "edits": 3,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 56,
       "caption": "调慢物流，所有人都要跟着等。",
-      "recognized": "调慢物流所有人都要跟着等",
+      "recognized": "小漫物流所有人都要跟着等",
       "chars": 12,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 57,
       "caption": "改为异步后，回调这一步约十毫秒。",
-      "recognized": "该唯翼步后回调这一步约十毫秒",
+      "recognized": "改为异步后回调这一步约十毫秒",
       "chars": 14,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 58,
       "caption": "物流坏了还能回话，证明主流程隔开了，不是说菜也在十毫秒内送到了。",
-      "recognized": "物流坏了还能回话证明主流程隔开了不是说菜也在十毫秒内送到了",
+      "recognized": "物流坏了还能回话证明主流成隔开了不是说菜也在十毫秒内送到了",
       "chars": 29,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 59,
       "caption": "关掉物流、连送两次同一回调，再开物流。",
-      "recognized": "关掉物流连送两次同一回调再开物流",
+      "recognized": "关掉物流连送两次同意回调再开物流",
       "chars": 16,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -492,26 +492,46 @@
     {
       "cue": 61,
       "caption": "新方案多了消息服务、积压告警和查重复的工夫。",
-      "recognized": "新方案多了消息服务积压告警核查重复的功夫",
+      "recognized": "新方案多了消息服务积压告警和查重复的功夫",
       "chars": 20,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 62,
       "caption": "若每天才几百单，待办表能办好就别急着换；",
-      "recognized": "若每天才几百单待办表能办好就别急着换",
+      "recognized": "若每天才几百单那办表能办好就别急着换",
       "chars": 18,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 63,
       "caption": "若配送一慢，付款确认就快超过承诺的时间，就该拆开，不用等顾客真的来投诉。",
-      "recognized": "若配送已满付款确认就快超过承诺的时间就该拆开不用等顾客真的来投诉",
+      "recognized": "若配送已慢付款确认就快超过承诺的时间就该拆开不用等顾客真的来投诉",
       "chars": 32,
-      "edits": 2,
+      "edits": 1,
       "review": false
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch06-03-add-kafka",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 63,
+    "flagged_cues": 0,
+    "high_priority_flags": 0,
+    "other_review_flags": 0,
+    "counts": {},
+    "items": []
+  }
 }
