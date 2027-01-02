@@ -4,10 +4,10 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 87,
+  "edits": 42,
   "chars": 1310,
-  "raw_character_error_rate": 0.0664,
-  "high_review_count": 1,
+  "raw_character_error_rate": 0.0321,
+  "high_review_count": 0,
   "cues": [
     {
       "cue": 1,
@@ -36,25 +36,25 @@
     {
       "cue": 4,
       "caption": "第一条叫单一职责。",
-      "recognized": "第一条较单一职责",
+      "recognized": "第一条叫单一职责",
       "chars": 8,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 5,
       "caption": "分开不是为了整齐，而是因为这三个变化来自不同的人，发生在不同时间。",
-      "recognized": "分开不是为了正齐而是因为这三个变化来自不同的人发生在不同时间",
+      "recognized": "分开不是为了整齐而是因为这三个变化来自不同的人发生在不同时间",
       "chars": 30,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 6,
       "caption": "把同一张试单交给三个环节。",
-      "recognized": "八同一张是单交给三个环节",
+      "recognized": "把同一张试单交给三个环节",
       "chars": 12,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -68,9 +68,9 @@
     {
       "cue": 8,
       "caption": "运营只换颜色，金额绝不能变。",
-      "recognized": "运营只换颜色金额绝不能变",
+      "recognized": "运影只换颜色金额绝不能变",
       "chars": 12,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -84,25 +84,25 @@
     {
       "cue": 10,
       "caption": "每个月都有新积分活动，过去每次都钻进一个大判断里加分支。",
-      "recognized": "每个月都有新积分活动过去每次都钻进一个大判段里加分支",
+      "recognized": "每个月都有新积分活动过去每次都钻进一个大判断里加分支",
       "chars": 26,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 11,
       "caption": "下月多送一倍分，改错了连上月退货积分也跟着变。",
-      "recognized": "下月多送一倍分盖错了连上月退我积分也跟着变",
+      "recognized": "下月多送一倍分改错了连上月退货积分也跟着变",
       "chars": 21,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 12,
       "caption": "第二条叫开闭。",
-      "recognized": "第二条较开闭",
+      "recognized": "第二条叫开闭",
       "chars": 6,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -124,25 +124,25 @@
     {
       "cue": 15,
       "caption": "好比买台新电器插进插座，不必每次拆墙。",
-      "recognized": "保比买台新电器插进插座不必每次拆墙",
+      "recognized": "好比买台新电器插进插座不必每次拆墙",
       "chars": 17,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 16,
       "caption": "但先问规则是互斥、叠加，还是只取最大。",
-      "recognized": "但先问龟则是互斥爷家还是只取最大",
+      "recognized": "担先问规则是互斥叠加还是直取最大",
       "chars": 16,
-      "edits": 3,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 17,
       "caption": "拿原例的二百五十八元试一遍：首单加一百分，生日再翻倍，一共七百一十六分。",
-      "recognized": "拿原历的二百五十八元试一遍受单价一百分生日再翻倍一共七百一十六分",
+      "recognized": "拿原力的二百五十八元试一遍首单加一百分生日在翻倍一共七百一十六分",
       "chars": 32,
-      "edits": 3,
+      "edits": 2,
       "review": false
     },
     {
@@ -164,33 +164,33 @@
     {
       "cue": 20,
       "caption": "仅有一项常年不变的活动，就别为假想未来预留十个插座。",
-      "recognized": "仅有一项常年不变的活动就别为假想味来预留十个插座",
+      "recognized": "仅有一项常年不变的活动就别为假想未来预留十个插座",
       "chars": 24,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 21,
       "caption": "第三条叫里氏替换，名字不用死记。",
-      "recognized": "第三条叫李氏替换名字不用死记",
+      "recognized": "第三条叫理事替换名字不用死记",
       "chars": 14,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 22,
       "caption": "只要某个接头承诺能办退款，售后换一个实现，也不该突然碰到“我不会退”。",
-      "recognized": "只要某个街头承诺能办退款售后换一个实限也不该突然碰到我不会退",
+      "recognized": "只要某个街头承诺能半退款售后换一个实限也不该突然碰到我不会退",
       "chars": 30,
-      "edits": 2,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 23,
       "caption": "线上支付能走原渠道退款，货到付款的现金却在配送员手里。",
-      "recognized": "线上支付能走圆渠道退款货到付款的现金却在配送员手里",
+      "recognized": "线上支付能走原渠道退款货到付款的现金却在配送员手里",
       "chars": 25,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -204,23 +204,23 @@
     {
       "cue": 25,
       "caption": "把收款和原路退款分成真实能力。",
-      "recognized": "把收款和原路备款分成真实能力",
+      "recognized": "把收款和原路退款分成真实能力",
       "chars": 14,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 26,
       "caption": "售后只接能履约的退款选项，现金另走核实流程。",
-      "recognized": "售后只接能履约的退款选项现金令走核时流程",
+      "recognized": "售后只接能履约的退款选项现金另走核实流程",
       "chars": 20,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 27,
       "caption": "不是给没实现的按钮套个“暂不支持”就算守约。",
-      "recognized": "不是给没实现的按钮套 g 暂不支持就算首月",
+      "recognized": "不是给没时间的按钮套个赞不支持就算守约",
       "chars": 19,
       "edits": 3,
       "review": false
@@ -236,25 +236,25 @@
     {
       "cue": 29,
       "caption": "物流总接头要求下运单、查轨迹、测冷链温度，还得会报关。",
-      "recognized": "物流总接头要求下运单茶柜计测冷链温度还得汇报关",
+      "recognized": "物流总监头要求下运单查轨迹测冷链温度还得回报关",
       "chars": 23,
-      "edits": 4,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 30,
       "caption": "本地骑手只会其中几样，被逼着把其余格子瞎填。",
-      "recognized": "本地骑手只会其中几样被逼着把其余格子瞎填",
+      "recognized": "稳定骑手只为其中几腰被逼着把其余格子瞎填",
       "chars": 20,
-      "edits": 0,
+      "edits": 4,
       "review": false
     },
     {
       "cue": 31,
       "caption": "冷藏箱没有温度探头，却因为要凑齐字段总返回零。",
-      "recognized": "邓藏香梅有温度探头却因为要凑其字段总返回零",
+      "recognized": "冷藏香没有温度探头却因为要凑齐字段总返会零",
       "chars": 21,
-      "edits": 4,
+      "edits": 2,
       "review": false
     },
     {
@@ -276,7 +276,7 @@
     {
       "cue": 34,
       "caption": "按使用者的需要拆接头。",
-      "recognized": "办使用者的需要拆接头",
+      "recognized": "按使用者的需要拆街头",
       "chars": 10,
       "edits": 1,
       "review": false
@@ -284,9 +284,9 @@
     {
       "cue": 35,
       "caption": "普通发货只要求能下单查件；",
-      "recognized": "不通发货只要求能下单查件",
+      "recognized": "普通发货只要求能下单查件",
       "chars": 12,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -308,33 +308,33 @@
     {
       "cue": 38,
       "caption": "别反过来要求每人事事都会。",
-      "recognized": "别反过来要求每人试试都会",
+      "recognized": "别反过来要求每人事事都会",
       "chars": 12,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 39,
       "caption": "第五条叫依赖倒置。",
-      "recognized": "第五调教依赖倒置",
+      "recognized": "第五条叫依赖倒置",
       "chars": 8,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 40,
       "caption": "财务写定价规则时只说明“取到哪天哪两种币的汇率”，不要直接塞进某家银行专用程序的用法。",
-      "recognized": "财务写定价规则实指说明取到哪天拿两种币的汇率不要直接塞进某家隐行专用程序的用法",
+      "recognized": "财务写定价规则时只说明取到哪天哪两种币的汇率不要直接塞进某家银行专用程序的用法",
       "chars": 39,
-      "edits": 4,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 41,
       "caption": "定价层自己定约定，外部数据服务来满足它。",
-      "recognized": "定价曾自己定约定外部数据服务来满足它",
+      "recognized": "定价层自己定约定外部数据服务来满足它",
       "chars": 18,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -356,9 +356,9 @@
     {
       "cue": 44,
       "caption": "上线前再核实：币种给错了、汇率过期了、银行没应答，各该怎么办？",
-      "recognized": "上线前再核实币种给错了汇率过期了银行没应答各该怎么办",
+      "recognized": "上线前在核实币种给错了汇率过期了银行没应答各该怎么办",
       "chars": 26,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -372,10 +372,10 @@
     {
       "cue": 46,
       "caption": "五条英文名称的首字母合起来是 SOLID。",
-      "recognized": "五条英文名称的首字母合起来是撒了",
+      "recognized": "五条英文名称的首字母合起来是 s l o i d",
       "chars": 19,
-      "edits": 5,
-      "review": true
+      "edits": 2,
+      "review": false
     },
     {
       "cue": 47,
@@ -388,15 +388,15 @@
     {
       "cue": 48,
       "caption": "让同事暂时把冷链承运商换成普通骑手。",
-      "recognized": "让同事暂时阿冷恋成运商换成普通骑手",
+      "recognized": "让同事暂时把冷链承运商换成普通骑手",
       "chars": 17,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 49,
       "caption": "若生鲜单仍被接受，问题在承诺和能力，不是再加一条日志能解决。",
-      "recognized": "若生鲜单仍被接受问题再成诺和能力不是再加一条日只能解决",
+      "recognized": "若生鲜丹仍被接受问题在沉默和能力不是再加一条日志能解决",
       "chars": 27,
       "edits": 3,
       "review": false
@@ -404,9 +404,9 @@
     {
       "cue": 50,
       "caption": "框架能帮你把实现传进来、把过滤环节接成链，却不会替你理解什么叫真正退款。",
-      "recognized": "框架能帮你把实现传进来大过滤环节阶成链却不会替你理解什么较真正退款",
+      "recognized": "框架能帮你把实线传进来把过滤环节接成链却不会替你理解什么叫真正退款",
       "chars": 33,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
@@ -420,23 +420,23 @@
     {
       "cue": 52,
       "caption": "一次性表格脚本不必拆五层；",
-      "recognized": "一次性表格角本不必拆物层",
+      "recognized": "一次性表格脚本不必拆五层",
       "chars": 12,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 53,
       "caption": "长期交易规则反复变、单项测试困难，才值得较真。",
-      "recognized": "长期交易规则反复变单向测试困难才值的较真",
+      "recognized": "长期交易规则反复变单向测试困难才值得较真",
       "chars": 20,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 54,
       "caption": "拿“财务改税不动排版、不能报温度的人不接冷链”两条写进验收，比背缩写更有用。",
-      "recognized": "拿财务改税不动排版不能报温度的人不接冷链两条写经验收比被缩写更有用",
+      "recognized": "拿财务改税不动排版不能报温度的人不接冷链两条写近验收比被缩写更有用",
       "chars": 33,
       "edits": 2,
       "review": false
@@ -460,7 +460,7 @@
     {
       "cue": 57,
       "caption": "乙渠道也说成功，其实只收到了申请。",
-      "recognized": "一渠道也说成功其实只收到了申请",
+      "recognized": "以渠道也说成功其实只收到了申请",
       "chars": 15,
       "edits": 1,
       "review": false
@@ -468,25 +468,25 @@
     {
       "cue": 58,
       "caption": "如果客服按钮只留一个“已退”，换了渠道，顾客便可能白等。",
-      "recognized": "如果客服按钮只留一个已退换乐渠道顾客便可能白等",
+      "recognized": "如果客服按钮只留一个已退换了渠道顾客便可能白等",
       "chars": 23,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 59,
       "caption": "把受理和到账分成两种状态，用原退款号核实最终回执。",
-      "recognized": "把受理和到账分成两种状态用原退款号和时最终回执",
+      "recognized": "把受理和到账分成两种状态用原退款号核实最终回执",
       "chars": 23,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 60,
       "caption": "两个实现可以快慢不同，但不能用同一句话悄悄许下不同的承诺。",
-      "recognized": "两个实现可以快慢不同但不能用同一句话敲敲取下不同的承诺",
+      "recognized": "两个实现可以快慢不同但不能用同一句话悄悄许下不同的承诺这",
       "chars": 27,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
@@ -500,7 +500,7 @@
     {
       "cue": 62,
       "caption": "产品说要增加周末积分，先请运营写清怎样和现有活动叠加。",
-      "recognized": "产品说要增加周末积分先请运营写清怎样和现 o 活动叠加",
+      "recognized": "产品说要增加周末积分先请运营写情怎样和现有活动叠加",
       "chars": 25,
       "edits": 1,
       "review": false
@@ -508,42 +508,117 @@
     {
       "cue": 63,
       "caption": "再让开发指出，旧流程里哪些试单应该照样通过。",
-      "recognized": "在让开发指出旧流程里哪些是单应该照样通过",
+      "recognized": "再让开发指出旧流程里哪些是单应该照样通过",
       "chars": 20,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 64,
       "caption": "问业务同事“换一个支付方式，哪些售后承诺保持不变”。",
-      "recognized": "问业务同事换一个支付方式那些售后承诺保持不变",
+      "recognized": "问业务同事换一个支付方式哪些售后承诺保持不变",
       "chars": 22,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 65,
       "caption": "若现金不能原路退，这不是小概率异常，而是根本没有那项能力。",
-      "recognized": "若现金不能原路退这不是小概率异常而是根本没有纳项能力",
+      "recognized": "若现金不能原路退这不是小概率异常而是根本没有内向能力",
       "chars": 26,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 66,
       "caption": "最后用一组不联网的金额试算和一组隔离的真实渠道验收分别证明，你们测到了算法，也测到了交接。",
-      "recognized": "最后用一组不联网的金额试算和一组隔离的镇拾取道验收分别证明你们测到了算法也测到了交接",
+      "recognized": "最后用一组不联网的金额试算和一组隔离的真实渠道验收分别证明你们测到了算法也测到了交接",
       "chars": 42,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 67,
       "caption": "只通过其中一组不能代替另一组。",
-      "recognized": "至通过其中一组部能代替令一组",
+      "recognized": "只通过其中一组不能代替另一组",
       "chars": 14,
-      "edits": 3,
+      "edits": 0,
       "review": false
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch03-02-solid",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 67,
+    "flagged_cues": 1,
+    "high_priority_flags": 0,
+    "other_review_flags": 1,
+    "counts": {
+      "technical_term_surface_unconfirmed": 1
+    },
+    "items": [
+      {
+        "cue": 46,
+        "at_seconds": 219.472,
+        "caption": "五条英文名称的首字母合起来是 SOLID。",
+        "synthesis_text": "五条英文名称的首字母合起来是 SOLID。",
+        "paragraph_asr": "五条英文名称的首字母合起来是soloid",
+        "final_aac_cue_asr": "五条英文名称的首字母合起来是 s l o i d",
+        "para_token_index_range": [
+          0,
+          20
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              14,
+              19
+            ],
+            "source_character_range": [
+              15,
+              20
+            ],
+            "source_fragment": "SOLID",
+            "left_right_matched_units": [
+              [
+                11,
+                12,
+                13
+              ],
+              []
+            ],
+            "large_unit_positions": [
+              14,
+              15,
+              16,
+              18,
+              19
+            ],
+            "small_unit_positions": [
+              14,
+              15,
+              16,
+              17,
+              18
+            ],
+            "term": "SOLID",
+            "matched_synthesis_surface": "solid",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      }
+    ]
+  }
 }

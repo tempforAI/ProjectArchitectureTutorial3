@@ -4,10 +4,10 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 139,
+  "edits": 108,
   "chars": 2023,
-  "raw_character_error_rate": 0.0687,
-  "high_review_count": 3,
+  "raw_character_error_rate": 0.0534,
+  "high_review_count": 4,
   "cues": [
     {
       "cue": 1,
@@ -28,25 +28,25 @@
     {
       "cue": 3,
       "caption": "饭馆不会为每盘炒菜跑一趟仓库。",
-      "recognized": "半馆不会为美盘炒菜跑一趟仓库",
+      "recognized": "饭馆不会为每盘炒菜跑一趟仓库",
       "chars": 14,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 4,
       "caption": "它把葱花先切好，放在灶边；",
-      "recognized": "他把葱花先切好放在灶边",
+      "recognized": "他把从花弦切好放在灶边",
       "chars": 11,
-      "edits": 1,
-      "review": false
+      "edits": 3,
+      "review": true
     },
     {
       "cue": 5,
       "caption": "用完才补。",
-      "recognized": "用完彩补",
+      "recognized": "用完才补",
       "chars": 4,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -60,9 +60,9 @@
     {
       "cue": 7,
       "caption": "这份可以再做出来的副本，就叫缓存。",
-      "recognized": "这份可以在做出来的副本就叫换存",
+      "recognized": "这份可以再做出来的副本就叫缓存",
       "chars": 15,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -76,9 +76,9 @@
     {
       "cue": 9,
       "caption": "哪怕缓存被清空，正式账也必须准确。",
-      "recognized": "那怕缓存被清空正是账也必须准确",
+      "recognized": "哪怕缓存被清空正是账也必须准确",
       "chars": 15,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -100,65 +100,65 @@
     {
       "cue": 12,
       "caption": "数据库可以做复杂的事，比如一起查草莓的配货单和付款单，筛出欠款的门店。",
-      "recognized": "数据库可以做复杂的事比如一起查草莓的配货单和付款单筛出欠款的门店",
+      "recognized": "数据库可以做复杂的事比如一起查草莓的配货单和付款单杀出欠款的门店",
       "chars": 32,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 13,
       "caption": "Redis 干的是更简单的活。",
-      "recognized": "redis 干的是更简单的活",
+      "recognized": "r e d s 干的是更简单的活",
       "chars": 13,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 14,
       "caption": "给草莓详情取个固定名字，拿这名字就能找到整份结果。",
-      "recognized": "给草莓详请取个固定名字拿着名字就能找到整份结果",
+      "recognized": "给草莓详情取个固定名字拿着名字就能找到整份结果",
       "chars": 23,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 15,
       "caption": "名字是键，放进去的内容是值，就像用柜号开储物柜。",
-      "recognized": "名字事件放进去的内容是值就像用柜号开储物柜",
+      "recognized": "名字是剑放进去的内容是值就像用柜号开储物柜",
       "chars": 21,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 16,
       "caption": "常用数据放在内存里，不必临时去磁盘找。",
-      "recognized": "常用数据放在内存里不必临时去词盘找",
+      "recognized": "常用数据放在内存里不必临时去磁盘找",
       "chars": 17,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 17,
       "caption": "许多连接能共用一组办事窗口。",
-      "recognized": "聚多连接能共用一组办事窗口",
+      "recognized": "许多连接能共用一组办事窗口",
       "chars": 13,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 18,
       "caption": "常见命令依次处理，一个加一操作不会只加到一半又让别人插进来。",
-      "recognized": "常见命令依次处理一个加一操作不会只夹到一半又让别人插进来",
+      "recognized": "常见命令依次处理一个加一操作不会只加到一半又让别人插进来",
       "chars": 28,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 19,
       "caption": "但要过网络，命令也有代价。",
-      "recognized": "但要过网络命令也有代价",
+      "recognized": "但要过网络命令也有代下",
       "chars": 11,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -172,9 +172,9 @@
     {
       "cue": 21,
       "caption": "别拿宣传页的速度算预算。",
-      "recognized": "别拿宣传页的速度算预算",
+      "recognized": "别拿宣传业的速度算预算",
       "chars": 11,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -188,39 +188,39 @@
     {
       "cue": 23,
       "caption": "详情页总是整份显示，可以把名称、图片、规格打成一包。",
-      "recognized": "详情页总是整份显示可以把名称图片规格打成一保",
+      "recognized": "详情页总是整份显示可以把名称图片规格打成一包",
       "chars": 22,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 24,
       "caption": "字符串本来也能装这一包。",
-      "recognized": "字符串本来也能装这一包",
+      "recognized": "字符串本来也能装这包",
       "chars": 11,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 25,
       "caption": "积分不一样。",
-      "recognized": "积分不一样",
+      "recognized": "积分不一样而",
       "chars": 5,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 26,
       "caption": "两人同时看见一百分，各加十分，再各写回一百一十，就少算了一次。",
-      "recognized": "两人同时看见一百分各加十分在各写回一百一时就少算了一次",
+      "recognized": "两人同时看见一百分各加十分再各写回一百一时就少算了一次",
       "chars": 27,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 27,
       "caption": "把积分放进单独一格，直接让 Redis 把那一格加十。",
-      "recognized": "把积分放进单独一格直接让 redis 把那一格加十",
+      "recognized": "把积分放进单独一格直接让 r e d is 把那一格加十",
       "chars": 23,
       "edits": 0,
       "review": false
@@ -228,33 +228,33 @@
     {
       "cue": 28,
       "caption": "把一份信息拆成几个字段分别取，这种存法叫哈希。",
-      "recognized": "把一份信息拆成几个字段分别去这种存法叫哈希",
+      "recognized": "把一份信息拆成几个字段分别取这种存法叫哈希",
       "chars": 21,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 29,
       "caption": "列表像一列取货单，头尾都能放；",
-      "recognized": "列表项一列取货单头尾都能放",
+      "recognized": "列表像一列取货单陶伟都能放今",
       "chars": 13,
-      "edits": 1,
-      "review": false
+      "edits": 3,
+      "review": true
     },
     {
       "cue": 30,
       "caption": "集合像已领券名单，名字写两次也只算一人。",
-      "recognized": "集合项以领券名单名字写两次也只算伊人",
+      "recognized": "集合项以领券名单名字写两次也只算一人",
       "chars": 18,
-      "edits": 3,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 31,
       "caption": "有序集合则给每人带一个分数，分数一变就能找出榜首，不用每次把全店重新排序。",
-      "recognized": "又续集菏则给每人带一个分数分数一遍就能找出榜首不用每次把全店重新排序",
+      "recognized": "有序集合则给每人带一个分数分数一遍就能找出榜首不用每次把全店重新排序",
       "chars": 34,
-      "edits": 4,
+      "edits": 1,
       "review": false
     },
     {
@@ -268,17 +268,17 @@
     {
       "cue": 33,
       "caption": "找附近门店则按地理位置查。",
-      "recognized": "找附近门店则暗地里为之查",
+      "recognized": "找附近门店则按地理位置查",
       "chars": 12,
-      "edits": 4,
-      "review": true
+      "edits": 0,
+      "review": false
     },
     {
       "cue": 34,
       "caption": "如果只想估算访客人数，能接受很小的误差，还可以做近似计数。",
-      "recognized": "如果只想估算访客人数能接受很小的误差还可以做近似技数",
+      "recognized": "如果只想估算访客人数能接受很小的误差还可以做金四季数",
       "chars": 26,
-      "edits": 1,
+      "edits": 3,
       "review": false
     },
     {
@@ -292,9 +292,9 @@
     {
       "cue": 36,
       "caption": "先说清是取整份、改一个数，还是要找排名，容器才选得对。",
-      "recognized": "先说清是取整份盖一个数还是要找排名容器才选的对",
+      "recognized": "先说清是取整份改一个数还是要找排名容器才选择对",
       "chars": 23,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -308,9 +308,9 @@
     {
       "cue": 38,
       "caption": "程序先拿商品号问缓存，发现柜子是空的。",
-      "recognized": "程序先拿商品号问换存发现柜子是空的",
+      "recognized": "程序先拿商品号问缓存发现柜子是空的",
       "chars": 17,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -324,73 +324,73 @@
     {
       "cue": 40,
       "caption": "接下来查正式账的是应用，不是缓存。",
-      "recognized": "接下来查证试账的是应用不是缓存",
+      "recognized": "接下来查正式账的是应用不是缓存",
       "chars": 15,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 41,
       "caption": "于是查正式商品账，得到十元。",
-      "recognized": "于是查证式商品账得到十元",
+      "recognized": "于是查正式商品账得到十元",
       "chars": 12,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 42,
       "caption": "把十元放回缓存，同时贴一个到期时间。",
-      "recognized": "把十元放回换存同时贴一个到期十件",
+      "recognized": "把十元放回缓存同时贴一个到期时间",
       "chars": 16,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 43,
       "caption": "第二位就不必再翻账，这次叫命中。",
-      "recognized": "第二位就不必再翻掌这次叫命中",
-      "chars": 14,
-      "edits": 1,
-      "review": false
-    },
-    {
-      "cue": 44,
-      "caption": "这叫旁路缓存，意思是程序自己管这次该走哪条路。",
-      "recognized": "这叫旁路换存意思是程旭自己管这次该走哪条路",
-      "chars": 21,
-      "edits": 2,
-      "review": false
-    },
-    {
-      "cue": 45,
-      "caption": "它不是把数据库永久搬家。",
-      "recognized": "他不是把数据库永久搬家",
-      "chars": 11,
-      "edits": 1,
-      "review": false
-    },
-    {
-      "cue": 46,
-      "caption": "如果每位客人查的都是不同订单，而且刚读就改，柜子装再多，也省不了几趟。",
-      "recognized": "如果每位客人查的都是不同订单而且刚独就改柜子装再多也省不了几趟",
-      "chars": 31,
-      "edits": 1,
-      "review": false
-    },
-    {
-      "cue": 47,
-      "caption": "查得慢也可能因为账本没有目录。",
-      "recognized": "查得慢也可能因为账本没有目录",
+      "recognized": "第二位就不必再翻账这次叫命中",
       "chars": 14,
       "edits": 0,
       "review": false
     },
     {
+      "cue": 44,
+      "caption": "这叫旁路缓存，意思是程序自己管这次该走哪条路。",
+      "recognized": "这叫旁路缓存意思是程序自己管这次该走哪条路",
+      "chars": 21,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 45,
+      "caption": "它不是把数据库永久搬家。",
+      "recognized": "他不是把数据库永久搬家如",
+      "chars": 11,
+      "edits": 2,
+      "review": false
+    },
+    {
+      "cue": 46,
+      "caption": "如果每位客人查的都是不同订单，而且刚读就改，柜子装再多，也省不了几趟。",
+      "recognized": "如果每位客人查的都是不同订单而且刚读就改柜子装再多也省不了几趟",
+      "chars": 31,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 47,
+      "caption": "查得慢也可能因为账本没有目录。",
+      "recognized": "查的慢儿也可能因为账本没有目录",
+      "chars": 14,
+      "edits": 2,
+      "review": false
+    },
+    {
       "cue": 48,
       "caption": "先补索引、别查不用的列，再决定值不值得加机器。",
-      "recognized": "先不索引别查不用的列再决定值不值的加机器",
+      "recognized": "先补索引别查不用的脸再决定值不值得加机器",
       "chars": 20,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -404,7 +404,7 @@
     {
       "cue": 50,
       "caption": "若两个人都写一遍缓存，先改的那份可能最后才到。",
-      "recognized": "若两个人都写一遍换存先改的那份可能最后才到",
+      "recognized": "若两个人都写一边缓存先改的那份可能最后才到",
       "chars": 21,
       "edits": 1,
       "review": false
@@ -412,57 +412,57 @@
     {
       "cue": 51,
       "caption": "正式账明明已经十二元，柜子却被较早的十元盖回去。",
-      "recognized": "正是赵明明已经十二元柜子却被较早的十元盖回去",
+      "recognized": "正式账明明已经十二元柜子却被较早的十元盖回去",
       "chars": 22,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 52,
       "caption": "因此常用做法是先改账，再删副本。",
-      "recognized": "因此常用做法是先改正再删副本",
+      "recognized": "因此常用做法是先改账再删副本",
       "chars": 14,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 53,
       "caption": "为什么不先删？",
-      "recognized": "为什么不先删",
+      "recognized": "为什么不先山",
       "chars": 6,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 54,
       "caption": "删完到改账中间正有人读，柜子是空的，他就从旧账抄十元填回去了。",
-      "recognized": "山完道改账中间正有人读柜子是空的他就从旧账超十元填回去了",
+      "recognized": "说完到改正中间正有人读柜子是空的他就从旧账这超市元填回去了",
       "chars": 28,
-      "edits": 3,
+      "edits": 5,
       "review": false
     },
     {
       "cue": 55,
       "caption": "先写正式账再删缓存，也不是万无一失。",
-      "recognized": "先写正事帐在山还存也不是万无意失",
+      "recognized": "先写正式账再删缓存也不是万无一失",
       "chars": 16,
-      "edits": 6,
-      "review": true
+      "edits": 0,
+      "review": false
     },
     {
       "cue": 56,
       "caption": "删除失败要补做；",
-      "recognized": "删除失败要不做",
+      "recognized": "删除失败要补做",
       "chars": 7,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 57,
       "caption": "一个较早开始的慢查询，也可能把旧结果写回来。",
-      "recognized": "一个较早开始的慢查询也可能把旧结果写回来",
+      "recognized": "一个较早开始的漫查询也可能把旧结果醒回来",
       "chars": 20,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
@@ -476,9 +476,9 @@
     {
       "cue": 59,
       "caption": "写账入口多时，还可以订阅数据库的变更记录，集中清理。",
-      "recognized": "写账入口多时还可以订阅数据库的变更记录集中清理",
+      "recognized": "险章入口多时还可以订阅数据库的变更记录集中清理",
       "chars": 23,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
@@ -492,49 +492,49 @@
     {
       "cue": 61,
       "caption": "价格变了，该按哪次报价成交，要先和业务约好。",
-      "recognized": "价格变了该按哪次报价成交要先和业务约好",
+      "recognized": "价格变冷该按哪次报价成交要先和业务约好",
       "chars": 19,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 62,
       "caption": "有人点了一条旧链接，商品号早不存在。",
-      "recognized": "有人点了一条就链接商品号早不存在",
+      "recognized": "有人点了一条旧链接商品号早不存在",
       "chars": 16,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 63,
       "caption": "每次翻账都白跑，可以把“没查到”短暂记下来。",
-      "recognized": "每次翻账都白跑可以把梅茶道短暂记下来",
+      "recognized": "每次翻账都白跑可以把没查到短暂记下来",
       "chars": 18,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 64,
       "caption": "商品号范围大时，可先用省空间的名单排除肯定没有的号；",
-      "recognized": "商品 hall 范围大时可先用省空间的名单排除肯定没有的号",
+      "recognized": "商品号范围大时可先用省空间的名单排除肯定没有的号",
       "chars": 24,
-      "edits": 4,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 65,
       "caption": "说可能有，仍要查账确认。",
-      "recognized": "说可能有仍要查账确认",
+      "recognized": "说可能有荣耀查账确认",
       "chars": 10,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 66,
       "caption": "同一箱热门草莓刚到期，一百个人一起发现柜子空了，一百次查账都在做相同的事。",
-      "recognized": "同一箱热门草莓刚到期 e 拜个人一起发现柜子空了 e 拜次查账都在做相同的事",
+      "recognized": "同一箱热门草莓刚到齐一百个人一起发现柜子空了一百次查账都在做相同的事",
       "chars": 34,
-      "edits": 4,
+      "edits": 1,
       "review": false
     },
     {
@@ -548,9 +548,9 @@
     {
       "cue": 68,
       "caption": "拿到加锁资格后，先再查一次缓存。",
-      "recognized": "拿到加锁资格后先再查依次换存",
+      "recognized": "拿到枷锁资格后先再查一次缓存",
       "chars": 14,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -572,7 +572,7 @@
     {
       "cue": 71,
       "caption": "首页若准许看旧价，也可先给旧副本，只派一人去更新。",
-      "recognized": "首页若准许看救价也可先给旧副本指派一人去更新",
+      "recognized": "首夜若准许看旧家也可先给旧副本只派一人去更新",
       "chars": 22,
       "edits": 2,
       "review": false
@@ -580,9 +580,9 @@
     {
       "cue": 72,
       "caption": "读取不用等待，但这时读到的仍可能是旧值。",
-      "recognized": "读取不用等待但这时读到的仍可能是就值",
+      "recognized": "读取不用等待但这是读到的仍可能是旧职",
       "chars": 18,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
@@ -612,23 +612,23 @@
     {
       "cue": 76,
       "caption": "只放数据库承受得起的请求过去，非关键榜单先用旧版。",
-      "recognized": "只放数据库承受得起的请求过去悲观键榜单先用旧版",
+      "recognized": "只放数据库承受得起的请求过去非关键榜单先用旧办",
       "chars": 23,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 77,
       "caption": "到期是答应顾客最多保留多久，淘汰是地方不够要先扔谁，两件事别混。",
-      "recognized": "到期是答应顾客最多保留多久淘汰式地方不够要先扔水亮见事别混",
+      "recognized": "到期是答应顾客最多保留多久淘汰是地方不够要先扔谁两件事别混",
       "chars": 29,
-      "edits": 4,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 78,
       "caption": "纯缓存通常可以先扔很久没人取的，或最少被取的。",
-      "recognized": "纯缓存通常可以先扔很久没人取的我最少被取的",
+      "recognized": "存缓存通常可以先扔很久没人取的或最少被取的",
       "chars": 21,
       "edits": 1,
       "review": false
@@ -652,7 +652,7 @@
     {
       "cue": 81,
       "caption": "快照像拍照片，拍完以后做的事不在照片上。",
-      "recognized": "快照相拍照片拍完以后做的是不在照片上",
+      "recognized": "拍照相拍照片拍完以后做的事不在照片上",
       "chars": 18,
       "edits": 2,
       "review": false
@@ -660,17 +660,17 @@
     {
       "cue": 82,
       "caption": "追加日志则把写操作依次记下。",
-      "recognized": "追加日志则把血操作依次记下",
+      "recognized": "追加日志则把血操作依次即下",
       "chars": 13,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 83,
       "caption": "日志多久落盘决定可能丢多少。",
-      "recognized": "日志多久落盘决定可能丢多少",
+      "recognized": "日制多久落盘决定可能丢多少",
       "chars": 13,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -684,23 +684,23 @@
     {
       "cue": 85,
       "caption": "一台能装下，只担心停机，可以有副本，由哨兵监测故障、协调切换。",
-      "recognized": "一台能装下至担心停机可以有副本有少兵监测故障协调切换",
+      "recognized": "一台能装下纸单先停机可以有副本由少兵监测故障协调切换",
       "chars": 26,
-      "edits": 3,
+      "edits": 4,
       "review": false
     },
     {
       "cue": 86,
       "caption": "异步复制仍有窗口。",
-      "recognized": "异步复制仍有窗口",
+      "recognized": "义不复耻仍有窗口",
       "chars": 8,
-      "edits": 0,
-      "review": false
+      "edits": 3,
+      "review": true
     },
     {
       "cue": 87,
       "caption": "一台装不下，才考虑把不同的键分给不同机器。",
-      "recognized": "一台装不下才考虑把不同的建分给不同机器",
+      "recognized": "一台装不下才考虑把不同的件分给不同机器",
       "chars": 19,
       "edits": 1,
       "review": false
@@ -716,15 +716,15 @@
     {
       "cue": 89,
       "caption": "剩十箱草莓，两台机器各自先看还有货再扣一箱，这两步之间会有人插队。",
-      "recognized": "盛时香草莓两台机器各自先看还有货在扣一箱这两不之间会有人插队",
+      "recognized": "盛时香草莓两台机器各自先看还有货再扣一箱这两步之间会有人插队",
       "chars": 30,
-      "edits": 5,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 90,
       "caption": "用一个很短的脚本把检查与预扣放在一起。",
-      "recognized": "用一个很短的脚本把检查与域扣放在一起",
+      "recognized": "用一个很短的脚本把检查与预扣放在一起其",
       "chars": 18,
       "edits": 1,
       "review": false
@@ -740,7 +740,7 @@
     {
       "cue": 92,
       "caption": "客人付了款却没成单，必须能凭同一单号恢复或退款。",
-      "recognized": "客人付了款却没承担必须能凭同 e 单号恢复或退款",
+      "recognized": "客人付了款却没承担必须能凭同意单号恢复或退款",
       "chars": 22,
       "edits": 3,
       "review": false
@@ -756,7 +756,7 @@
     {
       "cue": 94,
       "caption": "每分钟只能发一条取货短信，可以记下发了几次，让计数到期清掉。",
-      "recognized": "每分钟只能发一条取货短信可以记下发了几次让技术到期清掉",
+      "recognized": "每分钟只能发一条取货短信可以记下发了几次让记术到期清掉",
       "chars": 27,
       "edits": 2,
       "review": false
@@ -772,63 +772,63 @@
     {
       "cue": 96,
       "caption": "这把锁像一张有期限的领用单，记录主人是谁，何时到期；",
-      "recognized": "这把锁向一张有期限的领用单记录主人是谁何时到期",
+      "recognized": "这把锁像一张有期限的领用单记录主人是谁何时到期",
       "chars": 23,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 97,
       "caption": "归还之前核对主人。",
-      "recognized": "归还之前核对助人",
+      "recognized": "归还之前核对主人",
       "chars": 8,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 98,
       "caption": "只有锁仍属于自己，才有权释放。",
-      "recognized": "只有所仍属于自己才有权释放",
+      "recognized": "只有锁仍属于自己才有权释放",
       "chars": 13,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 99,
       "caption": "若原主人办得太慢，钥匙已经过期，它却还在办事。",
-      "recognized": "若原主人办的太慢要是已经过期他却还在办事",
-      "chars": 20,
-      "edits": 4,
-      "review": false
-    },
-    {
-      "cue": 100,
-      "caption": "收款去重必须依靠正式账约束，不能只靠锁。",
-      "recognized": "收款去重必须依靠正式账约束不能只靠锁",
-      "chars": 18,
-      "edits": 0,
-      "review": false
-    },
-    {
-      "cue": 101,
-      "caption": "把这些快操作当门卫，而不是财务。",
-      "recognized": "把这些块操作当门卫而不是财务",
-      "chars": 14,
-      "edits": 1,
-      "review": false
-    },
-    {
-      "cue": 102,
-      "caption": "门卫今天放了谁，账房最后记上谁，应当可以对照。",
-      "recognized": "门卫今天放了水账房最后系上水应当可以对照",
+      "recognized": "若原主任办的太慢钥匙已经过期他却还在办事",
       "chars": 20,
       "edits": 3,
       "review": false
     },
     {
+      "cue": 100,
+      "caption": "收款去重必须依靠正式账约束，不能只靠锁。",
+      "recognized": "收款去众必须依靠正式账约束不能只靠锁",
+      "chars": 18,
+      "edits": 1,
+      "review": false
+    },
+    {
+      "cue": 101,
+      "caption": "把这些快操作当门卫，而不是财务。",
+      "recognized": "把这些快操作当门卫而不是财务",
+      "chars": 14,
+      "edits": 0,
+      "review": false
+    },
+    {
+      "cue": 102,
+      "caption": "门卫今天放了谁，账房最后记上谁，应当可以对照。",
+      "recognized": "门卫今天放了谁账房最后记上谁应当可以对账",
+      "chars": 20,
+      "edits": 1,
+      "review": false
+    },
+    {
       "cue": 103,
       "caption": "如果小程序只有一个实例，本地缓存就够用，少养一套服务。",
-      "recognized": "如果小程序只有一个实力本地缓存就够用少养一套服务",
+      "recognized": "如果小程序只有一个失例本地缓存就够用少养一套服务",
       "chars": 24,
       "edits": 1,
       "review": false
@@ -844,31 +844,31 @@
     {
       "cue": 105,
       "caption": "多台共用副本，或要计数、排行，Redis 才体现优势。",
-      "recognized": "多台共用副本或要技术排行 redis 才体现优势",
+      "recognized": "多台公用副本会要技术排行 r e d i s 才体现优势",
       "chars": 22,
-      "edits": 2,
+      "edits": 4,
       "review": false
     },
     {
       "cue": 106,
       "caption": "只做简单键值缓存也可比较 Memcached。",
-      "recognized": "只做简单键只缓存也可比较门 cache",
+      "recognized": "只做简单键制缓存也可比将 mom cast",
       "chars": 21,
-      "edits": 5,
+      "edits": 7,
       "review": true
     },
     {
       "cue": 107,
       "caption": "长期留存一串事件、很多团队从昨天重新消费，问的是消息日志，不是拿柜号取物，通常先比较 Kafka。",
-      "recognized": "长期留存一串事件很多团队从昨天重新消费问的是消息日志不是拿柜号取物通常先比较 kafga",
+      "recognized": "长期留存一串事件很多团队从昨天重新消费问的是消息日志不是拿柜号取物通常相比较卡 f 卡",
       "chars": 43,
-      "edits": 1,
+      "edits": 5,
       "review": false
     },
     {
       "cue": 108,
       "caption": "巨大的单键值、永不过期的冷数据、整批扫描，都可能把本来很快的台面压垮。",
-      "recognized": "巨大的单件值用不过期的冷数据正批扫描都可能把本来很快的台面压垮",
+      "recognized": "巨大的单件值永不过期的冷书具整批扫描都可能把本来很快的台面压垮",
       "chars": 31,
       "edits": 3,
       "review": false
@@ -916,7 +916,7 @@
     {
       "cue": 114,
       "caption": "把每张卡允许旧多久写下来。",
-      "recognized": "把每张卡允许就多久写下来",
+      "recognized": "把每张卡允许救多久写下来",
       "chars": 12,
       "edits": 1,
       "review": false
@@ -924,9 +924,9 @@
     {
       "cue": 115,
       "caption": "最后观察缓存命中、数据库读量、最慢那批请求和断缓存时的回退。",
-      "recognized": "最后观察缓存命中数据库读量最慢那批请求河段缓存时的回退",
+      "recognized": "最后观察缓存命中数据库读量最慢那批请求和断缓存时的回退三",
       "chars": 27,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -937,5 +937,190 @@
       "edits": 1,
       "review": false
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch04-01-redis",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 116,
+    "flagged_cues": 3,
+    "high_priority_flags": 0,
+    "other_review_flags": 3,
+    "counts": {
+      "technical_term_surface_unconfirmed": 3
+    },
+    "items": [
+      {
+        "cue": 13,
+        "at_seconds": 57.994,
+        "caption": "Redis 干的是更简单的活。",
+        "synthesis_text": "R E D I S 干的是更简单的活。",
+        "paragraph_asr": "二edis干的是更简单的活",
+        "final_aac_cue_asr": "r e d s 干的是更简单的活",
+        "para_token_index_range": [
+          32,
+          45
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              0,
+              5
+            ],
+            "source_character_range": [
+              0,
+              9
+            ],
+            "source_fragment": "R E D I S",
+            "left_right_matched_units": [
+              [],
+              [
+                5,
+                6,
+                7
+              ]
+            ],
+            "large_unit_positions": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "small_unit_positions": [
+              0,
+              1,
+              2,
+              null,
+              3
+            ],
+            "term": "Redis",
+            "matched_synthesis_surface": "redis",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      },
+      {
+        "cue": 106,
+        "at_seconds": 530.469,
+        "caption": "只做简单键值缓存也可比较 Memcached。",
+        "synthesis_text": "只做简单键值缓存也可比较 Memcached。",
+        "paragraph_asr": "只做简单建筑缓存也可比较mamcast",
+        "final_aac_cue_asr": "只做简单键制缓存也可比将 mom cast",
+        "para_token_index_range": [
+          61,
+          77
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              12,
+              21
+            ],
+            "source_character_range": [
+              13,
+              22
+            ],
+            "source_fragment": "Memcached",
+            "left_right_matched_units": [
+              [
+                9,
+                10
+              ],
+              []
+            ],
+            "large_unit_positions": [
+              12,
+              13,
+              14,
+              15,
+              16,
+              null,
+              null,
+              17,
+              18
+            ],
+            "small_unit_positions": [
+              12,
+              13,
+              14,
+              15,
+              16,
+              null,
+              null,
+              17,
+              18
+            ],
+            "term": "Memcached",
+            "matched_synthesis_surface": "memcached",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      },
+      {
+        "cue": 107,
+        "at_seconds": 533.669,
+        "caption": "长期留存一串事件、很多团队从昨天重新消费，问的是消息日志，不是拿柜号取物，通常先比较 Kafka。",
+        "synthesis_text": "长期留存一串事件、很多团队从昨天重新消费，问的是消息日志，不是拿柜号取物，通常先比较 Kafka。",
+        "paragraph_asr": "长期留存一串事件很多团队从昨天重新消费问的是消息日志不是拿柜号取物通常相比较卡夫卡",
+        "final_aac_cue_asr": "长期留存一串事件很多团队从昨天重新消费问的是消息日志不是拿柜号取物通常相比较卡 f 卡",
+        "para_token_index_range": [
+          0,
+          41
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              38,
+              43
+            ],
+            "source_character_range": [
+              43,
+              48
+            ],
+            "source_fragment": "Kafka",
+            "left_right_matched_units": [
+              [
+                36,
+                37
+              ],
+              []
+            ],
+            "large_unit_positions": [
+              null,
+              null,
+              38,
+              39,
+              40
+            ],
+            "small_unit_positions": [
+              null,
+              38,
+              39,
+              null,
+              40
+            ],
+            "term": "Kafka",
+            "matched_synthesis_surface": "kafka",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      }
+    ]
+  }
 }

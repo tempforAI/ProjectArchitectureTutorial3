@@ -4,10 +4,10 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 93,
+  "edits": 52,
   "chars": 1240,
-  "raw_character_error_rate": 0.075,
-  "high_review_count": 5,
+  "raw_character_error_rate": 0.0419,
+  "high_review_count": 2,
   "cues": [
     {
       "cue": 1,
@@ -20,9 +20,9 @@
     {
       "cue": 2,
       "caption": "收银台能查到十二，门口的小程序却还写十。",
-      "recognized": "收银台能查到十二门口的小程序却还写实",
+      "recognized": "收银台能查到十二门口的小程序却还写诗来",
       "chars": 18,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
@@ -44,17 +44,17 @@
     {
       "cue": 5,
       "caption": "商品账和缓存由两个系统维护，一笔数据库事务不会自动替你擦掉另一块黑板。",
-      "recognized": "商品账和缓存有两个系统维护一比数据库是不会自动替你擦掉另一块黑板",
+      "recognized": "商品账和缓存有两个系统维护一比数据库事物不会自动替你擦掉另一块黑板",
       "chars": 33,
-      "edits": 4,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 6,
       "caption": "先同产品约定，这是允许短暂陈旧的展示价，还是能锁定一段时间的报价？",
-      "recognized": "先同产品约定这是允许短暂成就的展示价还是能锁定一段时间的报价",
+      "recognized": "先同产品约定这是允许短暂陈旧的展示架还是能锁定一段时间的报价",
       "chars": 30,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -68,17 +68,17 @@
     {
       "cue": 8,
       "caption": "用四张纸标出“旧的十元、新的十二元、员工甲改价、员工乙查询”。",
-      "recognized": "用四张纸标出旧的十元新的十二元员工假改价员工已查询",
+      "recognized": "用四张纸标出旧的十元新的十二元员工甲改价员工乙查询",
       "chars": 25,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 9,
       "caption": "别把两条相互穿插的操作想成一件瞬间发生的事。",
-      "recognized": "别把两条相互穿插的操作想成一键瞬间发生的于是",
+      "recognized": "别把两条相互穿插的操作象征一件瞬间发生的事",
       "chars": 21,
-      "edits": 3,
+      "edits": 2,
       "review": false
     },
     {
@@ -92,42 +92,42 @@
     {
       "cue": 11,
       "caption": "乙恰好来查，看到柜子空，就去数据库读。",
-      "recognized": "一恰吼来茶看到柜子空就去数据库读",
+      "recognized": "已恰好来查看到柜子空就去数据库读",
       "chars": 16,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 12,
       "caption": "甲那次事务还没完成，乙当然只读到已提交的十元，它按正常流程把十元填回缓存。",
-      "recognized": "甲那次事务还没完成一当然只读到已提交的十元他按正常流程把十元填回缓存",
+      "recognized": "甲那次事务还没完成乙当然只读到已提交的十元他按正常流程把十元填回缓存",
       "chars": 34,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 13,
       "caption": "甲终于把十二元提交成功。",
-      "recognized": "价终于把十二元提交成功",
+      "recognized": "甲终于把十二元提交成功",
       "chars": 11,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 14,
       "caption": "此时正式账是十二，柜子是十。",
-      "recognized": "此时正是账是十二柜子是十",
+      "recognized": "此时正式账是十二柜子是十",
       "chars": 12,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 15,
       "caption": "后面的读都命中旧值，不会主动再去核实。",
-      "recognized": "后面的毒都命中就职不会主动再去核实",
+      "recognized": "后面的毒都命中就池不会主动再去核实就",
       "chars": 17,
-      "edits": 3,
-      "review": false
+      "edits": 4,
+      "review": true
     },
     {
       "cue": 16,
@@ -140,7 +140,7 @@
     {
       "cue": 17,
       "caption": "一次不设置到期的回填，甚至可以把错误留很久。",
-      "recognized": "一次布设置到期的回填甚至可以把错误留很久",
+      "recognized": "一次不设职到期的回填甚至可以把错误留很久",
       "chars": 20,
       "edits": 1,
       "review": false
@@ -156,7 +156,7 @@
     {
       "cue": 19,
       "caption": "甲先把十二元提交，再删除缓存。",
-      "recognized": "甲先把十二元提交再删除换存",
+      "recognized": "假先把十二元提交再删除缓存",
       "chars": 13,
       "edits": 1,
       "review": false
@@ -172,9 +172,9 @@
     {
       "cue": 21,
       "caption": "删除后通常就能读到新价。",
-      "recognized": "删除后通常就能读到新价",
+      "recognized": "删除后通常就能读到新家",
       "chars": 11,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -188,17 +188,17 @@
     {
       "cue": 23,
       "caption": "两个运营先后改价，新的缓存更新先到、旧的后到，旧价还是会把新价盖住。",
-      "recognized": "两个运营先后改价新的缓存更新先到旧的后到旧驾还是会把新价盖住",
+      "recognized": "两个运营先后改价新的缓存更新先道旧的后道旧价还是会把新价盖住",
       "chars": 30,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 24,
       "caption": "两次删除倒不怕次序反转。",
-      "recognized": "两次删除到不怕次序反转",
+      "recognized": "两次删除倒不怕次序反转",
       "chars": 11,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -212,7 +212,7 @@
     {
       "cue": 26,
       "caption": "柜子本来是空的，乙先读到十元却还没填回。",
-      "recognized": "柜子本来是空的一先读到十元却还没填回",
+      "recognized": "柜子本来是空的已先读到十元却还没填回",
       "chars": 18,
       "edits": 1,
       "review": false
@@ -220,7 +220,7 @@
     {
       "cue": 27,
       "caption": "甲改成十二又删过了，乙这才把旧十元挂上去。",
-      "recognized": "甲改成十二又山过了你这才把旧十元挂上去",
+      "recognized": "甲改成十二又删过了乙这才把救十员挂上去",
       "chars": 19,
       "edits": 2,
       "review": false
@@ -228,9 +228,9 @@
     {
       "cue": 28,
       "caption": "再比较另一种“双写”：先改缓存后写正式账，若正式账提交失败，顾客会看到根本没成立的新价。",
-      "recognized": "在比较另一种双鞋先改缓存后写正式账若正式账提交失败顾客会看到根本没成立的新价",
+      "recognized": "再比较另一种双写先改缓存后写正式账若正式账提交失败顾客会看到根本没成立的新价",
       "chars": 38,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -244,18 +244,18 @@
     {
       "cue": 30,
       "caption": "针对迟到的回填，甲删过一次后，再安排稍晚删一次。",
-      "recognized": "针对迟到的回填架山过一次后再安排烧晚山依次",
+      "recognized": "针对迟到的回填假删过一次后再安排稍晚删一次",
       "chars": 21,
-      "edits": 5,
-      "review": true
+      "edits": 1,
+      "review": false
     },
     {
       "cue": 31,
       "caption": "顺序是改账、删、稍后再删，这就叫延迟双删。",
-      "recognized": "顺序式改正删稍后再删这就较延迟双山",
+      "recognized": "顺序是改正删稍后再删这就叫延迟双删",
       "chars": 17,
-      "edits": 4,
-      "review": true
+      "edits": 1,
+      "review": false
     },
     {
       "cue": 32,
@@ -268,9 +268,9 @@
     {
       "cue": 33,
       "caption": "看真实慢读和写回时间；",
-      "recognized": "看真实慢读和写回时间",
+      "recognized": "看真实漫读和写回时间",
       "chars": 10,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -284,39 +284,39 @@
     {
       "cue": 35,
       "caption": "五百毫秒之类只是示例。",
-      "recognized": "五百毫秒之内只是示例",
+      "recognized": "五百毫秒之内只是胜利",
       "chars": 10,
-      "edits": 1,
-      "review": false
+      "edits": 3,
+      "review": true
     },
     {
       "cue": 36,
       "caption": "第二次删除交给后台，不让顾客的改价请求站在原地干等。",
-      "recognized": "第二次删除交给后台不让顾客的改价请求站在原地杆等",
+      "recognized": "第二次删除交给后台不让顾客的改价请求站在原地干等",
       "chars": 24,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 37,
       "caption": "仅用进程里的定时器，进程重启就会忘记，重要任务要有耐久记录。",
-      "recognized": "仅用进程里的定时器进程重启就会忘记重要任务要有耐久记录",
+      "recognized": "仅用进程里的定时器进程重启就会忘记重要任务要有耐久记录再",
       "chars": 27,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 38,
       "caption": "再怎么选一个固定等待值，也不能排除某次读异常地慢。",
-      "recognized": "再怎么选一个固定等待值也不能排除某次毒异常的慢",
+      "recognized": "再怎么选一个固定等待值也不能排除某次读异常的慢",
       "chars": 23,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 39,
       "caption": "若要严格保证结算新价，就不能靠睡得更久。",
-      "recognized": "若要严格保证结算新价就不能靠税得更久",
+      "recognized": "若要严格保证结算新价就不能靠睡的更久",
       "chars": 18,
       "edits": 1,
       "review": false
@@ -324,9 +324,9 @@
     {
       "cue": 40,
       "caption": "更普通的故障是账已经改成十二，删缓存的请求却没送到。",
-      "recognized": "更普通的故障试障已经改成十二删缓存的请求却没送到",
+      "recognized": "更普通的故障是账已经改成十二商缓存的请求却没送到",
       "chars": 24,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -340,31 +340,31 @@
     {
       "cue": 42,
       "caption": "数据库变更日志记录提交，可以用 Canal 或 Debezium 订阅后投递。",
-      "recognized": "数据库变更日之记录提交可以用 canna 获得 biisa 并月后投递",
+      "recognized": "数据库变更日志记录提交可以用 cannow 或 the bezm 订阅后投递",
       "chars": 33,
-      "edits": 12,
-      "review": true
+      "edits": 7,
+      "review": false
     },
     {
       "cue": 43,
       "caption": "各业务入口不必人人记得手工擦牌。",
-      "recognized": "各业务入口不必人人际的手工插排",
+      "recognized": "各业务入口不必人人记得手工插排",
       "chars": 15,
-      "edits": 4,
-      "review": true
+      "edits": 2,
+      "review": false
     },
     {
       "cue": 44,
       "caption": "清理员按商品号让缓存失效，做完再确认。",
-      "recognized": "请理员按商品号让缓存失效做完再确认",
+      "recognized": "清理员按商品号让缓存失效做完再确认",
       "chars": 17,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 45,
       "caption": "崩溃后同一条删除做两回通常无害；",
-      "recognized": "崩溃后同一条删除做两为通常无害",
+      "recognized": "崩溃后同一条删除做两回通常无害两",
       "chars": 15,
       "edits": 1,
       "review": false
@@ -380,26 +380,26 @@
     {
       "cue": 47,
       "caption": "若应用还有本地副本，光清共享缓存并不够；",
-      "recognized": "做应用还有本地副本光清共享缓存并不够",
+      "recognized": "若应用还有本地副本光清共享缓存并不够",
       "chars": 18,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 48,
       "caption": "本地也要有到期或收到失效通知。",
-      "recognized": "本地也要有到期货周到失效通知",
+      "recognized": "本地也要有到期或收到失效通知",
       "chars": 14,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 49,
       "caption": "日志订阅断了同样会积压，不要当零延迟。",
-      "recognized": "日制定月断了同样会积呀不要当零延迟",
+      "recognized": "日志订阅断了同样会积压不要当零延迟",
       "chars": 17,
-      "edits": 4,
-      "review": true
+      "edits": 0,
+      "review": false
     },
     {
       "cue": 50,
@@ -412,17 +412,17 @@
     {
       "cue": 51,
       "caption": "如果客服仍看见旧价，分别核对正式提交时间、缓存记录和清理回执，别要求顾客清掉浏览器就当修复。",
-      "recognized": "如果客服人看见旧驾分别核对正式提交时间缓存记录和清理回执别要求顾客清掉浏览器就当修复",
+      "recognized": "如果客服仍看见旧驾分别核对正式提交时间缓存记录和清理回执别要求顾客清掉浏览器就当修复",
       "chars": 42,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 52,
       "caption": "当清理服务临时离线，待办不能丢，后续恢复要能从上次确认位置继续。",
-      "recognized": "当清理服务临时离线代办不能丢后续恢复药能从上次确认为置继续",
+      "recognized": "当清理服务临时离线代办不能丢后续恢复要能从上次确认位置继续",
       "chars": 29,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
@@ -436,31 +436,31 @@
     {
       "cue": 54,
       "caption": "在测试环境安排一次删除失败，恢复后观察多长时间收敛；",
-      "recognized": "在测试环境安排依次删除失败恢复后观察多长时间收敛",
+      "recognized": "在测试环境安排一次删除失败恢复后观察多长时间收敛",
       "chars": 24,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 55,
       "caption": "若时间超过业务承诺，就缩短链路或把关键报价放回权威读路径，而不是悄悄放宽承诺。",
-      "recognized": "若时间超过业务承诺就缩短链路或把关键报价棒回权威独路径而不是悄悄放宽承诺",
+      "recognized": "若时间超过业务承诺就缩短链路或把关键报价放回权威独路径而不是悄悄放宽承诺",
       "chars": 36,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 56,
       "caption": "访问不大，变化很少，先用改库后删缓存，留到期，并核对失败删除。",
-      "recognized": "访问不大变化很少先用该库后删缓存留到期并核对失败删除",
+      "recognized": "访问不大变化很少先用改库后删缓存留到期并核对失败删除",
       "chars": 26,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 57,
       "caption": "给每个商品的缓存设合理期限，不用为了首页的一次图片更新就堆全套设施。",
-      "recognized": "给每个商品的缓存设合理期限不用为了首页的依次图片更新就堆全套设施",
+      "recognized": "给每个商品的缓存设合理期限我不用为了首页的一次图片更新就堆全套设施",
       "chars": 32,
       "edits": 1,
       "review": false
@@ -476,7 +476,7 @@
     {
       "cue": 59,
       "caption": "在仪表盘加两条数：正式变更后多久清干净，有几件还没办。",
-      "recognized": "在仪表盘加两条树正式变更后多久清干净有几件还没办",
+      "recognized": "在仪表盘加两条竖正式变更后多久清干净有几件还没办",
       "chars": 24,
       "edits": 1,
       "review": false
@@ -484,7 +484,7 @@
     {
       "cue": 60,
       "caption": "练习把十元和十二元摆回三个位置：列表、确认页面、支付凭证。",
-      "recognized": "练习把十元和十二元摆回三个位置列表确认页面支付凭证了",
+      "recognized": "练习把十元和十二元摆回三个位置列表确认页面支付凭证发",
       "chars": 25,
       "edits": 1,
       "review": false
@@ -492,18 +492,101 @@
     {
       "cue": 61,
       "caption": "分别问哪个可以晚更新，哪个必须是同一份有效报价。",
-      "recognized": "分别问奶各可以晚更新那各必须是同一份有效报价",
+      "recognized": "分别问哪个可以晚更新哪个必须是同一份有效报价",
       "chars": 22,
-      "edits": 4,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 62,
       "caption": "若答不清顾客最终付哪一个，缺的不是缓存算法，而是一条业务约定。",
-      "recognized": "若达不清顾客最终付哪一个缺的不是缓存算法而是一条业务约定",
+      "recognized": "若答不清顾客最终付哪一个缺的不是缓存算法而是一条业务约定",
       "chars": 28,
-      "edits": 1,
+      "edits": 0,
       "review": false
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch05-02-cache-consistency",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 62,
+    "flagged_cues": 1,
+    "high_priority_flags": 0,
+    "other_review_flags": 1,
+    "counts": {
+      "technical_term_surface_unconfirmed": 1
+    },
+    "items": [
+      {
+        "cue": 42,
+        "at_seconds": 227.435,
+        "caption": "数据库变更日志记录提交，可以用 Canal 或 Debezium 订阅后投递。",
+        "synthesis_text": "数据库变更日志记录提交，可以用 Canal 或 Debezium 订阅后投递。",
+        "paragraph_asr": "数据库变更日志记录提交可以用canal或theasm订阅后投递",
+        "final_aac_cue_asr": "数据库变更日志记录提交可以用 cannow 或 the bezm 订阅后投递",
+        "para_token_index_range": [
+          37,
+          62
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              20,
+              28
+            ],
+            "source_character_range": [
+              24,
+              32
+            ],
+            "source_fragment": "Debezium",
+            "left_right_matched_units": [
+              [
+                19
+              ],
+              [
+                28,
+                29,
+                30
+              ]
+            ],
+            "large_unit_positions": [
+              null,
+              20,
+              21,
+              22,
+              null,
+              23,
+              24,
+              25
+            ],
+            "small_unit_positions": [
+              22,
+              23,
+              24,
+              25,
+              26,
+              null,
+              null,
+              27
+            ],
+            "term": "Debezium",
+            "matched_synthesis_surface": "debezium",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      }
+    ]
+  }
 }

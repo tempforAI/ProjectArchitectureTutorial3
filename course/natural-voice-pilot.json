@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "baseline": "4d6997d9b8914699026dc7ece1696d1923ba6acc",
+  "previous_pilot_run": 53203091941,
+  "case": "Redis verified targeted names and cadence",
+  "candidates": [
+    [
+      "redis-lei",
+      13,
+      16,
+      "雷迪斯"
+    ],
+    [
+      "redis-letters",
+      13,
+      16,
+      "R E D I S"
+    ],
+    [
+      "redis-tail",
+      17,
+      20,
+      "Redis"
+    ]
+  ],
+  "seed": 20270102,
+  "purpose": "same natural voice, alternate deterministic seed and explicit spoken name; no publication"
+}

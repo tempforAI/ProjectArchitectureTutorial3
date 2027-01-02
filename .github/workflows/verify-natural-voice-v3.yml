@@ -1,0 +1,36 @@
+name: Independently verify the publicly released continuous voice edition
+'on':
+  push:
+    branches: ['release/natural-voice-v3-*']
+permissions:
+  contents: read
+jobs:
+  verified-public:
+    if: github.repository == 'tempforAI/ProjectArchitectureTutorial3' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Install media decoder
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+      - name: Download immutable public files, hash and fully decode each new voice video
+        run: |
+          set -euo pipefail
+          SOURCE="$(git rev-parse HEAD^)"
+          python -B tools/verify_public_natural.py "$GITHUB_SHA" "$SOURCE" "$RUNNER_TEMP/v3-public-verify" course/lessons.json
+      - name: Retain independently verified public acceptance receipt
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: natural-voice-v3-public-acceptance
+          path: ${{ runner.temp }}/v3-public-verify/public-acceptance.json
+          if-no-files-found: error
+          retention-days: 14

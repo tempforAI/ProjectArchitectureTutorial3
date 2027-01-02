@@ -4,10 +4,10 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 100,
+  "edits": 48,
   "chars": 1575,
-  "raw_character_error_rate": 0.0635,
-  "high_review_count": 7,
+  "raw_character_error_rate": 0.0305,
+  "high_review_count": 1,
   "cues": [
     {
       "cue": 1,
@@ -20,9 +20,9 @@
     {
       "cue": 2,
       "caption": "这次只走一条路，收银台只需“按这个渠道收款”，不该包含三套支付细节。",
-      "recognized": "这次只走一条路收银台只需按这个渠道收款不该包含三套支付细节",
+      "recognized": "这次只走一条路收银台只需按这个渠道收款不该包含三套支付细钱",
       "chars": 29,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -36,9 +36,9 @@
     {
       "cue": 4,
       "caption": "但是创建具体渠道客户端要选测试还是正式环境、要配地址，还要读该渠道的设置。",
-      "recognized": "但是创建具体渠道客户端要选测试还是正式环毕竟要配地址还要读该渠道的设置",
+      "recognized": "但是创建具体渠道客户端要选测试还是正式环境要配地址还要读该渠道的设置",
       "chars": 34,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -68,17 +68,17 @@
     {
       "cue": 8,
       "caption": "若系统只有两种简单算法、几年不变，一个判断往往更好懂，没必要先造一座工厂。",
-      "recognized": "若系统只有两种简单算法几年不变一个判断网网更好懂没必要先造一座工厂",
+      "recognized": "若系统只有两种简单算法几年不变一个判断往往更好懂没必要先造一座工厂",
       "chars": 33,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 9,
       "caption": "销售日报和退款日报都要打开数据源、读记录、写输出、关闭资源。",
-      "recognized": "销售日报和退款日报都要打开数据源读记录写输除关闭资源",
+      "recognized": "销售日报和退款日报都要打开数据源读记录写输出关闭资源",
       "chars": 26,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -92,10 +92,10 @@
     {
       "cue": 11,
       "caption": "把公共次序固定，让日报只填“怎样取数、每条写哪些列”。",
-      "recognized": "罢工共次序固定让日报纸填怎样去述每条写哪些列",
+      "recognized": "把公共次序固定让日报纸填怎样取数每条写哪些列",
       "chars": 22,
-      "edits": 5,
-      "review": true
+      "edits": 1,
+      "review": false
     },
     {
       "cue": 12,
@@ -108,15 +108,15 @@
     {
       "cue": 13,
       "caption": "可以给某一步留个钩子，例如销售表跳过零销量商品。",
-      "recognized": "可以给某一部留个钩子例如销售表跳过零销量商品",
+      "recognized": "可以给某一步留个钩子例如销售表跳过零销量商品",
       "chars": 22,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 14,
       "caption": "但若退款表必须先对账再取数，硬塞进原骨架会越来越难懂。",
-      "recognized": "但若退款表必须先对账再取数并塞进原股价会越来越难懂",
+      "recognized": "但若退款表必须先对账再取数硬塞进远股价会越来越难懂",
       "chars": 25,
       "edits": 3,
       "review": false
@@ -124,9 +124,9 @@
     {
       "cue": 15,
       "caption": "一套固定流程不等于所有业务必须继承同一种报表。",
-      "recognized": "一套固定流程不等于所有业务必须继承同一种斗表",
+      "recognized": "一套固定流程不等于所有业务必须继承同一种报表",
       "chars": 22,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -140,7 +140,7 @@
     {
       "cue": 17,
       "caption": "让它们订阅同一个已成交事件，各干各的，不让订单程序点名每个部门，这叫观察者。",
-      "recognized": "让他们订阅同一个已成交事件各干各的不让订单程序点明每个部门这叫观察者",
+      "recognized": "让他们订阅同一个已成交事件各干各的不让订单程序点名每个部门这叫观察者叫",
       "chars": 34,
       "edits": 2,
       "review": false
@@ -156,17 +156,17 @@
     {
       "cue": 19,
       "caption": "要扣库存才能确定交易，就不能先发一条“成交了”，指望缺货以后再解释。",
-      "recognized": "要扣库存才能确定交易就不能先发一条成交了只望缺货以后再解释",
+      "recognized": "要扣库存才能确定交易就不能先发一条成交了指望缺货以后再解释",
       "chars": 29,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 20,
       "caption": "另一类是下单前检查。",
-      "recognized": "并一类试下单前检查",
+      "recognized": "另一类是下单前检查",
       "chars": 9,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -188,18 +188,18 @@
     {
       "cue": 23,
       "caption": "把便宜的明确检查放前面并不是为了跳过业务底线。",
-      "recognized": "把便宜的明确检查放前面并不是为了跳过业务底线",
+      "recognized": "把便宜的明确检查放前面并不是为了跳过业务底线这",
       "chars": 22,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 24,
       "caption": "需要在提交时守住的库存限制，还得由权威存储在成单那一刻确认。",
-      "recognized": "需要再提交时走住的库存限制还得由权威存储再承担纳一克确认",
+      "recognized": "需要在提交时守住的库存限制还得由权威存储在承担那刻确认",
       "chars": 28,
-      "edits": 7,
-      "review": true
+      "edits": 3,
+      "review": false
     },
     {
       "cue": 25,
@@ -212,9 +212,9 @@
     {
       "cue": 26,
       "caption": "要是每个按钮各写“能不能点”，客服后台很容易让已取消的单又发出。",
-      "recognized": "表示每个按钮各写能不能点客服后台很容易让已取消的单又发出",
+      "recognized": "要是每个按钮各写能不能点客服后台很容易让已取消的单又发出",
       "chars": 28,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -228,17 +228,17 @@
     {
       "cue": 28,
       "caption": "已付遇到发货，才能到已发。",
-      "recognized": "已富裕到发货才能到一发",
+      "recognized": "已付遇到发货才能到已发",
       "chars": 11,
-      "edits": 3,
-      "review": true
+      "edits": 0,
+      "review": false
     },
     {
       "cue": 29,
       "caption": "表里没列的组合就明确拒绝，这叫状态机。",
-      "recognized": "表里没裂的组合就明确拒绝这叫状态极",
+      "recognized": "表里没列的组合就明确拒绝这叫状态机",
       "chars": 17,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -252,39 +252,39 @@
     {
       "cue": 31,
       "caption": "若两个客服同时点，真正更新时还要核对旧状态或版本，不然两个人都以为自己在先。",
-      "recognized": "若两个客服同时点真正更新时还要核对就状态或版本不然两个人都以为自己在先",
+      "recognized": "若两个客服同时点真正更新时还要核对旧状态或版本不然两个人都以为自己在先",
       "chars": 35,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 32,
       "caption": "一碗面先加蛋，再加牛肉，每层在上一层结果上加工。",
-      "recognized": "以碗面先加蛋再加牛肉每层在上一层结果上加工",
+      "recognized": "一碗面先加蛋再加牛肉每层在上一层结果上加工",
       "chars": 21,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 33,
       "caption": "优惠也能这样组织，叫装饰器。",
-      "recognized": "优惠也能这样组织教装士气",
+      "recognized": "优惠也能这样组织叫装饰器",
       "chars": 12,
-      "edits": 3,
-      "review": true
+      "edits": 0,
+      "review": false
     },
     {
       "cue": 34,
       "caption": "它保留相同入口，不断给现成的价格再做一次处理。",
-      "recognized": "它保留相同入口不断给现成的价格再做依次处理",
+      "recognized": "它保留相同入口不断给现成的价格再做一次处理",
       "chars": 21,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 35,
       "caption": "原例原价三百二，先满足门槛减四十剩二百八，再打九五折，是二百六十六元。",
-      "recognized": "原粒原价三百二先满足门槛减四十剩二百八再打九五折是二百六十六元",
+      "recognized": "原利原价三百二先满足门槛减四十剩二百八再打九五折是二百六十六元",
       "chars": 31,
       "edits": 1,
       "review": false
@@ -292,82 +292,82 @@
     {
       "cue": 36,
       "caption": "最后用十元券，需要付二百五十六元。",
-      "recognized": "最后用十元券需要付二百五十六元",
+      "recognized": "最后用十元钱需要付二百五十六元",
       "chars": 15,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 37,
       "caption": "若先减十元、再打折就只剩二百九十四点五，之后再查三百元门槛，减四十可能完全不生效。",
-      "recognized": "若先减十元再打折就只剩二百九十四点五之后再查三百元门槛减四十可能完全不生效",
+      "recognized": "若先减十元再打折就只剩二百九十四点五之后再差三百元门槛减四十可能完全不生效",
       "chars": 37,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 38,
       "caption": "财务先定门槛看哪个金额、能否叠、如何舍入。",
-      "recognized": "财务先定门槛看哪个金额能否跌如何摄入",
+      "recognized": "财务限定门槛看哪个金额能否叠如何舍入",
       "chars": 18,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 39,
       "caption": "程序不能碰巧按文件顺序算，测试也不能只验“金额比原价少”。",
-      "recognized": "程序不能碰巧按文件顺序算测试也不能只验金额比原价少",
+      "recognized": "程序不能碰巧按文件顺序算测试也不能只言金额比原价少",
       "chars": 25,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 40,
       "caption": "同一箱菜，甲物流按千克收重量，乙物流要克。",
-      "recognized": "同一箱菜假物流按千可收重量以物流要客",
+      "recognized": "同意相材甲物流按千克收重量乙物流要克",
       "chars": 18,
-      "edits": 4,
-      "review": true
+      "edits": 3,
+      "review": false
     },
     {
       "cue": 41,
       "caption": "业务应说“替这箱菜建运单”，而不是每个下单页面自己做一次乘一千。",
-      "recognized": "业务应说 t 这箱菜件运单而不是每个下单页面自己做一次乘一千",
+      "recognized": "业务英说 t j 香菜建运单而不是每个下单页面自己做一次成一千",
       "chars": 28,
-      "edits": 2,
+      "edits": 5,
       "review": false
     },
     {
       "cue": 42,
       "caption": "适配器把请求翻成对方的字段、单位和错误状态，再把运单号翻回内部约定。",
-      "recognized": "适配器吧请求翻程对方的字段单位和错误状态再把运单号翻回内部约定",
+      "recognized": "适配器把请求翻成对方的字段单位和错误状态再把运单号翻回内部约定",
       "chars": 31,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 43,
       "caption": "它不应擅自把“无法配送”改成“发货成功”。",
-      "recognized": "他不应善自把无法 a 送改成发货成功",
+      "recognized": "他不应擅自把无法配送改成发货成功",
       "chars": 16,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 44,
       "caption": "装饰器是不换接口、加一层功能；",
-      "recognized": "装饰气势不换接口加一层功能",
+      "recognized": "装饰器是不换接口加一层功能",
       "chars": 13,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 45,
       "caption": "适配器往往不改变业务目标，只换说法。",
-      "recognized": "适配气网网不改变业务目标至换说法案",
+      "recognized": "适配器往往不改变业务目标只换说法",
       "chars": 16,
-      "edits": 5,
-      "review": true
+      "edits": 0,
+      "review": false
     },
     {
       "cue": 46,
@@ -380,7 +380,7 @@
     {
       "cue": 47,
       "caption": "读示例时可能看见函数上方有一个艾特符号。",
-      "recognized": "不是历史可能看见函数上帮有一个艾特符号",
+      "recognized": "独市历时可能看见函数上方有一个爱的符号",
       "chars": 19,
       "edits": 5,
       "review": true
@@ -388,25 +388,25 @@
     {
       "cue": 48,
       "caption": "那是这门语言给函数或类加一层处理的简写，比如在调用前记一次用时。",
-      "recognized": "那是这门语言给函数或类加一层处理的简写比如再调用前即依次用时",
+      "recognized": "那是这门语言给函数或类加一层处理的简写比如在调用前进一次用时",
       "chars": 30,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 49,
       "caption": "它和刚才说的装饰思路有亲缘，但不是看见那个符号，就断定系统正在叠加优惠。",
-      "recognized": "他和刚才说的装饰思路有亲远但不是看见那个符号就断定系统正在叠加优惠",
+      "recognized": "他和刚才说的装饰思路有亲缘但不是看见那个符号就断定系统正在叠加优惠",
       "chars": 33,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 50,
       "caption": "也可以不用这个符号，照样把会员折扣包在满减外面。",
-      "recognized": "也可以不用这个符号照样把会员折扣包在满减外面",
+      "recognized": "也可以不用这个符号照样把会员折扣包在满井外面",
       "chars": 22,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -420,17 +420,17 @@
     {
       "cue": 52,
       "caption": "日志记录不该擅自变成价格打折。",
-      "recognized": "日志记录不该擅自变成价格打折",
+      "recognized": "日志记录不该擅自辩称价格打折",
       "chars": 14,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 53,
       "caption": "让财务在小票背面写四个金额：原价、满减后、会员折后、券后。",
-      "recognized": "让财务在小票背面写四个金额原价满减后为原折后券后",
+      "recognized": "让财务在小票背面写四个金额原价满减后会员折后券后",
       "chars": 24,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -444,9 +444,9 @@
     {
       "cue": 55,
       "caption": "顾客结账时先选自提或送到家，通常不用先替他把两条路都走一遍。",
-      "recognized": "顾客结账时先选字提货送到家通常不用先 t 他把两条路都走一遍",
+      "recognized": "顾客结账时先选自提或送到家通常不用先替他把两条路都走一遍",
       "chars": 28,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
@@ -468,17 +468,17 @@
     {
       "cue": 58,
       "caption": "第一关就不在服务区，继续占用运力名额反而制造一个待清理的错误。",
-      "recognized": "第一关就不在服务区继续占用运力名额反而制造一个待清理的错误",
+      "recognized": "第一关就不在服务区继续占用玉历名额反而制造一个待清理的错误",
       "chars": 29,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 59,
       "caption": "配送完成以后，客服档案和积分都要知道，各自记事。",
-      "recognized": "配送完成以后客服档案和积分都要知道各自即是",
+      "recognized": "配送完成以后客服档案和积分都要知道各自记事",
       "chars": 21,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -492,7 +492,7 @@
     {
       "cue": 61,
       "caption": "在纸上分别画分岔、可停止的直线和向两边的通知。",
-      "recognized": "在纸上分别划分叉可停止的直线和向两边的通知",
+      "recognized": "在纸上分别画分叉可停止的实线和向两边的通知",
       "chars": 21,
       "edits": 2,
       "review": false
@@ -524,15 +524,15 @@
     {
       "cue": 65,
       "caption": "准备渠道对象叫工厂；",
-      "recognized": "准备渠道对橡胶工厂",
+      "recognized": "准备渠道对象叫工厂",
       "chars": 9,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 66,
       "caption": "固定步骤留空填细节叫模板。",
-      "recognized": "布定步骤留空填细节叫模板",
+      "recognized": "固定步骤镂空填细节叫模板",
       "chars": 12,
       "edits": 1,
       "review": false
@@ -540,9 +540,9 @@
     {
       "cue": 67,
       "caption": "一关不合格就停叫责任链，按当前状态和动作查允许路线叫状态机，依次叠优惠叫装饰。",
-      "recognized": "衣关不合格就停教责任练按当前状态和动作还允许路线叫状态机依次叠优惠较装饰",
+      "recognized": "一关不合格就停叫责任链按当前状态和动作查允许路线叫状态机依次叠优惠叫装饰",
       "chars": 36,
-      "edits": 5,
+      "edits": 0,
       "review": false
     },
     {
@@ -556,9 +556,9 @@
     {
       "cue": 69,
       "caption": "多人听到同一事实是观察者，替外部系统翻译是适配器。",
-      "recognized": "博人听到同一是时事观察者替外部系统翻译是适配器",
+      "recognized": "多人听到的同一事实是观察者提外部系统翻译是适配器",
       "chars": 23,
-      "edits": 4,
+      "edits": 2,
       "review": false
     },
     {
@@ -572,18 +572,38 @@
     {
       "cue": 71,
       "caption": "练习把“算会员折扣”“选择配送商”“把克换成千克”写三张卡。",
-      "recognized": "练习把算会原折扣选择配动伤把刻换成千克写三张卡",
+      "recognized": "练习把算会员折扣选择配送商把课换成尖课写三张卡",
       "chars": 23,
-      "edits": 4,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 72,
       "caption": "先画出是相互替代、逐层叠加还是语义翻译，再决定有没有必要加一层代码。",
-      "recognized": "先画出式相互替代逐层叠加还是语一翻译再决定有没有必要加一层代码",
+      "recognized": "先化出是相互替代逐层叠加还是语义翻译再决定有没有必要加一层代码",
       "chars": 31,
-      "edits": 2,
+      "edits": 1,
       "review": false
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch03-03-design-patterns",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 72,
+    "flagged_cues": 0,
+    "high_priority_flags": 0,
+    "other_review_flags": 0,
+    "counts": {},
+    "items": []
+  }
 }

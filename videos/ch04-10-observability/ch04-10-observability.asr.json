@@ -4,10 +4,10 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 111,
+  "edits": 87,
   "chars": 1488,
-  "raw_character_error_rate": 0.0746,
-  "high_review_count": 4,
+  "raw_character_error_rate": 0.0585,
+  "high_review_count": 3,
   "cues": [
     {
       "cue": 1,
@@ -20,25 +20,25 @@
     {
       "cue": 2,
       "caption": "店长先看后厨墙上的大屏：出餐时间从十五分钟涨到了四十分钟。",
-      "recognized": "边长先看后除墙上的大屏出餐时间从十五分钟涨到了四十分钟",
+      "recognized": "店长先看后厨墙上的大屏出餐时间从十五分钟涨到了四十分钟",
       "chars": 27,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 3,
       "caption": "大屏告诉你，出事了。",
-      "recognized": "大屏告诉你出事了",
+      "recognized": "大平告诉你出事了再",
       "chars": 8,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 4,
       "caption": "再拿起一张慢订单的流转单：切配两分钟，炒制三分钟，传菜等了三十分钟。",
-      "recognized": "再拿起一张慢订单的流转单且配两分钟炒至三分钟传菜等了三十分钟",
+      "recognized": "再拿起一张慢订单的流转单切配两分钟炒至三分钟传菜等了三十分钟",
       "chars": 30,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -52,17 +52,17 @@
     {
       "cue": 6,
       "caption": "最后去查传菜口的值班记录，发现一名员工临时离岗。",
-      "recognized": "最后去查船蔡口的值班记录发现一名员工临十里岗",
+      "recognized": "最后去查传菜口的值班记录发现一名员工临时离岗",
       "chars": 22,
-      "edits": 4,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 7,
       "caption": "只看平均出菜时间可不知道少了人；",
-      "recognized": "只看平均出菜时间呃不知道少了人",
+      "recognized": "只看平均出菜时间可不知道少了人",
       "chars": 15,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -76,17 +76,17 @@
     {
       "cue": 9,
       "caption": "系统的名字分别是指标、链路和日志。",
-      "recognized": "系统的名字分别是指标链路和日志",
+      "recognized": "系统的名字分别是指标链路和日志三",
       "chars": 15,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 10,
       "caption": "先从一片现象缩到一个步骤，再看一条记录，不必让几十个组同时猜。",
-      "recognized": "先从一片现象缩到一个步骤再看一条记录不必让几十个组同食材",
+      "recognized": "先从一片现象缩到一个步骤再看一条记录不必让几十个组同时猜",
       "chars": 28,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -100,9 +100,9 @@
     {
       "cue": 12,
       "caption": "机器只用一半算力，但都在等外部支付，顾客照样无法结账。",
-      "recognized": "机器只用一半算力但都在等外部支付顾客照样无法结账",
+      "recognized": "机器只用一半算利但都在等外部支付顾客照样无法结账",
       "chars": 24,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -116,9 +116,9 @@
     {
       "cue": 14,
       "caption": "这个例子里，采集程序每十五秒来问一次，服务才把指标交给它保存。",
-      "recognized": "这个例子里采集程序每十五秒来问一次不误才把指标交给他保存",
+      "recognized": "这个例子里采集程序每十五秒来问一次服务才把指标交给他保存",
       "chars": 28,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
@@ -132,7 +132,7 @@
     {
       "cue": 16,
       "caption": "Grafana 从指标库画时间线。",
-      "recognized": "profana 从指标库化时间线",
+      "recognized": "g r r a a n a 从指标库划时间线",
       "chars": 15,
       "edits": 3,
       "review": false
@@ -140,33 +140,33 @@
     {
       "cue": 17,
       "caption": "告警规则按影响范围与持续时间判断，管理器负责分组和去重，别把一次故障拆成上百次手机响。",
-      "recognized": "告警规则按影响范围与持续时间判断管理器妇责分组和去虫别把依次故障拆成上百次手机响",
+      "recognized": "告警规则按影响范围与持续时间判断管理器负责分组和去重别把一次故障拆成上百次受击响",
       "chars": 40,
-      "edits": 3,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 18,
       "caption": "采集服务突然读不到本身也要查，但一块空白不能自动解释成零错误。",
-      "recognized": "采集服务突然赌不到本身也要查但一块空白不能自动解释成零错误",
+      "recognized": "采集服务突然读不到本身也要查但一块空白不能自动解释成零错误",
       "chars": 29,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 19,
       "caption": "先看是业务真没量，还是采集断了。",
-      "recognized": "先看是业务真没亮还是采集断了",
+      "recognized": "先看是夜午真没亮啊还是菜鸡断了",
       "chars": 14,
-      "edits": 1,
-      "review": false
+      "edits": 6,
+      "review": true
     },
     {
       "cue": 20,
       "caption": "假设一百次下单，九十八次五十毫秒，两次五秒。",
-      "recognized": "假设一百次下单就十八次五十毫秒两次五秒",
+      "recognized": "假设一百次下单九十八次五十毫秒两次五秒",
       "chars": 19,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -188,15 +188,15 @@
     {
       "cue": 23,
       "caption": "按向上取整的名次定义，第九十九个数这时是五秒，这就是这一组的九十九分位。",
-      "recognized": "半向上取整的名次定义一九十九个数这时是五秒这就是这一组的九十九分位",
+      "recognized": "按向上取整的名次定义第九十九个数这时是五秒这就是这一组的九十九分位",
       "chars": 33,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 24,
       "caption": "如果只有最后一个慢，按这个定义第九十九个仍是五十毫秒。",
-      "recognized": "如果只有最后一个慢按这个定义第九十九个人是五十毫秒",
+      "recognized": "如果只有最后一个慢按这个定义第九十九个仍是五十 m 秒",
       "chars": 25,
       "edits": 1,
       "review": false
@@ -204,15 +204,15 @@
     {
       "cue": 25,
       "caption": "别把最大值、最慢百分之一和某一种分位估算法混成一回事。",
-      "recognized": "也把最大值最慢百分之一和某一种分位估算啊混成一回事",
+      "recognized": "别把最大值最慢百分之一和某一种分位估算法混成一回事",
       "chars": 25,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 26,
       "caption": "既看中位数、九十五和九十九分位，也看样本量以及超过业务承诺的次数。",
-      "recognized": "既看中位数九十五和九十九分位页看样本量以及超过业务承诺的次数",
+      "recognized": "借看中位数九十五和九十九分位也看样本量以及超过业务承诺的次数",
       "chars": 30,
       "edits": 1,
       "review": false
@@ -228,9 +228,9 @@
     {
       "cue": 28,
       "caption": "从入口给这次请求编号，经过库存和支付都带上它。",
-      "recognized": "从入口给这次请求编号经过库存和支付都带上它",
+      "recognized": "从入口给这次请求编号经过库存和支付都带上他",
       "chars": 21,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -244,25 +244,25 @@
     {
       "cue": 30,
       "caption": "把一张单子的跨度按时间画出来，就能看到是在等上游，还是自己运算慢。",
-      "recognized": "把一张单子的跨度按时间画出来就能看到是在等上游还是自己运算慢",
+      "recognized": "把一张单子的跨度按时间画出来就能看到是在等上游还是自己运算满",
       "chars": 30,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 31,
       "caption": "并行的两段不能简单相加当总耗时。",
-      "recognized": "并行的两段物能简单相加当总耗时",
+      "recognized": "b 行的两段不能简单相加当总号时",
       "chars": 15,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 32,
       "caption": "原课 Java 用 Micrometer 一次记录计时与链路，Python 也记相同单位和名字。",
-      "recognized": "元客 java 用 micromier 依次记录计时与链路拍三也记相同单位和名字",
+      "recognized": "元客 java 用 micrromd 一次次记录记与与路 ppth 分也既相同单位和名字",
       "chars": 41,
-      "edits": 11,
+      "edits": 15,
       "review": true
     },
     {
@@ -276,41 +276,41 @@
     {
       "cue": 34,
       "caption": "具体请求号适合放链路或受控日志，不要拿每个订单号当指标的标签。",
-      "recognized": "具体请求号是额放链路或受控日志不要拿每个订单号当指标的标签",
+      "recognized": "具体请求号适合放链路或受控日志不要拿每个订单号当指标的标签",
       "chars": 29,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 35,
       "caption": "指标标签组合太多，每单都生成一条新的时间序列。",
-      "recognized": "指标标签组合太多为单都生成一条新的时间序列",
+      "recognized": "指标标签组合太多每单都生成一条新的时间序列",
       "chars": 21,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 36,
       "caption": "原练习给部分扣款增加八百毫秒等待，并令约三成失败。",
-      "recognized": "原练习给部分扣款增加八百毫秒等待并另约三乘失百",
+      "recognized": "闫练习给部分扣款增加八百毫秒等待并明约三成失败",
       "chars": 23,
-      "edits": 3,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 37,
       "caption": "这是一场可控演示，不能把演示数字当生产事故。",
-      "recognized": "这是一场可控演示不能把演示数字当生产事故",
+      "recognized": "这是一场可控掩饰不能把掩饰数字当生产事故",
       "chars": 20,
-      "edits": 0,
+      "edits": 4,
       "review": false
     },
     {
       "cue": 38,
       "caption": "看板在事后出现错误率和慢单告警。",
-      "recognized": "看板在世后出现错误率额慢单告警",
+      "recognized": "看板在事后出现错误率和荒单告警",
       "chars": 15,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -324,7 +324,7 @@
     {
       "cue": 40,
       "caption": "再用同一个编号查日志，区别是真被支付方拒绝，还是我们等太短先超时。",
-      "recognized": "在用同一个编号查日志区别是真被支付方拒绝还是我们等太短先超时",
+      "recognized": "再用同一个编号查日志区别是真被支付方拒绝还是我们等太短先吵时",
       "chars": 30,
       "edits": 1,
       "review": false
@@ -332,15 +332,15 @@
     {
       "cue": 41,
       "caption": "日志只留必要字段，不记完整支付凭证。",
-      "recognized": "日志只留必要字段不计完整支付凭证",
+      "recognized": "十日志只留必要字段不计完整支付凭",
       "chars": 16,
-      "edits": 1,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 42,
       "caption": "修好后看相同时间窗口、相近流量下的失败率和用户等待，再查受影响的单有没有留下悬挂状态。",
-      "recognized": "修好后看向同时间窗口相近流量下的失败率和用户等待在查受影响的单没有留下悬挂状态",
+      "recognized": "正修好后看相同时间窗口相近流量下的失败率和用户等待再查受音响的单有没有留下悬挂状",
       "chars": 40,
       "edits": 3,
       "review": false
@@ -348,7 +348,7 @@
     {
       "cue": 43,
       "caption": "故障消失不等于旧单都处理好了。",
-      "recognized": "故障消失不等于就单都处理好了",
+      "recognized": "态故障消失不等于旧单都处理好了",
       "chars": 14,
       "edits": 1,
       "review": false
@@ -356,26 +356,26 @@
     {
       "cue": 44,
       "caption": "支付渠道是一栏，比如银行卡或钱包；",
-      "recognized": "支付渠道是依栏比如银行卡或钱包",
+      "recognized": "支付渠道是一栏比如银行卡或钱包",
       "chars": 15,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 45,
       "caption": "处理结果是另一栏，比如成功、被拒或超时。",
-      "recognized": "处理结果是令一栏比如成功被拒或超时",
+      "recognized": "处理结果是另一栏比如成功被拒或超时另外",
       "chars": 17,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 46,
       "caption": "两栏都只取少数几种值。",
-      "recognized": "将蓝都植取少数级种植",
+      "recognized": "两栏都只取少数几种值",
       "chars": 10,
-      "edits": 5,
-      "review": true
+      "edits": 0,
+      "review": false
     },
     {
       "cue": 47,
@@ -388,33 +388,33 @@
     {
       "cue": 48,
       "caption": "路径同理，拿订单详情这个路由模板分组，不要按每张订单的实际网址生成指标；",
-      "recognized": "路径同里拿订单详情这个路由模板分组不要按每张订单的实际嗯只生成指标",
+      "recognized": "路径同理拿订单详情这个路由模板分组不要按每张订单的实际网址生成指标",
       "chars": 33,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 49,
       "caption": "追某一张单仍有链路可查。",
-      "recognized": "追某一张单仍有链路可查",
+      "recognized": "追谋一张单仍有链路可查",
       "chars": 11,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 50,
       "caption": "如果一边报毫秒，一边报秒，或一个算平均、另一个算分位，一张漂亮的总图也会误导。",
-      "recognized": "如果一边报毫秒一边报秒或一个算平均另一个算分为一张漂亮的总图也会误导",
+      "recognized": "如果一边报毫秒一边报秒或一个算平均另一个算分位一张漂亮的总图也会误导",
       "chars": 34,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 51,
       "caption": "让两个服务对同一条样例请求共同校验单位。",
-      "recognized": "当两个服务队同一条样例请求共同校验单位",
+      "recognized": "让两个服务对同一条样例请求共同校验单位",
       "chars": 19,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -444,71 +444,71 @@
     {
       "cue": 55,
       "caption": "先用订单事实与可用的结构化日志核对这单，再查同一分钟的总体错误率和等待分布。",
-      "recognized": "先用订单是只与可用的结构化日志核对这单在查桶一分钟的总体错误率和等待分布",
+      "recognized": "先用订单事实与可用的结构化日志核对这单再查同一份中的总体错误率和等待分布",
       "chars": 36,
-      "edits": 4,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 56,
       "caption": "若慢单总抽不到，可以在成本允许时为失败或慢请求保留更多样本。",
-      "recognized": "若慢单总抽不到可以在成本允许时未失败或慢请求保留更多样本",
+      "recognized": "若行单总抽不到可以在成本允许时未失败或慢请求保留更多样本",
       "chars": 28,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 57,
       "caption": "别拿少量被选中的链路直接推算全体买家的失败比例。",
-      "recognized": "别拿少量被选中的链路直接推算权你买家的是按比例",
+      "recognized": "别拿少量被选中的链路直接推算全体买家的失败比例",
       "chars": 23,
-      "edits": 4,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 58,
       "caption": "单体阶段先做结构化日志、关键指标和基础告警。",
-      "recognized": "bantty 阶段先做结构化日志关键指标和基础告警",
+      "recognized": "单体阶段先做结构化日志关键指标和基础告请",
       "chars": 20,
-      "edits": 6,
-      "review": true
+      "edits": 1,
+      "review": false
     },
     {
       "cue": 59,
       "caption": "几项服务后集中采集，用 Prometheus 和 Grafana 等呈现，不一定一口气装全套。",
-      "recognized": "几项服务后集中采集用 permistheis 和 grafana 等呈现不一定一口气装全套",
+      "recognized": "几项服务后集中采集用 promises 和 grarifana 等呈现不一定一口气装全套全",
       "chars": 40,
-      "edits": 5,
+      "edits": 7,
       "review": false
     },
     {
       "cue": 60,
       "caption": "全文搜索大量日志可考虑 Elasticsearch；",
-      "recognized": "全文搜索大量日志可考虑 alastic serr",
+      "recognized": "全文搜索大量日志可考虑 alasstic search",
       "chars": 24,
-      "edits": 4,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 61,
       "caption": "主要按服务和时间筛记录，可以比较 Loki。",
-      "recognized": "主要按服务和时间筛记录可以比较 locy",
+      "recognized": "主要按服务和时间筛记录可以比较 looking",
       "chars": 19,
-      "edits": 2,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 62,
       "caption": "存多久、谁能查要跟成本和需求一起算。",
-      "recognized": "存多久谁能查药根成本额需求一起算",
+      "recognized": "存多久谁能查要跟成本和需求一起算",
       "chars": 16,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 63,
       "caption": "OpenTelemetry 统一埋点方式，链路可接 Jaeger 或 Tempo；",
-      "recognized": "open teleetry 统一买点方式链路可接 eagg 或 tempmple",
+      "recognized": "open marvvt 统一买点方式链路可接 jagger 或 tempo",
       "chars": 35,
       "edits": 10,
       "review": true
@@ -516,26 +516,443 @@
     {
       "cue": 64,
       "caption": "已有成熟托管服务也可直接利用。",
-      "recognized": "你有成熟托管服务也可直接利用",
+      "recognized": "已有成熟托管服务也可直接利用",
       "chars": 14,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 65,
       "caption": "纸笔练习：订单接口仍有百分之九十九成功，却有人反映苦等。",
-      "recognized": "纸笔练习订单接口仍有百分之九十九成功却有人反应苦等",
+      "recognized": "纸笔练习订单接口仍有百分之九十九成功却有人反映苦等",
       "chars": 25,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 66,
       "caption": "先问慢单比例和窗口，再用一张慢单的分段证据找卡点，不开头就宣布“数据库坏了”。",
-      "recognized": "先问慢单比例和窗口再用一张慢单的分段证据找卡点不开头就宣布数据库坏了",
+      "recognized": "先问汇单比例和窗口再用一张汇单的分段证据找卡点不开头就宣布数据库坏了",
       "chars": 34,
-      "edits": 0,
+      "edits": 2,
       "review": false
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch04-10-observability",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 66,
+    "flagged_cues": 5,
+    "high_priority_flags": 0,
+    "other_review_flags": 7,
+    "counts": {
+      "technical_term_surface_unconfirmed": 7
+    },
+    "items": [
+      {
+        "cue": 16,
+        "at_seconds": 81.963,
+        "caption": "Grafana 从指标库画时间线。",
+        "synthesis_text": "Grafana 从指标库画时间线。",
+        "paragraph_asr": "graphana从指标库画时间线",
+        "final_aac_cue_asr": "g r r a a n a 从指标库划时间线",
+        "para_token_index_range": [
+          0,
+          12
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              0,
+              7
+            ],
+            "source_character_range": [
+              0,
+              7
+            ],
+            "source_fragment": "Grafana",
+            "left_right_matched_units": [
+              [],
+              [
+                7,
+                8,
+                9
+              ]
+            ],
+            "large_unit_positions": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7
+            ],
+            "small_unit_positions": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "term": "Grafana",
+            "matched_synthesis_surface": "grafana",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      },
+      {
+        "cue": 32,
+        "at_seconds": 194.788,
+        "caption": "原课 Java 用 Micrometer 一次记录计时与链路，Python 也记相同单位和名字。",
+        "synthesis_text": "原课 Java 用 Micrometer 一次记录计时与链路，Python 也记相同单位和名字。",
+        "paragraph_asr": "源刻java用micromatter一次记录计时与链路python也记相同单位和名字",
+        "final_aac_cue_asr": "元客 java 用 micrromd 一次次记录记与与路 ppth 分也既相同单位和名字",
+        "para_token_index_range": [
+          0,
+          34
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              7,
+              17
+            ],
+            "source_character_range": [
+              10,
+              20
+            ],
+            "source_fragment": "Micrometer",
+            "left_right_matched_units": [
+              [
+                4,
+                5,
+                6
+              ],
+              [
+                18,
+                19
+              ]
+            ],
+            "large_unit_positions": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              14,
+              15,
+              16,
+              17
+            ],
+            "small_unit_positions": [
+              7,
+              8,
+              9,
+              11,
+              12,
+              13,
+              null,
+              null,
+              14,
+              15
+            ],
+            "term": "Micrometer",
+            "matched_synthesis_surface": "micrometer",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      },
+      {
+        "cue": 59,
+        "at_seconds": 363.731,
+        "caption": "几项服务后集中采集，用 Prometheus 和 Grafana 等呈现，不一定一口气装全套。",
+        "synthesis_text": "几项服务后集中采集，用 Prometheus 和 Grafana 等呈现，不一定一口气装全套。",
+        "paragraph_asr": "几项服务后集中采集用premiseses和graphana等呈现不一定一口气装全套",
+        "final_aac_cue_asr": "几项服务后集中采集用 promises 和 grarifana 等呈现不一定一口气装全套全",
+        "para_token_index_range": [
+          20,
+          52
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              21,
+              28
+            ],
+            "source_character_range": [
+              25,
+              32
+            ],
+            "source_fragment": "Grafana",
+            "left_right_matched_units": [
+              [
+                19,
+                20
+              ],
+              [
+                28,
+                29,
+                30
+              ]
+            ],
+            "large_unit_positions": [
+              21,
+              22,
+              23,
+              25,
+              26,
+              27,
+              28
+            ],
+            "small_unit_positions": [
+              19,
+              20,
+              21,
+              24,
+              25,
+              26,
+              27
+            ],
+            "term": "Grafana",
+            "matched_synthesis_surface": "grafana",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          },
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              10,
+              20
+            ],
+            "source_character_range": [
+              12,
+              22
+            ],
+            "source_fragment": "Prometheus",
+            "left_right_matched_units": [
+              [
+                7,
+                8,
+                9
+              ],
+              [
+                20,
+                21,
+                22
+              ]
+            ],
+            "large_unit_positions": [
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "small_unit_positions": [
+              10,
+              11,
+              12,
+              13,
+              null,
+              14,
+              15,
+              16,
+              null,
+              17
+            ],
+            "term": "Prometheus",
+            "matched_synthesis_surface": "prometheus",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      },
+      {
+        "cue": 61,
+        "at_seconds": 376.421,
+        "caption": "主要按服务和时间筛记录，可以比较 Loki。",
+        "synthesis_text": "主要按服务和时间筛记录，可以比较 Loki。",
+        "paragraph_asr": "主要按服务和时间筛记录可以比较lokey",
+        "final_aac_cue_asr": "主要按服务和时间筛记录可以比较 looking",
+        "para_token_index_range": [
+          69,
+          87
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              15,
+              19
+            ],
+            "source_character_range": [
+              17,
+              21
+            ],
+            "source_fragment": "Loki",
+            "left_right_matched_units": [
+              [
+                12,
+                13,
+                14
+              ],
+              []
+            ],
+            "large_unit_positions": [
+              15,
+              16,
+              17,
+              19
+            ],
+            "small_unit_positions": [
+              15,
+              17,
+              18,
+              19
+            ],
+            "term": "Loki",
+            "matched_synthesis_surface": "loki",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      },
+      {
+        "cue": 63,
+        "at_seconds": 388.853,
+        "caption": "OpenTelemetry 统一埋点方式，链路可接 Jaeger 或 Tempo；",
+        "synthesis_text": "OpenTelemetry 统一埋点方式，链路可接 Jaeger 或 Tempo；",
+        "paragraph_asr": "opentomarvert统一买点方式链路可接jagger或temple",
+        "final_aac_cue_asr": "open marvvt 统一买点方式链路可接 jagger 或 tempo",
+        "para_token_index_range": [
+          0,
+          22
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              23,
+              29
+            ],
+            "source_character_range": [
+              26,
+              32
+            ],
+            "source_fragment": "Jaeger",
+            "left_right_matched_units": [
+              [
+                20,
+                21,
+                22
+              ],
+              [
+                29,
+                30,
+                31
+              ]
+            ],
+            "large_unit_positions": [
+              23,
+              24,
+              25,
+              26,
+              27,
+              28
+            ],
+            "small_unit_positions": [
+              20,
+              21,
+              22,
+              23,
+              24,
+              25
+            ],
+            "term": "Jaeger",
+            "matched_synthesis_surface": "jaeger",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          },
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              0,
+              13
+            ],
+            "source_character_range": [
+              0,
+              13
+            ],
+            "source_fragment": "OpenTelemetry",
+            "left_right_matched_units": [
+              [],
+              [
+                13,
+                14,
+                15
+              ]
+            ],
+            "large_unit_positions": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "small_unit_positions": [
+              0,
+              1,
+              2,
+              3,
+              null,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              null,
+              null
+            ],
+            "term": "OpenTelemetry",
+            "matched_synthesis_surface": "opentelemetry",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      }
+    ]
+  }
 }

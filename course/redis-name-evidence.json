@@ -1,0 +1,66 @@
+{
+  "pilot": "https://github.com/tempforAI/ProjectArchitectureTutorial3/actions/runs/53204353981",
+  "artifact_id": 18427951402,
+  "zip_sha256": "f0b434396cb1cdd8e3cc05330950af3b864d366c2ed3b8ed99527403f6c011c8",
+  "mp4_sha256": "7716a56c041630a8c67c05b5d7b244255392565303175077e23769dbef94f13d",
+  "seed": 20270102,
+  "speech": "R E D I S 干的是更简单的活。给草莓详情取个固定名字，拿这名字就能找到整份结果。名字是键，放进去的内容是值，就像用柜号开储物柜。常用数据放在内存里，不必临时去磁盘找。",
+  "observed_lexical_stream": [
+    {
+      "token": "r",
+      "onset": 0.18
+    },
+    {
+      "token": "e",
+      "onset": 0.44
+    },
+    {
+      "token": "d",
+      "onset": 0.8
+    },
+    {
+      "token": "i",
+      "onset": 1.06
+    },
+    {
+      "token": "s",
+      "onset": 1.32
+    },
+    {
+      "token": "干",
+      "onset": 2.14
+    }
+  ],
+  "small_model_unprompted_final_aac": {
+    "cue": 1,
+    "caption": "Redis 干的是更简单的活。",
+    "recognized": "r e d i s 干的是更简单的活",
+    "chars": 13,
+    "edits": 0,
+    "review": false
+  },
+  "independent_model_revision": "bb53ee204431c90d314c1cc08d28d23e5b7927cc",
+  "third_model_entire_chinese_mode": [
+    {
+      "start": 0.0,
+      "end": 19.8186875,
+      "observed": "2.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1."
+    }
+  ],
+  "third_model_unprompted_isolated_span": [
+    {
+      "lang": "en",
+      "end": 2.05,
+      "prompt": null,
+      "text": "R-E-D-I-S"
+    },
+    {
+      "lang": "en",
+      "end": 3.7,
+      "prompt": null,
+      "text": "R-E-D-I-S is more simple to use."
+    }
+  ],
+  "interpretation": "Five spelled letters are supported by actual paragraph lexical times, final AAC small-Paraformer, and unprompted English-Whisper on the exact isolated first 2.05 seconds before the next Mandarin word. Whole-passage Chinese-mode Whisper degenerated into repeated numbers, not counted as affirmative evidence. These checks are not human listening or a pronunciation guarantee for other clips.",
+  "human_listened": false
+}

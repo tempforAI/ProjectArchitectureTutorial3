@@ -4,10 +4,10 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 121,
+  "edits": 52,
   "chars": 1518,
-  "raw_character_error_rate": 0.0797,
-  "high_review_count": 5,
+  "raw_character_error_rate": 0.0343,
+  "high_review_count": 1,
   "cues": [
     {
       "cue": 1,
@@ -20,57 +20,57 @@
     {
       "cue": 2,
       "caption": "第二年人手多了，先把冷菜、热菜、收银各自的责任分清，并没有再租三间房。",
-      "recognized": "第二年人少多了先把冷菜热菜收银各自的责任分清并没有再租三间房",
+      "recognized": "第二年人手多了先把冷菜热菜收银各自的责任分清并没有再租三间房",
       "chars": 30,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 3,
       "caption": "等外卖真把堂食的灶台占满，只把外卖搬出去就能缓解问题。",
-      "recognized": "等外卖真把糖食的灶台占满只把外卖搬出去就能缓解问题",
+      "recognized": "等外卖真把堂食的灶台占满只把外卖搬出去就能缓解问题",
       "chars": 25,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 4,
       "caption": "不是哪位老板读到“连锁”两个字，就要在本月开十家分店。",
-      "recognized": "不是哪为老板读到连锁两个字就要在本月开始加分点",
+      "recognized": "不是哪位老板读到连锁两个字就要在本月开十家分店",
       "chars": 23,
-      "edits": 4,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 5,
       "caption": "软件也能这样演进。",
-      "recognized": "软件也能这样严进",
+      "recognized": "软件也能这样演进",
       "chars": 8,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 6,
       "caption": "单体、内部按业务分的单体、一个独立试点，是比较常见的次序。",
-      "recognized": "dentty 内部暗夜五分的单体一个独立试点是比较常见的次序",
+      "recognized": "单体内部按业务分的单体一个独镜试点是比较常见的次序",
       "chars": 25,
-      "edits": 9,
-      "review": true
+      "edits": 1,
+      "review": false
     },
     {
       "cue": 7,
       "caption": "事件、读模型、按需函数是可以局部加的办法，不是通向成功的固定级别。",
-      "recognized": "是建读模型按需函数是可以局部加的办法不是通向成功的固定级别",
+      "recognized": "事件读模型按需函数是可以局部加的办法不是通向成功的固定级别",
       "chars": 29,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 8,
       "caption": "“很难发布”有几种意思？",
-      "recognized": "更难发布有几种意思",
+      "recognized": "很难发布有几种意思",
       "chars": 9,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -100,63 +100,63 @@
     {
       "cue": 12,
       "caption": "某段代码看不懂，搬成远程调用并不会让它好懂。",
-      "recognized": "某段代码看不懂完成远程调用并不会让他好懂",
+      "recognized": "某段代码看不懂班程远程调用并不会让他好懂",
       "chars": 20,
-      "edits": 2,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 13,
       "caption": "更不要因竞争对手用了五十个服务，就倒推自己的业务也要五十个。",
-      "recognized": "更不要应尽争对手用了五十个服务就倒推自己的业务也要五十个",
+      "recognized": "更不要因竞争对手用了五十个服务就倒推自己的业务也要五十个",
       "chars": 28,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 14,
       "caption": "若真正耗时在没有索引的一次查询，可以先改查询；",
-      "recognized": "若真证号时待没有索引的依次查询可以先改查询",
+      "recognized": "若真正耗时在没有索引的一次查询可以先改查询",
       "chars": 21,
-      "edits": 4,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 15,
       "caption": "有合规隔离要求，则就算量不大也可能要分隔。",
-      "recognized": "又和规格离要求则就算量不大也可能要分隔",
+      "recognized": "有合规格的要求则就算量不大也可能要分隔",
       "chars": 19,
-      "edits": 3,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 16,
       "caption": "说得出原因，才谈得明白替代方案。",
-      "recognized": "说的出原因才谈得明白替代方案",
+      "recognized": "说得出原因才谈得明白替代方案",
       "chars": 14,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 17,
       "caption": "第一张单问“已经痛到哪”。",
-      "recognized": "第一张单问已经痛到哪",
+      "recognized": "第一张丹文已经通到哪",
       "chars": 10,
-      "edits": 0,
-      "review": false
+      "edits": 3,
+      "review": true
     },
     {
       "cue": 18,
       "caption": "第二张问“明早新服务出故障，谁发版、谁告警、谁退回”？",
-      "recognized": "第二章问明早新服务出故障谁发版谁告警谁退回",
+      "recognized": "第二章万明早新服务出故障谁发版谁告请谁退回",
       "chars": 21,
-      "edits": 1,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 19,
       "caption": "会用容器不说明非拆不可，极度痛苦也不说明今天拆得起。",
-      "recognized": "为用容器不说明非拆不可极度痛苦也不说明今天拆得起",
+      "recognized": "会用容器不说明非拆不可极度痛苦也不说明今天拆的起",
       "chars": 24,
       "edits": 1,
       "review": false
@@ -164,9 +164,9 @@
     {
       "cue": 20,
       "caption": "原章列了可重复的自动发布、日志与端到端追踪、可管理的部署环境、清楚的模块边界。",
-      "recognized": "原章列了可重复的自动发布日志与端导端追踪可管理的部署环境清除的模块边界",
+      "recognized": "原章列了可重复的自动发布日志与端到端追踪可管理的部署环境清楚的模块边界",
       "chars": 35,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -188,9 +188,9 @@
     {
       "cue": 23,
       "caption": "订单还在直接写库存表、库存又需要回头查订单细节，先拆进程就会变成五套程序必须一起发版。",
-      "recognized": "订单还在直接写库存表库存又需要回头查订单细节先拆进程就会变成五套程序必须一起发版",
+      "recognized": "订单还在直接写库存表库存又需要回头查订单细节先拆进城就会变成五套程序必须一起发版啊有",
       "chars": 40,
-      "edits": 0,
+      "edits": 3,
       "review": false
     },
     {
@@ -204,57 +204,57 @@
     {
       "cue": 25,
       "caption": "给三家假想电商用原例的体检表。",
-      "recognized": "被三甲甲抢垫商用原理的体检表",
+      "recognized": "给三家假想电商用原理的体检表",
       "chars": 14,
-      "edits": 6,
-      "review": true
+      "edits": 1,
+      "review": false
     },
     {
       "cue": 26,
       "caption": "初创团队不常互等，也不急着独立扩容，即使技术上会拆，先保持现在的程序。",
-      "recognized": "初创团队不常户等也不急着独立扩容即使技术上会拆先保持现在的程序",
+      "recognized": "初创团队不长糊等也不急着独立扩容即使技术上会拆先保持现在的程序",
       "chars": 31,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 27,
       "caption": "成长团队的示例分数，压力九十三，准备度只有五十八。",
-      "recognized": "成长团队的势力分数压力九十三准备度值有五十八",
+      "recognized": "成长团队的势力分数压力九十三准备度只有五十八",
       "chars": 22,
-      "edits": 3,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 28,
       "caption": "分数不是科学定律，是请大家指出哪条证据没满足；",
-      "recognized": "单数不是科学定律事情大家指出哪条证据没满足",
+      "recognized": "分数不是科学定律是请大家指出哪条证据没满足",
       "chars": 21,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 29,
       "caption": "比如还追不回跨服务的一笔单。",
-      "recognized": "比如还追不回跨服务的 e 比单",
+      "recognized": "比如还支不回跨服务的一笔单",
       "chars": 13,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 30,
       "caption": "第三家两项都够，再给候选业务排序。",
-      "recognized": "b 三家两项都 go 在给候选业务排序",
+      "recognized": "第三家两项都够再给候选业务排序",
       "chars": 15,
-      "edits": 4,
-      "review": true
+      "edits": 0,
+      "review": false
     },
     {
       "cue": 31,
       "caption": "搜索的流量高，主要读商品，较容易试；",
-      "recognized": "搜索的流量高注要毒商品较容易是",
+      "recognized": "搜索的流量高主要读商品较容易试是品",
       "chars": 15,
-      "edits": 3,
+      "edits": 2,
       "review": false
     },
     {
@@ -276,15 +276,15 @@
     {
       "cue": 34,
       "caption": "所谓“最好拆”不是文件最少，而是搬错了能发现、能停、不会丢下一笔交易。",
-      "recognized": "所谓最好拆不是文件最少而是搬错了能发现能婷不会丢下一笔交易",
+      "recognized": "所谓最好拆不是文件最少而是搬错了能发现能停不会丢下一笔胶印",
       "chars": 29,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 35,
       "caption": "先把一个入口放在单体之前，起初仍把所有请求送回旧搜索。",
-      "recognized": "先把一个入口放在单体之前气初仍把所有请求送回就搜索",
+      "recognized": "先把一个入口放在单体之前起初仍把所有请求送回旧搜所在",
       "chars": 25,
       "edits": 2,
       "review": false
@@ -292,7 +292,7 @@
     {
       "cue": 36,
       "caption": "此时用户体验应不变，你先验证多一站有没有问题。",
-      "recognized": "此时用户体验应不变你先验正多一站有没有问题",
+      "recognized": "此时用户体验应不变你先验证多一站有没有问题是",
       "chars": 21,
       "edits": 1,
       "review": false
@@ -300,57 +300,57 @@
     {
       "cue": 37,
       "caption": "新搜索准备好后，只送一成查询过去。",
-      "recognized": "新搜索准备好后至送议程查询过去",
+      "recognized": "新搜索准备好后只送一程查询过去",
       "chars": 15,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 38,
       "caption": "比对相同关键词的结果、错误率、等待时间，没异常才从一成到五成、再到全部。",
-      "recognized": "比对相同关键词的结果错误率等待时间每一常才从一成到误成再到全部",
+      "recognized": "比对相同关键词的结果错误率等待时间没一成才从一成到五成再到全部",
       "chars": 31,
-      "edits": 3,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 39,
       "caption": "哪项指标该触发回退，先写好。",
-      "recognized": "那项指标该触发回退先写好",
+      "recognized": "哪项指标该触发回退先写好",
       "chars": 12,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 40,
       "caption": "路由退回旧版不等于数据也自动退回，所以先从可重复读取、影响可控的场景试。",
-      "recognized": "路由退回旧版不等于数据也自动退回所以先从可重复读取影响可控的场景是",
+      "recognized": "路由退回旧版不等于数据也自动退回所以先从可重复读取影响可控的场景是哎",
       "chars": 33,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 41,
       "caption": "单体内部的调用不经过这个门口，那就让订单只认一个库存接口。",
-      "recognized": "dentty 内部的调用部经过这个门口那就让订单只认一个库存接口",
+      "recognized": "单体内部的调用不经过这个门口若案技是那就让订单只认一个库存接口",
       "chars": 27,
-      "edits": 7,
-      "review": true
+      "edits": 4,
+      "review": false
     },
     {
       "cue": 42,
       "caption": "开关切换本地实现或远程实现，订单业务本身不用反复改。",
-      "recognized": "开关切换本地实现或远程实现订单业务本身不用反复盖",
+      "recognized": "开关切换本地实现或远程实现订单业务本身不用反覆盖",
       "chars": 24,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 43,
       "caption": "库存表若还有二十处跨模块拼接，先说明这些读者各要什么，逐步改为公开查询或只读资料。",
-      "recognized": "库存表弱还有二十处跨模块拼接先说明这些读者各要什么逐步改为公开查询或只读资料",
+      "recognized": "库存表若还有二十处跨模块拼接先说明这些读者各要什么逐步改为公开查询或只读资料",
       "chars": 38,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -364,49 +364,49 @@
     {
       "cue": 45,
       "caption": "新库建立后，可按旧库变更日志同步，再按窗口对账。",
-      "recognized": "新库建立后可按就库便跟日志同步在按窗口对账",
+      "recognized": "新库建立后可按旧库变更日志同步再按窗口对账",
       "chars": 21,
-      "edits": 4,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 46,
       "caption": "复杂规则可以让新旧各算一次比较结果，但不要把真实扣款、发货执行两遍。",
-      "recognized": "复杂规则可以让新旧各算依次比较结果但不要把真实扣款发货执行两遍",
+      "recognized": "复杂规则可以让新旧各算一次比较结果但不要把真实扣款发货执行两遍",
       "chars": 31,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 47,
       "caption": "先切读，再有计划地移交写入权。",
-      "recognized": "先窃读在有计划的移交写入权",
+      "recognized": "先切毒再有计划的移交写入权",
       "chars": 13,
-      "edits": 3,
-      "review": true
+      "edits": 2,
+      "review": false
     },
     {
       "cue": 48,
       "caption": "两个库各写一次途中会有一边失败，不对账的双写不是保险。",
-      "recognized": "两个酷个写一次吴中会有一边失败不对账的双写不是保险",
+      "recognized": "两个库各写一次途中会有一边失败不对账的双写不是保险",
       "chars": 25,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 49,
       "caption": "等旧路没人再用、数据可恢复，才考虑移除。",
-      "recognized": "等旧路没人在用数据可恢复才考虑移除",
+      "recognized": "等旧路没人在用数据可恢复才考虑移除旧",
       "chars": 17,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 50,
       "caption": "旧系统的字段含义也可能陈旧。",
-      "recognized": "就系统的字段含义也可能陈旧",
+      "recognized": "旧系统的字段含义也可能陈旧",
       "chars": 13,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -428,7 +428,7 @@
     {
       "cue": 53,
       "caption": "旧库存最后确认到一百号单，新服务开始接一百零一号以后。",
-      "recognized": "就库存最后确认到一百号单新服务开始接一百零一号以后",
+      "recognized": "旧库存最后确认到一百号单新服务开始接一百零一号以后新",
       "chars": 25,
       "edits": 1,
       "review": false
@@ -436,9 +436,9 @@
     {
       "cue": 54,
       "caption": "写清楚从哪一刻起，哪本账有权接受新单。",
-      "recognized": "写清楚从哪一刻起拿本账有权接受新单",
+      "recognized": "写清楚从哪一刻起哪本账有权接受新单",
       "chars": 17,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -452,33 +452,33 @@
     {
       "cue": 56,
       "caption": "路由开关能拨回去，旧库却可能还停在一百号，以为那两袋米没卖。",
-      "recognized": "路由开关能拨回去就酷却可能还停在一百号因为那辆代米没卖",
+      "recognized": "路由开关能拨回去旧库却可能还停在一百号以为那两袋米没卖",
       "chars": 27,
-      "edits": 5,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 57,
       "caption": "所以评审时分别问两件事：暂时还能不能接新单，已经收下的单由谁保存。",
-      "recognized": "所以评审十分别问两件事暂时还能不能接心胆一经收下的单油谁保存",
+      "recognized": "所以评审时分别问两件事暂时还能不能接新单已经收下的单由谁保存",
       "chars": 30,
-      "edits": 5,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 58,
       "caption": "暂停受影响的写入、核对变更，和把用户导回旧版，是不同的动作。",
-      "recognized": "暂停受影响的写入得对变更而把用户导回旧版是不同的动作",
+      "recognized": "暂停受影响的写入核对变更和把用户倒回旧版是不同的动作",
       "chars": 26,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 59,
       "caption": "对到两个新单号，连同件数和状态补齐，核对库内余额，再让选定的一方恢复接单。",
-      "recognized": "对到两个新单号连同件数和状态不齐和对库内余额在让选定的一方恢复接单",
+      "recognized": "对到两个新单号连同件数和状态补齐核对库内余额再让选定的一方恢复接单",
       "chars": 33,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
@@ -492,7 +492,7 @@
     {
       "cue": 61,
       "caption": "顾客已经买了东西，新库不是试算纸。",
-      "recognized": "顾客已经买了东西新库不是是算值",
+      "recognized": "顾客已经买了东西新库不是失算池",
       "chars": 15,
       "edits": 2,
       "review": false
@@ -500,7 +500,7 @@
     {
       "cue": 62,
       "caption": "若不用真的扣货就能验证新算法，先跑只作比较、不对外生效的那一套，风险会小得多。",
-      "recognized": "若不用真的扣货就能验证新算法先跑纸做比较不对外生效的那一套风险会小得多",
+      "recognized": "若不用真的扣货就能验证心算法先跑只做比较不对外生效的那一套风险会小得多",
       "chars": 35,
       "edits": 2,
       "review": false
@@ -508,25 +508,25 @@
     {
       "cue": 63,
       "caption": "五个小服务每次都得一起改、一起发版，负责人却只有两个。",
-      "recognized": "五个小服务每次都得一起改一汽发版负责人却只有两个",
+      "recognized": "五个小服务每次都得一起改一起发版负责人却只有两个",
       "chars": 24,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 64,
       "caption": "补偿做了一大堆，拆开本来想换来的好处却一个没有。",
-      "recognized": "补偿做了一大堆拆开本来想换来的偶处却一个没有",
+      "recognized": "补偿做了一大堆拆开本来想换来的好处却一个没有",
       "chars": 22,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 65,
       "caption": "让强相关部分重新成为一个交易服务，内部继续按业务划模块，不是退步。",
-      "recognized": "让墙相关部分重新成为一个交易服务内部继续按业务化模块不是退步",
+      "recognized": "让强相关部分重新成为一个交易服务内部继续按业务划模块不是退步",
       "chars": 30,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -540,9 +540,9 @@
     {
       "cue": 67,
       "caption": "拿一张纸写下你们最近一次受阻发布：等了谁，多久，替代办法是否更便宜。",
-      "recognized": "拿一张纸写下你们最近依次受阻发布等了谁多久替代办法是否更便宜",
+      "recognized": "拿一张纸写下你们最近一次受阻发布等了谁多久替代办法是否更便宜",
       "chars": 30,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -556,7 +556,7 @@
     {
       "cue": 69,
       "caption": "有压力没准备就补地基；",
-      "recognized": "有压力没准备救补地基",
+      "recognized": "有压力没准备就不地基",
       "chars": 10,
       "edits": 1,
       "review": false
@@ -564,10 +564,30 @@
     {
       "cue": 70,
       "caption": "两项都有才搬一个试点。",
-      "recognized": "两相都有才班一个试点",
+      "recognized": "两项都有才搬一个试点",
       "chars": 10,
-      "edits": 2,
+      "edits": 0,
       "review": false
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch02-10-evolution",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 70,
+    "flagged_cues": 0,
+    "high_priority_flags": 0,
+    "other_review_flags": 0,
+    "counts": {},
+    "items": []
+  }
 }

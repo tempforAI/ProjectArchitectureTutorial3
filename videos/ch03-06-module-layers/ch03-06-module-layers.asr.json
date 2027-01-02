@@ -4,17 +4,17 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 92,
+  "edits": 61,
   "chars": 1302,
-  "raw_character_error_rate": 0.0707,
-  "high_review_count": 2,
+  "raw_character_error_rate": 0.0469,
+  "high_review_count": 1,
   "cues": [
     {
       "cue": 1,
       "caption": "团长交来一张团购单，第一行六十支笔，第二行又是同款六十支。",
-      "recognized": "团长交来一张团购单第一行六十支比第二行又是同款六十支",
+      "recognized": "团长交来一张团购单第一行六十支笔第二行又是同款六十支",
       "chars": 26,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -28,17 +28,17 @@
     {
       "cue": 3,
       "caption": "生意却规定，同一种商品一笔最多九十九件。",
-      "recognized": "生意确规定同一种商品以比最多九十九件",
+      "recognized": "生意却规定同一种商品一笔最多九十九件",
       "chars": 18,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 4,
       "caption": "只有把整单的两行放在一起，才知道共一百二十，必须拒绝。",
-      "recognized": "只有把整单的两行放在一起才知道共一百二十必须拒绝啊",
+      "recognized": "只有把整单的两行放在一起才知道共一百二十必须拒绝",
       "chars": 24,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -52,47 +52,47 @@
     {
       "cue": 6,
       "caption": "把真正的限制写在订单对象上，无论手机、夜间任务还是团长导入，都没有绕过去的机会。",
-      "recognized": "把真正的限制解在订单对象上无论手机夜间任务还是团长导入都没有绕过去的机会",
+      "recognized": "把真正的限制写在订单对象上无论手机夜间任务还是团长导入都没有绕过去的机会",
       "chars": 36,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 7,
       "caption": "入口层把顾客送来的字段翻成办事需要的数据。",
-      "recognized": "入口曾把顾客送来的字段翻程半是需要的数据",
+      "recognized": "入口曾把顾客送来的字段翻成办事需要的数据",
       "chars": 20,
-      "edits": 4,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 8,
       "caption": "数量写了负一，示例直接返回四百，表示请求格式不合要求，不用去找仓库。",
-      "recognized": "数量写了负一视例直接返回四百表示请求格式不合要求不用去找仓库",
+      "recognized": "数量写了负一视力直接返回四百表示请求格式不合要求不用去找仓库",
       "chars": 30,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 9,
       "caption": "应用层安排用例：读商品，让订单自己加明细，等规则全部通过才扣库存、写单。",
-      "recognized": "应用层安排用力读商品让订单自己加明细等规则全部通过裁扣库存卸单",
+      "recognized": "应用层安排用力读商品让订单自己加明细等规则全部通过才扣库存写单",
       "chars": 31,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 10,
       "caption": "领域层不关心数据是从手机还是表格来的。",
-      "recognized": "并域层不关新数据是从手机还是表格来的",
+      "recognized": "领域层不关心数据是从手机还是表格来",
       "chars": 18,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 11,
       "caption": "基础设施层接数据库、消息平台和外部设备，把扣货和存单落实。",
-      "recognized": "基础设施层接数据库消息平台和外部设备大扣货和存单落实",
+      "recognized": "基础设施层接数据库消息平台和外部设备把客货和存单落实",
       "chars": 26,
       "edits": 1,
       "review": false
@@ -100,9 +100,9 @@
     {
       "cue": 12,
       "caption": "成功后入口只返回顾客该看到的单号和金额，不把进货价或内部标记一起给前端。",
-      "recognized": "成功后入口只返回顾客该看到的单号和金额不把进货价货内部标记一起给前段",
+      "recognized": "成功后入口只返回顾客该看到的单号和金额不把进货价或内部标记一起给前端",
       "chars": 34,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -124,15 +124,15 @@
     {
       "cue": 15,
       "caption": "顾客提交的是商品和件数，不是数据库里完整的一条订单。",
-      "recognized": "顾客提交的是商品核件数不是数据库里完整的一条订单",
+      "recognized": "顾客提交的是商品和件数不是数据库里完整的一条订单",
       "chars": 24,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 16,
       "caption": "对外接收资料、返回资料各有约定，常看到 DTO 这个缩写，说的就是传递数据用的对象。",
-      "recognized": "对外接收资料返回资料各有约定常看到 dto 这个缩写说的就是传递数据用的对象",
+      "recognized": "对外接收资料返回资料各有约定常看到 d t o 这个缩写说的就是传递数据用的对象",
       "chars": 36,
       "edits": 0,
       "review": false
@@ -140,25 +140,25 @@
     {
       "cue": 17,
       "caption": "内部命令可以把手机字段名翻成清楚的业务意思。",
-      "recognized": "内部命令可以把手机字段名翻成清楚的业务义 z",
+      "recognized": "内部命令可以把手机字段名翻成清楚的业务意思",
       "chars": 21,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 18,
       "caption": "若一开始只有一个入口，临时少一层也无妨；",
-      "recognized": "若一开始只有一个入口零食少一层也无妨",
+      "recognized": "若一开始只有一个入口临时少一层也无妨",
       "chars": 18,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 19,
       "caption": "有第二个入口要复用，再抽出来。",
-      "recognized": "有第二个入口药服用再抽出来",
+      "recognized": "有第二个入口要复用再抽出来即",
       "chars": 13,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -172,17 +172,17 @@
     {
       "cue": 21,
       "caption": "内部字段一改，别人页面坏了；",
-      "recognized": "内部字段一改别人页面坏了",
+      "recognized": "内部字单一改别人页面坏了",
       "chars": 12,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 22,
       "caption": "更糟的是库里的进货成本被带出去。",
-      "recognized": "更糟的市库里的进货成本被带出去",
+      "recognized": "更糟的是库里的进货成本被带出去",
       "chars": 15,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -196,10 +196,10 @@
     {
       "cue": 24,
       "caption": "把示例当成验收账。",
-      "recognized": "把事力当成验收长",
+      "recognized": "把事力当成验收账",
       "chars": 8,
-      "edits": 3,
-      "review": true
+      "edits": 2,
+      "review": false
     },
     {
       "cue": 25,
@@ -212,9 +212,9 @@
     {
       "cue": 26,
       "caption": "下单要两支笔、五只杯，第一步很顺利，库存暂时变九十八。",
-      "recognized": "下单要两支笔五纸杯第一步很顺利库存暂时变九十吧",
+      "recognized": "下单要两支笔五支杯第一步很顺利库存暂时变九十八",
       "chars": 23,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -228,41 +228,41 @@
     {
       "cue": 28,
       "caption": "若每项库存一扣就自己提交，到第二件报错时，两支笔早少了。",
-      "recognized": "若没像库存 e 扣就自己提交到第二件报错时两只笔早少了",
+      "recognized": "若每项库存已扣就自己提交到第二件报错时两米哈岛招报大道两支笔",
       "chars": 25,
-      "edits": 4,
-      "review": false
+      "edits": 11,
+      "review": true
     },
     {
       "cue": 29,
       "caption": "反过来，若从显示页面起就开事务，等回复、等短信都占着资源。",
-      "recognized": "反过来若从显示页面起就开事物等回复等短信都占着资源",
+      "recognized": "反过来若从显示页面起就开始无等回复等短信都占着资源",
       "chars": 25,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 30,
       "caption": "适合的边界是一次业务用例，把扣两类库存和保存同一张订单包起来。",
-      "recognized": "适合的边界是依次业务用例把扣两类库存和保存同一张订单包起来",
+      "recognized": "适合的边界是一次业务用力把靠两类库存和保存同一张订单包起来",
       "chars": 29,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 31,
       "caption": "任一环节失败，所有未提交变更一起撤回。",
-      "recognized": "任一环节失败所有未提交变更一起撤回",
+      "recognized": "任意环节失败所有未提交变更一起撤回",
       "chars": 17,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 32,
       "caption": "最后查笔仍一百，查不到新订单，这才说明事务真的生效。",
-      "recognized": "最后查笔仍一百查不到新订单这才说明是五真的声效",
+      "recognized": "最后查笔仍一百查不到新订单这才说明事物真的生效",
       "chars": 23,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
@@ -276,63 +276,63 @@
     {
       "cue": 34,
       "caption": "类里的方法直接叫同一个类的另一个方法，可能绕过外层代理。",
-      "recognized": "类里的方法直接较同一个类的另一个方法可能绕过外层代理",
+      "recognized": "类里的方法直接叫同一个类的另一个方法可能绕过外层代理",
       "chars": 26,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 35,
       "caption": "这时标签虽然在，真正启动事务的那一步却没走到。",
-      "recognized": "这时标签虽然在真正启动事物的那一步却没走到",
+      "recognized": "这时标签虽然在真正启动事物的那一步却没走到在",
       "chars": 21,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 36,
       "caption": "错误被程序自己截住不往外报告，框架也可能把步骤当成功。",
-      "recognized": "错误被程序字挤节柱步往外报告框架也可能把步骤荡成功",
+      "recognized": "错误被程序自己截住不往外报告框架也可能把步骤当成功",
       "chars": 25,
-      "edits": 6,
-      "review": true
+      "edits": 0,
+      "review": false
     },
     {
       "cue": 37,
       "caption": "哪些错误会触发回滚要看实际配置，不是把“事务”写在设计图上就万事大吉。",
-      "recognized": "那些错误会处发回滚要看实际配置不是把事物写在设计图上就万事大吉",
+      "recognized": "哪些错误会触发回滚要看实际配置不是把事物写在设计图上就万事大",
       "chars": 31,
-      "edits": 3,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 38,
       "caption": "换成一笔必定在第二件失败的测试单，查询真实库存和订单。",
-      "recognized": "换成一比 b 定在第二键失败的测试单查询真实库存和订单",
+      "recognized": "换成一笔必定在第二件失败的测试单查询真实库存和订单",
       "chars": 25,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 39,
       "caption": "远程短信和物流通知另作可靠待办，不能让数据库事务一直占着位置等电话。",
-      "recognized": "远程短信和物流通之令做可靠代办不能让数据库事务一直站着位置等电话",
+      "recognized": "远程短信和物流通知另做可靠代办不能让数据库事务一直站着位置等电话",
       "chars": 32,
-      "edits": 5,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 40,
       "caption": "如果规定整袋卖，表上写两袋半，连一次有效的申请都还没形成。",
-      "recognized": "如果规定整袋卖表上写两代半连一次有效的申请都还没形成",
+      "recognized": "如果规定整代卖表上写两代办连一次有效的申请都还没形成",
       "chars": 26,
-      "edits": 1,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 41,
       "caption": "入口可直接在那一格指出问题，不必等数据库查完再让顾客重填。",
-      "recognized": "入口可直接在那一格指出问题无 b 等数据库查完再让顾客重填",
+      "recognized": "入口可直接在内格指出问题不必等数据库查完再让顾客重填",
       "chars": 27,
       "edits": 2,
       "review": false
@@ -340,15 +340,15 @@
     {
       "cue": 42,
       "caption": "换成两行各六十袋，每格都能读懂，只是合在一笔超过限额。",
-      "recognized": "换成两行各六时代每隔都能读懂只适合在一笔超过限额",
+      "recognized": "换成两行各六时代每隔都能读懂这是这合在一笔超过限额",
       "chars": 24,
-      "edits": 4,
+      "edits": 5,
       "review": false
     },
     {
       "cue": 43,
       "caption": "若客服只说“字段格式错”，顾客会来回改标点，却找不到真正症结。",
-      "recognized": "若客服只说字段格式错顾客会来回改标点确找不到真正征结",
+      "recognized": "若客服只说字段格式错顾客会来回改标点却找不到真正争取",
       "chars": 26,
       "edits": 2,
       "review": false
@@ -356,7 +356,7 @@
     {
       "cue": 44,
       "caption": "再换成纸上数量合法，拣货时刚好卖光。",
-      "recognized": "再换成纸上数量合法见货时刚好卖光",
+      "recognized": "再换成纸上数量合法捡货时刚好卖光",
       "chars": 16,
       "edits": 1,
       "review": false
@@ -364,7 +364,7 @@
     {
       "cue": 45,
       "caption": "此时要说明暂时没货，不该劝人再发同一张表，更不能把前一步扣掉的东西留在账上。",
-      "recognized": "此时要说明暂时没货不该劝人再发同一张表更不能把钱一步扣掉的东西留在账上",
+      "recognized": "此时要说明暂时没货不该确人再发同一张表更不能把前一步扣掉的东西留在账上",
       "chars": 35,
       "edits": 1,
       "review": false
@@ -372,9 +372,9 @@
     {
       "cue": 46,
       "caption": "拿三张退单分别找能说明原因的人：表单说字段，订单说规矩，库存说事实。",
-      "recognized": "拿三张退单分别找能说明原因的人要单说字段订单说规矩库存说事实",
+      "recognized": "拿三张退单分别找能说明原因的人表单说字段订单说规矩库存说事实",
       "chars": 30,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -396,9 +396,9 @@
     {
       "cue": 49,
       "caption": "一种写法把订单当一袋数据，所有判断由长长的服务流程负责。",
-      "recognized": "一种写法把定担当一代数据所有判断由长畅的不务流程负责",
+      "recognized": "一种写法把订单当一袋数据所有判断由常长的服务流程负责",
       "chars": 26,
-      "edits": 5,
+      "edits": 1,
       "review": false
     },
     {
@@ -412,33 +412,33 @@
     {
       "cue": 51,
       "caption": "若谁都能把总额设成负数，或者同一条规则复制到两个入口，光靠每位开发记得检查就不稳。",
-      "recognized": "若谁都能把总额设成负数或者同一条规则复制到两个入口光靠美未开发记得检查就不稳",
+      "recognized": "若谁都能把总额设成负数或者同一条规则复制到两个入口光靠美位开发记得检查就不稳",
       "chars": 38,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 52,
       "caption": "让对象只暴露“付款”“取消”这类动作，比出租任意改字段的钥匙更可靠。",
-      "recognized": "让对象纸暴露付款取消这类动作 b 出租人一改字段的要是更可靠",
+      "recognized": "让对象只暴露付款取消这类动作比出租任意改字段的钥匙更可靠",
       "chars": 28,
-      "edits": 6,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 53,
       "caption": "把刚才两个六十的例子交给订单对象，不启动网页也应拒绝。",
-      "recognized": "把刚才两个六十的例子交给订单对象不启动网页也应拒绝",
+      "recognized": "把刚才两个六十的例子交给订单对象不启动网页赢去去",
       "chars": 25,
-      "edits": 0,
+      "edits": 4,
       "review": false
     },
     {
       "cue": 54,
       "caption": "再把笔和杯子的订单交给真实存储，核实库存真的能恢复。",
-      "recognized": "再把笔盒杯子的订单交给真实存储何时库存真的能恢复",
+      "recognized": "再把笔和杯子的订单交给真实存储合时库存真的能恢复",
       "chars": 24,
-      "edits": 3,
+      "edits": 2,
       "review": false
     },
     {
@@ -449,5 +449,25 @@
       "edits": 0,
       "review": false
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch03-06-module-layers",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 55,
+    "flagged_cues": 0,
+    "high_priority_flags": 0,
+    "other_review_flags": 0,
+    "counts": {},
+    "items": []
+  }
 }

@@ -4,9 +4,9 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 67,
+  "edits": 45,
   "chars": 1276,
-  "raw_character_error_rate": 0.0525,
+  "raw_character_error_rate": 0.0353,
   "high_review_count": 1,
   "cues": [
     {
@@ -20,9 +20,9 @@
     {
       "cue": 2,
       "caption": "店长问，能不能像大平台那样，把商品、库存、配送全做成独立服务？",
-      "recognized": "店账问能不能像大平台那样把商品库存配送全做成独立服务",
+      "recognized": "店长问能不能像大平台那样把商品库存配送全做成独立服务",
       "chars": 26,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -44,9 +44,9 @@
     {
       "cue": 5,
       "caption": "三个写后端的同事还得应付每周变一次的活动规则。",
-      "recognized": "三个写后端的同事还得应付每周便依次的活动规则",
+      "recognized": "三个写后段的同事还得应付每周便译词的活动规则",
       "chars": 22,
-      "edits": 2,
+      "edits": 4,
       "review": false
     },
     {
@@ -68,15 +68,15 @@
     {
       "cue": 8,
       "caption": "先约定，访问一次是向服务端发一个请求，不是卖出一单。",
-      "recognized": "先约定访问依次是向服务端发一个请求不是卖出一单",
+      "recognized": "先约定访问一次是向服务端发一个请求不是卖出一单",
       "chars": 23,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 9,
       "caption": "逛商品、查配送时间，都要算。",
-      "recognized": "逛商品茶配送时间都要算",
+      "recognized": "逛商品查配送时间都要算啊",
       "chars": 11,
       "edits": 1,
       "review": false
@@ -84,9 +84,9 @@
     {
       "cue": 10,
       "caption": "五千人乘四十得到每天二十万次，除以一天的秒数，再把平均值放大五倍，峰值约每秒十二次。",
-      "recognized": "五千人乘四十得到每天二十万次除以一天的描述再把平均值放大五倍峰值约每秒十二次",
+      "recognized": "五千人乘四十得到每天二十万次除以一天的秒数再把平均值放大五倍峰值约每秒十二次",
       "chars": 38,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -108,23 +108,23 @@
     {
       "cue": 13,
       "caption": "原例给每次重查询加三十毫秒延迟，同时只留十个处理位置，测出每秒三百多次。",
-      "recognized": "袁丽给每次种茶寻家三十毫秒延迟同时只留十个处理位置测出每秒三百多次",
+      "recognized": "原力给每次重查询加三十毫秒延迟同时只留十个处理位置测出每秒三百多次",
       "chars": 33,
-      "edits": 6,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 14,
       "caption": "那是这道模拟题的成绩，不是所有数据库的成绩。",
-      "recognized": "那是这道模拟题的成绩不是所有数据库的成绩",
+      "recognized": "那是这道模拟题的成亲不是所有数据库的成清",
       "chars": 20,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 15,
       "caption": "如果只是上架、收款、发货，买现成开店服务最省事。",
-      "recognized": "如果只是上架收款发货买线程开店服务最省事",
+      "recognized": "如果只是上架收款发货买县城开店服务最省事",
       "chars": 20,
       "edits": 2,
       "review": false
@@ -132,25 +132,25 @@
     {
       "cue": 16,
       "caption": "可这家店要按小区拼团，再分到不同自提点，现成规则不合用。",
-      "recognized": "可这家店要按小区拼团再分到不同字提点线程规则不合用",
+      "recognized": "可这家店要按小区拼团再分到不同字提点现成规则不合用",
       "chars": 25,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 17,
       "caption": "写成一个程序最快。",
-      "recognized": "写成一个程序最快",
+      "recognized": "写成一个程序最快每",
       "chars": 8,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 18,
       "caption": "里面也有两种写法：所有人随手改同一摊代码，或者先约定各管哪块。",
-      "recognized": "里面也有两种写法所有人随手改同一摊代码或者先约定各观那块",
+      "recognized": "里面也有两种写法所有人随手改同一摊代码或者先约定各管哪块",
       "chars": 28,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -180,17 +180,17 @@
     {
       "cue": 22,
       "caption": "打分表里不分模块还高了一分。",
-      "recognized": "大分表里不分模块还高了一分",
+      "recognized": "打分表里不分模块还高了一分",
       "chars": 13,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 23,
       "caption": "我们偏选模块化，不是改分数，是愿意多付一点今天的工夫，换明天能单独改库存。",
-      "recognized": "我们偏选模块化不是改分数是愿意多付一点今天的功夫万明天能单独改库存",
+      "recognized": "我们偏选模块化不是改分数是愿意多付一点今天的功夫换明天能单独改库存",
       "chars": 33,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -212,9 +212,9 @@
     {
       "cue": 26,
       "caption": "订单记谁买了什么，支付记哪一笔钱确认到账。",
-      "recognized": "订单记谁买了什么支付记哪一笔钱确认到账",
+      "recognized": "订单记谁买了什么支付寄哪一笔钱确认到账",
       "chars": 19,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -228,33 +228,33 @@
     {
       "cue": 28,
       "caption": "履约管备货、配送。",
-      "recognized": "履约馆备货配送",
+      "recognized": "履约管备货配送",
       "chars": 7,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 29,
       "caption": "以后加自提点，就不必翻遍付款代码。",
-      "recognized": "以后加字提点就不必翻遍付款代码",
+      "recognized": "以后加自提点就不必翻便付款代码我",
       "chars": 15,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 30,
       "caption": "画箭头时再看一眼，别让商品调用库存、库存又反过来等商品。",
-      "recognized": "挂件头时再看一眼别让商品调用库存库存又反过来等商品",
+      "recognized": "画箭头时再看一眼别让商品调用库存库存又反过来等商品",
       "chars": 25,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 31,
       "caption": "能独立讲清每块的输入和承诺，才叫划出边界。",
-      "recognized": "能独立讲清美块的输入和承诺才教化出边界",
+      "recognized": "能独立讲清每块的输入和承诺才叫划出边界",
       "chars": 19,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
@@ -268,25 +268,25 @@
     {
       "cue": 33,
       "caption": "先查还有没有，再另写一条扣减，两个人可能都看见最后一把。",
-      "recognized": "先查还有没有再另写一条扣减两个人可能都看见最后一把",
+      "recognized": "先查还有没有再另选一条扣减两个人可能都看见最后一把",
       "chars": 25,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 34,
       "caption": "把条件和扣减合在数据库同一次操作里，余量够才扣。",
-      "recognized": "把条件合扣减核在数据库同一次操作里余量够裁扣",
+      "recognized": "把条件和扣减合在数据库同一次操作里余量够才扣",
       "chars": 22,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 35,
       "caption": "受影响的记录是零，就告诉这位买家卖完了。",
-      "recognized": "受影响的记录失灵就告诉这位买家卖完了",
+      "recognized": "受影响的记录是零就告诉这位买家卖完了",
       "chars": 18,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -300,9 +300,9 @@
     {
       "cue": 37,
       "caption": "这里的事务是说，扣库存和建订单要么都算数，要么都不算数。",
-      "recognized": "这里的事务是说扣库存和鉴定单要么都算数要么都不算数",
+      "recognized": "这里的事物是说扣库存和鉴定单要么都算数要么都不算数",
       "chars": 25,
-      "edits": 2,
+      "edits": 3,
       "review": false
     },
     {
@@ -324,9 +324,9 @@
     {
       "cue": 40,
       "caption": "支付平台主动回来告诉店里钱到了，这叫支付回调。",
-      "recognized": "支付平台主动回来告诉店里钱到了这叫支付回掉",
+      "recognized": "支付平台主动回来告诉店里钱到了这叫支付回调",
       "chars": 21,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -340,17 +340,17 @@
     {
       "cue": 42,
       "caption": "先认交易、核金额，再让订单从待支付变成已支付。",
-      "recognized": "先任交易和金额再让订单从待支付便乘以支付",
+      "recognized": "先认交易和金额再让订单从待支付变成已支付",
       "chars": 20,
-      "edits": 5,
-      "review": true
+      "edits": 1,
+      "review": false
     },
     {
       "cue": 43,
       "caption": "第二次收到同一笔成功回调，回答已经办妥，不再发一份货。",
-      "recognized": "第二次收到同一笔成功回调回答已经半妥不再发一份货",
+      "recognized": "第二次收到同一笔成功回调回答已经半土不再发一份货",
       "chars": 24,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
@@ -364,25 +364,25 @@
     {
       "cue": 45,
       "caption": "订单状态对不上时，要按交易号核对，不能让顾客再付。",
-      "recognized": "订单状态对不上时要按交易号核对不能让顾客再付",
+      "recognized": "订单状态对不上时要按交易号核对不能让顾客再付让",
       "chars": 22,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 46,
       "caption": "示例里发短信、叫配送也在回调里等，差不多八百毫秒。",
-      "recognized": "是丽丽发短信叫配送也在回调里等差不多八百毫秒",
+      "recognized": "事例里发短信叫配送也在回调里等差不多八百毫秒",
       "chars": 22,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 47,
       "caption": "每天三百单时团队先接受慢，却要记住外部接口停了怎么补。",
-      "recognized": "每天三百单十团队先接售慢却要记住外部接口停了怎么补",
+      "recognized": "每天三百单时团队先接受慢却要记住外部接口停了怎么补课",
       "chars": 25,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -396,15 +396,15 @@
     {
       "cue": 49,
       "caption": "让其中一张在扣完库存但还没落订单时失败。",
-      "recognized": "让其中一张在扣完库存蛋 i 没落订单时失败",
+      "recognized": "让其中一张再扣完库存但还没落订单时失败",
       "chars": 19,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 50,
       "caption": "客服应只查到真正成立的订单，余量也只少成功那一张的数量。",
-      "recognized": "客服应只查到真正成立的订单余量业至少成功那一张的数量",
+      "recognized": "客服营只查到真正成立的订单余量也至少成功那一张的数量",
       "chars": 26,
       "edits": 2,
       "review": false
@@ -420,47 +420,47 @@
     {
       "cue": 52,
       "caption": "用这样一条会失败的路线验收，比给第一版列十个框架名称有用得多。",
-      "recognized": "用这样一条会失败的路线验收比给第一版列十个框架名称有用得多",
+      "recognized": "用这样一条会失败的路线验收比给第一版列十个框架名称有用的多",
       "chars": 29,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 53,
       "caption": "这就是第一份架构决定记录。",
-      "recognized": "这就是第一份架构决定记录",
+      "recognized": "这就是第一份架构确定记录",
       "chars": 12,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 54,
       "caption": "写明谁在什么时候，为什么放弃其他办法；",
-      "recognized": "写明谁在什么时候为什么放弃其他办法",
+      "recognized": "选明谁在什么时候为什么放弃其他办法",
       "chars": 17,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 55,
       "caption": "不是写上用了哪些时髦产品。",
-      "recognized": "不是写上用了哪些时髦产品",
+      "recognized": "不是写上用了哪些是猫产品",
       "chars": 12,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 56,
       "caption": "现在就记慢查询和每日订单量。",
-      "recognized": "现在救济慢查询和每日订单量",
+      "recognized": "现在就计慢查询和每日订单量",
       "chars": 13,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 57,
       "caption": "以后晚高峰数据库持续超过七成忙，先看是不是一批商品被反复查看。",
-      "recognized": "以后晚高峰数据库持续超过七成盲先看是不是一批商品被反复查看",
+      "recognized": "以后晚高峰数据库持续超过七成吗先看是不是一批商品被反复查看",
       "chars": 29,
       "edits": 1,
       "review": false
@@ -468,42 +468,62 @@
     {
       "cue": 58,
       "caption": "若付款慢在等配送，盯程序台数没用。",
-      "recognized": "若付款慢载等配送应程序台数没用",
+      "recognized": "若付款慢载等配送丁程序台说没用",
       "chars": 15,
-      "edits": 2,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 59,
       "caption": "若三组人每周为同一次发版互相等，哪怕服务器很闲，也要重新审核边界。",
-      "recognized": "这三组人每周位同一次发版互相等哪怕服务器很闲也要重新审核边界",
+      "recognized": "若三组人每周为同一次发版互相等哪怕服务器很闲要重新审核边界",
       "chars": 30,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 60,
       "caption": "轮到你给合伙人解释。",
-      "recognized": "轮到你给合伙人借事",
+      "recognized": "冷到你给合伙人解释",
       "chars": 9,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 61,
       "caption": "先说用户最不能接受的错是什么，再说哪项麻烦我们暂时忍得起。",
-      "recognized": "先说用互罪不能接受的错是什么再说哪像麻烦我们暂时忍得起",
+      "recognized": "先说用户最不能接受的错是什么再说哪项麻烦我们暂时忍得起",
       "chars": 27,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 62,
       "caption": "这比画满一页机器更像设计。",
-      "recognized": "这比画满衣页机器更像设计",
+      "recognized": "这比画满页机器更像射击",
       "chars": 12,
-      "edits": 1,
-      "review": false
+      "edits": 3,
+      "review": true
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch06-01-day-one-monolith",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 62,
+    "flagged_cues": 0,
+    "high_priority_flags": 0,
+    "other_review_flags": 0,
+    "counts": {},
+    "items": []
+  }
 }

@@ -1,0 +1,8092 @@
+{
+  "aligner_hashes": {
+    "model.int8.onnx": "f36a0433bcf096bd6d6f11b80a3ac8bed110bdca632fe0d731df8d1a84475945",
+    "tokens.txt": "59aba8873a2ed1e122c25fee421e25f283b63290efbde85c1f01a853d83cb6e6"
+  },
+  "alignment_basis": "continuous paragraph audio > Paraformer lexical token onsets > monotone text alignment; zero estimated-duration cuts",
+  "all_cues": 60,
+  "all_cues_aligned": true,
+  "all_spoken_text_retained": true,
+  "continuous_paragraphs": 14,
+  "groups": [
+    {
+      "boundary_evidence": [
+        {
+          "cue": 1,
+          "exact_matched_units": 18,
+          "first_match": 0,
+          "first_matched_onset": 0.16,
+          "first_matched_token": "零",
+          "last_match": 17,
+          "lexical_or_homophone_matched_units": 18,
+          "reference_text": "零点平时每秒两百次的下单突然冲到一万",
+          "reference_units": 18,
+          "source": "paragraph edge",
+          "spoken_start_index": 0
+        },
+        {
+          "boundary_sample": 118080,
+          "chosen_actual_token": "上",
+          "chosen_token_onset": 4.92,
+          "cue": 2,
+          "exact_matched_units": 27,
+          "first_match": 0,
+          "first_matched_onset": 4.92,
+          "first_matched_token": "上",
+          "last_match": 26,
+          "lexical_or_homophone_matched_units": 27,
+          "reference_text": "上次压测只撑住两千五百这不是晚一点处理就能追上的小波动",
+          "reference_units": 27,
+          "source": "real matched token onset",
+          "spoken_start_index": 18
+        },
+        {
+          "boundary_sample": 275040,
+          "chosen_actual_token": "抢",
+          "chosen_token_onset": 11.48,
+          "cue": 3,
+          "exact_matched_units": 9,
+          "first_match": 0,
+          "first_matched_onset": 11.48,
+          "first_matched_token": "抢",
+          "last_match": 8,
+          "lexical_or_homophone_matched_units": 9,
+          "measured_preceding_quiet_ms": 165.0,
+          "onset_refinement": "observed 5ms frame RMS transition",
+          "original_lexical_anchor_sample": 275520,
+          "reference_text": "抢的是同一种特价菜",
+          "reference_units": 9,
+          "source": "real matched token onset",
+          "spoken_start_index": 45,
+          "voicing_onset_sample": 275040
+        },
+        {
+          "boundary_sample": 345600,
+          "chosen_actual_token": "数",
+          "chosen_token_onset": 14.4,
+          "cue": 4,
+          "exact_matched_units": 29,
+          "first_match": 0,
+          "first_matched_onset": 14.4,
+          "first_matched_token": "数",
+          "last_match": 28,
+          "lexical_or_homophone_matched_units": 29,
+          "reference_text": "数据库要轮流批准对同一条库存的修改一次操作从五毫秒拖到三秒",
+          "reference_units": 29,
+          "source": "real matched token onset",
+          "spoken_start_index": 54
+        }
+      ],
+      "capture_text_sha256": "530bcd898826b08a65fc9652d552e2ec6a11318e655eed5392995f96b16d264f",
+      "cues": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "edit_distance": 0,
+      "end_sample": 528000,
+      "group": 0,
+      "id": "ch06-05-big-sale",
+      "pcm16_sha256": "35eb44f7d19909b6c0440d5a0483b975c672e161c81eb13487eea9fb357388ae",
+      "recognized_units": "零点平时每秒两百次的下单突然冲到一万上次压测只撑住两千五百这不是晚一点处理就能追上的小波动抢的是同一种特价菜数据库要轮流批准对同一条库存的修改一次操作从五毫秒拖到三秒",
+      "reference_units": 83,
+      "scene": 0,
+      "start_sample": 0,
+      "text": "零点，平时每秒两百次的下单突然冲到一万。上次压测只撑住两千五百，这不是晚一点处理就能追上的小波动。抢的是同一种特价菜。数据库要轮流批准对同一条库存的修改，一次操作从五毫秒拖到三秒。",
+      "token_timestamps": [
+        {
+          "onset": 0.16,
+          "token": "零"
+        },
+        {
+          "onset": 0.38,
+          "token": "点"
+        },
+        {
+          "onset": 1.48,
+          "token": "平"
+        },
+        {
+          "onset": 1.68,
+          "token": "时"
+        },
+        {
+          "onset": 1.88,
+          "token": "每"
+        },
+        {
+          "onset": 2.04,
+          "token": "秒"
+        },
+        {
+          "onset": 2.24,
+          "token": "两"
+        },
+        {
+          "onset": 2.4,
+          "token": "百"
+        },
+        {
+          "onset": 2.64,
+          "token": "次"
+        },
+        {
+          "onset": 2.76,
+          "token": "的"
+        },
+        {
+          "onset": 2.9,
+          "token": "下"
+        },
+        {
+          "onset": 3.06,
+          "token": "单"
+        },
+        {
+          "onset": 3.3,
+          "token": "突"
+        },
+        {
+          "onset": 3.48,
+          "token": "然"
+        },
+        {
+          "onset": 3.68,
+          "token": "冲"
+        },
+        {
+          "onset": 3.84,
+          "token": "到"
+        },
+        {
+          "onset": 3.96,
+          "token": "一"
+        },
+        {
+          "onset": 4.08,
+          "token": "万"
+        },
+        {
+          "onset": 4.92,
+          "token": "上"
+        },
+        {
+          "onset": 5.16,
+          "token": "次"
+        },
+        {
+          "onset": 5.36,
+          "token": "压"
+        },
+        {
+          "onset": 5.52,
+          "token": "测"
+        },
+        {
+          "onset": 6.0,
+          "token": "只"
+        },
+        {
+          "onset": 6.2,
+          "token": "撑"
+        },
+        {
+          "onset": 6.34,
+          "token": "住"
+        },
+        {
+          "onset": 6.56,
+          "token": "两"
+        },
+        {
+          "onset": 6.76,
+          "token": "千"
+        },
+        {
+          "onset": 7.02,
+          "token": "五"
+        },
+        {
+          "onset": 7.18,
+          "token": "百"
+        },
+        {
+          "onset": 8.02,
+          "token": "这"
+        },
+        {
+          "onset": 8.2,
+          "token": "不"
+        },
+        {
+          "onset": 8.32,
+          "token": "是"
+        },
+        {
+          "onset": 8.44,
+          "token": "晚"
+        },
+        {
+          "onset": 8.56,
+          "token": "一"
+        },
+        {
+          "onset": 8.68,
+          "token": "点"
+        },
+        {
+          "onset": 8.88,
+          "token": "处"
+        },
+        {
+          "onset": 9.04,
+          "token": "理"
+        },
+        {
+          "onset": 9.46,
+          "token": "就"
+        },
+        {
+          "onset": 9.7,
+          "token": "能"
+        },
+        {
+          "onset": 9.86,
+          "token": "追"
+        },
+        {
+          "onset": 10.0,
+          "token": "上"
+        },
+        {
+          "onset": 10.18,
+          "token": "的"
+        },
+        {
+          "onset": 10.26,
+          "token": "小"
+        },
+        {
+          "onset": 10.42,
+          "token": "波"
+        },
+        {
+          "onset": 10.58,
+          "token": "动"
+        },
+        {
+          "onset": 11.48,
+          "token": "抢"
+        },
+        {
+          "onset": 11.72,
+          "token": "的"
+        },
+        {
+          "onset": 11.9,
+          "token": "是"
+        },
+        {
+          "onset": 12.12,
+          "token": "同"
+        },
+        {
+          "onset": 12.34,
+          "token": "一"
+        },
+        {
+          "onset": 12.5,
+          "token": "种"
+        },
+        {
+          "onset": 12.78,
+          "token": "特"
+        },
+        {
+          "onset": 12.92,
+          "token": "价"
+        },
+        {
+          "onset": 13.16,
+          "token": "菜"
+        },
+        {
+          "onset": 14.4,
+          "token": "数"
+        },
+        {
+          "onset": 14.66,
+          "token": "据"
+        },
+        {
+          "onset": 14.84,
+          "token": "库"
+        },
+        {
+          "onset": 15.5,
+          "token": "要"
+        },
+        {
+          "onset": 15.72,
+          "token": "轮"
+        },
+        {
+          "onset": 15.92,
+          "token": "流"
+        },
+        {
+          "onset": 16.18,
+          "token": "批"
+        },
+        {
+          "onset": 16.4,
+          "token": "准"
+        },
+        {
+          "onset": 16.58,
+          "token": "对"
+        },
+        {
+          "onset": 16.78,
+          "token": "同"
+        },
+        {
+          "onset": 17.0,
+          "token": "一"
+        },
+        {
+          "onset": 17.16,
+          "token": "条"
+        },
+        {
+          "onset": 17.42,
+          "token": "库"
+        },
+        {
+          "onset": 17.58,
+          "token": "存"
+        },
+        {
+          "onset": 17.76,
+          "token": "的"
+        },
+        {
+          "onset": 17.9,
+          "token": "修"
+        },
+        {
+          "onset": 18.06,
+          "token": "改"
+        },
+        {
+          "onset": 18.88,
+          "token": "一"
+        },
+        {
+          "onset": 19.14,
+          "token": "次"
+        },
+        {
+          "onset": 19.34,
+          "token": "操"
+        },
+        {
+          "onset": 19.5,
+          "token": "作"
+        },
+        {
+          "onset": 20.04,
+          "token": "从"
+        },
+        {
+          "onset": 20.3,
+          "token": "五"
+        },
+        {
+          "onset": 20.46,
+          "token": "毫"
+        },
+        {
+          "onset": 20.64,
+          "token": "秒"
+        },
+        {
+          "onset": 20.96,
+          "token": "拖"
+        },
+        {
+          "onset": 21.12,
+          "token": "到"
+        },
+        {
+          "onset": 21.24,
+          "token": "三"
+        },
+        {
+          "onset": 21.42,
+          "token": "秒"
+        }
+      ]
+    },
+    {
+      "boundary_evidence": [
+        {
+          "cue": 5,
+          "exact_matched_units": 22,
+          "first_match": 0,
+          "first_matched_onset": 0.16,
+          "first_matched_token": "订",
+          "last_match": 22,
+          "lexical_or_homophone_matched_units": 23,
+          "reference_text": "订单服务只有两百个处理位置大家都握着位置等库存",
+          "reference_units": 23,
+          "source": "paragraph edge",
+          "spoken_start_index": 0
+        },
+        {
+          "boundary_sample": 137040,
+          "chosen_actual_token": "商",
+          "chosen_token_onset": 5.76,
+          "cue": 6,
+          "exact_matched_units": 21,
+          "first_match": 0,
+          "first_matched_onset": 5.76,
+          "first_matched_token": "商",
+          "last_match": 20,
+          "lexical_or_homophone_matched_units": 21,
+          "measured_preceding_quiet_ms": 165.0,
+          "onset_refinement": "observed 5ms frame RMS transition",
+          "original_lexical_anchor_sample": 138240,
+          "reference_text": "商品页也要问库存连不打算抢的人都打不开详情",
+          "reference_units": 21,
+          "source": "real matched token onset",
+          "spoken_start_index": 23,
+          "voicing_onset_sample": 137040
+        },
+        {
+          "boundary_sample": 268200,
+          "chosen_actual_token": "最",
+          "chosen_token_onset": 11.16,
+          "cue": 7,
+          "exact_matched_units": 19,
+          "first_match": 0,
+          "first_matched_onset": 11.16,
+          "first_matched_token": "最",
+          "last_match": 18,
+          "lexical_or_homophone_matched_units": 19,
+          "measured_preceding_quiet_ms": 150.0,
+          "onset_refinement": "observed 5ms frame RMS transition",
+          "original_lexical_anchor_sample": 267840,
+          "reference_text": "最后入口等不到里面答复顾客看见网关错误",
+          "reference_units": 19,
+          "source": "real matched token onset",
+          "spoken_start_index": 44,
+          "voicing_onset_sample": 268200
+        },
+        {
+          "boundary_sample": 389040,
+          "chosen_actual_token": "视",
+          "chosen_token_onset": 16.22,
+          "cue": 8,
+          "exact_matched_units": 31,
+          "first_match": 0,
+          "first_matched_onset": 16.22,
+          "first_matched_token": "视",
+          "last_match": 35,
+          "lexical_or_homophone_matched_units": 36,
+          "measured_preceding_quiet_ms": 245.0,
+          "onset_refinement": "observed 5ms frame RMS transition",
+          "original_lexical_anchor_sample": 389280,
+          "reference_text": "示例事故花了二十五分钟才恢复坏的不是所有零件是一处的等待占光了别处的位置",
+          "reference_units": 36,
+          "source": "homophone token onset with matched right context",
+          "spoken_start_index": 63,
+          "voicing_onset_sample": 389040
+        }
+      ],
+      "capture_text_sha256": "319f15cac47639ca4a66fab0a14e27489743c20fdd95237ed328ef51ebc57359",
+      "cues": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "edit_distance": 6,
+      "end_sample": 1125120,
+      "group": 1,
+      "id": "ch06-05-big-sale",
+      "pcm16_sha256": "d50bc55481de5c3bbdb08c08758e125c1b32915b5b21552c1df79086f25c403d",
+      "recognized_units": "订单服务只有两百个处理位置大家都卧着位置等库存商品页也要问库存连不打算抢的人都打不开详情最后入口等不到里面答复顾客看见网关错误视力事故花了二十五分钟才恢复坏的不是所有零件示意出的等待占光了别处的位置",
+      "reference_units": 99,
+      "scene": 0,
+      "start_sample": 528000,
+      "text": "订单服务只有两百个处理位置，大家都握着位置等库存。商品页也要问库存，连不打算抢的人都打不开详情。最后入口等不到里面答复，顾客看见网关错误。示例事故花了二十五分钟才恢复，坏的不是所有零件，是一处的等待占光了别处的位置。",
+      "token_timestamps": [
+        {
+          "onset": 0.16,
+          "token": "订"
+        },
+        {
+          "onset": 0.32,
+          "token": "单"
+        },
+        {
+          "onset": 0.58,
+          "token": "服"
+        },
+        {
+          "onset": 0.8,
+          "token": "务"
+        },
+        {
+          "onset": 1.2,
+          "token": "只"
+        },
+        {
+          "onset": 1.32,
+          "token": "有"
+        },
+        {
+          "onset": 1.52,
+          "token": "两"
+        },
+        {
+          "onset": 1.68,
+          "token": "百"
+        },
+        {
+          "onset": 1.8,
+          "token": "个"
+        },
+        {
+          "onset": 1.94,
+          "token": "处"
+        },
+        {
+          "onset": 2.1,
+          "token": "理"
+        },
+        {
+          "onset": 2.3,
+          "token": "位"
+        },
+        {
+          "onset": 2.46,
+          "token": "置"
+        },
+        {
+          "onset": 3.18,
+          "token": "大"
+        },
+        {
+          "onset": 3.36,
+          "token": "家"
+        },
+        {
+          "onset": 3.6,
+          "token": "都"
+        },
+        {
+          "onset": 3.8,
+          "token": "卧"
+        },
+        {
+          "onset": 3.96,
+          "token": "着"
+        },
+        {
+          "onset": 4.1,
+          "token": "位"
+        },
+        {
+          "onset": 4.32,
+          "token": "置"
+        },
+        {
+          "onset": 4.44,
+          "token": "等"
+        },
+        {
+          "onset": 4.64,
+          "token": "库"
+        },
+        {
+          "onset": 4.8,
+          "token": "存"
+        },
+        {
+          "onset": 5.76,
+          "token": "商"
+        },
+        {
+          "onset": 6.0,
+          "token": "品"
+        },
+        {
+          "onset": 6.3,
+          "token": "页"
+        },
+        {
+          "onset": 6.68,
+          "token": "也"
+        },
+        {
+          "onset": 6.82,
+          "token": "要"
+        },
+        {
+          "onset": 6.96,
+          "token": "问"
+        },
+        {
+          "onset": 7.2,
+          "token": "库"
+        },
+        {
+          "onset": 7.36,
+          "token": "存"
+        },
+        {
+          "onset": 8.04,
+          "token": "连"
+        },
+        {
+          "onset": 8.26,
+          "token": "不"
+        },
+        {
+          "onset": 8.4,
+          "token": "打"
+        },
+        {
+          "onset": 8.56,
+          "token": "算"
+        },
+        {
+          "onset": 8.8,
+          "token": "抢"
+        },
+        {
+          "onset": 9.04,
+          "token": "的"
+        },
+        {
+          "onset": 9.16,
+          "token": "人"
+        },
+        {
+          "onset": 9.4,
+          "token": "都"
+        },
+        {
+          "onset": 9.54,
+          "token": "打"
+        },
+        {
+          "onset": 9.7,
+          "token": "不"
+        },
+        {
+          "onset": 9.82,
+          "token": "开"
+        },
+        {
+          "onset": 10.02,
+          "token": "详"
+        },
+        {
+          "onset": 10.18,
+          "token": "情"
+        },
+        {
+          "onset": 11.16,
+          "token": "最"
+        },
+        {
+          "onset": 11.38,
+          "token": "后"
+        },
+        {
+          "onset": 11.56,
+          "token": "入"
+        },
+        {
+          "onset": 11.68,
+          "token": "口"
+        },
+        {
+          "onset": 11.98,
+          "token": "等"
+        },
+        {
+          "onset": 12.1,
+          "token": "不"
+        },
+        {
+          "onset": 12.22,
+          "token": "到"
+        },
+        {
+          "onset": 12.36,
+          "token": "里"
+        },
+        {
+          "onset": 12.5,
+          "token": "面"
+        },
+        {
+          "onset": 12.66,
+          "token": "答"
+        },
+        {
+          "onset": 12.86,
+          "token": "复"
+        },
+        {
+          "onset": 13.68,
+          "token": "顾"
+        },
+        {
+          "onset": 13.88,
+          "token": "客"
+        },
+        {
+          "onset": 14.08,
+          "token": "看"
+        },
+        {
+          "onset": 14.24,
+          "token": "见"
+        },
+        {
+          "onset": 14.46,
+          "token": "网"
+        },
+        {
+          "onset": 14.66,
+          "token": "关"
+        },
+        {
+          "onset": 14.9,
+          "token": "错"
+        },
+        {
+          "onset": 15.14,
+          "token": "误"
+        },
+        {
+          "onset": 16.22,
+          "token": "视"
+        },
+        {
+          "onset": 16.46,
+          "token": "力"
+        },
+        {
+          "onset": 16.66,
+          "token": "事"
+        },
+        {
+          "onset": 16.88,
+          "token": "故"
+        },
+        {
+          "onset": 17.38,
+          "token": "花"
+        },
+        {
+          "onset": 17.6,
+          "token": "了"
+        },
+        {
+          "onset": 17.8,
+          "token": "二"
+        },
+        {
+          "onset": 18.02,
+          "token": "十"
+        },
+        {
+          "onset": 18.26,
+          "token": "五"
+        },
+        {
+          "onset": 18.38,
+          "token": "分"
+        },
+        {
+          "onset": 18.5,
+          "token": "钟"
+        },
+        {
+          "onset": 18.68,
+          "token": "才"
+        },
+        {
+          "onset": 18.88,
+          "token": "恢"
+        },
+        {
+          "onset": 19.08,
+          "token": "复"
+        },
+        {
+          "onset": 20.06,
+          "token": "坏"
+        },
+        {
+          "onset": 20.34,
+          "token": "的"
+        },
+        {
+          "onset": 20.52,
+          "token": "不"
+        },
+        {
+          "onset": 20.64,
+          "token": "是"
+        },
+        {
+          "onset": 20.8,
+          "token": "所"
+        },
+        {
+          "onset": 20.94,
+          "token": "有"
+        },
+        {
+          "onset": 21.1,
+          "token": "零"
+        },
+        {
+          "onset": 21.3,
+          "token": "件"
+        },
+        {
+          "onset": 22.04,
+          "token": "示"
+        },
+        {
+          "onset": 22.2,
+          "token": "意"
+        },
+        {
+          "onset": 22.38,
+          "token": "出"
+        },
+        {
+          "onset": 22.56,
+          "token": "的"
+        },
+        {
+          "onset": 22.72,
+          "token": "等"
+        },
+        {
+          "onset": 22.92,
+          "token": "待"
+        },
+        {
+          "onset": 23.4,
+          "token": "占"
+        },
+        {
+          "onset": 23.64,
+          "token": "光"
+        },
+        {
+          "onset": 23.76,
+          "token": "了"
+        },
+        {
+          "onset": 23.94,
+          "token": "别"
+        },
+        {
+          "onset": 24.06,
+          "token": "处"
+        },
+        {
+          "onset": 24.3,
+          "token": "的"
+        },
+        {
+          "onset": 24.38,
+          "token": "位"
+        },
+        {
+          "onset": 24.48,
+          "token": "置"
+        }
+      ]
+    },
+    {
+      "boundary_evidence": [
+        {
+          "cue": 9,
+          "exact_matched_units": 20,
+          "first_match": 0,
+          "first_matched_onset": 0.12,
+          "first_matched_token": "把",
+          "last_match": 19,
+          "lexical_or_homophone_matched_units": 20,
+          "reference_text": "把等库存的时间设成八百毫秒当然比一直等强",
+          "reference_units": 20,
+          "source": "paragraph edge",
+          "spoken_start_index": 0
+        },
+        {
+          "boundary_sample": 116160,
+          "chosen_actual_token": "可",
+          "chosen_token_onset": 4.84,
+          "cue": 10,
+          "exact_matched_units": 31,
+          "first_match": 0,
+          "first_matched_onset": 4.84,
+          "first_matched_token": "可",
+          "last_match": 30,
+          "lexical_or_homophone_matched_units": 31,
+          "reference_text": "可一秒来一万人每个人白等八百毫秒就可能同时有几千份工作占着地方",
+          "reference_units": 31,
+          "source": "real matched token onset",
+          "spoken_start_index": 20
+        },
+        {
+          "boundary_sample": 290760,
+          "chosen_actual_token": "先",
+          "chosen_token_onset": 12.16,
+          "cue": 11,
+          "exact_matched_units": 9,
+          "first_match": 0,
+          "first_matched_onset": 12.16,
+          "first_matched_token": "先",
+          "last_match": 8,
+          "lexical_or_homophone_matched_units": 9,
+          "measured_preceding_quiet_ms": 385.0,
+          "onset_refinement": "observed 5ms frame RMS transition",
+          "original_lexical_anchor_sample": 291840,
+          "reference_text": "先在门口按能力发号",
+          "reference_units": 9,
+          "source": "real matched token onset",
+          "spoken_start_index": 51,
+          "voicing_onset_sample": 290760
+        },
+        {
+          "boundary_sample": 342720,
+          "chosen_actual_token": "拿",
+          "chosen_token_onset": 14.28,
+          "cue": 12,
+          "exact_matched_units": 32,
+          "first_match": 0,
+          "first_matched_onset": 14.28,
+          "first_matched_token": "拿",
+          "last_match": 31,
+          "lexical_or_homophone_matched_units": 32,
+          "reference_text": "拿不到号尽早回请稍后再试而不是收下一万张单最后连本来能做的也失败",
+          "reference_units": 32,
+          "source": "real matched token onset",
+          "spoken_start_index": 60
+        }
+      ],
+      "capture_text_sha256": "28880e69fd39ac5b4b878780f531cc21cd77ef8eeecd67e927db7339d2749001",
+      "cues": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "edit_distance": 0,
+      "end_sample": 1662009,
+      "group": 2,
+      "id": "ch06-05-big-sale",
+      "pcm16_sha256": "ccc77887bf72ae8745493bf86f44180e940f620598be832d2d52eb130bee4b9e",
+      "recognized_units": "把等库存的时间设成八百毫秒当然比一直等强可一秒来一万人每个人白等八百毫秒就可能同时有几千份工作占着地方先在门口按能力发号拿不到号尽早回请稍后再试而不是收下一万张单最后连本来能做的也失败",
+      "reference_units": 92,
+      "scene": 1,
+      "start_sample": 1125120,
+      "text": "把等库存的时间设成八百毫秒，当然比一直等强。可一秒来一万人，每个人白等八百毫秒，就可能同时有几千份工作占着地方。先在门口按能力发号。拿不到号尽早回请稍后再试，而不是收下一万张单，最后连本来能做的也失败。",
+      "token_timestamps": [
+        {
+          "onset": 0.12,
+          "token": "把"
+        },
+        {
+          "onset": 0.26,
+          "token": "等"
+        },
+        {
+          "onset": 0.46,
+          "token": "库"
+        },
+        {
+          "onset": 0.6,
+          "token": "存"
+        },
+        {
+          "onset": 0.72,
+          "token": "的"
+        },
+        {
+          "onset": 0.86,
+          "token": "时"
+        },
+        {
+          "onset": 0.96,
+          "token": "间"
+        },
+        {
+          "onset": 1.22,
+          "token": "设"
+        },
+        {
+          "onset": 1.38,
+          "token": "成"
+        },
+        {
+          "onset": 1.58,
+          "token": "八"
+        },
+        {
+          "onset": 1.68,
+          "token": "百"
+        },
+        {
+          "onset": 1.88,
+          "token": "毫"
+        },
+        {
+          "onset": 2.04,
+          "token": "秒"
+        },
+        {
+          "onset": 2.78,
+          "token": "当"
+        },
+        {
+          "onset": 2.94,
+          "token": "然"
+        },
+        {
+          "onset": 3.12,
+          "token": "比"
+        },
+        {
+          "onset": 3.26,
+          "token": "一"
+        },
+        {
+          "onset": 3.42,
+          "token": "直"
+        },
+        {
+          "onset": 3.6,
+          "token": "等"
+        },
+        {
+          "onset": 3.72,
+          "token": "强"
+        },
+        {
+          "onset": 4.84,
+          "token": "可"
+        },
+        {
+          "onset": 5.06,
+          "token": "一"
+        },
+        {
+          "onset": 5.16,
+          "token": "秒"
+        },
+        {
+          "onset": 5.34,
+          "token": "来"
+        },
+        {
+          "onset": 5.54,
+          "token": "一"
+        },
+        {
+          "onset": 5.68,
+          "token": "万"
+        },
+        {
+          "onset": 5.86,
+          "token": "人"
+        },
+        {
+          "onset": 6.62,
+          "token": "每"
+        },
+        {
+          "onset": 6.88,
+          "token": "个"
+        },
+        {
+          "onset": 7.0,
+          "token": "人"
+        },
+        {
+          "onset": 7.14,
+          "token": "白"
+        },
+        {
+          "onset": 7.3,
+          "token": "等"
+        },
+        {
+          "onset": 7.52,
+          "token": "八"
+        },
+        {
+          "onset": 7.66,
+          "token": "百"
+        },
+        {
+          "onset": 7.8,
+          "token": "毫"
+        },
+        {
+          "onset": 8.02,
+          "token": "秒"
+        },
+        {
+          "onset": 8.9,
+          "token": "就"
+        },
+        {
+          "onset": 9.16,
+          "token": "可"
+        },
+        {
+          "onset": 9.28,
+          "token": "能"
+        },
+        {
+          "onset": 9.42,
+          "token": "同"
+        },
+        {
+          "onset": 9.58,
+          "token": "时"
+        },
+        {
+          "onset": 9.7,
+          "token": "有"
+        },
+        {
+          "onset": 9.9,
+          "token": "几"
+        },
+        {
+          "onset": 10.06,
+          "token": "千"
+        },
+        {
+          "onset": 10.24,
+          "token": "份"
+        },
+        {
+          "onset": 10.44,
+          "token": "工"
+        },
+        {
+          "onset": 10.54,
+          "token": "作"
+        },
+        {
+          "onset": 10.78,
+          "token": "占"
+        },
+        {
+          "onset": 10.88,
+          "token": "着"
+        },
+        {
+          "onset": 11.06,
+          "token": "地"
+        },
+        {
+          "onset": 11.18,
+          "token": "方"
+        },
+        {
+          "onset": 12.16,
+          "token": "先"
+        },
+        {
+          "onset": 12.32,
+          "token": "在"
+        },
+        {
+          "onset": 12.52,
+          "token": "门"
+        },
+        {
+          "onset": 12.62,
+          "token": "口"
+        },
+        {
+          "onset": 12.8,
+          "token": "按"
+        },
+        {
+          "onset": 12.94,
+          "token": "能"
+        },
+        {
+          "onset": 13.1,
+          "token": "力"
+        },
+        {
+          "onset": 13.3,
+          "token": "发"
+        },
+        {
+          "onset": 13.46,
+          "token": "号"
+        },
+        {
+          "onset": 14.28,
+          "token": "拿"
+        },
+        {
+          "onset": 14.54,
+          "token": "不"
+        },
+        {
+          "onset": 14.66,
+          "token": "到"
+        },
+        {
+          "onset": 14.78,
+          "token": "号"
+        },
+        {
+          "onset": 15.66,
+          "token": "尽"
+        },
+        {
+          "onset": 15.86,
+          "token": "早"
+        },
+        {
+          "onset": 16.1,
+          "token": "回"
+        },
+        {
+          "onset": 16.86,
+          "token": "请"
+        },
+        {
+          "onset": 17.14,
+          "token": "稍"
+        },
+        {
+          "onset": 17.3,
+          "token": "后"
+        },
+        {
+          "onset": 17.54,
+          "token": "再"
+        },
+        {
+          "onset": 17.7,
+          "token": "试"
+        },
+        {
+          "onset": 18.3,
+          "token": "而"
+        },
+        {
+          "onset": 18.54,
+          "token": "不"
+        },
+        {
+          "onset": 18.66,
+          "token": "是"
+        },
+        {
+          "onset": 18.82,
+          "token": "收"
+        },
+        {
+          "onset": 18.96,
+          "token": "下"
+        },
+        {
+          "onset": 19.16,
+          "token": "一"
+        },
+        {
+          "onset": 19.26,
+          "token": "万"
+        },
+        {
+          "onset": 19.44,
+          "token": "张"
+        },
+        {
+          "onset": 19.68,
+          "token": "单"
+        },
+        {
+          "onset": 20.42,
+          "token": "最"
+        },
+        {
+          "onset": 20.64,
+          "token": "后"
+        },
+        {
+          "onset": 20.82,
+          "token": "连"
+        },
+        {
+          "onset": 20.98,
+          "token": "本"
+        },
+        {
+          "onset": 21.12,
+          "token": "来"
+        },
+        {
+          "onset": 21.32,
+          "token": "能"
+        },
+        {
+          "onset": 21.5,
+          "token": "做"
+        },
+        {
+          "onset": 21.72,
+          "token": "的"
+        },
+        {
+          "onset": 21.84,
+          "token": "也"
+        },
+        {
+          "onset": 21.98,
+          "token": "失"
+        },
+        {
+          "onset": 22.14,
+          "token": "败"
+        }
+      ]
+    },
+    {
+      "boundary_evidence": [
+        {
+          "cue": 13,
+          "exact_matched_units": 29,
+          "first_match": 0,
+          "first_matched_onset": 0.16,
+          "first_matched_token": "即",
+          "last_match": 28,
+          "lexical_or_homophone_matched_units": 29,
+          "reference_text": "即使人数不多若库存服务本身已经病了人人都过去问一次也没必要",
+          "reference_units": 29,
+          "source": "paragraph edge",
+          "spoken_start_index": 0
+        },
+        {
+          "boundary_sample": 166560,
+          "chosen_actual_token": "熔",
+          "chosen_token_onset": 6.94,
+          "cue": 14,
+          "exact_matched_units": 24,
+          "first_match": 0,
+          "first_matched_onset": 6.94,
+          "first_matched_token": "熔",
+          "last_match": 23,
+          "lexical_or_homophone_matched_units": 24,
+          "reference_text": "熔断管的是这通电话还值不值得打不是今天准进几个人",
+          "reference_units": 24,
+          "source": "real matched token onset",
+          "spoken_start_index": 29
+        },
+        {
+          "boundary_sample": 334080,
+          "chosen_actual_token": "别",
+          "chosen_token_onset": 13.92,
+          "cue": 15,
+          "exact_matched_units": 14,
+          "first_match": 0,
+          "first_matched_onset": 13.92,
+          "first_matched_token": "别",
+          "last_match": 13,
+          "lexical_or_homophone_matched_units": 14,
+          "reference_text": "别把这两道关装在同一个指标上",
+          "reference_units": 14,
+          "source": "real matched token onset",
+          "spoken_start_index": 53
+        },
+        {
+          "boundary_sample": 439200,
+          "chosen_actual_token": "入",
+          "chosen_token_onset": 18.32,
+          "cue": 16,
+          "exact_matched_units": 29,
+          "first_match": 0,
+          "first_matched_onset": 18.32,
+          "first_matched_token": "入",
+          "last_match": 29,
+          "lexical_or_homophone_matched_units": 30,
+          "measured_preceding_quiet_ms": 410.0,
+          "onset_refinement": "observed 5ms frame RMS transition",
+          "original_lexical_anchor_sample": 439680,
+          "reference_text": "入口看整体来量和容量熔断要分别看每个被调用的服务有没有慢和错",
+          "reference_units": 30,
+          "source": "real matched token onset",
+          "spoken_start_index": 67,
+          "voicing_onset_sample": 439200
+        }
+      ],
+      "capture_text_sha256": "b1d6ef666ec080db679a2b2f08cc931dbcea87360be5a5bf4a54aa912bd227b4",
+      "cues": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "edit_distance": 1,
+      "end_sample": 2337877,
+      "group": 3,
+      "id": "ch06-05-big-sale",
+      "pcm16_sha256": "c35db4b8717fa56b795695ebdcdeb7c188c4816c7fcec888d181ff0fb846a81c",
+      "recognized_units": "即使人数不多若库存服务本身已经病了人人都过去问一次也没必要熔断管的是这通电话还值不值得打不是今天准进几个人别把这两道关装在同一个指标上入口看整体来量和容量容断要分别看每个被调用的服务有没有慢和错",
+      "reference_units": 97,
+      "scene": 1,
+      "start_sample": 1662009,
+      "text": "即使人数不多，若库存服务本身已经病了，人人都过去问一次也没必要。熔断管的是这通电话还值不值得打，不是今天准进几个人。别把这两道关装在同一个指标上。入口看整体来量和容量，熔断要分别看每个被调用的服务有没有慢和错。",
+      "token_timestamps": [
+        {
+          "onset": 0.16,
+          "token": "即"
+        },
+        {
+          "onset": 0.32,
+          "token": "使"
+        },
+        {
+          "onset": 0.52,
+          "token": "人"
+        },
+        {
+          "onset": 0.68,
+          "token": "数"
+        },
+        {
+          "onset": 0.84,
+          "token": "不"
+        },
+        {
+          "onset": 0.96,
+          "token": "多"
+        },
+        {
+          "onset": 1.62,
+          "token": "若"
+        },
+        {
+          "onset": 1.88,
+          "token": "库"
+        },
+        {
+          "onset": 2.04,
+          "token": "存"
+        },
+        {
+          "onset": 2.24,
+          "token": "服"
+        },
+        {
+          "onset": 2.34,
+          "token": "务"
+        },
+        {
+          "onset": 2.54,
+          "token": "本"
+        },
+        {
+          "onset": 2.7,
+          "token": "身"
+        },
+        {
+          "onset": 2.9,
+          "token": "已"
+        },
+        {
+          "onset": 3.0,
+          "token": "经"
+        },
+        {
+          "onset": 3.2,
+          "token": "病"
+        },
+        {
+          "onset": 3.48,
+          "token": "了"
+        },
+        {
+          "onset": 4.28,
+          "token": "人"
+        },
+        {
+          "onset": 4.5,
+          "token": "人"
+        },
+        {
+          "onset": 4.74,
+          "token": "都"
+        },
+        {
+          "onset": 4.86,
+          "token": "过"
+        },
+        {
+          "onset": 4.98,
+          "token": "去"
+        },
+        {
+          "onset": 5.16,
+          "token": "问"
+        },
+        {
+          "onset": 5.36,
+          "token": "一"
+        },
+        {
+          "onset": 5.46,
+          "token": "次"
+        },
+        {
+          "onset": 5.64,
+          "token": "也"
+        },
+        {
+          "onset": 5.76,
+          "token": "没"
+        },
+        {
+          "onset": 5.9,
+          "token": "必"
+        },
+        {
+          "onset": 6.04,
+          "token": "要"
+        },
+        {
+          "onset": 6.94,
+          "token": "熔"
+        },
+        {
+          "onset": 7.24,
+          "token": "断"
+        },
+        {
+          "onset": 7.5,
+          "token": "管"
+        },
+        {
+          "onset": 7.72,
+          "token": "的"
+        },
+        {
+          "onset": 8.28,
+          "token": "是"
+        },
+        {
+          "onset": 8.58,
+          "token": "这"
+        },
+        {
+          "onset": 8.8,
+          "token": "通"
+        },
+        {
+          "onset": 9.02,
+          "token": "电"
+        },
+        {
+          "onset": 9.22,
+          "token": "话"
+        },
+        {
+          "onset": 9.64,
+          "token": "还"
+        },
+        {
+          "onset": 9.92,
+          "token": "值"
+        },
+        {
+          "onset": 10.12,
+          "token": "不"
+        },
+        {
+          "onset": 10.32,
+          "token": "值"
+        },
+        {
+          "onset": 10.48,
+          "token": "得"
+        },
+        {
+          "onset": 10.6,
+          "token": "打"
+        },
+        {
+          "onset": 11.58,
+          "token": "不"
+        },
+        {
+          "onset": 11.8,
+          "token": "是"
+        },
+        {
+          "onset": 12.0,
+          "token": "今"
+        },
+        {
+          "onset": 12.16,
+          "token": "天"
+        },
+        {
+          "onset": 12.4,
+          "token": "准"
+        },
+        {
+          "onset": 12.64,
+          "token": "进"
+        },
+        {
+          "onset": 12.9,
+          "token": "几"
+        },
+        {
+          "onset": 12.98,
+          "token": "个"
+        },
+        {
+          "onset": 13.16,
+          "token": "人"
+        },
+        {
+          "onset": 13.92,
+          "token": "别"
+        },
+        {
+          "onset": 14.12,
+          "token": "把"
+        },
+        {
+          "onset": 14.3,
+          "token": "这"
+        },
+        {
+          "onset": 14.44,
+          "token": "两"
+        },
+        {
+          "onset": 14.6,
+          "token": "道"
+        },
+        {
+          "onset": 15.08,
+          "token": "关"
+        },
+        {
+          "onset": 15.26,
+          "token": "装"
+        },
+        {
+          "onset": 15.5,
+          "token": "在"
+        },
+        {
+          "onset": 15.7,
+          "token": "同"
+        },
+        {
+          "onset": 15.88,
+          "token": "一"
+        },
+        {
+          "onset": 16.04,
+          "token": "个"
+        },
+        {
+          "onset": 16.18,
+          "token": "指"
+        },
+        {
+          "onset": 16.28,
+          "token": "标"
+        },
+        {
+          "onset": 16.46,
+          "token": "上"
+        },
+        {
+          "onset": 18.32,
+          "token": "入"
+        },
+        {
+          "onset": 18.62,
+          "token": "口"
+        },
+        {
+          "onset": 19.56,
+          "token": "看"
+        },
+        {
+          "onset": 19.88,
+          "token": "整"
+        },
+        {
+          "onset": 20.18,
+          "token": "体"
+        },
+        {
+          "onset": 20.44,
+          "token": "来"
+        },
+        {
+          "onset": 20.64,
+          "token": "量"
+        },
+        {
+          "onset": 20.88,
+          "token": "和"
+        },
+        {
+          "onset": 21.1,
+          "token": "容"
+        },
+        {
+          "onset": 21.3,
+          "token": "量"
+        },
+        {
+          "onset": 22.48,
+          "token": "容"
+        },
+        {
+          "onset": 22.74,
+          "token": "断"
+        },
+        {
+          "onset": 23.68,
+          "token": "要"
+        },
+        {
+          "onset": 23.98,
+          "token": "分"
+        },
+        {
+          "onset": 24.18,
+          "token": "别"
+        },
+        {
+          "onset": 24.36,
+          "token": "看"
+        },
+        {
+          "onset": 24.64,
+          "token": "每"
+        },
+        {
+          "onset": 24.78,
+          "token": "个"
+        },
+        {
+          "onset": 24.96,
+          "token": "被"
+        },
+        {
+          "onset": 25.16,
+          "token": "调"
+        },
+        {
+          "onset": 25.32,
+          "token": "用"
+        },
+        {
+          "onset": 25.5,
+          "token": "的"
+        },
+        {
+          "onset": 25.64,
+          "token": "服"
+        },
+        {
+          "onset": 25.86,
+          "token": "务"
+        },
+        {
+          "onset": 26.76,
+          "token": "有"
+        },
+        {
+          "onset": 27.08,
+          "token": "没"
+        },
+        {
+          "onset": 27.24,
+          "token": "有"
+        },
+        {
+          "onset": 27.36,
+          "token": "慢"
+        },
+        {
+          "onset": 27.54,
+          "token": "和"
+        },
+        {
+          "onset": 27.78,
+          "token": "错"
+        }
+      ]
+    },
+    {
+      "boundary_evidence": [
+        {
+          "cue": 17,
+          "exact_matched_units": 32,
+          "first_match": 0,
+          "first_matched_onset": 0.22,
+          "first_matched_token": "想",
+          "last_match": 32,
+          "lexical_or_homophone_matched_units": 33,
+          "reference_text": "想象门口放一筒号牌过一秒补二十个空闲时可以攒起来应付一小波人同时到",
+          "reference_units": 33,
+          "source": "paragraph edge",
+          "spoken_start_index": 0
+        },
+        {
+          "boundary_sample": 240960,
+          "chosen_actual_token": "桶",
+          "chosen_token_onset": 10.04,
+          "cue": 18,
+          "exact_matched_units": 18,
+          "first_match": 0,
+          "first_matched_onset": 10.04,
+          "first_matched_token": "桶",
+          "last_match": 18,
+          "lexical_or_homophone_matched_units": 19,
+          "reference_text": "筒最多装四十个不等于每秒只能来四十个人",
+          "reference_units": 19,
+          "source": "homophone token onset with matched right context",
+          "spoken_start_index": 33
+        },
+        {
+          "boundary_sample": 345960,
+          "chosen_actual_token": "测",
+          "chosen_token_onset": 14.42,
+          "cue": 19,
+          "exact_matched_units": 27,
+          "first_match": 0,
+          "first_matched_onset": 14.42,
+          "first_matched_token": "测",
+          "last_match": 27,
+          "lexical_or_homophone_matched_units": 28,
+          "measured_preceding_quiet_ms": 425.0,
+          "onset_refinement": "observed 5ms frame RMS transition",
+          "original_lexical_anchor_sample": 346080,
+          "reference_text": "测试那拨两百个请求抵达有先后期间也在补号最后放进四十七个",
+          "reference_units": 28,
+          "source": "real matched token onset",
+          "spoken_start_index": 52,
+          "voicing_onset_sample": 345960
+        }
+      ],
+      "capture_text_sha256": "ed864c5265877c9ba8260f15556b187202d5d1fc5280ac17e529423c6669afa6",
+      "cues": [
+        17,
+        18,
+        19
+      ],
+      "edit_distance": 3,
+      "end_sample": 2896597,
+      "group": 4,
+      "id": "ch06-05-big-sale",
+      "pcm16_sha256": "a25d1cb8c1a1dc5aabd5feaf19d49765846b017aaabe1694d656c2ecbf323cad",
+      "recognized_units": "想象门口放一桶号牌过一秒补二十个空闲时可以攒起来应付一小波人同时到桶最多装四十个不等于每秒只能来四十个人测试那波两百个请求抵达有先后期间也在补号最后放进四十七个",
+      "reference_units": 80,
+      "scene": 2,
+      "start_sample": 2337877,
+      "text": "想象门口放一筒号牌，过一秒补二十个，空闲时可以攒起来，应付一小波人同时到。筒最多装四十个，不等于每秒只能来四十个人。测试那拨两百个请求抵达有先后，期间也在补号，最后放进四十七个。",
+      "token_timestamps": [
+        {
+          "onset": 0.22,
+          "token": "想"
+        },
+        {
+          "onset": 0.44,
+          "token": "象"
+        },
+        {
+          "onset": 0.9,
+          "token": "门"
+        },
+        {
+          "onset": 1.08,
+          "token": "口"
+        },
+        {
+          "onset": 1.26,
+          "token": "放"
+        },
+        {
+          "onset": 1.46,
+          "token": "一"
+        },
+        {
+          "onset": 1.62,
+          "token": "桶"
+        },
+        {
+          "onset": 1.8,
+          "token": "号"
+        },
+        {
+          "onset": 1.98,
+          "token": "牌"
+        },
+        {
+          "onset": 2.84,
+          "token": "过"
+        },
+        {
+          "onset": 3.08,
+          "token": "一"
+        },
+        {
+          "onset": 3.24,
+          "token": "秒"
+        },
+        {
+          "onset": 3.64,
+          "token": "补"
+        },
+        {
+          "onset": 3.86,
+          "token": "二"
+        },
+        {
+          "onset": 4.08,
+          "token": "十"
+        },
+        {
+          "onset": 4.32,
+          "token": "个"
+        },
+        {
+          "onset": 5.36,
+          "token": "空"
+        },
+        {
+          "onset": 5.64,
+          "token": "闲"
+        },
+        {
+          "onset": 5.88,
+          "token": "时"
+        },
+        {
+          "onset": 6.58,
+          "token": "可"
+        },
+        {
+          "onset": 6.72,
+          "token": "以"
+        },
+        {
+          "onset": 6.92,
+          "token": "攒"
+        },
+        {
+          "onset": 7.06,
+          "token": "起"
+        },
+        {
+          "onset": 7.24,
+          "token": "来"
+        },
+        {
+          "onset": 7.82,
+          "token": "应"
+        },
+        {
+          "onset": 8.02,
+          "token": "付"
+        },
+        {
+          "onset": 8.22,
+          "token": "一"
+        },
+        {
+          "onset": 8.32,
+          "token": "小"
+        },
+        {
+          "onset": 8.5,
+          "token": "波"
+        },
+        {
+          "onset": 8.62,
+          "token": "人"
+        },
+        {
+          "onset": 8.84,
+          "token": "同"
+        },
+        {
+          "onset": 8.98,
+          "token": "时"
+        },
+        {
+          "onset": 9.22,
+          "token": "到"
+        },
+        {
+          "onset": 10.04,
+          "token": "桶"
+        },
+        {
+          "onset": 10.32,
+          "token": "最"
+        },
+        {
+          "onset": 10.48,
+          "token": "多"
+        },
+        {
+          "onset": 10.66,
+          "token": "装"
+        },
+        {
+          "onset": 10.88,
+          "token": "四"
+        },
+        {
+          "onset": 11.08,
+          "token": "十"
+        },
+        {
+          "onset": 11.26,
+          "token": "个"
+        },
+        {
+          "onset": 11.86,
+          "token": "不"
+        },
+        {
+          "onset": 12.06,
+          "token": "等"
+        },
+        {
+          "onset": 12.2,
+          "token": "于"
+        },
+        {
+          "onset": 12.34,
+          "token": "每"
+        },
+        {
+          "onset": 12.5,
+          "token": "秒"
+        },
+        {
+          "onset": 12.84,
+          "token": "只"
+        },
+        {
+          "onset": 12.98,
+          "token": "能"
+        },
+        {
+          "onset": 13.1,
+          "token": "来"
+        },
+        {
+          "onset": 13.32,
+          "token": "四"
+        },
+        {
+          "onset": 13.46,
+          "token": "十"
+        },
+        {
+          "onset": 13.64,
+          "token": "个"
+        },
+        {
+          "onset": 13.76,
+          "token": "人"
+        },
+        {
+          "onset": 14.42,
+          "token": "测"
+        },
+        {
+          "onset": 14.6,
+          "token": "试"
+        },
+        {
+          "onset": 14.8,
+          "token": "那"
+        },
+        {
+          "onset": 14.96,
+          "token": "波"
+        },
+        {
+          "onset": 15.1,
+          "token": "两"
+        },
+        {
+          "onset": 15.26,
+          "token": "百"
+        },
+        {
+          "onset": 15.5,
+          "token": "个"
+        },
+        {
+          "onset": 16.4,
+          "token": "请"
+        },
+        {
+          "onset": 16.62,
+          "token": "求"
+        },
+        {
+          "onset": 16.9,
+          "token": "抵"
+        },
+        {
+          "onset": 17.04,
+          "token": "达"
+        },
+        {
+          "onset": 17.22,
+          "token": "有"
+        },
+        {
+          "onset": 17.44,
+          "token": "先"
+        },
+        {
+          "onset": 17.64,
+          "token": "后"
+        },
+        {
+          "onset": 18.62,
+          "token": "期"
+        },
+        {
+          "onset": 18.84,
+          "token": "间"
+        },
+        {
+          "onset": 19.04,
+          "token": "也"
+        },
+        {
+          "onset": 19.2,
+          "token": "在"
+        },
+        {
+          "onset": 19.34,
+          "token": "补"
+        },
+        {
+          "onset": 19.5,
+          "token": "号"
+        },
+        {
+          "onset": 20.38,
+          "token": "最"
+        },
+        {
+          "onset": 20.64,
+          "token": "后"
+        },
+        {
+          "onset": 21.62,
+          "token": "放"
+        },
+        {
+          "onset": 22.02,
+          "token": "进"
+        },
+        {
+          "onset": 22.28,
+          "token": "四"
+        },
+        {
+          "onset": 22.44,
+          "token": "十"
+        },
+        {
+          "onset": 22.56,
+          "token": "七"
+        },
+        {
+          "onset": 22.86,
+          "token": "个"
+        }
+      ]
+    },
+    {
+      "boundary_evidence": [
+        {
+          "cue": 20,
+          "exact_matched_units": 32,
+          "first_match": 0,
+          "first_matched_onset": 0.14,
+          "first_matched_token": "没",
+          "last_match": 31,
+          "lexical_or_homophone_matched_units": 32,
+          "reference_text": "没拿到号的一百五十三个得到的是限流回执不是系统故障也不是订单成功",
+          "reference_units": 32,
+          "source": "paragraph edge",
+          "spoken_start_index": 0
+        },
+        {
+          "boundary_sample": 178080,
+          "chosen_actual_token": "别",
+          "chosen_token_onset": 7.42,
+          "cue": 21,
+          "exact_matched_units": 14,
+          "first_match": 0,
+          "first_matched_onset": 7.42,
+          "first_matched_token": "别",
+          "last_match": 14,
+          "lexical_or_homophone_matched_units": 15,
+          "reference_text": "别叫所有客户端同一瞬间再冲一遍",
+          "reference_units": 15,
+          "source": "real matched token onset",
+          "spoken_start_index": 32
+        },
+        {
+          "boundary_sample": 264480,
+          "chosen_actual_token": "允",
+          "chosen_token_onset": 11.02,
+          "cue": 22,
+          "exact_matched_units": 29,
+          "first_match": 0,
+          "first_matched_onset": 11.02,
+          "first_matched_token": "允",
+          "last_match": 29,
+          "lexical_or_homophone_matched_units": 29,
+          "reference_text": "允许每人试几次分给哪条路线多少名额要按库存依赖的实测能力商量",
+          "reference_units": 30,
+          "source": "real matched token onset",
+          "spoken_start_index": 47
+        },
+        {
+          "boundary_sample": 432960,
+          "chosen_actual_token": "德",
+          "chosen_token_onset": 18.04,
+          "cue": 23,
+          "exact_matched_units": 21,
+          "first_match": 1,
+          "first_matched_onset": 18.3,
+          "first_matched_token": "台",
+          "last_match": 21,
+          "lexical_or_homophone_matched_units": 21,
+          "reference_text": "多台网关各自发一桶还要小心总量跟着机器数翻倍",
+          "reference_units": 22,
+          "source": "actual substituted token onset bracketed by matched left and right context",
+          "spoken_start_index": 77
+        }
+      ],
+      "capture_text_sha256": "a976975c4324fb4e87008f904385aab6ef2f0eba1373c3adda2960dd4e8d4afa",
+      "cues": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "edit_distance": 3,
+      "end_sample": 3471669,
+      "group": 5,
+      "id": "ch06-05-big-sale",
+      "pcm16_sha256": "27168355a95eab5ef6f45b186b21aa615720bfafa54ff14d5309099be2266b4c",
+      "recognized_units": "没拿到号的一百五十三个得到的是限流回执不是系统故障也不是订单成功别叫所有客户端同一瞬间再充一遍允许每人试几次分开哪条路线多少名额要按库存依赖的实测能力商量德台网关各自发一桶还要小心总量跟着机器数翻倍",
+      "reference_units": 99,
+      "scene": 2,
+      "start_sample": 2896597,
+      "text": "没拿到号的一百五十三个得到的是限流回执，不是系统故障，也不是订单成功。别叫所有客户端同一瞬间再冲一遍。允许每人试几次、分给哪条路线多少名额，要按库存依赖的实测能力商量。多台网关各自发一桶，还要小心总量跟着机器数翻倍。",
+      "token_timestamps": [
+        {
+          "onset": 0.14,
+          "token": "没"
+        },
+        {
+          "onset": 0.28,
+          "token": "拿"
+        },
+        {
+          "onset": 0.44,
+          "token": "到"
+        },
+        {
+          "onset": 0.56,
+          "token": "号"
+        },
+        {
+          "onset": 0.78,
+          "token": "的"
+        },
+        {
+          "onset": 1.1,
+          "token": "一"
+        },
+        {
+          "onset": 1.26,
+          "token": "百"
+        },
+        {
+          "onset": 1.46,
+          "token": "五"
+        },
+        {
+          "onset": 1.56,
+          "token": "十"
+        },
+        {
+          "onset": 1.68,
+          "token": "三"
+        },
+        {
+          "onset": 1.92,
+          "token": "个"
+        },
+        {
+          "onset": 2.28,
+          "token": "得"
+        },
+        {
+          "onset": 2.46,
+          "token": "到"
+        },
+        {
+          "onset": 2.64,
+          "token": "的"
+        },
+        {
+          "onset": 2.72,
+          "token": "是"
+        },
+        {
+          "onset": 2.86,
+          "token": "限"
+        },
+        {
+          "onset": 3.06,
+          "token": "流"
+        },
+        {
+          "onset": 3.32,
+          "token": "回"
+        },
+        {
+          "onset": 3.54,
+          "token": "执"
+        },
+        {
+          "onset": 4.6,
+          "token": "不"
+        },
+        {
+          "onset": 4.8,
+          "token": "是"
+        },
+        {
+          "onset": 5.0,
+          "token": "系"
+        },
+        {
+          "onset": 5.1,
+          "token": "统"
+        },
+        {
+          "onset": 5.3,
+          "token": "故"
+        },
+        {
+          "onset": 5.46,
+          "token": "障"
+        },
+        {
+          "onset": 5.64,
+          "token": "也"
+        },
+        {
+          "onset": 5.82,
+          "token": "不"
+        },
+        {
+          "onset": 5.9,
+          "token": "是"
+        },
+        {
+          "onset": 6.06,
+          "token": "订"
+        },
+        {
+          "onset": 6.22,
+          "token": "单"
+        },
+        {
+          "onset": 6.42,
+          "token": "成"
+        },
+        {
+          "onset": 6.64,
+          "token": "功"
+        },
+        {
+          "onset": 7.42,
+          "token": "别"
+        },
+        {
+          "onset": 7.72,
+          "token": "叫"
+        },
+        {
+          "onset": 7.98,
+          "token": "所"
+        },
+        {
+          "onset": 8.14,
+          "token": "有"
+        },
+        {
+          "onset": 8.28,
+          "token": "客"
+        },
+        {
+          "onset": 8.44,
+          "token": "户"
+        },
+        {
+          "onset": 8.56,
+          "token": "端"
+        },
+        {
+          "onset": 8.76,
+          "token": "同"
+        },
+        {
+          "onset": 8.92,
+          "token": "一"
+        },
+        {
+          "onset": 9.06,
+          "token": "瞬"
+        },
+        {
+          "onset": 9.28,
+          "token": "间"
+        },
+        {
+          "onset": 9.48,
+          "token": "再"
+        },
+        {
+          "onset": 9.64,
+          "token": "充"
+        },
+        {
+          "onset": 9.84,
+          "token": "一"
+        },
+        {
+          "onset": 9.94,
+          "token": "遍"
+        },
+        {
+          "onset": 11.02,
+          "token": "允"
+        },
+        {
+          "onset": 11.26,
+          "token": "许"
+        },
+        {
+          "onset": 11.4,
+          "token": "每"
+        },
+        {
+          "onset": 11.5,
+          "token": "人"
+        },
+        {
+          "onset": 11.68,
+          "token": "试"
+        },
+        {
+          "onset": 11.86,
+          "token": "几"
+        },
+        {
+          "onset": 12.02,
+          "token": "次"
+        },
+        {
+          "onset": 12.72,
+          "token": "分"
+        },
+        {
+          "onset": 12.92,
+          "token": "开"
+        },
+        {
+          "onset": 13.12,
+          "token": "哪"
+        },
+        {
+          "onset": 13.28,
+          "token": "条"
+        },
+        {
+          "onset": 13.48,
+          "token": "路"
+        },
+        {
+          "onset": 13.64,
+          "token": "线"
+        },
+        {
+          "onset": 13.82,
+          "token": "多"
+        },
+        {
+          "onset": 13.94,
+          "token": "少"
+        },
+        {
+          "onset": 14.08,
+          "token": "名"
+        },
+        {
+          "onset": 14.24,
+          "token": "额"
+        },
+        {
+          "onset": 15.18,
+          "token": "要"
+        },
+        {
+          "onset": 15.38,
+          "token": "按"
+        },
+        {
+          "onset": 15.58,
+          "token": "库"
+        },
+        {
+          "onset": 15.74,
+          "token": "存"
+        },
+        {
+          "onset": 15.94,
+          "token": "依"
+        },
+        {
+          "onset": 16.04,
+          "token": "赖"
+        },
+        {
+          "onset": 16.16,
+          "token": "的"
+        },
+        {
+          "onset": 16.3,
+          "token": "实"
+        },
+        {
+          "onset": 16.46,
+          "token": "测"
+        },
+        {
+          "onset": 16.7,
+          "token": "能"
+        },
+        {
+          "onset": 16.82,
+          "token": "力"
+        },
+        {
+          "onset": 16.96,
+          "token": "商"
+        },
+        {
+          "onset": 17.16,
+          "token": "量"
+        },
+        {
+          "onset": 18.04,
+          "token": "德"
+        },
+        {
+          "onset": 18.3,
+          "token": "台"
+        },
+        {
+          "onset": 18.5,
+          "token": "网"
+        },
+        {
+          "onset": 18.72,
+          "token": "关"
+        },
+        {
+          "onset": 19.02,
+          "token": "各"
+        },
+        {
+          "onset": 19.14,
+          "token": "自"
+        },
+        {
+          "onset": 19.32,
+          "token": "发"
+        },
+        {
+          "onset": 19.5,
+          "token": "一"
+        },
+        {
+          "onset": 19.62,
+          "token": "桶"
+        },
+        {
+          "onset": 20.82,
+          "token": "还"
+        },
+        {
+          "onset": 21.0,
+          "token": "要"
+        },
+        {
+          "onset": 21.16,
+          "token": "小"
+        },
+        {
+          "onset": 21.36,
+          "token": "心"
+        },
+        {
+          "onset": 22.18,
+          "token": "总"
+        },
+        {
+          "onset": 22.44,
+          "token": "量"
+        },
+        {
+          "onset": 22.7,
+          "token": "跟"
+        },
+        {
+          "onset": 22.8,
+          "token": "着"
+        },
+        {
+          "onset": 23.0,
+          "token": "机"
+        },
+        {
+          "onset": 23.16,
+          "token": "器"
+        },
+        {
+          "onset": 23.34,
+          "token": "数"
+        },
+        {
+          "onset": 23.54,
+          "token": "翻"
+        },
+        {
+          "onset": 23.62,
+          "token": "倍"
+        }
+      ]
+    },
+    {
+      "boundary_evidence": [
+        {
+          "cue": 24,
+          "exact_matched_units": 11,
+          "first_match": 0,
+          "first_matched_onset": 0.1,
+          "first_matched_token": "袁",
+          "last_match": 12,
+          "lexical_or_homophone_matched_units": 13,
+          "reference_text": "原例把库存每次响应拖到两秒",
+          "reference_units": 13,
+          "source": "paragraph edge",
+          "spoken_start_index": 0
+        },
+        {
+          "boundary_sample": 76320,
+          "chosen_actual_token": "前",
+          "chosen_token_onset": 3.18,
+          "cue": 25,
+          "exact_matched_units": 36,
+          "first_match": 0,
+          "first_matched_onset": 3.18,
+          "first_matched_token": "前",
+          "last_match": 35,
+          "lexical_or_homophone_matched_units": 36,
+          "measured_preceding_quiet_ms": 135.0,
+          "onset_refinement": "observed 5ms frame RMS transition",
+          "original_lexical_anchor_sample": 76320,
+          "reference_text": "前几次先经历八百毫秒超时有了足够样本再按最近一段的失败或慢请求比例来判断",
+          "reference_units": 36,
+          "source": "real matched token onset",
+          "spoken_start_index": 13,
+          "voicing_onset_sample": 76320
+        },
+        {
+          "boundary_sample": 278880,
+          "chosen_actual_token": "超",
+          "chosen_token_onset": 11.62,
+          "cue": 26,
+          "exact_matched_units": 11,
+          "first_match": 0,
+          "first_matched_onset": 11.62,
+          "first_matched_token": "超",
+          "last_match": 10,
+          "lexical_or_homophone_matched_units": 11,
+          "reference_text": "超过门槛暂时不再拨这家",
+          "reference_units": 11,
+          "source": "real matched token onset",
+          "spoken_start_index": 49
+        },
+        {
+          "boundary_sample": 351360,
+          "chosen_actual_token": "袁",
+          "chosen_token_onset": 14.64,
+          "cue": 27,
+          "exact_matched_units": 27,
+          "first_match": 0,
+          "first_matched_onset": 14.64,
+          "first_matched_token": "袁",
+          "last_match": 28,
+          "lexical_or_homophone_matched_units": 29,
+          "reference_text": "原例中后面的请求大约七毫秒就收到了替代答复不必每次熬到超时",
+          "reference_units": 29,
+          "source": "homophone token onset with matched right context",
+          "spoken_start_index": 60
+        }
+      ],
+      "capture_text_sha256": "e69769467e483926de7dbcfb4d5782ff441adb13da34a69fc14390579ca4a9e4",
+      "cues": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "edit_distance": 4,
+      "end_sample": 4006000,
+      "group": 6,
+      "id": "ch06-05-big-sale",
+      "pcm16_sha256": "9676ae7c11b22800911aa5345a51d99f7f9ed99536bd30c908210b919efd2a10",
+      "recognized_units": "袁力把库存每次响应拖到两秒前几次先经历八百毫秒超时有了足够样本再按最近一段的失败或慢请求比例来判断超过门槛暂时不再拨这家袁力中后面的请求大约七毫秒就收到了替代答复不必每次熬到超时",
+      "reference_units": 89,
+      "scene": 3,
+      "start_sample": 3471669,
+      "text": "原例把库存每次响应拖到两秒。前几次先经历八百毫秒超时，有了足够样本，再按最近一段的失败或慢请求比例来判断。超过门槛，暂时不再拨这家。原例中后面的请求大约七毫秒就收到了替代答复，不必每次熬到超时。",
+      "token_timestamps": [
+        {
+          "onset": 0.1,
+          "token": "袁"
+        },
+        {
+          "onset": 0.26,
+          "token": "力"
+        },
+        {
+          "onset": 0.5,
+          "token": "把"
+        },
+        {
+          "onset": 0.68,
+          "token": "库"
+        },
+        {
+          "onset": 0.84,
+          "token": "存"
+        },
+        {
+          "onset": 1.1,
+          "token": "每"
+        },
+        {
+          "onset": 1.2,
+          "token": "次"
+        },
+        {
+          "onset": 1.4,
+          "token": "响"
+        },
+        {
+          "onset": 1.56,
+          "token": "应"
+        },
+        {
+          "onset": 1.78,
+          "token": "拖"
+        },
+        {
+          "onset": 1.92,
+          "token": "到"
+        },
+        {
+          "onset": 2.06,
+          "token": "两"
+        },
+        {
+          "onset": 2.28,
+          "token": "秒"
+        },
+        {
+          "onset": 3.18,
+          "token": "前"
+        },
+        {
+          "onset": 3.42,
+          "token": "几"
+        },
+        {
+          "onset": 3.6,
+          "token": "次"
+        },
+        {
+          "onset": 3.96,
+          "token": "先"
+        },
+        {
+          "onset": 4.18,
+          "token": "经"
+        },
+        {
+          "onset": 4.38,
+          "token": "历"
+        },
+        {
+          "onset": 4.58,
+          "token": "八"
+        },
+        {
+          "onset": 4.68,
+          "token": "百"
+        },
+        {
+          "onset": 4.88,
+          "token": "毫"
+        },
+        {
+          "onset": 5.04,
+          "token": "秒"
+        },
+        {
+          "onset": 5.24,
+          "token": "超"
+        },
+        {
+          "onset": 5.44,
+          "token": "时"
+        },
+        {
+          "onset": 6.12,
+          "token": "有"
+        },
+        {
+          "onset": 6.34,
+          "token": "了"
+        },
+        {
+          "onset": 6.48,
+          "token": "足"
+        },
+        {
+          "onset": 6.64,
+          "token": "够"
+        },
+        {
+          "onset": 6.78,
+          "token": "样"
+        },
+        {
+          "onset": 6.94,
+          "token": "本"
+        },
+        {
+          "onset": 7.34,
+          "token": "再"
+        },
+        {
+          "onset": 7.6,
+          "token": "按"
+        },
+        {
+          "onset": 7.76,
+          "token": "最"
+        },
+        {
+          "onset": 7.96,
+          "token": "近"
+        },
+        {
+          "onset": 8.12,
+          "token": "一"
+        },
+        {
+          "onset": 8.26,
+          "token": "段"
+        },
+        {
+          "onset": 8.38,
+          "token": "的"
+        },
+        {
+          "onset": 8.52,
+          "token": "失"
+        },
+        {
+          "onset": 8.74,
+          "token": "败"
+        },
+        {
+          "onset": 9.06,
+          "token": "或"
+        },
+        {
+          "onset": 9.34,
+          "token": "慢"
+        },
+        {
+          "onset": 9.54,
+          "token": "请"
+        },
+        {
+          "onset": 9.7,
+          "token": "求"
+        },
+        {
+          "onset": 10.02,
+          "token": "比"
+        },
+        {
+          "onset": 10.18,
+          "token": "例"
+        },
+        {
+          "onset": 10.28,
+          "token": "来"
+        },
+        {
+          "onset": 10.42,
+          "token": "判"
+        },
+        {
+          "onset": 10.64,
+          "token": "断"
+        },
+        {
+          "onset": 11.62,
+          "token": "超"
+        },
+        {
+          "onset": 11.84,
+          "token": "过"
+        },
+        {
+          "onset": 12.04,
+          "token": "门"
+        },
+        {
+          "onset": 12.14,
+          "token": "槛"
+        },
+        {
+          "onset": 12.8,
+          "token": "暂"
+        },
+        {
+          "onset": 12.98,
+          "token": "时"
+        },
+        {
+          "onset": 13.18,
+          "token": "不"
+        },
+        {
+          "onset": 13.28,
+          "token": "再"
+        },
+        {
+          "onset": 13.46,
+          "token": "拨"
+        },
+        {
+          "onset": 13.66,
+          "token": "这"
+        },
+        {
+          "onset": 13.82,
+          "token": "家"
+        },
+        {
+          "onset": 14.64,
+          "token": "袁"
+        },
+        {
+          "onset": 14.84,
+          "token": "力"
+        },
+        {
+          "onset": 15.08,
+          "token": "中"
+        },
+        {
+          "onset": 15.68,
+          "token": "后"
+        },
+        {
+          "onset": 15.92,
+          "token": "面"
+        },
+        {
+          "onset": 16.04,
+          "token": "的"
+        },
+        {
+          "onset": 16.18,
+          "token": "请"
+        },
+        {
+          "onset": 16.32,
+          "token": "求"
+        },
+        {
+          "onset": 17.16,
+          "token": "大"
+        },
+        {
+          "onset": 17.34,
+          "token": "约"
+        },
+        {
+          "onset": 17.6,
+          "token": "七"
+        },
+        {
+          "onset": 17.76,
+          "token": "毫"
+        },
+        {
+          "onset": 18.0,
+          "token": "秒"
+        },
+        {
+          "onset": 18.32,
+          "token": "就"
+        },
+        {
+          "onset": 18.5,
+          "token": "收"
+        },
+        {
+          "onset": 18.66,
+          "token": "到"
+        },
+        {
+          "onset": 18.78,
+          "token": "了"
+        },
+        {
+          "onset": 18.98,
+          "token": "替"
+        },
+        {
+          "onset": 19.08,
+          "token": "代"
+        },
+        {
+          "onset": 19.28,
+          "token": "答"
+        },
+        {
+          "onset": 19.44,
+          "token": "复"
+        },
+        {
+          "onset": 20.34,
+          "token": "不"
+        },
+        {
+          "onset": 20.58,
+          "token": "必"
+        },
+        {
+          "onset": 20.84,
+          "token": "每"
+        },
+        {
+          "onset": 21.0,
+          "token": "次"
+        },
+        {
+          "onset": 21.24,
+          "token": "熬"
+        },
+        {
+          "onset": 21.36,
+          "token": "到"
+        },
+        {
+          "onset": 21.5,
+          "token": "超"
+        },
+        {
+          "onset": 21.72,
+          "token": "时"
+        }
+      ]
+    },
+    {
+      "boundary_evidence": [
+        {
+          "cue": 28,
+          "exact_matched_units": 12,
+          "first_match": 0,
+          "first_matched_onset": 0.14,
+          "first_matched_token": "隔",
+          "last_match": 11,
+          "lexical_or_homophone_matched_units": 12,
+          "reference_text": "隔了五秒只放少数试探请求",
+          "reference_units": 12,
+          "source": "paragraph edge",
+          "spoken_start_index": 0
+        },
+        {
+          "boundary_sample": 82440,
+          "chosen_actual_token": "连",
+          "chosen_token_onset": 3.46,
+          "cue": 29,
+          "exact_matched_units": 17,
+          "first_match": 0,
+          "first_matched_onset": 3.46,
+          "first_matched_token": "连",
+          "last_match": 16,
+          "lexical_or_homophone_matched_units": 17,
+          "measured_preceding_quiet_ms": 405.0,
+          "onset_refinement": "observed 5ms frame RMS transition",
+          "original_lexical_anchor_sample": 83040,
+          "reference_text": "连续探成功再恢复正常失败就继续隔开",
+          "reference_units": 17,
+          "source": "real matched token onset",
+          "spoken_start_index": 12,
+          "voicing_onset_sample": 82440
+        },
+        {
+          "boundary_sample": 192960,
+          "chosen_actual_token": "这",
+          "chosen_token_onset": 8.04,
+          "cue": 30,
+          "exact_matched_units": 16,
+          "first_match": 0,
+          "first_matched_onset": 8.04,
+          "first_matched_token": "这",
+          "last_match": 16,
+          "lexical_or_homophone_matched_units": 17,
+          "reference_text": "这些具体数是示例不是所有商店的药方",
+          "reference_units": 17,
+          "source": "real matched token onset",
+          "spoken_start_index": 29
+        },
+        {
+          "boundary_sample": 307680,
+          "chosen_actual_token": "卖",
+          "chosen_token_onset": 12.82,
+          "cue": 31,
+          "exact_matched_units": 19,
+          "first_match": 0,
+          "first_matched_onset": 12.82,
+          "first_matched_token": "卖",
+          "last_match": 18,
+          "lexical_or_homophone_matched_units": 19,
+          "reference_text": "卖光是库存正确回答了没有货不应算系统坏",
+          "reference_units": 19,
+          "source": "real matched token onset",
+          "spoken_start_index": 46
+        },
+        {
+          "boundary_sample": 451200,
+          "chosen_actual_token": "零",
+          "chosen_token_onset": 18.8,
+          "cue": 32,
+          "exact_matched_units": 19,
+          "first_match": 0,
+          "first_matched_onset": 18.8,
+          "first_matched_token": "零",
+          "last_match": 19,
+          "lexical_or_homophone_matched_units": 20,
+          "reference_text": "另要区分从未发出请求和发出了却没等到回复",
+          "reference_units": 20,
+          "source": "homophone token onset with matched right context",
+          "spoken_start_index": 65
+        },
+        {
+          "boundary_sample": 647040,
+          "chosen_actual_token": "后",
+          "chosen_token_onset": 26.96,
+          "cue": 33,
+          "exact_matched_units": 14,
+          "first_match": 0,
+          "first_matched_onset": 26.96,
+          "first_matched_token": "后",
+          "last_match": 13,
+          "lexical_or_homophone_matched_units": 14,
+          "reference_text": "后者可能已扣不能闭眼再扣一遍",
+          "reference_units": 14,
+          "source": "real matched token onset",
+          "spoken_start_index": 85
+        }
+      ],
+      "capture_text_sha256": "c6c09e5c13b1783afeed222eb4f2f52e6525fa12f044aeb9169aceb9ab5b8bd5",
+      "cues": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "edit_distance": 2,
+      "end_sample": 4759032,
+      "group": 7,
+      "id": "ch06-05-big-sale",
+      "pcm16_sha256": "5f8f0e1817408c7e0e524952b6ddaf07846ff336b12ed126a59b263bb3fed4ec",
+      "recognized_units": "隔了五秒只放少数试探请求连续探成功再恢复正常失败就继续隔开这些具体数是事例不是所有商店的药方卖光是库存正确回答了没有货不应算系统坏零要区分从未发出请求和发出了却没等到回复后者可能已扣不能闭眼再扣一遍",
+      "reference_units": 99,
+      "scene": 3,
+      "start_sample": 4006000,
+      "text": "隔了五秒只放少数试探请求。连续探成功再恢复正常，失败就继续隔开；这些具体数是示例，不是所有商店的药方。卖光是库存正确回答了没有货，不应算系统坏。另要区分从未发出请求，和发出了却没等到回复；后者可能已扣，不能闭眼再扣一遍。",
+      "token_timestamps": [
+        {
+          "onset": 0.14,
+          "token": "隔"
+        },
+        {
+          "onset": 0.26,
+          "token": "了"
+        },
+        {
+          "onset": 0.4,
+          "token": "五"
+        },
+        {
+          "onset": 0.56,
+          "token": "秒"
+        },
+        {
+          "onset": 0.94,
+          "token": "只"
+        },
+        {
+          "onset": 1.08,
+          "token": "放"
+        },
+        {
+          "onset": 1.42,
+          "token": "少"
+        },
+        {
+          "onset": 1.62,
+          "token": "数"
+        },
+        {
+          "onset": 1.9,
+          "token": "试"
+        },
+        {
+          "onset": 2.04,
+          "token": "探"
+        },
+        {
+          "onset": 2.26,
+          "token": "请"
+        },
+        {
+          "onset": 2.46,
+          "token": "求"
+        },
+        {
+          "onset": 3.46,
+          "token": "连"
+        },
+        {
+          "onset": 3.66,
+          "token": "续"
+        },
+        {
+          "onset": 3.84,
+          "token": "探"
+        },
+        {
+          "onset": 4.1,
+          "token": "成"
+        },
+        {
+          "onset": 4.26,
+          "token": "功"
+        },
+        {
+          "onset": 4.56,
+          "token": "再"
+        },
+        {
+          "onset": 4.76,
+          "token": "恢"
+        },
+        {
+          "onset": 4.92,
+          "token": "复"
+        },
+        {
+          "onset": 5.06,
+          "token": "正"
+        },
+        {
+          "onset": 5.22,
+          "token": "常"
+        },
+        {
+          "onset": 5.98,
+          "token": "失"
+        },
+        {
+          "onset": 6.18,
+          "token": "败"
+        },
+        {
+          "onset": 6.42,
+          "token": "就"
+        },
+        {
+          "onset": 6.62,
+          "token": "继"
+        },
+        {
+          "onset": 6.78,
+          "token": "续"
+        },
+        {
+          "onset": 6.98,
+          "token": "隔"
+        },
+        {
+          "onset": 7.18,
+          "token": "开"
+        },
+        {
+          "onset": 8.04,
+          "token": "这"
+        },
+        {
+          "onset": 8.26,
+          "token": "些"
+        },
+        {
+          "onset": 8.48,
+          "token": "具"
+        },
+        {
+          "onset": 8.68,
+          "token": "体"
+        },
+        {
+          "onset": 8.92,
+          "token": "数"
+        },
+        {
+          "onset": 9.46,
+          "token": "是"
+        },
+        {
+          "onset": 9.74,
+          "token": "事"
+        },
+        {
+          "onset": 9.94,
+          "token": "例"
+        },
+        {
+          "onset": 10.54,
+          "token": "不"
+        },
+        {
+          "onset": 10.78,
+          "token": "是"
+        },
+        {
+          "onset": 11.0,
+          "token": "所"
+        },
+        {
+          "onset": 11.14,
+          "token": "有"
+        },
+        {
+          "onset": 11.34,
+          "token": "商"
+        },
+        {
+          "onset": 11.5,
+          "token": "店"
+        },
+        {
+          "onset": 11.68,
+          "token": "的"
+        },
+        {
+          "onset": 11.82,
+          "token": "药"
+        },
+        {
+          "onset": 11.98,
+          "token": "方"
+        },
+        {
+          "onset": 12.82,
+          "token": "卖"
+        },
+        {
+          "onset": 13.06,
+          "token": "光"
+        },
+        {
+          "onset": 13.42,
+          "token": "是"
+        },
+        {
+          "onset": 13.64,
+          "token": "库"
+        },
+        {
+          "onset": 13.84,
+          "token": "存"
+        },
+        {
+          "onset": 14.1,
+          "token": "正"
+        },
+        {
+          "onset": 14.24,
+          "token": "确"
+        },
+        {
+          "onset": 14.52,
+          "token": "回"
+        },
+        {
+          "onset": 14.66,
+          "token": "答"
+        },
+        {
+          "onset": 14.9,
+          "token": "了"
+        },
+        {
+          "onset": 15.52,
+          "token": "没"
+        },
+        {
+          "onset": 15.74,
+          "token": "有"
+        },
+        {
+          "onset": 15.92,
+          "token": "货"
+        },
+        {
+          "onset": 16.76,
+          "token": "不"
+        },
+        {
+          "onset": 17.02,
+          "token": "应"
+        },
+        {
+          "onset": 17.18,
+          "token": "算"
+        },
+        {
+          "onset": 17.46,
+          "token": "系"
+        },
+        {
+          "onset": 17.6,
+          "token": "统"
+        },
+        {
+          "onset": 17.78,
+          "token": "坏"
+        },
+        {
+          "onset": 18.8,
+          "token": "零"
+        },
+        {
+          "onset": 19.88,
+          "token": "要"
+        },
+        {
+          "onset": 20.16,
+          "token": "区"
+        },
+        {
+          "onset": 20.36,
+          "token": "分"
+        },
+        {
+          "onset": 21.24,
+          "token": "从"
+        },
+        {
+          "onset": 21.44,
+          "token": "未"
+        },
+        {
+          "onset": 21.7,
+          "token": "发"
+        },
+        {
+          "onset": 21.86,
+          "token": "出"
+        },
+        {
+          "onset": 22.14,
+          "token": "请"
+        },
+        {
+          "onset": 22.34,
+          "token": "求"
+        },
+        {
+          "onset": 23.1,
+          "token": "和"
+        },
+        {
+          "onset": 23.38,
+          "token": "发"
+        },
+        {
+          "onset": 23.58,
+          "token": "出"
+        },
+        {
+          "onset": 23.94,
+          "token": "了"
+        },
+        {
+          "onset": 24.84,
+          "token": "却"
+        },
+        {
+          "onset": 25.08,
+          "token": "没"
+        },
+        {
+          "onset": 25.32,
+          "token": "等"
+        },
+        {
+          "onset": 25.5,
+          "token": "到"
+        },
+        {
+          "onset": 25.66,
+          "token": "回"
+        },
+        {
+          "onset": 25.92,
+          "token": "复"
+        },
+        {
+          "onset": 26.96,
+          "token": "后"
+        },
+        {
+          "onset": 27.3,
+          "token": "者"
+        },
+        {
+          "onset": 27.8,
+          "token": "可"
+        },
+        {
+          "onset": 27.96,
+          "token": "能"
+        },
+        {
+          "onset": 28.1,
+          "token": "已"
+        },
+        {
+          "onset": 28.32,
+          "token": "扣"
+        },
+        {
+          "onset": 29.34,
+          "token": "不"
+        },
+        {
+          "onset": 29.58,
+          "token": "能"
+        },
+        {
+          "onset": 29.78,
+          "token": "闭"
+        },
+        {
+          "onset": 30.0,
+          "token": "眼"
+        },
+        {
+          "onset": 30.44,
+          "token": "再"
+        },
+        {
+          "onset": 30.66,
+          "token": "扣"
+        },
+        {
+          "onset": 30.94,
+          "token": "一"
+        },
+        {
+          "onset": 31.02,
+          "token": "遍"
+        }
+      ]
+    },
+    {
+      "boundary_evidence": [
+        {
+          "cue": 34,
+          "exact_matched_units": 21,
+          "first_match": 0,
+          "first_matched_onset": 0.2,
+          "first_matched_token": "首",
+          "last_match": 20,
+          "lexical_or_homophone_matched_units": 21,
+          "reference_text": "首页推荐慢可以先显示通用热门或者少摆一排菜",
+          "reference_units": 21,
+          "source": "paragraph edge",
+          "spoken_start_index": 0
+        },
+        {
+          "boundary_sample": 148320,
+          "chosen_actual_token": "这",
+          "chosen_token_onset": 6.18,
+          "cue": 35,
+          "exact_matched_units": 23,
+          "first_match": 0,
+          "first_matched_onset": 6.18,
+          "first_matched_token": "这",
+          "last_match": 22,
+          "lexical_or_homophone_matched_units": 23,
+          "reference_text": "这种降级仍给顾客可用的东西也明显比把整页拖住好",
+          "reference_units": 23,
+          "source": "real matched token onset",
+          "spoken_start_index": 21
+        },
+        {
+          "boundary_sample": 298440,
+          "chosen_actual_token": "商",
+          "chosen_token_onset": 12.44,
+          "cue": 36,
+          "exact_matched_units": 25,
+          "first_match": 0,
+          "first_matched_onset": 12.44,
+          "first_matched_token": "商",
+          "last_match": 24,
+          "lexical_or_homophone_matched_units": 25,
+          "measured_preceding_quiet_ms": 425.0,
+          "onset_refinement": "observed 5ms frame RMS transition",
+          "original_lexical_anchor_sample": 298560,
+          "reference_text": "商品图片和介绍还在库存却查不到页面可以说暂不能确认",
+          "reference_units": 25,
+          "source": "real matched token onset",
+          "spoken_start_index": 44,
+          "voicing_onset_sample": 298440
+        },
+        {
+          "boundary_sample": 475680,
+          "chosen_actual_token": "没",
+          "chosen_token_onset": 19.82,
+          "cue": 37,
+          "exact_matched_units": 19,
+          "first_match": 0,
+          "first_matched_onset": 19.82,
+          "first_matched_token": "没",
+          "last_match": 18,
+          "lexical_or_homophone_matched_units": 19,
+          "reference_text": "没查到不等于没货更不能凭上次的绿灯放行",
+          "reference_units": 19,
+          "source": "real matched token onset",
+          "spoken_start_index": 69
+        }
+      ],
+      "capture_text_sha256": "1dd31113242c1b45ede63c89d1dccebbcdf602169fd4446f4f72c4b05e53b3ea",
+      "cues": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "edit_distance": 0,
+      "end_sample": 5347670,
+      "group": 8,
+      "id": "ch06-05-big-sale",
+      "pcm16_sha256": "231447ef3fa325a31b68f09d36ed18de9444eb56527df7512ee0f61bec433a8a",
+      "recognized_units": "首页推荐慢可以先显示通用热门或者少摆一排菜这种降级仍给顾客可用的东西也明显比把整页拖住好商品图片和介绍还在库存却查不到页面可以说暂不能确认没查到不等于没货更不能凭上次的绿灯放行",
+      "reference_units": 88,
+      "scene": 4,
+      "start_sample": 4759032,
+      "text": "首页推荐慢，可以先显示通用热门，或者少摆一排菜。这种降级仍给顾客可用的东西，也明显比把整页拖住好。商品图片和介绍还在，库存却查不到，页面可以说暂不能确认。没查到不等于没货，更不能凭上次的绿灯放行。",
+      "token_timestamps": [
+        {
+          "onset": 0.2,
+          "token": "首"
+        },
+        {
+          "onset": 0.44,
+          "token": "页"
+        },
+        {
+          "onset": 0.64,
+          "token": "推"
+        },
+        {
+          "onset": 0.84,
+          "token": "荐"
+        },
+        {
+          "onset": 1.02,
+          "token": "慢"
+        },
+        {
+          "onset": 1.82,
+          "token": "可"
+        },
+        {
+          "onset": 1.98,
+          "token": "以"
+        },
+        {
+          "onset": 2.18,
+          "token": "先"
+        },
+        {
+          "onset": 2.36,
+          "token": "显"
+        },
+        {
+          "onset": 2.52,
+          "token": "示"
+        },
+        {
+          "onset": 2.82,
+          "token": "通"
+        },
+        {
+          "onset": 3.0,
+          "token": "用"
+        },
+        {
+          "onset": 3.2,
+          "token": "热"
+        },
+        {
+          "onset": 3.36,
+          "token": "门"
+        },
+        {
+          "onset": 3.94,
+          "token": "或"
+        },
+        {
+          "onset": 4.2,
+          "token": "者"
+        },
+        {
+          "onset": 4.44,
+          "token": "少"
+        },
+        {
+          "onset": 4.8,
+          "token": "摆"
+        },
+        {
+          "onset": 5.04,
+          "token": "一"
+        },
+        {
+          "onset": 5.16,
+          "token": "排"
+        },
+        {
+          "onset": 5.4,
+          "token": "菜"
+        },
+        {
+          "onset": 6.18,
+          "token": "这"
+        },
+        {
+          "onset": 6.48,
+          "token": "种"
+        },
+        {
+          "onset": 6.68,
+          "token": "降"
+        },
+        {
+          "onset": 6.94,
+          "token": "级"
+        },
+        {
+          "onset": 7.54,
+          "token": "仍"
+        },
+        {
+          "onset": 7.72,
+          "token": "给"
+        },
+        {
+          "onset": 7.86,
+          "token": "顾"
+        },
+        {
+          "onset": 8.02,
+          "token": "客"
+        },
+        {
+          "onset": 8.22,
+          "token": "可"
+        },
+        {
+          "onset": 8.38,
+          "token": "用"
+        },
+        {
+          "onset": 8.56,
+          "token": "的"
+        },
+        {
+          "onset": 8.7,
+          "token": "东"
+        },
+        {
+          "onset": 8.92,
+          "token": "西"
+        },
+        {
+          "onset": 9.58,
+          "token": "也"
+        },
+        {
+          "onset": 9.84,
+          "token": "明"
+        },
+        {
+          "onset": 10.0,
+          "token": "显"
+        },
+        {
+          "onset": 10.24,
+          "token": "比"
+        },
+        {
+          "onset": 10.36,
+          "token": "把"
+        },
+        {
+          "onset": 10.56,
+          "token": "整"
+        },
+        {
+          "onset": 10.72,
+          "token": "页"
+        },
+        {
+          "onset": 10.96,
+          "token": "拖"
+        },
+        {
+          "onset": 11.14,
+          "token": "住"
+        },
+        {
+          "onset": 11.32,
+          "token": "好"
+        },
+        {
+          "onset": 12.44,
+          "token": "商"
+        },
+        {
+          "onset": 12.7,
+          "token": "品"
+        },
+        {
+          "onset": 12.88,
+          "token": "图"
+        },
+        {
+          "onset": 13.04,
+          "token": "片"
+        },
+        {
+          "onset": 13.24,
+          "token": "和"
+        },
+        {
+          "onset": 13.42,
+          "token": "介"
+        },
+        {
+          "onset": 13.52,
+          "token": "绍"
+        },
+        {
+          "onset": 13.72,
+          "token": "还"
+        },
+        {
+          "onset": 13.88,
+          "token": "在"
+        },
+        {
+          "onset": 14.7,
+          "token": "库"
+        },
+        {
+          "onset": 14.96,
+          "token": "存"
+        },
+        {
+          "onset": 15.24,
+          "token": "却"
+        },
+        {
+          "onset": 15.46,
+          "token": "查"
+        },
+        {
+          "onset": 15.68,
+          "token": "不"
+        },
+        {
+          "onset": 15.8,
+          "token": "到"
+        },
+        {
+          "onset": 16.46,
+          "token": "页"
+        },
+        {
+          "onset": 16.7,
+          "token": "面"
+        },
+        {
+          "onset": 16.9,
+          "token": "可"
+        },
+        {
+          "onset": 17.0,
+          "token": "以"
+        },
+        {
+          "onset": 17.18,
+          "token": "说"
+        },
+        {
+          "onset": 17.66,
+          "token": "暂"
+        },
+        {
+          "onset": 17.92,
+          "token": "不"
+        },
+        {
+          "onset": 18.08,
+          "token": "能"
+        },
+        {
+          "onset": 18.24,
+          "token": "确"
+        },
+        {
+          "onset": 18.48,
+          "token": "认"
+        },
+        {
+          "onset": 19.82,
+          "token": "没"
+        },
+        {
+          "onset": 20.06,
+          "token": "查"
+        },
+        {
+          "onset": 20.28,
+          "token": "到"
+        },
+        {
+          "onset": 20.46,
+          "token": "不"
+        },
+        {
+          "onset": 20.6,
+          "token": "等"
+        },
+        {
+          "onset": 20.76,
+          "token": "于"
+        },
+        {
+          "onset": 20.9,
+          "token": "没"
+        },
+        {
+          "onset": 21.06,
+          "token": "货"
+        },
+        {
+          "onset": 22.16,
+          "token": "更"
+        },
+        {
+          "onset": 22.34,
+          "token": "不"
+        },
+        {
+          "onset": 22.5,
+          "token": "能"
+        },
+        {
+          "onset": 22.7,
+          "token": "凭"
+        },
+        {
+          "onset": 23.0,
+          "token": "上"
+        },
+        {
+          "onset": 23.22,
+          "token": "次"
+        },
+        {
+          "onset": 23.34,
+          "token": "的"
+        },
+        {
+          "onset": 23.48,
+          "token": "绿"
+        },
+        {
+          "onset": 23.64,
+          "token": "灯"
+        },
+        {
+          "onset": 23.78,
+          "token": "放"
+        },
+        {
+          "onset": 24.0,
+          "token": "行"
+        }
+      ]
+    },
+    {
+      "boundary_evidence": [
+        {
+          "cue": 38,
+          "exact_matched_units": 15,
+          "first_match": 0,
+          "first_matched_onset": 0.18,
+          "first_matched_token": "付",
+          "last_match": 14,
+          "lexical_or_homophone_matched_units": 15,
+          "reference_text": "付款成交金额和实物名额不能靠猜",
+          "reference_units": 15,
+          "source": "paragraph edge",
+          "spoken_start_index": 0
+        },
+        {
+          "boundary_sample": 103680,
+          "chosen_actual_token": "若",
+          "chosen_token_onset": 4.32,
+          "cue": 39,
+          "exact_matched_units": 36,
+          "first_match": 0,
+          "first_matched_onset": 4.32,
+          "first_matched_token": "若",
+          "last_match": 35,
+          "lexical_or_homophone_matched_units": 36,
+          "reference_text": "若一单已经到了处理中恢复与补偿也要有独立的处理机会不能被入口一起永远挡住",
+          "reference_units": 36,
+          "source": "real matched token onset",
+          "spoken_start_index": 15
+        },
+        {
+          "boundary_sample": 327840,
+          "chosen_actual_token": "给",
+          "chosen_token_onset": 13.66,
+          "cue": 40,
+          "exact_matched_units": 22,
+          "first_match": 0,
+          "first_matched_onset": 13.66,
+          "first_matched_token": "给",
+          "last_match": 21,
+          "lexical_or_homophone_matched_units": 22,
+          "reference_text": "给产品经理的检查方法很直接关掉推荐看能否买菜",
+          "reference_units": 22,
+          "source": "real matched token onset",
+          "spoken_start_index": 51
+        },
+        {
+          "boundary_sample": 480960,
+          "chosen_actual_token": "关",
+          "chosen_token_onset": 20.04,
+          "cue": 41,
+          "exact_matched_units": 13,
+          "first_match": 0,
+          "first_matched_onset": 20.04,
+          "first_matched_token": "关",
+          "last_match": 12,
+          "lexical_or_homophone_matched_units": 13,
+          "reference_text": "关掉库存看是否拒绝虚假确认",
+          "reference_units": 13,
+          "source": "real matched token onset",
+          "spoken_start_index": 73
+        },
+        {
+          "boundary_sample": 576960,
+          "chosen_actual_token": "减",
+          "chosen_token_onset": 24.04,
+          "cue": 42,
+          "exact_matched_units": 16,
+          "first_match": 0,
+          "first_matched_onset": 24.04,
+          "first_matched_token": "减",
+          "last_match": 15,
+          "lexical_or_homophone_matched_units": 16,
+          "reference_text": "减少功能和歪曲事实是两条不同的线",
+          "reference_units": 16,
+          "source": "real matched token onset",
+          "spoken_start_index": 86
+        }
+      ],
+      "capture_text_sha256": "5c468d39484ebe780d47ebf53fbd291a6fe3e86b7c4cd77c48af7db15ff3f7b0",
+      "cues": [
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "edit_distance": 0,
+      "end_sample": 6035145,
+      "group": 9,
+      "id": "ch06-05-big-sale",
+      "pcm16_sha256": "5e455041f02a836ed219599a47cced35ddd36c82d3e20b190995fa39bd430f14",
+      "recognized_units": "付款成交金额和实物名额不能靠猜若一单已经到了处理中恢复与补偿也要有独立的处理机会不能被入口一起永远挡住给产品经理的检查方法很直接关掉推荐看能否买菜关掉库存看是否拒绝虚假确认减少功能和歪曲事实是两条不同的线",
+      "reference_units": 102,
+      "scene": 4,
+      "start_sample": 5347670,
+      "text": "付款、成交金额和实物名额不能靠猜。若一单已经到了处理中，恢复与补偿也要有独立的处理机会，不能被入口一起永远挡住。给产品经理的检查方法很直接，关掉推荐看能否买菜；关掉库存看是否拒绝虚假确认。减少功能和歪曲事实，是两条不同的线。",
+      "token_timestamps": [
+        {
+          "onset": 0.18,
+          "token": "付"
+        },
+        {
+          "onset": 0.38,
+          "token": "款"
+        },
+        {
+          "onset": 0.88,
+          "token": "成"
+        },
+        {
+          "onset": 1.1,
+          "token": "交"
+        },
+        {
+          "onset": 1.36,
+          "token": "金"
+        },
+        {
+          "onset": 1.56,
+          "token": "额"
+        },
+        {
+          "onset": 1.94,
+          "token": "和"
+        },
+        {
+          "onset": 2.12,
+          "token": "实"
+        },
+        {
+          "onset": 2.28,
+          "token": "物"
+        },
+        {
+          "onset": 2.48,
+          "token": "名"
+        },
+        {
+          "onset": 2.64,
+          "token": "额"
+        },
+        {
+          "onset": 2.84,
+          "token": "不"
+        },
+        {
+          "onset": 3.0,
+          "token": "能"
+        },
+        {
+          "onset": 3.2,
+          "token": "靠"
+        },
+        {
+          "onset": 3.42,
+          "token": "猜"
+        },
+        {
+          "onset": 4.32,
+          "token": "若"
+        },
+        {
+          "onset": 4.56,
+          "token": "一"
+        },
+        {
+          "onset": 4.74,
+          "token": "单"
+        },
+        {
+          "onset": 4.94,
+          "token": "已"
+        },
+        {
+          "onset": 5.1,
+          "token": "经"
+        },
+        {
+          "onset": 5.3,
+          "token": "到"
+        },
+        {
+          "onset": 5.46,
+          "token": "了"
+        },
+        {
+          "onset": 5.66,
+          "token": "处"
+        },
+        {
+          "onset": 5.82,
+          "token": "理"
+        },
+        {
+          "onset": 6.0,
+          "token": "中"
+        },
+        {
+          "onset": 6.68,
+          "token": "恢"
+        },
+        {
+          "onset": 6.9,
+          "token": "复"
+        },
+        {
+          "onset": 7.14,
+          "token": "与"
+        },
+        {
+          "onset": 7.28,
+          "token": "补"
+        },
+        {
+          "onset": 7.42,
+          "token": "偿"
+        },
+        {
+          "onset": 8.24,
+          "token": "也"
+        },
+        {
+          "onset": 8.44,
+          "token": "要"
+        },
+        {
+          "onset": 8.56,
+          "token": "有"
+        },
+        {
+          "onset": 8.78,
+          "token": "独"
+        },
+        {
+          "onset": 8.98,
+          "token": "立"
+        },
+        {
+          "onset": 9.16,
+          "token": "的"
+        },
+        {
+          "onset": 9.32,
+          "token": "处"
+        },
+        {
+          "onset": 9.52,
+          "token": "理"
+        },
+        {
+          "onset": 9.68,
+          "token": "机"
+        },
+        {
+          "onset": 9.88,
+          "token": "会"
+        },
+        {
+          "onset": 10.72,
+          "token": "不"
+        },
+        {
+          "onset": 10.9,
+          "token": "能"
+        },
+        {
+          "onset": 11.08,
+          "token": "被"
+        },
+        {
+          "onset": 11.22,
+          "token": "入"
+        },
+        {
+          "onset": 11.38,
+          "token": "口"
+        },
+        {
+          "onset": 11.7,
+          "token": "一"
+        },
+        {
+          "onset": 11.86,
+          "token": "起"
+        },
+        {
+          "onset": 12.14,
+          "token": "永"
+        },
+        {
+          "onset": 12.28,
+          "token": "远"
+        },
+        {
+          "onset": 12.54,
+          "token": "挡"
+        },
+        {
+          "onset": 12.76,
+          "token": "住"
+        },
+        {
+          "onset": 13.66,
+          "token": "给"
+        },
+        {
+          "onset": 13.86,
+          "token": "产"
+        },
+        {
+          "onset": 14.0,
+          "token": "品"
+        },
+        {
+          "onset": 14.26,
+          "token": "经"
+        },
+        {
+          "onset": 14.42,
+          "token": "理"
+        },
+        {
+          "onset": 14.6,
+          "token": "的"
+        },
+        {
+          "onset": 14.7,
+          "token": "检"
+        },
+        {
+          "onset": 14.84,
+          "token": "查"
+        },
+        {
+          "onset": 15.04,
+          "token": "方"
+        },
+        {
+          "onset": 15.14,
+          "token": "法"
+        },
+        {
+          "onset": 15.34,
+          "token": "很"
+        },
+        {
+          "onset": 15.58,
+          "token": "直"
+        },
+        {
+          "onset": 15.8,
+          "token": "接"
+        },
+        {
+          "onset": 16.92,
+          "token": "关"
+        },
+        {
+          "onset": 17.12,
+          "token": "掉"
+        },
+        {
+          "onset": 17.38,
+          "token": "推"
+        },
+        {
+          "onset": 17.6,
+          "token": "荐"
+        },
+        {
+          "onset": 18.22,
+          "token": "看"
+        },
+        {
+          "onset": 18.42,
+          "token": "能"
+        },
+        {
+          "onset": 18.56,
+          "token": "否"
+        },
+        {
+          "onset": 18.76,
+          "token": "买"
+        },
+        {
+          "onset": 18.92,
+          "token": "菜"
+        },
+        {
+          "onset": 20.04,
+          "token": "关"
+        },
+        {
+          "onset": 20.24,
+          "token": "掉"
+        },
+        {
+          "onset": 20.44,
+          "token": "库"
+        },
+        {
+          "onset": 20.6,
+          "token": "存"
+        },
+        {
+          "onset": 21.26,
+          "token": "看"
+        },
+        {
+          "onset": 21.5,
+          "token": "是"
+        },
+        {
+          "onset": 21.66,
+          "token": "否"
+        },
+        {
+          "onset": 21.88,
+          "token": "拒"
+        },
+        {
+          "onset": 22.14,
+          "token": "绝"
+        },
+        {
+          "onset": 22.36,
+          "token": "虚"
+        },
+        {
+          "onset": 22.56,
+          "token": "假"
+        },
+        {
+          "onset": 22.78,
+          "token": "确"
+        },
+        {
+          "onset": 23.04,
+          "token": "认"
+        },
+        {
+          "onset": 24.04,
+          "token": "减"
+        },
+        {
+          "onset": 24.3,
+          "token": "少"
+        },
+        {
+          "onset": 24.58,
+          "token": "功"
+        },
+        {
+          "onset": 24.72,
+          "token": "能"
+        },
+        {
+          "onset": 25.24,
+          "token": "和"
+        },
+        {
+          "onset": 25.48,
+          "token": "歪"
+        },
+        {
+          "onset": 25.68,
+          "token": "曲"
+        },
+        {
+          "onset": 25.96,
+          "token": "事"
+        },
+        {
+          "onset": 26.1,
+          "token": "实"
+        },
+        {
+          "onset": 27.18,
+          "token": "是"
+        },
+        {
+          "onset": 27.4,
+          "token": "两"
+        },
+        {
+          "onset": 27.54,
+          "token": "条"
+        },
+        {
+          "onset": 27.8,
+          "token": "不"
+        },
+        {
+          "onset": 27.9,
+          "token": "同"
+        },
+        {
+          "onset": 28.2,
+          "token": "的"
+        },
+        {
+          "onset": 28.28,
+          "token": "线"
+        }
+      ]
+    },
+    {
+      "boundary_evidence": [
+        {
+          "cue": 43,
+          "exact_matched_units": 23,
+          "first_match": 0,
+          "first_matched_onset": 0.14,
+          "first_matched_token": "一",
+          "last_match": 22,
+          "lexical_or_homophone_matched_units": 23,
+          "reference_text": "一千人抢五十份不让一千个人全挤同一条数据库记录",
+          "reference_units": 23,
+          "source": "paragraph edge",
+          "spoken_start_index": 0
+        },
+        {
+          "boundary_sample": 148080,
+          "chosen_actual_token": "先",
+          "chosen_token_onset": 6.26,
+          "cue": 44,
+          "exact_matched_units": 28,
+          "first_match": 0,
+          "first_matched_onset": 6.26,
+          "first_matched_token": "先",
+          "last_match": 27,
+          "lexical_or_homophone_matched_units": 28,
+          "measured_preceding_quiet_ms": 340.0,
+          "onset_refinement": "observed 5ms frame RMS transition",
+          "original_lexical_anchor_sample": 150240,
+          "reference_text": "先在共享存储里把检查和预留一次做完再给候选人一个可查的号",
+          "reference_units": 28,
+          "source": "real matched token onset",
+          "spoken_start_index": 23,
+          "voicing_onset_sample": 148080
+        },
+        {
+          "boundary_sample": 307800,
+          "chosen_actual_token": "抢",
+          "chosen_token_onset": 12.82,
+          "cue": 45,
+          "exact_matched_units": 12,
+          "first_match": 0,
+          "first_matched_onset": 12.82,
+          "first_matched_token": "抢",
+          "last_match": 11,
+          "lexical_or_homophone_matched_units": 12,
+          "measured_preceding_quiet_ms": 115.0,
+          "onset_refinement": "observed 5ms frame RMS transition",
+          "original_lexical_anchor_sample": 307680,
+          "reference_text": "抢到名额的工作才送进队列",
+          "reference_units": 12,
+          "source": "real matched token onset",
+          "spoken_start_index": 51,
+          "voicing_onset_sample": 307800
+        },
+        {
+          "boundary_sample": 375360,
+          "chosen_actual_token": "页",
+          "chosen_token_onset": 15.64,
+          "cue": 46,
+          "exact_matched_units": 15,
+          "first_match": 0,
+          "first_matched_onset": 15.64,
+          "first_matched_token": "页",
+          "last_match": 14,
+          "lexical_or_homophone_matched_units": 15,
+          "reference_text": "页面告诉他正在处理不说付款成功",
+          "reference_units": 15,
+          "source": "real matched token onset",
+          "spoken_start_index": 63
+        },
+        {
+          "boundary_sample": 475680,
+          "chosen_actual_token": "没",
+          "chosen_token_onset": 19.82,
+          "cue": 47,
+          "exact_matched_units": 15,
+          "first_match": 0,
+          "first_matched_onset": 19.82,
+          "first_matched_token": "没",
+          "last_match": 15,
+          "lexical_or_homophone_matched_units": 16,
+          "reference_text": "没抢到的尽早知道也不占后面的位置",
+          "reference_units": 16,
+          "source": "real matched token onset",
+          "spoken_start_index": 78
+        }
+      ],
+      "capture_text_sha256": "d5bd4db185462d0705b559f1b9260f8820d83c58af8a87d36978f04413f24477",
+      "cues": [
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "edit_distance": 1,
+      "end_sample": 6608985,
+      "group": 10,
+      "id": "ch06-05-big-sale",
+      "pcm16_sha256": "124cb53160971d040919a773d6fb8b460face8206f53eac7b87e7f14734ddae6",
+      "recognized_units": "一千人抢五十份不让一千个人全挤同一条数据库记录先在共享存储里把检查和预留一次做完再给候选人一个可查的号抢到名额的工作才送进队列页面告诉他正在处理不说付款成功没抢到的今早知道也不占后面的位置",
+      "reference_units": 94,
+      "scene": 5,
+      "start_sample": 6035145,
+      "text": "一千人抢五十份，不让一千个人全挤同一条数据库记录。先在共享存储里把检查和预留一次做完，再给候选人一个可查的号。抢到名额的工作才送进队列。页面告诉他正在处理，不说付款成功；没抢到的尽早知道，也不占后面的位置。",
+      "token_timestamps": [
+        {
+          "onset": 0.14,
+          "token": "一"
+        },
+        {
+          "onset": 0.26,
+          "token": "千"
+        },
+        {
+          "onset": 0.5,
+          "token": "人"
+        },
+        {
+          "onset": 0.82,
+          "token": "抢"
+        },
+        {
+          "onset": 1.12,
+          "token": "五"
+        },
+        {
+          "onset": 1.32,
+          "token": "十"
+        },
+        {
+          "onset": 1.44,
+          "token": "份"
+        },
+        {
+          "onset": 2.22,
+          "token": "不"
+        },
+        {
+          "onset": 2.4,
+          "token": "让"
+        },
+        {
+          "onset": 2.62,
+          "token": "一"
+        },
+        {
+          "onset": 2.82,
+          "token": "千"
+        },
+        {
+          "onset": 3.12,
+          "token": "个"
+        },
+        {
+          "onset": 3.3,
+          "token": "人"
+        },
+        {
+          "onset": 3.64,
+          "token": "全"
+        },
+        {
+          "onset": 3.9,
+          "token": "挤"
+        },
+        {
+          "onset": 4.1,
+          "token": "同"
+        },
+        {
+          "onset": 4.34,
+          "token": "一"
+        },
+        {
+          "onset": 4.5,
+          "token": "条"
+        },
+        {
+          "onset": 4.72,
+          "token": "数"
+        },
+        {
+          "onset": 4.92,
+          "token": "据"
+        },
+        {
+          "onset": 5.04,
+          "token": "库"
+        },
+        {
+          "onset": 5.24,
+          "token": "记"
+        },
+        {
+          "onset": 5.46,
+          "token": "录"
+        },
+        {
+          "onset": 6.26,
+          "token": "先"
+        },
+        {
+          "onset": 6.42,
+          "token": "在"
+        },
+        {
+          "onset": 6.62,
+          "token": "共"
+        },
+        {
+          "onset": 6.76,
+          "token": "享"
+        },
+        {
+          "onset": 6.98,
+          "token": "存"
+        },
+        {
+          "onset": 7.18,
+          "token": "储"
+        },
+        {
+          "onset": 7.42,
+          "token": "里"
+        },
+        {
+          "onset": 7.86,
+          "token": "把"
+        },
+        {
+          "onset": 8.06,
+          "token": "检"
+        },
+        {
+          "onset": 8.32,
+          "token": "查"
+        },
+        {
+          "onset": 8.58,
+          "token": "和"
+        },
+        {
+          "onset": 8.76,
+          "token": "预"
+        },
+        {
+          "onset": 8.92,
+          "token": "留"
+        },
+        {
+          "onset": 9.12,
+          "token": "一"
+        },
+        {
+          "onset": 9.28,
+          "token": "次"
+        },
+        {
+          "onset": 9.48,
+          "token": "做"
+        },
+        {
+          "onset": 9.7,
+          "token": "完"
+        },
+        {
+          "onset": 10.46,
+          "token": "再"
+        },
+        {
+          "onset": 10.66,
+          "token": "给"
+        },
+        {
+          "onset": 10.8,
+          "token": "候"
+        },
+        {
+          "onset": 10.96,
+          "token": "选"
+        },
+        {
+          "onset": 11.2,
+          "token": "人"
+        },
+        {
+          "onset": 11.34,
+          "token": "一"
+        },
+        {
+          "onset": 11.44,
+          "token": "个"
+        },
+        {
+          "onset": 11.64,
+          "token": "可"
+        },
+        {
+          "onset": 11.8,
+          "token": "查"
+        },
+        {
+          "onset": 12.04,
+          "token": "的"
+        },
+        {
+          "onset": 12.14,
+          "token": "号"
+        },
+        {
+          "onset": 12.82,
+          "token": "抢"
+        },
+        {
+          "onset": 13.04,
+          "token": "到"
+        },
+        {
+          "onset": 13.18,
+          "token": "名"
+        },
+        {
+          "onset": 13.34,
+          "token": "额"
+        },
+        {
+          "onset": 13.52,
+          "token": "的"
+        },
+        {
+          "onset": 13.66,
+          "token": "工"
+        },
+        {
+          "onset": 13.76,
+          "token": "作"
+        },
+        {
+          "onset": 14.02,
+          "token": "才"
+        },
+        {
+          "onset": 14.2,
+          "token": "送"
+        },
+        {
+          "onset": 14.36,
+          "token": "进"
+        },
+        {
+          "onset": 14.56,
+          "token": "队"
+        },
+        {
+          "onset": 14.78,
+          "token": "列"
+        },
+        {
+          "onset": 15.64,
+          "token": "页"
+        },
+        {
+          "onset": 15.92,
+          "token": "面"
+        },
+        {
+          "onset": 16.14,
+          "token": "告"
+        },
+        {
+          "onset": 16.28,
+          "token": "诉"
+        },
+        {
+          "onset": 16.4,
+          "token": "他"
+        },
+        {
+          "onset": 16.94,
+          "token": "正"
+        },
+        {
+          "onset": 17.12,
+          "token": "在"
+        },
+        {
+          "onset": 17.34,
+          "token": "处"
+        },
+        {
+          "onset": 17.52,
+          "token": "理"
+        },
+        {
+          "onset": 18.14,
+          "token": "不"
+        },
+        {
+          "onset": 18.36,
+          "token": "说"
+        },
+        {
+          "onset": 18.64,
+          "token": "付"
+        },
+        {
+          "onset": 18.78,
+          "token": "款"
+        },
+        {
+          "onset": 18.98,
+          "token": "成"
+        },
+        {
+          "onset": 19.2,
+          "token": "功"
+        },
+        {
+          "onset": 19.82,
+          "token": "没"
+        },
+        {
+          "onset": 20.12,
+          "token": "抢"
+        },
+        {
+          "onset": 20.34,
+          "token": "到"
+        },
+        {
+          "onset": 20.58,
+          "token": "的"
+        },
+        {
+          "onset": 21.12,
+          "token": "今"
+        },
+        {
+          "onset": 21.36,
+          "token": "早"
+        },
+        {
+          "onset": 21.62,
+          "token": "知"
+        },
+        {
+          "onset": 21.78,
+          "token": "道"
+        },
+        {
+          "onset": 22.3,
+          "token": "也"
+        },
+        {
+          "onset": 22.52,
+          "token": "不"
+        },
+        {
+          "onset": 22.68,
+          "token": "占"
+        },
+        {
+          "onset": 22.88,
+          "token": "后"
+        },
+        {
+          "onset": 23.1,
+          "token": "面"
+        },
+        {
+          "onset": 23.28,
+          "token": "的"
+        },
+        {
+          "onset": 23.42,
+          "token": "位"
+        },
+        {
+          "onset": 23.58,
+          "token": "置"
+        }
+      ]
+    },
+    {
+      "boundary_evidence": [
+        {
+          "cue": 48,
+          "exact_matched_units": 22,
+          "first_match": 0,
+          "first_matched_onset": 0.16,
+          "first_matched_token": "后",
+          "last_match": 21,
+          "lexical_or_homophone_matched_units": 22,
+          "reference_text": "后面的程序按同一领取号建单数据库仍做条件扣减",
+          "reference_units": 22,
+          "source": "paragraph edge",
+          "spoken_start_index": 0
+        },
+        {
+          "boundary_sample": 144480,
+          "chosen_actual_token": "消",
+          "chosen_token_onset": 6.08,
+          "cue": 49,
+          "exact_matched_units": 10,
+          "first_match": 0,
+          "first_matched_onset": 6.08,
+          "first_matched_token": "消",
+          "last_match": 9,
+          "lexical_or_homophone_matched_units": 10,
+          "measured_preceding_quiet_ms": 370.0,
+          "onset_refinement": "observed 5ms frame RMS transition",
+          "original_lexical_anchor_sample": 145920,
+          "reference_text": "消息来两次不能算两份",
+          "reference_units": 10,
+          "source": "real matched token onset",
+          "spoken_start_index": 22,
+          "voicing_onset_sample": 144480
+        },
+        {
+          "boundary_sample": 203520,
+          "chosen_actual_token": "预",
+          "chosen_token_onset": 8.48,
+          "cue": 50,
+          "exact_matched_units": 16,
+          "first_match": 0,
+          "first_matched_onset": 8.48,
+          "first_matched_token": "预",
+          "last_match": 17,
+          "lexical_or_homophone_matched_units": 18,
+          "reference_text": "预留成了却没入队的要能查出补送或释放",
+          "reference_units": 18,
+          "source": "real matched token onset",
+          "spoken_start_index": 32
+        },
+        {
+          "boundary_sample": 334560,
+          "chosen_actual_token": "原",
+          "chosen_token_onset": 13.94,
+          "cue": 51,
+          "exact_matched_units": 23,
+          "first_match": 0,
+          "first_matched_onset": 13.94,
+          "first_matched_token": "原",
+          "last_match": 23,
+          "lexical_or_homophone_matched_units": 24,
+          "reference_text": "原例一千抢五十最后建成五十单余量为零用了约两三秒",
+          "reference_units": 24,
+          "source": "real matched token onset",
+          "spoken_start_index": 50
+        },
+        {
+          "boundary_sample": 495840,
+          "chosen_actual_token": "验",
+          "chosen_token_onset": 20.66,
+          "cue": 52,
+          "exact_matched_units": 26,
+          "first_match": 0,
+          "first_matched_onset": 20.66,
+          "first_matched_token": "验",
+          "last_match": 27,
+          "lexical_or_homophone_matched_units": 28,
+          "reference_text": "验收不是背这个秒数而是对上已确认数未决预留和仓里真实的数",
+          "reference_units": 28,
+          "source": "real matched token onset",
+          "spoken_start_index": 74
+        }
+      ],
+      "capture_text_sha256": "d429bf83fbbd8977a139715aba2f6391a21240d08cbe68fa344bae245648bd08",
+      "cues": [
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "edit_distance": 5,
+      "end_sample": 7276343,
+      "group": 11,
+      "id": "ch06-05-big-sale",
+      "pcm16_sha256": "ffd897479f0548a635640ac2e7cf654b5223654396c2a97fad1887afa4f5e09e",
+      "recognized_units": "后面的程序按同一领取号建单数据库仍做条件扣减消息来两次不能算两份预留成了确没入队的要能查出补送货释放原力一千抢五十最后建成五十单余量为零用了约两三秒验收不是被这个秒数而是对上已确认数未觉预留和仓里真实的数",
+      "reference_units": 102,
+      "scene": 5,
+      "start_sample": 6608985,
+      "text": "后面的程序按同一领取号建单，数据库仍做条件扣减。消息来两次不能算两份；预留成了却没入队的要能查出、补送或释放。原例一千抢五十，最后建成五十单、余量为零，用了约两三秒。验收不是背这个秒数，而是对上已确认数、未决预留和仓里真实的数。",
+      "token_timestamps": [
+        {
+          "onset": 0.16,
+          "token": "后"
+        },
+        {
+          "onset": 0.32,
+          "token": "面"
+        },
+        {
+          "onset": 0.5,
+          "token": "的"
+        },
+        {
+          "onset": 0.64,
+          "token": "程"
+        },
+        {
+          "onset": 0.84,
+          "token": "序"
+        },
+        {
+          "onset": 1.32,
+          "token": "按"
+        },
+        {
+          "onset": 1.58,
+          "token": "同"
+        },
+        {
+          "onset": 1.8,
+          "token": "一"
+        },
+        {
+          "onset": 1.94,
+          "token": "领"
+        },
+        {
+          "onset": 2.16,
+          "token": "取"
+        },
+        {
+          "onset": 2.34,
+          "token": "号"
+        },
+        {
+          "onset": 2.6,
+          "token": "建"
+        },
+        {
+          "onset": 2.82,
+          "token": "单"
+        },
+        {
+          "onset": 3.5,
+          "token": "数"
+        },
+        {
+          "onset": 3.72,
+          "token": "据"
+        },
+        {
+          "onset": 3.9,
+          "token": "库"
+        },
+        {
+          "onset": 4.24,
+          "token": "仍"
+        },
+        {
+          "onset": 4.44,
+          "token": "做"
+        },
+        {
+          "onset": 4.66,
+          "token": "条"
+        },
+        {
+          "onset": 4.92,
+          "token": "件"
+        },
+        {
+          "onset": 5.12,
+          "token": "扣"
+        },
+        {
+          "onset": 5.34,
+          "token": "减"
+        },
+        {
+          "onset": 6.08,
+          "token": "消"
+        },
+        {
+          "onset": 6.3,
+          "token": "息"
+        },
+        {
+          "onset": 6.48,
+          "token": "来"
+        },
+        {
+          "onset": 6.6,
+          "token": "两"
+        },
+        {
+          "onset": 6.78,
+          "token": "次"
+        },
+        {
+          "onset": 7.32,
+          "token": "不"
+        },
+        {
+          "onset": 7.42,
+          "token": "能"
+        },
+        {
+          "onset": 7.6,
+          "token": "算"
+        },
+        {
+          "onset": 7.76,
+          "token": "两"
+        },
+        {
+          "onset": 7.96,
+          "token": "份"
+        },
+        {
+          "onset": 8.48,
+          "token": "预"
+        },
+        {
+          "onset": 8.68,
+          "token": "留"
+        },
+        {
+          "onset": 8.86,
+          "token": "成"
+        },
+        {
+          "onset": 9.04,
+          "token": "了"
+        },
+        {
+          "onset": 9.64,
+          "token": "确"
+        },
+        {
+          "onset": 9.82,
+          "token": "没"
+        },
+        {
+          "onset": 10.02,
+          "token": "入"
+        },
+        {
+          "onset": 10.18,
+          "token": "队"
+        },
+        {
+          "onset": 10.36,
+          "token": "的"
+        },
+        {
+          "onset": 11.22,
+          "token": "要"
+        },
+        {
+          "onset": 11.38,
+          "token": "能"
+        },
+        {
+          "onset": 11.6,
+          "token": "查"
+        },
+        {
+          "onset": 11.86,
+          "token": "出"
+        },
+        {
+          "onset": 12.46,
+          "token": "补"
+        },
+        {
+          "onset": 12.7,
+          "token": "送"
+        },
+        {
+          "onset": 12.88,
+          "token": "货"
+        },
+        {
+          "onset": 13.1,
+          "token": "释"
+        },
+        {
+          "onset": 13.24,
+          "token": "放"
+        },
+        {
+          "onset": 13.94,
+          "token": "原"
+        },
+        {
+          "onset": 14.14,
+          "token": "力"
+        },
+        {
+          "onset": 14.28,
+          "token": "一"
+        },
+        {
+          "onset": 14.42,
+          "token": "千"
+        },
+        {
+          "onset": 14.72,
+          "token": "抢"
+        },
+        {
+          "onset": 14.98,
+          "token": "五"
+        },
+        {
+          "onset": 15.08,
+          "token": "十"
+        },
+        {
+          "onset": 15.92,
+          "token": "最"
+        },
+        {
+          "onset": 16.1,
+          "token": "后"
+        },
+        {
+          "onset": 16.3,
+          "token": "建"
+        },
+        {
+          "onset": 16.4,
+          "token": "成"
+        },
+        {
+          "onset": 16.68,
+          "token": "五"
+        },
+        {
+          "onset": 16.82,
+          "token": "十"
+        },
+        {
+          "onset": 17.0,
+          "token": "单"
+        },
+        {
+          "onset": 17.9,
+          "token": "余"
+        },
+        {
+          "onset": 18.14,
+          "token": "量"
+        },
+        {
+          "onset": 18.32,
+          "token": "为"
+        },
+        {
+          "onset": 18.44,
+          "token": "零"
+        },
+        {
+          "onset": 18.94,
+          "token": "用"
+        },
+        {
+          "onset": 19.1,
+          "token": "了"
+        },
+        {
+          "onset": 19.22,
+          "token": "约"
+        },
+        {
+          "onset": 19.36,
+          "token": "两"
+        },
+        {
+          "onset": 19.54,
+          "token": "三"
+        },
+        {
+          "onset": 19.7,
+          "token": "秒"
+        },
+        {
+          "onset": 20.66,
+          "token": "验"
+        },
+        {
+          "onset": 20.96,
+          "token": "收"
+        },
+        {
+          "onset": 21.14,
+          "token": "不"
+        },
+        {
+          "onset": 21.24,
+          "token": "是"
+        },
+        {
+          "onset": 21.36,
+          "token": "被"
+        },
+        {
+          "onset": 21.54,
+          "token": "这"
+        },
+        {
+          "onset": 21.64,
+          "token": "个"
+        },
+        {
+          "onset": 21.74,
+          "token": "秒"
+        },
+        {
+          "onset": 21.9,
+          "token": "数"
+        },
+        {
+          "onset": 22.52,
+          "token": "而"
+        },
+        {
+          "onset": 22.74,
+          "token": "是"
+        },
+        {
+          "onset": 22.94,
+          "token": "对"
+        },
+        {
+          "onset": 23.16,
+          "token": "上"
+        },
+        {
+          "onset": 23.98,
+          "token": "已"
+        },
+        {
+          "onset": 24.26,
+          "token": "确"
+        },
+        {
+          "onset": 24.42,
+          "token": "认"
+        },
+        {
+          "onset": 24.66,
+          "token": "数"
+        },
+        {
+          "onset": 25.38,
+          "token": "未"
+        },
+        {
+          "onset": 25.68,
+          "token": "觉"
+        },
+        {
+          "onset": 25.82,
+          "token": "预"
+        },
+        {
+          "onset": 25.98,
+          "token": "留"
+        },
+        {
+          "onset": 26.54,
+          "token": "和"
+        },
+        {
+          "onset": 26.78,
+          "token": "仓"
+        },
+        {
+          "onset": 26.94,
+          "token": "里"
+        },
+        {
+          "onset": 27.14,
+          "token": "真"
+        },
+        {
+          "onset": 27.3,
+          "token": "实"
+        },
+        {
+          "onset": 27.48,
+          "token": "的"
+        },
+        {
+          "onset": 27.56,
+          "token": "数"
+        }
+      ]
+    },
+    {
+      "boundary_evidence": [
+        {
+          "cue": 53,
+          "exact_matched_units": 18,
+          "first_match": 0,
+          "first_matched_onset": 0.16,
+          "first_matched_token": "活",
+          "last_match": 17,
+          "lexical_or_homophone_matched_units": 18,
+          "reference_text": "活动当天把限流比例和入口流量放一起看",
+          "reference_units": 18,
+          "source": "paragraph edge",
+          "spoken_start_index": 0
+        },
+        {
+          "boundary_sample": 144240,
+          "chosen_actual_token": "拒",
+          "chosen_token_onset": 6.0,
+          "cue": 54,
+          "exact_matched_units": 28,
+          "first_match": 0,
+          "first_matched_onset": 6.0,
+          "first_matched_token": "拒",
+          "last_match": 28,
+          "lexical_or_homophone_matched_units": 29,
+          "measured_preceding_quiet_ms": 220.0,
+          "onset_refinement": "observed 5ms frame RMS transition",
+          "original_lexical_anchor_sample": 144000,
+          "reference_text": "拒绝很多并不自动意味着坏要分是活动超过预算还是门槛定得过低",
+          "reference_units": 29,
+          "source": "real matched token onset",
+          "spoken_start_index": 18,
+          "voicing_onset_sample": 144240
+        },
+        {
+          "boundary_sample": 341400,
+          "chosen_actual_token": "单",
+          "chosen_token_onset": 14.24,
+          "cue": 55,
+          "exact_matched_units": 13,
+          "first_match": 1,
+          "first_matched_onset": 14.42,
+          "first_matched_token": "看",
+          "last_match": 13,
+          "lexical_or_homophone_matched_units": 13,
+          "measured_preceding_quiet_ms": 415.0,
+          "onset_refinement": "observed 5ms frame RMS transition",
+          "original_lexical_anchor_sample": 341760,
+          "reference_text": "再看哪道熔断打开恢复用了多久",
+          "reference_units": 14,
+          "source": "actual substituted token onset bracketed by matched left and right context",
+          "spoken_start_index": 47,
+          "voicing_onset_sample": 341400
+        },
+        {
+          "boundary_sample": 468480,
+          "chosen_actual_token": "单",
+          "chosen_token_onset": 19.52,
+          "cue": 56,
+          "exact_matched_units": 24,
+          "first_match": 0,
+          "first_matched_onset": 19.52,
+          "first_matched_token": "单",
+          "last_match": 23,
+          "lexical_or_homophone_matched_units": 24,
+          "reference_text": "单看平均响应很快可能只是大家都在七毫秒里拿到错误",
+          "reference_units": 24,
+          "source": "real matched token onset",
+          "spoken_start_index": 61
+        }
+      ],
+      "capture_text_sha256": "895e2802ff52c2c219066ed9c5633c210ad72c8f0f72509b0375fdb01aa16973",
+      "cues": [
+        53,
+        54,
+        55,
+        56
+      ],
+      "edit_distance": 2,
+      "end_sample": 7921943,
+      "group": 12,
+      "id": "ch06-05-big-sale",
+      "pcm16_sha256": "be609ab2d4400b1e11285a7bf42b80635753f599dab6064974bfc12cfd231970",
+      "recognized_units": "活动当天把限流比例和入口流量放一起看拒绝很多并不自动意味着坏要分是活动超过预算还是门槛定的过低单看哪道熔断打开恢复用了多久单看平均响应很快可能只是大家都在七毫秒里拿到错误",
+      "reference_units": 85,
+      "scene": 6,
+      "start_sample": 7276343,
+      "text": "活动当天把限流比例和入口流量放一起看。拒绝很多并不自动意味着坏，要分是活动超过预算，还是门槛定得过低。再看哪道熔断打开、恢复用了多久。单看平均响应很快，可能只是大家都在七毫秒里拿到错误。",
+      "token_timestamps": [
+        {
+          "onset": 0.16,
+          "token": "活"
+        },
+        {
+          "onset": 0.32,
+          "token": "动"
+        },
+        {
+          "onset": 0.46,
+          "token": "当"
+        },
+        {
+          "onset": 0.66,
+          "token": "天"
+        },
+        {
+          "onset": 1.4,
+          "token": "把"
+        },
+        {
+          "onset": 1.68,
+          "token": "限"
+        },
+        {
+          "onset": 1.86,
+          "token": "流"
+        },
+        {
+          "onset": 2.12,
+          "token": "比"
+        },
+        {
+          "onset": 2.34,
+          "token": "例"
+        },
+        {
+          "onset": 2.72,
+          "token": "和"
+        },
+        {
+          "onset": 2.96,
+          "token": "入"
+        },
+        {
+          "onset": 3.12,
+          "token": "口"
+        },
+        {
+          "onset": 3.38,
+          "token": "流"
+        },
+        {
+          "onset": 3.54,
+          "token": "量"
+        },
+        {
+          "onset": 4.0,
+          "token": "放"
+        },
+        {
+          "onset": 4.22,
+          "token": "一"
+        },
+        {
+          "onset": 4.44,
+          "token": "起"
+        },
+        {
+          "onset": 4.68,
+          "token": "看"
+        },
+        {
+          "onset": 6.0,
+          "token": "拒"
+        },
+        {
+          "onset": 6.3,
+          "token": "绝"
+        },
+        {
+          "onset": 7.1,
+          "token": "很"
+        },
+        {
+          "onset": 7.32,
+          "token": "多"
+        },
+        {
+          "onset": 7.52,
+          "token": "并"
+        },
+        {
+          "onset": 7.66,
+          "token": "不"
+        },
+        {
+          "onset": 7.8,
+          "token": "自"
+        },
+        {
+          "onset": 7.96,
+          "token": "动"
+        },
+        {
+          "onset": 8.16,
+          "token": "意"
+        },
+        {
+          "onset": 8.26,
+          "token": "味"
+        },
+        {
+          "onset": 8.44,
+          "token": "着"
+        },
+        {
+          "onset": 8.62,
+          "token": "坏"
+        },
+        {
+          "onset": 9.4,
+          "token": "要"
+        },
+        {
+          "onset": 9.64,
+          "token": "分"
+        },
+        {
+          "onset": 9.88,
+          "token": "是"
+        },
+        {
+          "onset": 10.08,
+          "token": "活"
+        },
+        {
+          "onset": 10.24,
+          "token": "动"
+        },
+        {
+          "onset": 10.52,
+          "token": "超"
+        },
+        {
+          "onset": 10.72,
+          "token": "过"
+        },
+        {
+          "onset": 10.92,
+          "token": "预"
+        },
+        {
+          "onset": 11.08,
+          "token": "算"
+        },
+        {
+          "onset": 11.92,
+          "token": "还"
+        },
+        {
+          "onset": 12.1,
+          "token": "是"
+        },
+        {
+          "onset": 12.3,
+          "token": "门"
+        },
+        {
+          "onset": 12.46,
+          "token": "槛"
+        },
+        {
+          "onset": 12.72,
+          "token": "定"
+        },
+        {
+          "onset": 12.86,
+          "token": "的"
+        },
+        {
+          "onset": 12.98,
+          "token": "过"
+        },
+        {
+          "onset": 13.16,
+          "token": "低"
+        },
+        {
+          "onset": 14.24,
+          "token": "单"
+        },
+        {
+          "onset": 14.42,
+          "token": "看"
+        },
+        {
+          "onset": 14.64,
+          "token": "哪"
+        },
+        {
+          "onset": 14.78,
+          "token": "道"
+        },
+        {
+          "onset": 14.98,
+          "token": "熔"
+        },
+        {
+          "onset": 15.2,
+          "token": "断"
+        },
+        {
+          "onset": 16.04,
+          "token": "打"
+        },
+        {
+          "onset": 16.34,
+          "token": "开"
+        },
+        {
+          "onset": 17.2,
+          "token": "恢"
+        },
+        {
+          "onset": 17.48,
+          "token": "复"
+        },
+        {
+          "onset": 17.68,
+          "token": "用"
+        },
+        {
+          "onset": 17.84,
+          "token": "了"
+        },
+        {
+          "onset": 17.98,
+          "token": "多"
+        },
+        {
+          "onset": 18.2,
+          "token": "久"
+        },
+        {
+          "onset": 19.52,
+          "token": "单"
+        },
+        {
+          "onset": 19.76,
+          "token": "看"
+        },
+        {
+          "onset": 20.08,
+          "token": "平"
+        },
+        {
+          "onset": 20.28,
+          "token": "均"
+        },
+        {
+          "onset": 20.84,
+          "token": "响"
+        },
+        {
+          "onset": 21.06,
+          "token": "应"
+        },
+        {
+          "onset": 21.28,
+          "token": "很"
+        },
+        {
+          "onset": 21.54,
+          "token": "快"
+        },
+        {
+          "onset": 22.78,
+          "token": "可"
+        },
+        {
+          "onset": 22.98,
+          "token": "能"
+        },
+        {
+          "onset": 23.12,
+          "token": "只"
+        },
+        {
+          "onset": 23.28,
+          "token": "是"
+        },
+        {
+          "onset": 23.48,
+          "token": "大"
+        },
+        {
+          "onset": 23.64,
+          "token": "家"
+        },
+        {
+          "onset": 24.02,
+          "token": "都"
+        },
+        {
+          "onset": 24.18,
+          "token": "在"
+        },
+        {
+          "onset": 24.44,
+          "token": "七"
+        },
+        {
+          "onset": 24.66,
+          "token": "毫"
+        },
+        {
+          "onset": 24.9,
+          "token": "秒"
+        },
+        {
+          "onset": 25.14,
+          "token": "里"
+        },
+        {
+          "onset": 25.76,
+          "token": "拿"
+        },
+        {
+          "onset": 26.04,
+          "token": "到"
+        },
+        {
+          "onset": 26.24,
+          "token": "错"
+        },
+        {
+          "onset": 26.52,
+          "token": "误"
+        }
+      ]
+    },
+    {
+      "boundary_evidence": [
+        {
+          "cue": 57,
+          "exact_matched_units": 30,
+          "first_match": 0,
+          "first_matched_onset": 0.18,
+          "first_matched_token": "最",
+          "last_match": 29,
+          "lexical_or_homophone_matched_units": 30,
+          "reference_text": "最后看最老的一张领取号等了多久队列何时清空客服能不能查每一笔",
+          "reference_units": 30,
+          "source": "paragraph edge",
+          "spoken_start_index": 0
+        },
+        {
+          "boundary_sample": 173760,
+          "chosen_actual_token": "正",
+          "chosen_token_onset": 7.24,
+          "cue": 58,
+          "exact_matched_units": 23,
+          "first_match": 0,
+          "first_matched_onset": 7.24,
+          "first_matched_token": "正",
+          "last_match": 23,
+          "lexical_or_homophone_matched_units": 23,
+          "reference_text": "正常顾客还能完成多少单才是这些保险丝要保护的东西",
+          "reference_units": 24,
+          "source": "real matched token onset",
+          "spoken_start_index": 30
+        },
+        {
+          "boundary_sample": 297600,
+          "chosen_actual_token": "平",
+          "chosen_token_onset": 12.4,
+          "cue": 59,
+          "exact_matched_units": 19,
+          "first_match": 0,
+          "first_matched_onset": 12.4,
+          "first_matched_token": "平",
+          "last_match": 19,
+          "lexical_or_homophone_matched_units": 19,
+          "reference_text": "平日小流量全上这套会添不少演练和调参成本",
+          "reference_units": 20,
+          "source": "real matched token onset",
+          "spoken_start_index": 54
+        },
+        {
+          "boundary_sample": 431040,
+          "chosen_actual_token": "已",
+          "chosen_token_onset": 17.96,
+          "cue": 60,
+          "exact_matched_units": 27,
+          "first_match": 0,
+          "first_matched_onset": 17.96,
+          "first_matched_token": "已",
+          "last_match": 27,
+          "lexical_or_homophone_matched_units": 28,
+          "reference_text": "已知峰值远超实测容量却什么也不做等到故障时就只能临时关店",
+          "reference_units": 28,
+          "source": "real matched token onset",
+          "spoken_start_index": 74
+        }
+      ],
+      "capture_text_sha256": "e6b8ac8bafb5b1fdf249d2e4c382b698a5f6dcf232a236eb775f81b9ea3e840f",
+      "cues": [
+        57,
+        58,
+        59,
+        60
+      ],
+      "edit_distance": 3,
+      "end_sample": 8536343,
+      "group": 13,
+      "id": "ch06-05-big-sale",
+      "pcm16_sha256": "18863598d002000bdaa69b4afa96f80167a49f935889d2c20a80c83e9e517fff",
+      "recognized_units": "最后看最老的一张领取号等了多久队列何时清空客服能不能查每一笔正常顾客还能完成多少单才是这些保险c要保护的东西平日小流浪全上这套会添不少演练和调参成本已至峰值远超实测容量却什么也不做等到故障时就只能临时关店",
+      "reference_units": 102,
+      "scene": 6,
+      "start_sample": 7921943,
+      "text": "最后看最老的一张领取号等了多久，队列何时清空，客服能不能查每一笔。正常顾客还能完成多少单，才是这些保险丝要保护的东西。平日小流量全上这套会添不少演练和调参成本；已知峰值远超实测容量却什么也不做，等到故障时就只能临时关店。",
+      "token_timestamps": [
+        {
+          "onset": 0.18,
+          "token": "最"
+        },
+        {
+          "onset": 0.32,
+          "token": "后"
+        },
+        {
+          "onset": 0.56,
+          "token": "看"
+        },
+        {
+          "onset": 0.78,
+          "token": "最"
+        },
+        {
+          "onset": 0.96,
+          "token": "老"
+        },
+        {
+          "onset": 1.2,
+          "token": "的"
+        },
+        {
+          "onset": 1.4,
+          "token": "一"
+        },
+        {
+          "onset": 1.56,
+          "token": "张"
+        },
+        {
+          "onset": 1.8,
+          "token": "领"
+        },
+        {
+          "onset": 1.98,
+          "token": "取"
+        },
+        {
+          "onset": 2.16,
+          "token": "号"
+        },
+        {
+          "onset": 2.54,
+          "token": "等"
+        },
+        {
+          "onset": 2.7,
+          "token": "了"
+        },
+        {
+          "onset": 2.84,
+          "token": "多"
+        },
+        {
+          "onset": 3.0,
+          "token": "久"
+        },
+        {
+          "onset": 3.64,
+          "token": "队"
+        },
+        {
+          "onset": 3.84,
+          "token": "列"
+        },
+        {
+          "onset": 4.06,
+          "token": "何"
+        },
+        {
+          "onset": 4.2,
+          "token": "时"
+        },
+        {
+          "onset": 4.4,
+          "token": "清"
+        },
+        {
+          "onset": 4.56,
+          "token": "空"
+        },
+        {
+          "onset": 5.22,
+          "token": "客"
+        },
+        {
+          "onset": 5.4,
+          "token": "服"
+        },
+        {
+          "onset": 5.58,
+          "token": "能"
+        },
+        {
+          "onset": 5.7,
+          "token": "不"
+        },
+        {
+          "onset": 5.78,
+          "token": "能"
+        },
+        {
+          "onset": 5.9,
+          "token": "查"
+        },
+        {
+          "onset": 6.06,
+          "token": "每"
+        },
+        {
+          "onset": 6.24,
+          "token": "一"
+        },
+        {
+          "onset": 6.34,
+          "token": "笔"
+        },
+        {
+          "onset": 7.24,
+          "token": "正"
+        },
+        {
+          "onset": 7.42,
+          "token": "常"
+        },
+        {
+          "onset": 7.68,
+          "token": "顾"
+        },
+        {
+          "onset": 7.84,
+          "token": "客"
+        },
+        {
+          "onset": 8.2,
+          "token": "还"
+        },
+        {
+          "onset": 8.32,
+          "token": "能"
+        },
+        {
+          "onset": 8.46,
+          "token": "完"
+        },
+        {
+          "onset": 8.56,
+          "token": "成"
+        },
+        {
+          "onset": 8.82,
+          "token": "多"
+        },
+        {
+          "onset": 8.92,
+          "token": "少"
+        },
+        {
+          "onset": 9.16,
+          "token": "单"
+        },
+        {
+          "onset": 9.72,
+          "token": "才"
+        },
+        {
+          "onset": 9.88,
+          "token": "是"
+        },
+        {
+          "onset": 10.08,
+          "token": "这"
+        },
+        {
+          "onset": 10.24,
+          "token": "些"
+        },
+        {
+          "onset": 10.38,
+          "token": "保"
+        },
+        {
+          "onset": 10.54,
+          "token": "险"
+        },
+        {
+          "onset": 10.68,
+          "token": "c"
+        },
+        {
+          "onset": 10.84,
+          "token": "要"
+        },
+        {
+          "onset": 10.98,
+          "token": "保"
+        },
+        {
+          "onset": 11.14,
+          "token": "护"
+        },
+        {
+          "onset": 11.32,
+          "token": "的"
+        },
+        {
+          "onset": 11.46,
+          "token": "东"
+        },
+        {
+          "onset": 11.6,
+          "token": "西"
+        },
+        {
+          "onset": 12.4,
+          "token": "平"
+        },
+        {
+          "onset": 12.62,
+          "token": "日"
+        },
+        {
+          "onset": 12.82,
+          "token": "小"
+        },
+        {
+          "onset": 13.0,
+          "token": "流"
+        },
+        {
+          "onset": 13.16,
+          "token": "浪"
+        },
+        {
+          "onset": 13.7,
+          "token": "全"
+        },
+        {
+          "onset": 13.94,
+          "token": "上"
+        },
+        {
+          "onset": 14.2,
+          "token": "这"
+        },
+        {
+          "onset": 14.36,
+          "token": "套"
+        },
+        {
+          "onset": 14.54,
+          "token": "会"
+        },
+        {
+          "onset": 14.72,
+          "token": "添"
+        },
+        {
+          "onset": 14.92,
+          "token": "不"
+        },
+        {
+          "onset": 15.02,
+          "token": "少"
+        },
+        {
+          "onset": 15.28,
+          "token": "演"
+        },
+        {
+          "onset": 15.44,
+          "token": "练"
+        },
+        {
+          "onset": 15.98,
+          "token": "和"
+        },
+        {
+          "onset": 16.44,
+          "token": "调"
+        },
+        {
+          "onset": 16.64,
+          "token": "参"
+        },
+        {
+          "onset": 16.84,
+          "token": "成"
+        },
+        {
+          "onset": 17.06,
+          "token": "本"
+        },
+        {
+          "onset": 17.96,
+          "token": "已"
+        },
+        {
+          "onset": 18.14,
+          "token": "至"
+        },
+        {
+          "onset": 18.32,
+          "token": "峰"
+        },
+        {
+          "onset": 18.48,
+          "token": "值"
+        },
+        {
+          "onset": 18.84,
+          "token": "远"
+        },
+        {
+          "onset": 19.02,
+          "token": "超"
+        },
+        {
+          "onset": 19.34,
+          "token": "实"
+        },
+        {
+          "onset": 19.56,
+          "token": "测"
+        },
+        {
+          "onset": 19.76,
+          "token": "容"
+        },
+        {
+          "onset": 19.92,
+          "token": "量"
+        },
+        {
+          "onset": 20.76,
+          "token": "却"
+        },
+        {
+          "onset": 21.1,
+          "token": "什"
+        },
+        {
+          "onset": 21.3,
+          "token": "么"
+        },
+        {
+          "onset": 21.48,
+          "token": "也"
+        },
+        {
+          "onset": 21.66,
+          "token": "不"
+        },
+        {
+          "onset": 21.78,
+          "token": "做"
+        },
+        {
+          "onset": 22.7,
+          "token": "等"
+        },
+        {
+          "onset": 22.86,
+          "token": "到"
+        },
+        {
+          "onset": 23.06,
+          "token": "故"
+        },
+        {
+          "onset": 23.16,
+          "token": "障"
+        },
+        {
+          "onset": 23.4,
+          "token": "时"
+        },
+        {
+          "onset": 24.06,
+          "token": "就"
+        },
+        {
+          "onset": 24.34,
+          "token": "只"
+        },
+        {
+          "onset": 24.54,
+          "token": "能"
+        },
+        {
+          "onset": 24.74,
+          "token": "临"
+        },
+        {
+          "onset": 24.9,
+          "token": "时"
+        },
+        {
+          "onset": 25.04,
+          "token": "关"
+        },
+        {
+          "onset": 25.14,
+          "token": "店"
+        }
+      ]
+    }
+  ],
+  "groups_with_multiple_cues": 14,
+  "human_listened": false,
+  "id": "ch06-05-big-sale",
+  "inserted_silence_samples": 4800,
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+  "per_cue_audio_trimming": false,
+  "recovery": {
+    "alignment_lock": "7595641804bcb5dad4d9985714e39a9fe9c51ea1854df9c2e55b3ae556b0c558",
+    "alignment_receipts_reused": 0,
+    "events": [
+      {
+        "alignment_key": "b128ad1c5a331c9ac3874b6e9cc0342f66491151afc4232095c7940a31dce991",
+        "alignment_reused": false,
+        "cues": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "edited_pcm_sha256": "35eb44f7d19909b6c0440d5a0483b975c672e161c81eb13487eea9fb357388ae",
+        "generation_controls": {
+          "seed": 20270101
+        },
+        "group": 0,
+        "raw_key": "93be8ffe9b291b76966b90b97e33d29be54e81e6dd912301af5c10da84f5e680",
+        "raw_pcm_sha256": "35eb44f7d19909b6c0440d5a0483b975c672e161c81eb13487eea9fb357388ae",
+        "raw_reused": false,
+        "variant": null
+      },
+      {
+        "alignment_key": "b8152600ad888c7ae6171978336a0c80a1587917ce03c4ef17c3c522491d2c41",
+        "alignment_reused": false,
+        "cues": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "edited_pcm_sha256": "d50bc55481de5c3bbdb08c08758e125c1b32915b5b21552c1df79086f25c403d",
+        "generation_controls": {
+          "seed": 20270101
+        },
+        "group": 1,
+        "raw_key": "131f30ae0a66816c673cec2dcf1a1d4f9d675d5371d387a33dd77bee61979707",
+        "raw_pcm_sha256": "d50bc55481de5c3bbdb08c08758e125c1b32915b5b21552c1df79086f25c403d",
+        "raw_reused": false,
+        "variant": null
+      },
+      {
+        "alignment_key": "e0a8bf7f1395225d36a5b5b180cb41af2a805ce1a0116af3c44e082b294646a7",
+        "alignment_reused": false,
+        "cues": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "edited_pcm_sha256": "ccc77887bf72ae8745493bf86f44180e940f620598be832d2d52eb130bee4b9e",
+        "generation_controls": {
+          "seed": 20270101
+        },
+        "group": 2,
+        "raw_key": "2500bbd7076cd78a32a6785b02d53b1756c87718486cea41826c4228e198e63a",
+        "raw_pcm_sha256": "dddd5b0b62f5650e9f718e46b77dd660639d83409eceaede5948f73cf8e7f38c",
+        "raw_reused": false,
+        "variant": null
+      },
+      {
+        "alignment_key": "0568a58e3c244ea5cc5e2b5cb253dc1bce0e9495ac828274c2dab238e58d3031",
+        "alignment_reused": false,
+        "cues": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "edited_pcm_sha256": "c35db4b8717fa56b795695ebdcdeb7c188c4816c7fcec888d181ff0fb846a81c",
+        "generation_controls": {
+          "seed": 20270101
+        },
+        "group": 3,
+        "raw_key": "1af4cf9b0271befce5ba094dba23eb7c57a1bad01317fd76d65f9ecedd6b44c3",
+        "raw_pcm_sha256": "e2b673bcdfa2a4da7b99b20b89f436350f07add1478e5d46f0a5fd503df5bb7d",
+        "raw_reused": false,
+        "variant": null
+      },
+      {
+        "alignment_key": "3f0e81dba07f3f7efd47c0254ba0444c438c2bdd2a650b650eddbf83deb1a2a8",
+        "alignment_reused": false,
+        "cues": [
+          17,
+          18,
+          19
+        ],
+        "edited_pcm_sha256": "a25d1cb8c1a1dc5aabd5feaf19d49765846b017aaabe1694d656c2ecbf323cad",
+        "generation_controls": {
+          "seed": 20270101
+        },
+        "group": 4,
+        "raw_key": "73a823329729308cac35e9f691225cb14088a2288a5ed6a63c07b59a5ac6fbad",
+        "raw_pcm_sha256": "a25d1cb8c1a1dc5aabd5feaf19d49765846b017aaabe1694d656c2ecbf323cad",
+        "raw_reused": false,
+        "variant": null
+      },
+      {
+        "alignment_key": "2847970d009a1f8910e0da43dcaf46d54594d9487a0dd59c6b72e1df8d07636f",
+        "alignment_reused": false,
+        "cues": [
+          20,
+          21,
+          22,
+          23
+        ],
+        "edited_pcm_sha256": "27168355a95eab5ef6f45b186b21aa615720bfafa54ff14d5309099be2266b4c",
+        "generation_controls": {
+          "seed": 20270101
+        },
+        "group": 5,
+        "raw_key": "9a96a626fccb5e98cddf344e9f3cfd0b1cfef2d4a9c5b7c767cb077c053d7e2a",
+        "raw_pcm_sha256": "c8c2e288b81296304c1b822ed8d2fbe7dee85b00c0c8242e76b270d2d5e58e8a",
+        "raw_reused": false,
+        "variant": null
+      },
+      {
+        "alignment_key": "9df39599b933a860ab66db3d3ebe6994ac3e1cb1d7e59b0b528dbfbf5a256ab1",
+        "alignment_reused": false,
+        "cues": [
+          24,
+          25,
+          26,
+          27
+        ],
+        "edited_pcm_sha256": "9676ae7c11b22800911aa5345a51d99f7f9ed99536bd30c908210b919efd2a10",
+        "generation_controls": {
+          "seed": 20270101
+        },
+        "group": 6,
+        "raw_key": "fbd0b4733bc61f4bfc9c6c5c537d4902848129ee101653b6a705ccba7d144ae7",
+        "raw_pcm_sha256": "e98bca7593d911e86d0728705e9b0587d3c6be36098a555ca39a744967489674",
+        "raw_reused": false,
+        "variant": null
+      },
+      {
+        "alignment_key": "d3ecb54dd0a40ce732897237d02a67132b3c43c958e2d4c5e41a37760356eee0",
+        "alignment_reused": false,
+        "cues": [
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "edited_pcm_sha256": "5f8f0e1817408c7e0e524952b6ddaf07846ff336b12ed126a59b263bb3fed4ec",
+        "generation_controls": {
+          "seed": 20270101
+        },
+        "group": 7,
+        "raw_key": "b448f9ba4ab2d64aff428589f0c254cb686e06f5ed211889429684a2c2597468",
+        "raw_pcm_sha256": "6bd7ad865ae6f6a3d3ece79724312f843ddc34500ed7af794378ff294f217855",
+        "raw_reused": false,
+        "variant": null
+      },
+      {
+        "alignment_key": "18a37c1606fc4bab525371669a54304c5ccc922fbd4d03ff47326b32ceec7660",
+        "alignment_reused": false,
+        "cues": [
+          34,
+          35,
+          36,
+          37
+        ],
+        "edited_pcm_sha256": "231447ef3fa325a31b68f09d36ed18de9444eb56527df7512ee0f61bec433a8a",
+        "generation_controls": {
+          "seed": 20270101
+        },
+        "group": 8,
+        "raw_key": "53680f273ae4f0d911f91eaab99c42e2ae786c0fd7401fca8a32355a5e7833e3",
+        "raw_pcm_sha256": "082adb51c3c5e089e315160b36aba40669fea7256695e1ea60d45658b3ea4aa4",
+        "raw_reused": false,
+        "variant": null
+      },
+      {
+        "alignment_key": "eb4dcf6fda29f7a11fda0921c4ca35fa9a8a38476358eb7a8fc3889fcf5062c3",
+        "alignment_reused": false,
+        "cues": [
+          38,
+          39,
+          40,
+          41,
+          42
+        ],
+        "edited_pcm_sha256": "5e455041f02a836ed219599a47cced35ddd36c82d3e20b190995fa39bd430f14",
+        "generation_controls": {
+          "seed": 20270101
+        },
+        "group": 9,
+        "raw_key": "9554cd7031f8b67df441ad6a8c830bcf35715dd5f162f9fea97af76725028b37",
+        "raw_pcm_sha256": "b27c8f00ee9a398c6e70d641199aa753779dd3f9bdfb7889da7533c4fdc12ff0",
+        "raw_reused": false,
+        "variant": null
+      },
+      {
+        "alignment_key": "368d2e68510cb6d88228cfca19f3d58ce7aa5a261201022c6123154d1c4f41d4",
+        "alignment_reused": false,
+        "cues": [
+          43,
+          44,
+          45,
+          46,
+          47
+        ],
+        "edited_pcm_sha256": "124cb53160971d040919a773d6fb8b460face8206f53eac7b87e7f14734ddae6",
+        "generation_controls": {
+          "seed": 20270101
+        },
+        "group": 10,
+        "raw_key": "f769129395d3e86f690f1115ee51e3c7f3bf3774973c220ef190469467efde9b",
+        "raw_pcm_sha256": "536fc87dff35946df8f0149703d5b78b8a91ff4527a4ddf01c6f9c6f23f3d37c",
+        "raw_reused": false,
+        "variant": null
+      },
+      {
+        "alignment_key": "6e03318d1b4696028d0dc3a70b749fcf5d5d0f5258183b5f84fde81894079861",
+        "alignment_reused": false,
+        "cues": [
+          48,
+          49,
+          50,
+          51,
+          52
+        ],
+        "edited_pcm_sha256": "ffd897479f0548a635640ac2e7cf654b5223654396c2a97fad1887afa4f5e09e",
+        "generation_controls": {
+          "seed": 20270101
+        },
+        "group": 11,
+        "raw_key": "6eae68063639f24c5081e59201c5b7ff4c0cd82373508a7a14d53d944b435446",
+        "raw_pcm_sha256": "521268f2ffdbdbc168f119e5f78da91dc5a629bbc1cbcfd61faf642aabbfc7ea",
+        "raw_reused": false,
+        "variant": null
+      },
+      {
+        "alignment_key": "dea33249062e802bde755b3e7958241c358d2ce1cc133541908c884d0e5ff556",
+        "alignment_reused": false,
+        "cues": [
+          53,
+          54,
+          55,
+          56
+        ],
+        "edited_pcm_sha256": "be609ab2d4400b1e11285a7bf42b80635753f599dab6064974bfc12cfd231970",
+        "generation_controls": {
+          "seed": 20270101
+        },
+        "group": 12,
+        "raw_key": "ad7d6b8d2a75d0b3e0f8258120710896cd12ff4afe50af0269ee84f9e98afa39",
+        "raw_pcm_sha256": "c3b33e6ad8e431a4a585851cb4efd157292bea047c55a1d1c3c0108d3c4b139b",
+        "raw_reused": false,
+        "variant": null
+      },
+      {
+        "alignment_key": "93414cfbcac05fed53467279bc493f7e46c3252de84682af5c1315be610ae896",
+        "alignment_reused": false,
+        "cues": [
+          57,
+          58,
+          59,
+          60
+        ],
+        "edited_pcm_sha256": "18863598d002000bdaa69b4afa96f80167a49f935889d2c20a80c83e9e517fff",
+        "generation_controls": {
+          "seed": 20270101
+        },
+        "group": 13,
+        "raw_key": "84dad4579d0b85ba86aaa5290d90c5caba910dbbc8ce745074d9dd647ccbbb1d",
+        "raw_pcm_sha256": "18863598d002000bdaa69b4afa96f80167a49f935889d2c20a80c83e9e517fff",
+        "raw_reused": false,
+        "variant": null
+      }
+    ],
+    "fresh_measured_alignments": 14,
+    "new_provider_calls": 14,
+    "raw_pcm_reused": 0,
+    "raw_stage": "provider PCM16 before pause edits",
+    "schema": "paragraph-recovery/1",
+    "scope": "Total historical source synthesis calls, including unchanged clips restored bit-identically. Fresh calls and cached uses below.",
+    "voice_lock": "974a4c7f5191d409108d41b6c4889fa3b0513ab7a636898ea6dc34426f514f25",
+    "new_provider_calls_scope": "New selected raw checkpoints, not necessarily fresh model calls; see actual_fresh_provider_calls."
+  },
+  "retention_scope": "exact supplied synthesis-text lexical units, not a claim that each word was acoustically perfect",
+  "sample_rate": 24000,
+  "schema": "v3-continuous-narration-evidence/1",
+  "speaker": "serena",
+  "synthesis_calls": 14,
+  "total_samples": 8541143,
+  "wav_pcm16_sha256": "f421df502e4d38957935738a6e9283f7f30beb9c58048cc6266c4f8c13dcab20",
+  "pause_processing": [
+    {
+      "group": 0,
+      "cues": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "policy": {
+        "id": "excess-near-silence-only-v1",
+        "frame_ms": 10,
+        "rms_dbfs_max": -48,
+        "peak_dbfs_max": -38,
+        "internal_trigger_ms": 850,
+        "edge_trigger_ms": 550,
+        "internal_keep_floor_ms": 550,
+        "internal_keep_ceiling_ms": 800,
+        "edge_keep_floor_ms": 180,
+        "edge_keep_ceiling_ms": 450
+      },
+      "input_samples": 528000,
+      "output_samples": 528000,
+      "removed_samples": 0,
+      "removed_quiet_runs": [],
+      "retained_audio_sample_exact": true
+    },
+    {
+      "group": 1,
+      "cues": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "policy": {
+        "id": "excess-near-silence-only-v1",
+        "frame_ms": 10,
+        "rms_dbfs_max": -48,
+        "peak_dbfs_max": -38,
+        "internal_trigger_ms": 850,
+        "edge_trigger_ms": 550,
+        "internal_keep_floor_ms": 550,
+        "internal_keep_ceiling_ms": 800,
+        "edge_keep_floor_ms": 180,
+        "edge_keep_ceiling_ms": 450
+      },
+      "input_samples": 597120,
+      "output_samples": 597120,
+      "removed_samples": 0,
+      "removed_quiet_runs": [],
+      "retained_audio_sample_exact": true
+    },
+    {
+      "group": 2,
+      "cues": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "policy": {
+        "id": "excess-near-silence-only-v1",
+        "frame_ms": 10,
+        "rms_dbfs_max": -48,
+        "peak_dbfs_max": -38,
+        "internal_trigger_ms": 850,
+        "edge_trigger_ms": 550,
+        "internal_keep_floor_ms": 550,
+        "internal_keep_ceiling_ms": 800,
+        "edge_keep_floor_ms": 180,
+        "edge_keep_ceiling_ms": 450
+      },
+      "input_samples": 545280,
+      "output_samples": 536889,
+      "removed_samples": 8391,
+      "removed_quiet_runs": [
+        {
+          "raw_start_sample": 392880,
+          "raw_end_sample": 414960,
+          "removed_start_sample": 399724,
+          "removed_end_sample": 408115,
+          "raw_seconds": 0.92,
+          "remaining_seconds": 0.5704,
+          "kind": "internal"
+        }
+      ],
+      "retained_audio_sample_exact": true
+    },
+    {
+      "group": 3,
+      "cues": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "policy": {
+        "id": "excess-near-silence-only-v1",
+        "frame_ms": 10,
+        "rms_dbfs_max": -48,
+        "peak_dbfs_max": -38,
+        "internal_trigger_ms": 850,
+        "edge_trigger_ms": 550,
+        "internal_keep_floor_ms": 550,
+        "internal_keep_ceiling_ms": 800,
+        "edge_keep_floor_ms": 180,
+        "edge_keep_ceiling_ms": 450
+      },
+      "input_samples": 687360,
+      "output_samples": 675868,
+      "removed_samples": 11492,
+      "removed_quiet_runs": [
+        {
+          "raw_start_sample": 400560,
+          "raw_end_sample": 430800,
+          "removed_start_sample": 409934,
+          "removed_end_sample": 421426,
+          "raw_seconds": 1.26,
+          "remaining_seconds": 0.7812,
+          "kind": "internal"
+        }
+      ],
+      "retained_audio_sample_exact": true
+    },
+    {
+      "group": 4,
+      "cues": [
+        17,
+        18,
+        19
+      ],
+      "policy": {
+        "id": "excess-near-silence-only-v1",
+        "frame_ms": 10,
+        "rms_dbfs_max": -48,
+        "peak_dbfs_max": -38,
+        "internal_trigger_ms": 850,
+        "edge_trigger_ms": 550,
+        "internal_keep_floor_ms": 550,
+        "internal_keep_ceiling_ms": 800,
+        "edge_keep_floor_ms": 180,
+        "edge_keep_ceiling_ms": 450
+      },
+      "input_samples": 558720,
+      "output_samples": 558720,
+      "removed_samples": 0,
+      "removed_quiet_runs": [],
+      "retained_audio_sample_exact": true
+    },
+    {
+      "group": 5,
+      "cues": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "policy": {
+        "id": "excess-near-silence-only-v1",
+        "frame_ms": 10,
+        "rms_dbfs_max": -48,
+        "peak_dbfs_max": -38,
+        "internal_trigger_ms": 850,
+        "edge_trigger_ms": 550,
+        "internal_keep_floor_ms": 550,
+        "internal_keep_ceiling_ms": 800,
+        "edge_keep_floor_ms": 180,
+        "edge_keep_ceiling_ms": 450
+      },
+      "input_samples": 606720,
+      "output_samples": 575072,
+      "removed_samples": 31648,
+      "removed_quiet_runs": [
+        {
+          "raw_start_sample": 164640,
+          "raw_end_sample": 189120,
+          "removed_start_sample": 172228,
+          "removed_end_sample": 181531,
+          "raw_seconds": 1.02,
+          "remaining_seconds": 0.6324,
+          "kind": "internal"
+        },
+        {
+          "raw_start_sample": 357120,
+          "raw_end_sample": 387360,
+          "removed_start_sample": 366494,
+          "removed_end_sample": 377986,
+          "raw_seconds": 1.26,
+          "remaining_seconds": 0.7812,
+          "kind": "internal"
+        },
+        {
+          "raw_start_sample": 438480,
+          "raw_end_sample": 467040,
+          "removed_start_sample": 447333,
+          "removed_end_sample": 458186,
+          "raw_seconds": 1.19,
+          "remaining_seconds": 0.7378,
+          "kind": "internal"
+        }
+      ],
+      "retained_audio_sample_exact": true
+    },
+    {
+      "group": 6,
+      "cues": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "policy": {
+        "id": "excess-near-silence-only-v1",
+        "frame_ms": 10,
+        "rms_dbfs_max": -48,
+        "peak_dbfs_max": -38,
+        "internal_trigger_ms": 850,
+        "edge_trigger_ms": 550,
+        "internal_keep_floor_ms": 550,
+        "internal_keep_ceiling_ms": 800,
+        "edge_keep_floor_ms": 180,
+        "edge_keep_ceiling_ms": 450
+      },
+      "input_samples": 543360,
+      "output_samples": 534331,
+      "removed_samples": 9029,
+      "removed_quiet_runs": [
+        {
+          "raw_start_sample": 339120,
+          "raw_end_sample": 362880,
+          "removed_start_sample": 346485,
+          "removed_end_sample": 355514,
+          "raw_seconds": 0.99,
+          "remaining_seconds": 0.6138,
+          "kind": "internal"
+        }
+      ],
+      "retained_audio_sample_exact": true
+    },
+    {
+      "group": 7,
+      "cues": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "policy": {
+        "id": "excess-near-silence-only-v1",
+        "frame_ms": 10,
+        "rms_dbfs_max": -48,
+        "peak_dbfs_max": -38,
+        "internal_trigger_ms": 850,
+        "edge_trigger_ms": 550,
+        "internal_keep_floor_ms": 550,
+        "internal_keep_ceiling_ms": 800,
+        "edge_keep_floor_ms": 180,
+        "edge_keep_ceiling_ms": 450
+      },
+      "input_samples": 806400,
+      "output_samples": 753032,
+      "removed_samples": 53368,
+      "removed_quiet_runs": [
+        {
+          "raw_start_sample": 432480,
+          "raw_end_sample": 468720,
+          "removed_start_sample": 442080,
+          "removed_end_sample": 459120,
+          "raw_seconds": 1.51,
+          "remaining_seconds": 0.8,
+          "kind": "internal"
+        },
+        {
+          "raw_start_sample": 477840,
+          "raw_end_sample": 508080,
+          "removed_start_sample": 487214,
+          "removed_end_sample": 498706,
+          "raw_seconds": 1.26,
+          "remaining_seconds": 0.7812,
+          "kind": "internal"
+        },
+        {
+          "raw_start_sample": 611280,
+          "raw_end_sample": 634320,
+          "removed_start_sample": 618422,
+          "removed_end_sample": 627178,
+          "raw_seconds": 0.96,
+          "remaining_seconds": 0.5952,
+          "kind": "internal"
+        },
+        {
+          "raw_start_sample": 667680,
+          "raw_end_sample": 702960,
+          "removed_start_sample": 677280,
+          "removed_end_sample": 693360,
+          "raw_seconds": 1.47,
+          "remaining_seconds": 0.8,
+          "kind": "internal"
+        }
+      ],
+      "retained_audio_sample_exact": true
+    },
+    {
+      "group": 8,
+      "cues": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "policy": {
+        "id": "excess-near-silence-only-v1",
+        "frame_ms": 10,
+        "rms_dbfs_max": -48,
+        "peak_dbfs_max": -38,
+        "internal_trigger_ms": 850,
+        "edge_trigger_ms": 550,
+        "internal_keep_floor_ms": 550,
+        "internal_keep_ceiling_ms": 800,
+        "edge_keep_floor_ms": 180,
+        "edge_keep_ceiling_ms": 450
+      },
+      "input_samples": 597120,
+      "output_samples": 588638,
+      "removed_samples": 8482,
+      "removed_quiet_runs": [
+        {
+          "raw_start_sample": 284880,
+          "raw_end_sample": 307200,
+          "removed_start_sample": 291799,
+          "removed_end_sample": 300281,
+          "raw_seconds": 0.93,
+          "remaining_seconds": 0.5766,
+          "kind": "internal"
+        }
+      ],
+      "retained_audio_sample_exact": true
+    },
+    {
+      "group": 9,
+      "cues": [
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "policy": {
+        "id": "excess-near-silence-only-v1",
+        "frame_ms": 10,
+        "rms_dbfs_max": -48,
+        "peak_dbfs_max": -38,
+        "internal_trigger_ms": 850,
+        "edge_trigger_ms": 550,
+        "internal_keep_floor_ms": 550,
+        "internal_keep_ceiling_ms": 800,
+        "edge_keep_floor_ms": 180,
+        "edge_keep_ceiling_ms": 450
+      },
+      "input_samples": 696960,
+      "output_samples": 687475,
+      "removed_samples": 9485,
+      "removed_quiet_runs": [
+        {
+          "raw_start_sample": 312960,
+          "raw_end_sample": 337920,
+          "removed_start_sample": 320697,
+          "removed_end_sample": 330182,
+          "raw_seconds": 1.04,
+          "remaining_seconds": 0.6448,
+          "kind": "internal"
+        }
+      ],
+      "retained_audio_sample_exact": true
+    },
+    {
+      "group": 10,
+      "cues": [
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "policy": {
+        "id": "excess-near-silence-only-v1",
+        "frame_ms": 10,
+        "rms_dbfs_max": -48,
+        "peak_dbfs_max": -38,
+        "internal_trigger_ms": 850,
+        "edge_trigger_ms": 550,
+        "internal_keep_floor_ms": 550,
+        "internal_keep_ceiling_ms": 800,
+        "edge_keep_floor_ms": 180,
+        "edge_keep_ceiling_ms": 450
+      },
+      "input_samples": 581760,
+      "output_samples": 573840,
+      "removed_samples": 7920,
+      "removed_quiet_runs": [
+        {
+          "raw_start_sample": 134880,
+          "raw_end_sample": 156000,
+          "removed_start_sample": 141480,
+          "removed_end_sample": 149400,
+          "raw_seconds": 0.88,
+          "remaining_seconds": 0.55,
+          "kind": "internal"
+        }
+      ],
+      "retained_audio_sample_exact": true
+    },
+    {
+      "group": 11,
+      "cues": [
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "policy": {
+        "id": "excess-near-silence-only-v1",
+        "frame_ms": 10,
+        "rms_dbfs_max": -48,
+        "peak_dbfs_max": -38,
+        "internal_trigger_ms": 850,
+        "edge_trigger_ms": 550,
+        "internal_keep_floor_ms": 550,
+        "internal_keep_ceiling_ms": 800,
+        "edge_keep_floor_ms": 180,
+        "edge_keep_ceiling_ms": 450
+      },
+      "input_samples": 675840,
+      "output_samples": 667358,
+      "removed_samples": 8482,
+      "removed_quiet_runs": [
+        {
+          "raw_start_sample": 321600,
+          "raw_end_sample": 343920,
+          "removed_start_sample": 328519,
+          "removed_end_sample": 337001,
+          "raw_seconds": 0.93,
+          "remaining_seconds": 0.5766,
+          "kind": "internal"
+        }
+      ],
+      "retained_audio_sample_exact": true
+    },
+    {
+      "group": 12,
+      "cues": [
+        53,
+        54,
+        55,
+        56
+      ],
+      "policy": {
+        "id": "excess-near-silence-only-v1",
+        "frame_ms": 10,
+        "rms_dbfs_max": -48,
+        "peak_dbfs_max": -38,
+        "internal_trigger_ms": 850,
+        "edge_trigger_ms": 550,
+        "internal_keep_floor_ms": 550,
+        "internal_keep_ceiling_ms": 800,
+        "edge_keep_floor_ms": 180,
+        "edge_keep_ceiling_ms": 450
+      },
+      "input_samples": 654720,
+      "output_samples": 645600,
+      "removed_samples": 9120,
+      "removed_quiet_runs": [
+        {
+          "raw_start_sample": 211920,
+          "raw_end_sample": 235920,
+          "removed_start_sample": 219360,
+          "removed_end_sample": 228480,
+          "raw_seconds": 1.0,
+          "remaining_seconds": 0.62,
+          "kind": "internal"
+        }
+      ],
+      "retained_audio_sample_exact": true
+    },
+    {
+      "group": 13,
+      "cues": [
+        57,
+        58,
+        59,
+        60
+      ],
+      "policy": {
+        "id": "excess-near-silence-only-v1",
+        "frame_ms": 10,
+        "rms_dbfs_max": -48,
+        "peak_dbfs_max": -38,
+        "internal_trigger_ms": 850,
+        "edge_trigger_ms": 550,
+        "internal_keep_floor_ms": 550,
+        "internal_keep_ceiling_ms": 800,
+        "edge_keep_floor_ms": 180,
+        "edge_keep_ceiling_ms": 450
+      },
+      "input_samples": 614400,
+      "output_samples": 614400,
+      "removed_samples": 0,
+      "removed_quiet_runs": [],
+      "retained_audio_sample_exact": true
+    }
+  ],
+  "cadence_selection": [
+    {
+      "schema": "actual-cadence-selection/1",
+      "group": 0,
+      "cue_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "text_sha256": "530bcd898826b08a65fc9652d552e2ec6a11318e655eed5392995f96b16d264f",
+      "policy": {
+        "id": "actual-cadence-select-v1",
+        "primary_seed": 20270101,
+        "alternate_seed": 20270102,
+        "redis_primary_seed": 20270102,
+        "preferred_min_units_per_second": 3.1,
+        "preferred_max_units_per_second": 5.5,
+        "review_min_units_per_second": 2.65,
+        "review_max_units_per_second": 6.5,
+        "minimum_units_for_retry": 35,
+        "lexical_coverage_floor": 0.78,
+        "max_coverage_loss": 0.035,
+        "retry_min_units_per_second": 2.8,
+        "retry_max_units_per_second": 6.1
+      },
+      "selected_seed": 20270101,
+      "selected_raw_pcm16_sha256": "35eb44f7d19909b6c0440d5a0483b975c672e161c81eb13487eea9fb357388ae",
+      "candidates": [
+        {
+          "seed": 20270101,
+          "source_units": 83,
+          "edited_seconds": 22.0,
+          "units_per_second": 3.772727272727273,
+          "raw_pcm16_sha256": "35eb44f7d19909b6c0440d5a0483b975c672e161c81eb13487eea9fb357388ae",
+          "candidate_pcm16_sha256": "35eb44f7d19909b6c0440d5a0483b975c672e161c81eb13487eea9fb357388ae",
+          "pause_samples_removed": 0
+        }
+      ],
+      "outside_preferred_pace": false,
+      "extreme_pace_review": false,
+      "human_listened": false,
+      "limitations": "Approximate content-unit pace, recognition coverage and pause evidence do not prove natural speech."
+    },
+    {
+      "schema": "actual-cadence-selection/1",
+      "group": 1,
+      "cue_ids": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "text_sha256": "319f15cac47639ca4a66fab0a14e27489743c20fdd95237ed328ef51ebc57359",
+      "policy": {
+        "id": "actual-cadence-select-v1",
+        "primary_seed": 20270101,
+        "alternate_seed": 20270102,
+        "redis_primary_seed": 20270102,
+        "preferred_min_units_per_second": 3.1,
+        "preferred_max_units_per_second": 5.5,
+        "review_min_units_per_second": 2.65,
+        "review_max_units_per_second": 6.5,
+        "minimum_units_for_retry": 35,
+        "lexical_coverage_floor": 0.78,
+        "max_coverage_loss": 0.035,
+        "retry_min_units_per_second": 2.8,
+        "retry_max_units_per_second": 6.1
+      },
+      "selected_seed": 20270101,
+      "selected_raw_pcm16_sha256": "d50bc55481de5c3bbdb08c08758e125c1b32915b5b21552c1df79086f25c403d",
+      "candidates": [
+        {
+          "seed": 20270101,
+          "source_units": 99,
+          "edited_seconds": 24.88,
+          "units_per_second": 3.979099678456592,
+          "raw_pcm16_sha256": "d50bc55481de5c3bbdb08c08758e125c1b32915b5b21552c1df79086f25c403d",
+          "candidate_pcm16_sha256": "d50bc55481de5c3bbdb08c08758e125c1b32915b5b21552c1df79086f25c403d",
+          "pause_samples_removed": 0
+        }
+      ],
+      "outside_preferred_pace": false,
+      "extreme_pace_review": false,
+      "human_listened": false,
+      "limitations": "Approximate content-unit pace, recognition coverage and pause evidence do not prove natural speech."
+    },
+    {
+      "schema": "actual-cadence-selection/1",
+      "group": 2,
+      "cue_ids": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "text_sha256": "28880e69fd39ac5b4b878780f531cc21cd77ef8eeecd67e927db7339d2749001",
+      "policy": {
+        "id": "actual-cadence-select-v1",
+        "primary_seed": 20270101,
+        "alternate_seed": 20270102,
+        "redis_primary_seed": 20270102,
+        "preferred_min_units_per_second": 3.1,
+        "preferred_max_units_per_second": 5.5,
+        "review_min_units_per_second": 2.65,
+        "review_max_units_per_second": 6.5,
+        "minimum_units_for_retry": 35,
+        "lexical_coverage_floor": 0.78,
+        "max_coverage_loss": 0.035,
+        "retry_min_units_per_second": 2.8,
+        "retry_max_units_per_second": 6.1
+      },
+      "selected_seed": 20270101,
+      "selected_raw_pcm16_sha256": "dddd5b0b62f5650e9f718e46b77dd660639d83409eceaede5948f73cf8e7f38c",
+      "candidates": [
+        {
+          "seed": 20270101,
+          "source_units": 92,
+          "edited_seconds": 22.370375,
+          "units_per_second": 4.1125819303431435,
+          "raw_pcm16_sha256": "dddd5b0b62f5650e9f718e46b77dd660639d83409eceaede5948f73cf8e7f38c",
+          "candidate_pcm16_sha256": "ccc77887bf72ae8745493bf86f44180e940f620598be832d2d52eb130bee4b9e",
+          "pause_samples_removed": 8391
+        }
+      ],
+      "outside_preferred_pace": false,
+      "extreme_pace_review": false,
+      "human_listened": false,
+      "limitations": "Approximate content-unit pace, recognition coverage and pause evidence do not prove natural speech."
+    },
+    {
+      "schema": "actual-cadence-selection/1",
+      "group": 3,
+      "cue_ids": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "text_sha256": "b1d6ef666ec080db679a2b2f08cc931dbcea87360be5a5bf4a54aa912bd227b4",
+      "policy": {
+        "id": "actual-cadence-select-v1",
+        "primary_seed": 20270101,
+        "alternate_seed": 20270102,
+        "redis_primary_seed": 20270102,
+        "preferred_min_units_per_second": 3.1,
+        "preferred_max_units_per_second": 5.5,
+        "review_min_units_per_second": 2.65,
+        "review_max_units_per_second": 6.5,
+        "minimum_units_for_retry": 35,
+        "lexical_coverage_floor": 0.78,
+        "max_coverage_loss": 0.035,
+        "retry_min_units_per_second": 2.8,
+        "retry_max_units_per_second": 6.1
+      },
+      "selected_seed": 20270101,
+      "selected_raw_pcm16_sha256": "e2b673bcdfa2a4da7b99b20b89f436350f07add1478e5d46f0a5fd503df5bb7d",
+      "candidates": [
+        {
+          "seed": 20270101,
+          "source_units": 97,
+          "edited_seconds": 28.161166666666666,
+          "units_per_second": 3.4444595690282718,
+          "raw_pcm16_sha256": "e2b673bcdfa2a4da7b99b20b89f436350f07add1478e5d46f0a5fd503df5bb7d",
+          "candidate_pcm16_sha256": "c35db4b8717fa56b795695ebdcdeb7c188c4816c7fcec888d181ff0fb846a81c",
+          "pause_samples_removed": 11492
+        }
+      ],
+      "outside_preferred_pace": false,
+      "extreme_pace_review": false,
+      "human_listened": false,
+      "limitations": "Approximate content-unit pace, recognition coverage and pause evidence do not prove natural speech."
+    },
+    {
+      "schema": "actual-cadence-selection/1",
+      "group": 4,
+      "cue_ids": [
+        17,
+        18,
+        19
+      ],
+      "text_sha256": "ed864c5265877c9ba8260f15556b187202d5d1fc5280ac17e529423c6669afa6",
+      "policy": {
+        "id": "actual-cadence-select-v1",
+        "primary_seed": 20270101,
+        "alternate_seed": 20270102,
+        "redis_primary_seed": 20270102,
+        "preferred_min_units_per_second": 3.1,
+        "preferred_max_units_per_second": 5.5,
+        "review_min_units_per_second": 2.65,
+        "review_max_units_per_second": 6.5,
+        "minimum_units_for_retry": 35,
+        "lexical_coverage_floor": 0.78,
+        "max_coverage_loss": 0.035,
+        "retry_min_units_per_second": 2.8,
+        "retry_max_units_per_second": 6.1
+      },
+      "selected_seed": 20270101,
+      "selected_raw_pcm16_sha256": "a25d1cb8c1a1dc5aabd5feaf19d49765846b017aaabe1694d656c2ecbf323cad",
+      "candidates": [
+        {
+          "seed": 20270101,
+          "source_units": 80,
+          "edited_seconds": 23.28,
+          "units_per_second": 3.4364261168384878,
+          "raw_pcm16_sha256": "a25d1cb8c1a1dc5aabd5feaf19d49765846b017aaabe1694d656c2ecbf323cad",
+          "candidate_pcm16_sha256": "a25d1cb8c1a1dc5aabd5feaf19d49765846b017aaabe1694d656c2ecbf323cad",
+          "pause_samples_removed": 0
+        }
+      ],
+      "outside_preferred_pace": false,
+      "extreme_pace_review": false,
+      "human_listened": false,
+      "limitations": "Approximate content-unit pace, recognition coverage and pause evidence do not prove natural speech."
+    },
+    {
+      "schema": "actual-cadence-selection/1",
+      "group": 5,
+      "cue_ids": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "text_sha256": "a976975c4324fb4e87008f904385aab6ef2f0eba1373c3adda2960dd4e8d4afa",
+      "policy": {
+        "id": "actual-cadence-select-v1",
+        "primary_seed": 20270101,
+        "alternate_seed": 20270102,
+        "redis_primary_seed": 20270102,
+        "preferred_min_units_per_second": 3.1,
+        "preferred_max_units_per_second": 5.5,
+        "review_min_units_per_second": 2.65,
+        "review_max_units_per_second": 6.5,
+        "minimum_units_for_retry": 35,
+        "lexical_coverage_floor": 0.78,
+        "max_coverage_loss": 0.035,
+        "retry_min_units_per_second": 2.8,
+        "retry_max_units_per_second": 6.1
+      },
+      "selected_seed": 20270101,
+      "selected_raw_pcm16_sha256": "c8c2e288b81296304c1b822ed8d2fbe7dee85b00c0c8242e76b270d2d5e58e8a",
+      "candidates": [
+        {
+          "seed": 20270101,
+          "source_units": 99,
+          "edited_seconds": 23.961333333333332,
+          "units_per_second": 4.131656557787546,
+          "raw_pcm16_sha256": "c8c2e288b81296304c1b822ed8d2fbe7dee85b00c0c8242e76b270d2d5e58e8a",
+          "candidate_pcm16_sha256": "27168355a95eab5ef6f45b186b21aa615720bfafa54ff14d5309099be2266b4c",
+          "pause_samples_removed": 31648
+        }
+      ],
+      "outside_preferred_pace": false,
+      "extreme_pace_review": false,
+      "human_listened": false,
+      "limitations": "Approximate content-unit pace, recognition coverage and pause evidence do not prove natural speech."
+    },
+    {
+      "schema": "actual-cadence-selection/1",
+      "group": 6,
+      "cue_ids": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "text_sha256": "e69769467e483926de7dbcfb4d5782ff441adb13da34a69fc14390579ca4a9e4",
+      "policy": {
+        "id": "actual-cadence-select-v1",
+        "primary_seed": 20270101,
+        "alternate_seed": 20270102,
+        "redis_primary_seed": 20270102,
+        "preferred_min_units_per_second": 3.1,
+        "preferred_max_units_per_second": 5.5,
+        "review_min_units_per_second": 2.65,
+        "review_max_units_per_second": 6.5,
+        "minimum_units_for_retry": 35,
+        "lexical_coverage_floor": 0.78,
+        "max_coverage_loss": 0.035,
+        "retry_min_units_per_second": 2.8,
+        "retry_max_units_per_second": 6.1
+      },
+      "selected_seed": 20270101,
+      "selected_raw_pcm16_sha256": "e98bca7593d911e86d0728705e9b0587d3c6be36098a555ca39a744967489674",
+      "candidates": [
+        {
+          "seed": 20270101,
+          "source_units": 89,
+          "edited_seconds": 22.263791666666666,
+          "units_per_second": 3.9975221351559242,
+          "raw_pcm16_sha256": "e98bca7593d911e86d0728705e9b0587d3c6be36098a555ca39a744967489674",
+          "candidate_pcm16_sha256": "9676ae7c11b22800911aa5345a51d99f7f9ed99536bd30c908210b919efd2a10",
+          "pause_samples_removed": 9029
+        }
+      ],
+      "outside_preferred_pace": false,
+      "extreme_pace_review": false,
+      "human_listened": false,
+      "limitations": "Approximate content-unit pace, recognition coverage and pause evidence do not prove natural speech."
+    },
+    {
+      "schema": "actual-cadence-selection/1",
+      "group": 7,
+      "cue_ids": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "text_sha256": "c6c09e5c13b1783afeed222eb4f2f52e6525fa12f044aeb9169aceb9ab5b8bd5",
+      "policy": {
+        "id": "actual-cadence-select-v1",
+        "primary_seed": 20270101,
+        "alternate_seed": 20270102,
+        "redis_primary_seed": 20270102,
+        "preferred_min_units_per_second": 3.1,
+        "preferred_max_units_per_second": 5.5,
+        "review_min_units_per_second": 2.65,
+        "review_max_units_per_second": 6.5,
+        "minimum_units_for_retry": 35,
+        "lexical_coverage_floor": 0.78,
+        "max_coverage_loss": 0.035,
+        "retry_min_units_per_second": 2.8,
+        "retry_max_units_per_second": 6.1
+      },
+      "selected_seed": 20270101,
+      "selected_raw_pcm16_sha256": "6bd7ad865ae6f6a3d3ece79724312f843ddc34500ed7af794378ff294f217855",
+      "candidates": [
+        {
+          "seed": 20270101,
+          "source_units": 99,
+          "edited_seconds": 31.376333333333335,
+          "units_per_second": 3.155244398644413,
+          "raw_pcm16_sha256": "6bd7ad865ae6f6a3d3ece79724312f843ddc34500ed7af794378ff294f217855",
+          "candidate_pcm16_sha256": "5f8f0e1817408c7e0e524952b6ddaf07846ff336b12ed126a59b263bb3fed4ec",
+          "pause_samples_removed": 53368
+        }
+      ],
+      "outside_preferred_pace": false,
+      "extreme_pace_review": false,
+      "human_listened": false,
+      "limitations": "Approximate content-unit pace, recognition coverage and pause evidence do not prove natural speech."
+    },
+    {
+      "schema": "actual-cadence-selection/1",
+      "group": 8,
+      "cue_ids": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "text_sha256": "1dd31113242c1b45ede63c89d1dccebbcdf602169fd4446f4f72c4b05e53b3ea",
+      "policy": {
+        "id": "actual-cadence-select-v1",
+        "primary_seed": 20270101,
+        "alternate_seed": 20270102,
+        "redis_primary_seed": 20270102,
+        "preferred_min_units_per_second": 3.1,
+        "preferred_max_units_per_second": 5.5,
+        "review_min_units_per_second": 2.65,
+        "review_max_units_per_second": 6.5,
+        "minimum_units_for_retry": 35,
+        "lexical_coverage_floor": 0.78,
+        "max_coverage_loss": 0.035,
+        "retry_min_units_per_second": 2.8,
+        "retry_max_units_per_second": 6.1
+      },
+      "selected_seed": 20270101,
+      "selected_raw_pcm16_sha256": "082adb51c3c5e089e315160b36aba40669fea7256695e1ea60d45658b3ea4aa4",
+      "candidates": [
+        {
+          "seed": 20270101,
+          "source_units": 88,
+          "edited_seconds": 24.526583333333335,
+          "units_per_second": 3.5879436937472606,
+          "raw_pcm16_sha256": "082adb51c3c5e089e315160b36aba40669fea7256695e1ea60d45658b3ea4aa4",
+          "candidate_pcm16_sha256": "231447ef3fa325a31b68f09d36ed18de9444eb56527df7512ee0f61bec433a8a",
+          "pause_samples_removed": 8482
+        }
+      ],
+      "outside_preferred_pace": false,
+      "extreme_pace_review": false,
+      "human_listened": false,
+      "limitations": "Approximate content-unit pace, recognition coverage and pause evidence do not prove natural speech."
+    },
+    {
+      "schema": "actual-cadence-selection/1",
+      "group": 9,
+      "cue_ids": [
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "text_sha256": "5c468d39484ebe780d47ebf53fbd291a6fe3e86b7c4cd77c48af7db15ff3f7b0",
+      "policy": {
+        "id": "actual-cadence-select-v1",
+        "primary_seed": 20270101,
+        "alternate_seed": 20270102,
+        "redis_primary_seed": 20270102,
+        "preferred_min_units_per_second": 3.1,
+        "preferred_max_units_per_second": 5.5,
+        "review_min_units_per_second": 2.65,
+        "review_max_units_per_second": 6.5,
+        "minimum_units_for_retry": 35,
+        "lexical_coverage_floor": 0.78,
+        "max_coverage_loss": 0.035,
+        "retry_min_units_per_second": 2.8,
+        "retry_max_units_per_second": 6.1
+      },
+      "selected_seed": 20270101,
+      "selected_raw_pcm16_sha256": "b27c8f00ee9a398c6e70d641199aa753779dd3f9bdfb7889da7533c4fdc12ff0",
+      "candidates": [
+        {
+          "seed": 20270101,
+          "source_units": 102,
+          "edited_seconds": 28.644791666666666,
+          "units_per_second": 3.560856758427579,
+          "raw_pcm16_sha256": "b27c8f00ee9a398c6e70d641199aa753779dd3f9bdfb7889da7533c4fdc12ff0",
+          "candidate_pcm16_sha256": "5e455041f02a836ed219599a47cced35ddd36c82d3e20b190995fa39bd430f14",
+          "pause_samples_removed": 9485
+        }
+      ],
+      "outside_preferred_pace": false,
+      "extreme_pace_review": false,
+      "human_listened": false,
+      "limitations": "Approximate content-unit pace, recognition coverage and pause evidence do not prove natural speech."
+    },
+    {
+      "schema": "actual-cadence-selection/1",
+      "group": 10,
+      "cue_ids": [
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "text_sha256": "d5bd4db185462d0705b559f1b9260f8820d83c58af8a87d36978f04413f24477",
+      "policy": {
+        "id": "actual-cadence-select-v1",
+        "primary_seed": 20270101,
+        "alternate_seed": 20270102,
+        "redis_primary_seed": 20270102,
+        "preferred_min_units_per_second": 3.1,
+        "preferred_max_units_per_second": 5.5,
+        "review_min_units_per_second": 2.65,
+        "review_max_units_per_second": 6.5,
+        "minimum_units_for_retry": 35,
+        "lexical_coverage_floor": 0.78,
+        "max_coverage_loss": 0.035,
+        "retry_min_units_per_second": 2.8,
+        "retry_max_units_per_second": 6.1
+      },
+      "selected_seed": 20270101,
+      "selected_raw_pcm16_sha256": "536fc87dff35946df8f0149703d5b78b8a91ff4527a4ddf01c6f9c6f23f3d37c",
+      "candidates": [
+        {
+          "seed": 20270101,
+          "source_units": 94,
+          "edited_seconds": 23.91,
+          "units_per_second": 3.931409452112087,
+          "raw_pcm16_sha256": "536fc87dff35946df8f0149703d5b78b8a91ff4527a4ddf01c6f9c6f23f3d37c",
+          "candidate_pcm16_sha256": "124cb53160971d040919a773d6fb8b460face8206f53eac7b87e7f14734ddae6",
+          "pause_samples_removed": 7920
+        }
+      ],
+      "outside_preferred_pace": false,
+      "extreme_pace_review": false,
+      "human_listened": false,
+      "limitations": "Approximate content-unit pace, recognition coverage and pause evidence do not prove natural speech."
+    },
+    {
+      "schema": "actual-cadence-selection/1",
+      "group": 11,
+      "cue_ids": [
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "text_sha256": "d429bf83fbbd8977a139715aba2f6391a21240d08cbe68fa344bae245648bd08",
+      "policy": {
+        "id": "actual-cadence-select-v1",
+        "primary_seed": 20270101,
+        "alternate_seed": 20270102,
+        "redis_primary_seed": 20270102,
+        "preferred_min_units_per_second": 3.1,
+        "preferred_max_units_per_second": 5.5,
+        "review_min_units_per_second": 2.65,
+        "review_max_units_per_second": 6.5,
+        "minimum_units_for_retry": 35,
+        "lexical_coverage_floor": 0.78,
+        "max_coverage_loss": 0.035,
+        "retry_min_units_per_second": 2.8,
+        "retry_max_units_per_second": 6.1
+      },
+      "selected_seed": 20270101,
+      "selected_raw_pcm16_sha256": "521268f2ffdbdbc168f119e5f78da91dc5a629bbc1cbcfd61faf642aabbfc7ea",
+      "candidates": [
+        {
+          "seed": 20270101,
+          "source_units": 102,
+          "edited_seconds": 27.806583333333332,
+          "units_per_second": 3.668196080664351,
+          "raw_pcm16_sha256": "521268f2ffdbdbc168f119e5f78da91dc5a629bbc1cbcfd61faf642aabbfc7ea",
+          "candidate_pcm16_sha256": "ffd897479f0548a635640ac2e7cf654b5223654396c2a97fad1887afa4f5e09e",
+          "pause_samples_removed": 8482
+        }
+      ],
+      "outside_preferred_pace": false,
+      "extreme_pace_review": false,
+      "human_listened": false,
+      "limitations": "Approximate content-unit pace, recognition coverage and pause evidence do not prove natural speech."
+    },
+    {
+      "schema": "actual-cadence-selection/1",
+      "group": 12,
+      "cue_ids": [
+        53,
+        54,
+        55,
+        56
+      ],
+      "text_sha256": "895e2802ff52c2c219066ed9c5633c210ad72c8f0f72509b0375fdb01aa16973",
+      "policy": {
+        "id": "actual-cadence-select-v1",
+        "primary_seed": 20270101,
+        "alternate_seed": 20270102,
+        "redis_primary_seed": 20270102,
+        "preferred_min_units_per_second": 3.1,
+        "preferred_max_units_per_second": 5.5,
+        "review_min_units_per_second": 2.65,
+        "review_max_units_per_second": 6.5,
+        "minimum_units_for_retry": 35,
+        "lexical_coverage_floor": 0.78,
+        "max_coverage_loss": 0.035,
+        "retry_min_units_per_second": 2.8,
+        "retry_max_units_per_second": 6.1
+      },
+      "selected_seed": 20270101,
+      "selected_raw_pcm16_sha256": "c3b33e6ad8e431a4a585851cb4efd157292bea047c55a1d1c3c0108d3c4b139b",
+      "candidates": [
+        {
+          "seed": 20270101,
+          "source_units": 85,
+          "edited_seconds": 26.9,
+          "units_per_second": 3.159851301115242,
+          "raw_pcm16_sha256": "c3b33e6ad8e431a4a585851cb4efd157292bea047c55a1d1c3c0108d3c4b139b",
+          "candidate_pcm16_sha256": "be609ab2d4400b1e11285a7bf42b80635753f599dab6064974bfc12cfd231970",
+          "pause_samples_removed": 9120
+        }
+      ],
+      "outside_preferred_pace": false,
+      "extreme_pace_review": false,
+      "human_listened": false,
+      "limitations": "Approximate content-unit pace, recognition coverage and pause evidence do not prove natural speech."
+    },
+    {
+      "schema": "actual-cadence-selection/1",
+      "group": 13,
+      "cue_ids": [
+        57,
+        58,
+        59,
+        60
+      ],
+      "text_sha256": "e6b8ac8bafb5b1fdf249d2e4c382b698a5f6dcf232a236eb775f81b9ea3e840f",
+      "policy": {
+        "id": "actual-cadence-select-v1",
+        "primary_seed": 20270101,
+        "alternate_seed": 20270102,
+        "redis_primary_seed": 20270102,
+        "preferred_min_units_per_second": 3.1,
+        "preferred_max_units_per_second": 5.5,
+        "review_min_units_per_second": 2.65,
+        "review_max_units_per_second": 6.5,
+        "minimum_units_for_retry": 35,
+        "lexical_coverage_floor": 0.78,
+        "max_coverage_loss": 0.035,
+        "retry_min_units_per_second": 2.8,
+        "retry_max_units_per_second": 6.1
+      },
+      "selected_seed": 20270101,
+      "selected_raw_pcm16_sha256": "18863598d002000bdaa69b4afa96f80167a49f935889d2c20a80c83e9e517fff",
+      "candidates": [
+        {
+          "seed": 20270101,
+          "source_units": 102,
+          "edited_seconds": 25.6,
+          "units_per_second": 3.984375,
+          "raw_pcm16_sha256": "18863598d002000bdaa69b4afa96f80167a49f935889d2c20a80c83e9e517fff",
+          "candidate_pcm16_sha256": "18863598d002000bdaa69b4afa96f80167a49f935889d2c20a80c83e9e517fff",
+          "pause_samples_removed": 0
+        }
+      ],
+      "outside_preferred_pace": false,
+      "extreme_pace_review": false,
+      "human_listened": false,
+      "limitations": "Approximate content-unit pace, recognition coverage and pause evidence do not prove natural speech."
+    }
+  ],
+  "synthesis_calls_scope": "Accepted continuous speech paragraphs; actual model calls, selected alternative takes and cache reuse are reported separately.",
+  "historical_candidate_takes": 14,
+  "actual_fresh_provider_calls": [
+    {
+      "lesson": "ch06-05-big-sale",
+      "group": 0,
+      "seed": 20270101,
+      "raw_samples": 528000
+    },
+    {
+      "lesson": "ch06-05-big-sale",
+      "group": 1,
+      "seed": 20270101,
+      "raw_samples": 597120
+    },
+    {
+      "lesson": "ch06-05-big-sale",
+      "group": 2,
+      "seed": 20270101,
+      "raw_samples": 545280
+    },
+    {
+      "lesson": "ch06-05-big-sale",
+      "group": 3,
+      "seed": 20270101,
+      "raw_samples": 687360
+    },
+    {
+      "lesson": "ch06-05-big-sale",
+      "group": 4,
+      "seed": 20270101,
+      "raw_samples": 558720
+    },
+    {
+      "lesson": "ch06-05-big-sale",
+      "group": 5,
+      "seed": 20270101,
+      "raw_samples": 606720
+    },
+    {
+      "lesson": "ch06-05-big-sale",
+      "group": 6,
+      "seed": 20270101,
+      "raw_samples": 543360
+    },
+    {
+      "lesson": "ch06-05-big-sale",
+      "group": 7,
+      "seed": 20270101,
+      "raw_samples": 806400
+    },
+    {
+      "lesson": "ch06-05-big-sale",
+      "group": 8,
+      "seed": 20270101,
+      "raw_samples": 597120
+    },
+    {
+      "lesson": "ch06-05-big-sale",
+      "group": 9,
+      "seed": 20270101,
+      "raw_samples": 696960
+    },
+    {
+      "lesson": "ch06-05-big-sale",
+      "group": 10,
+      "seed": 20270101,
+      "raw_samples": 581760
+    },
+    {
+      "lesson": "ch06-05-big-sale",
+      "group": 11,
+      "seed": 20270101,
+      "raw_samples": 675840
+    },
+    {
+      "lesson": "ch06-05-big-sale",
+      "group": 12,
+      "seed": 20270101,
+      "raw_samples": 654720
+    },
+    {
+      "lesson": "ch06-05-big-sale",
+      "group": 13,
+      "seed": 20270101,
+      "raw_samples": 614400
+    }
+  ],
+  "extreme_pace_review_groups": [],
+  "native_generation_audio": {
+    "total_samples": 8536343,
+    "wav_pcm16_sha256": "450f032f0018636ac6258509364ef0b7e04806a5eeef6dbf73bd559c9955d6b1",
+    "inserted_silence_samples": 0
+  },
+  "between_cue_inserted_silence_samples": 0,
+  "terminal_guard": {
+    "schema": 1,
+    "purpose": "one terminal encoder-flush safety guard after all spoken audio; not TTS, not a cue pause",
+    "sample_rate": 24000,
+    "native_generated_samples": 8536343,
+    "added_zero_samples": 4800,
+    "added_seconds": 0.2,
+    "output_samples": 8541143,
+    "native_pcm16_sha256": "450f032f0018636ac6258509364ef0b7e04806a5eeef6dbf73bd559c9955d6b1",
+    "output_pcm16_sha256": "f421df502e4d38957935738a6e9283f7f30beb9c58048cc6266c4f8c13dcab20",
+    "native_prefix_preserved_sample_exact": true,
+    "all_original_cue_ends_preserved": true,
+    "source_caption_bytes_preserved": true,
+    "between_cue_inserted_silence_samples": 0,
+    "application_count": 1
+  }
+}

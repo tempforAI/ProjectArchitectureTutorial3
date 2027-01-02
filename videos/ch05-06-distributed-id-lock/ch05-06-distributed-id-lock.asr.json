@@ -4,17 +4,17 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 100,
+  "edits": 76,
   "chars": 1299,
-  "raw_character_error_rate": 0.077,
-  "high_review_count": 5,
+  "raw_character_error_rate": 0.0585,
+  "high_review_count": 4,
   "cues": [
     {
       "cue": 1,
       "caption": "城东和城西各有一本自增账，都从一号开始记。",
-      "recognized": "城东和城西各有一本次增长都从一号开始记",
+      "recognized": "城东和城西各有一本自增账都从一号开始记",
       "chars": 19,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -36,33 +36,33 @@
     {
       "cue": 4,
       "caption": "恰恰相反，同一次购买的网络重发需要沿用稳定的意图标识。",
-      "recognized": "恰恰相反同一次购买的网络重发需要也用稳定的意图标是",
+      "recognized": "恰恰相反同一次购买的网络重发需要沿用稳定的意图标识",
       "chars": 25,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 5,
       "caption": "发号可以选长随机编号，省去问总部，但索引局部性和存储要评估。",
-      "recognized": "八号可以选长随机编号剩去问总部但索引局部性和存储要评估",
+      "recognized": "发号可以选场随机编号省区问总部但所引局部性和存储要评估",
       "chars": 27,
-      "edits": 2,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 6,
       "caption": "也可每次向总部要，简单，不过总部不通时大家都领不到。",
-      "recognized": "也可每次向总部要建单不过总部不翁时大家都领不到",
+      "recognized": "也可每次向总部要简单不过总部不通时大家都领不到",
       "chars": 23,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 7,
       "caption": "锁处理的则是另一个问题：多个工作人员同时修改最后一袋货，谁可以先做？",
-      "recognized": "所处理的则是另一个问题多个工作人员同时修改最后一代货谁可以先做",
+      "recognized": "所处理的则是另一个问题多个工作人员同时修改最后一袋货谁可以先做",
       "chars": 31,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -76,23 +76,23 @@
     {
       "cue": 9,
       "caption": "总部把一至一千分给城东，一千零一至两千分给城西。",
-      "recognized": "总部把医至一千分给程东一千零一至量千分给城西",
+      "recognized": "总部把一至一千分给城东一千零一至两千分给程西",
       "chars": 22,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 10,
       "caption": "各自从手中那沓顺着发，领号不必每次跨网络。",
-      "recognized": "各自从手中那达顺着发令浩不必每次跨网络",
+      "recognized": "各自从手中那打顺着发令号不必每次跨网络",
       "chars": 19,
-      "edits": 3,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 11,
       "caption": "一沓没用完就预领下一沓，像 Leaf 号段的双缓冲。",
-      "recognized": "一达没用完就预领下一达像 leave 号段的双换冲",
+      "recognized": "一逃没完就预领下一达像 lif 号段的双缓冲",
       "chars": 22,
       "edits": 5,
       "review": true
@@ -100,9 +100,9 @@
     {
       "cue": 12,
       "caption": "关店剩几十张可以作废；",
-      "recognized": "关店剩几十张可以作废",
+      "recognized": "观店剩几十张可以作废",
       "chars": 10,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -116,9 +116,9 @@
     {
       "cue": 14,
       "caption": "连续号还可能泄露业务规模。",
-      "recognized": "连续号还可能泄露业务规模",
+      "recognized": "连续好还可能泄露业务规模",
       "chars": 12,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -148,9 +148,9 @@
     {
       "cue": 18,
       "caption": "于是时间大致往前，索引插入可受益，却不等于全世界订单严格按真实发生先后排序。",
-      "recognized": "于是时间大致往前索引插入可受益却不等于全世界订单严格嗯真实发生先后排序",
+      "recognized": "于是时间大致往前索引插入可受益却不等于全世界订单严格按真实发生先后排序",
       "chars": 35,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -164,18 +164,18 @@
     {
       "cue": 20,
       "caption": "时间往回跳，可能撞旧号，轻微回拨时等待，严重时拒绝发号并报警。",
-      "recognized": "时间往回跳可能撞旧号轻微回波时等待严重时拒绝发号并报警",
+      "recognized": "时间往回跳可能装就好轻微回波时等待严重时拒绝发好并报警",
       "chars": 27,
-      "edits": 1,
+      "edits": 5,
       "review": false
     },
     {
       "cue": 21,
       "caption": "机器号也必须唯一。",
-      "recognized": "机器号也必须为一",
+      "recognized": "街气好也必须唯一",
       "chars": 8,
-      "edits": 1,
-      "review": false
+      "edits": 3,
+      "review": true
     },
     {
       "cue": 22,
@@ -196,39 +196,39 @@
     {
       "cue": 24,
       "caption": "每台把自己的一段代码上锁，管不到另外两台。",
-      "recognized": "每台把自己的一段代码上锁关不到另外两台",
+      "recognized": "每台把自己的一段代码上锁管不到另外两台",
       "chars": 19,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 25,
       "caption": "如果问题只是扣减，正式库一条“还有货才减一”的更新即可，查影响行数判断成功。",
-      "recognized": "如果问题只是扣减正式库一条还有货才减一的更新即可查影响行数判断成功",
+      "recognized": "如果问题只是扣减正是库一条还有货才减一的更新即可查影响函数判断成功",
       "chars": 33,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 26,
       "caption": "不要为了原本能一次完成的动作再引入分布式锁。",
-      "recognized": "不要为了原本能依次完成的动作再引入分布式做",
+      "recognized": "不要为了原本能一次完成的动作再引入分布式锁",
       "chars": 21,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 27,
       "caption": "防重复建单，用稳定意图编号加唯一约束。",
-      "recognized": "防重附件单用稳定义图编号加为一约束",
+      "recognized": "能重复建单用稳定意图编号加唯一约束",
       "chars": 17,
-      "edits": 4,
-      "review": true
+      "edits": 1,
+      "review": false
     },
     {
       "cue": 28,
       "caption": "唯一发号和唯一建单约束各管一头，不能拿同一个工具名糊过去。",
-      "recognized": "唯一发号和唯一简单约束各管一头不能拿同一个工具名糊过去",
+      "recognized": "唯一发号和唯一建单约束各管一头不能拿同一个工具名呼过去",
       "chars": 27,
       "edits": 1,
       "review": false
@@ -236,31 +236,31 @@
     {
       "cue": 29,
       "caption": "确实有跨进程的长任务，例如只让一个实例按时汇总同一批次，才来比较协调机制，以及汇总即使重跑能否仍能得到相同结果。",
-      "recognized": "确实有跨进程的长任务例如只让一个实例按时汇总同一批次才来比较协调机制以及汇总即使重跑能否仍能得到相同结果",
+      "recognized": "确实有跨进程的长任务例如只让一个实力按时汇总同意批次才来比较协调机制以及汇总即使重跑哼能否仍能得到相同结果",
       "chars": 52,
-      "edits": 0,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 30,
       "caption": "假设先写“有人占用”，再另发请求设到期时间，中间停电，钥匙可能永不归还。",
-      "recognized": "假设先鞋有人占用在另发请求设到期时间中间停电钥匙可能永不归还",
+      "recognized": "假设先写有人占用再另发请求设到期时间中间停电钥匙可能永不归还",
       "chars": 30,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 31,
       "caption": "所以取得和规定租期要在一个原子动作里。",
-      "recognized": "所以取得合规定租期在一个源子动作里",
+      "recognized": "所以取得和规定租期要在一个原子动作里",
       "chars": 18,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 32,
       "caption": "甲忙过头，租期已满，乙刚拿到新钥匙。",
-      "recognized": "假忙过头租期已满一刚拿到新钥匙",
+      "recognized": "假忙过头租期已满 e 刚拿到新钥匙",
       "chars": 15,
       "edits": 2,
       "review": false
@@ -268,7 +268,7 @@
     {
       "cue": 33,
       "caption": "甲回来直接清除锁，就会错误地把乙的锁删掉。",
-      "recognized": "假回来直接清除锁就会错误的把乙的锁删掉",
+      "recognized": "叫回来直接清除锁就会错误的把乙的锁删掉",
       "chars": 19,
       "edits": 2,
       "review": false
@@ -276,31 +276,31 @@
     {
       "cue": 34,
       "caption": "释放时要原子核对主人凭据。",
-      "recognized": "释放食药园子核对主人评据",
+      "recognized": "释放时要原子核对主人评句",
       "chars": 12,
-      "edits": 4,
-      "review": true
+      "edits": 2,
+      "review": false
     },
     {
       "cue": 35,
       "caption": "任务时间不固定，可由看门狗周期性续租，且只给仍属于自己的租约续期。",
-      "recognized": "任务时肩部固定各有看门狗周期性续租且只给仍属于自己的租约续期",
+      "recognized": "任务时间不固定可由看门狗周期性续租且只给仍属于自己的租约续期",
       "chars": 30,
-      "edits": 4,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 36,
       "caption": "进程停了，不再续租，锁最终释放。",
-      "recognized": "进程停了不再续租做最终释放",
+      "recognized": "进城停了不再续粗所最终释放",
       "chars": 13,
-      "edits": 1,
-      "review": false
+      "edits": 3,
+      "review": true
     },
     {
       "cue": 37,
       "caption": "原演示一秒租期，甲工作一秒半，不续租时乙有机会接手。",
-      "recognized": "原眼是一秒租起价工作一秒半不续租时已有机会接手",
+      "recognized": "原眼是一秒租期假工作一秒半不续租时也有机会接受",
       "chars": 23,
       "edits": 5,
       "review": false
@@ -316,7 +316,7 @@
     {
       "cue": 39,
       "caption": "用 ZooKeeper 等协调服务，可以排队领临时顺序节点，前一个退出才轮到下一个。",
-      "recognized": "用 zookeeper 等协调服务可以排队领临时顺序节点前一个退出才轮到下一个",
+      "recognized": "用 zoo keeper 等协调服务可以排队领临时顺序节点前一个退出才轮到下一个",
       "chars": 37,
       "edits": 0,
       "review": false
@@ -324,33 +324,33 @@
     {
       "cue": 40,
       "caption": "会话失效后，它负责清走旧节点。",
-      "recognized": "规划失效后他负责清走旧节点",
+      "recognized": "绘画室笑候他负责清走旧节点如",
       "chars": 13,
-      "edits": 3,
+      "edits": 7,
       "review": true
     },
     {
       "cue": 41,
       "caption": "如果甲暂停很久，乙已拿到钥匙完成新写入，甲醒来手里仍有“自以为有效”的旧计划。",
-      "recognized": "如果甲暂停很久乙乙拿到钥匙完成新写入甲醒来手里仍有自以为有效的旧计划",
+      "recognized": "如果假暂停很久伊乙拿到钥匙完成新写入贾醒来手里仍有自以为有效的旧计划",
       "chars": 34,
-      "edits": 1,
+      "edits": 4,
       "review": false
     },
     {
       "cue": 42,
       "caption": "光在门口检查一次不够。",
-      "recognized": "光在门口检查依次不够",
+      "recognized": "光在门口检查一次不够",
       "chars": 10,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 43,
       "caption": "给每次接手发单调增加的栅栏编号，资源所在的存储记录已见过的最大号，拒绝更旧写入。",
-      "recognized": "给每次接手罚单调增加的栅栏编号资源所在的存储记录已见过的最大号拒绝更就写入",
+      "recognized": "给每次接手发单调增加的账栏编号资源所在的存储记录已见过的最大号拒绝更旧写入",
       "chars": 37,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -372,39 +372,39 @@
     {
       "cue": 46,
       "caption": "发短信等不可撤销动作应找业务去重能力或可核对凭据，不能宣称有锁便绝不会重复。",
-      "recognized": "把短信等顾客撤销动作应找业务去重能力或可核对凭据不能宣称有所变绝不会重复",
+      "recognized": "发短信等不可撤销动作应找业务取众能力或可核对凭据不能宣称有所变绝不会重复",
       "chars": 36,
-      "edits": 5,
+      "edits": 4,
       "review": false
     },
     {
       "cue": 47,
       "caption": "财务审计要求连续票号，订单系统只承诺唯一，不能把这两种编号混用。",
-      "recognized": "财务审计要求连续票号订单系统只承诺为已不能把这两种编号混用",
+      "recognized": "财务审计要求连续票号订单系统只承诺为一不能把这两种编号混用",
       "chars": 29,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 48,
       "caption": "一个号段没发完发生重启，留下的空号未必代表一张订单丢了。",
-      "recognized": "一个号段没发晚发生重启留下的空号毁币代表一张订单丢了",
+      "recognized": "一个号段没发完发生重启留下的空号未必代表一张订单丢了",
       "chars": 26,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 49,
       "caption": "要按支付实际先后核账，读支付事件和权威时间，而不是仅靠比较两个雪花编号大小。",
-      "recognized": "要按支付时即先后核账独支付事件和权威事件而不是仅靠比较两个雪花编号大小",
+      "recognized": "要按支付实际先后核证读支付事件和群威时间而不是仅靠比较两个雪花编号大小",
       "chars": 35,
-      "edits": 5,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 50,
       "caption": "发号地点和时间并不等于交易已提交时间。",
-      "recognized": "八号地点和时间并不等于交易已提交时间",
+      "recognized": "发号地点和时间并不等于交易提交时间",
       "chars": 18,
       "edits": 1,
       "review": false
@@ -412,23 +412,23 @@
     {
       "cue": 51,
       "caption": "把两个只在末位不同的长编号传给手机，再从客服页面复制回来比对，一旦被四舍五入成同一个，就要按字符串传递。",
-      "recognized": "把两个旨在末位不同的长边号传给手机再从客服页面复制回来比对一旦被四舍五入成同一个就要暗字符串传递",
+      "recognized": "把两个只在末尾不同的长编号传给手机再从客服页面复制回来比对一旦被四舍五入成同一个就要按字符串传递",
       "chars": 48,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 52,
       "caption": "给客服一个不撞的短编号，要评估可读、隐私、稳定和容量。",
-      "recognized": "给客服一个步状的短编号要评估客读隐私稳定和容量",
+      "recognized": "给客服一个不壮的短编号要评估可读隐私稳定和容量",
       "chars": 23,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 53,
       "caption": "给大规模写入选号段或雪花号，要额外验证重启和时钟变化。",
-      "recognized": "给大规模写入卷号段或雪花号要额外验证重启而时钟变化",
+      "recognized": "给大规模写入选号段或雪花号要额外验证重启和时终变化可",
       "chars": 25,
       "edits": 2,
       "review": false
@@ -436,33 +436,33 @@
     {
       "cue": 54,
       "caption": "扣库存优先原子更新，建单优先唯一约束。",
-      "recognized": "co 库存优先源子更新建单优先为一约束",
+      "recognized": "扣库存优先原子更新建单优先唯一约束",
       "chars": 17,
-      "edits": 4,
-      "review": true
+      "edits": 0,
+      "review": false
     },
     {
       "cue": 55,
       "caption": "只有确需跨机器协作时再评估 Redis 租约或一致性协调系统。",
-      "recognized": "只有确虚跨机器协作时再评估 redis 租约或一致性协调系统",
+      "recognized": "只有确需快机器协作时再评估 r e d s 租约或一致性协调系统",
       "chars": 28,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 56,
       "caption": "纸笔演练让甲停两分钟，乙接手并成功，最后让甲继续。",
-      "recognized": "只笔演练让甲停两分钟已接手并成功最后让甲继续",
+      "recognized": "执笔演练让甲停两分钟乙接手并成功最后让甲继续",
       "chars": 22,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 57,
       "caption": "指出哪一层能挡住旧写入。",
-      "recognized": "指出哪一层能挡住就写入",
+      "recognized": "指出哪一层能挡住旧写入",
       "chars": 11,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -473,5 +473,82 @@
       "edits": 0,
       "review": false
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch05-06-distributed-id-lock",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 58,
+    "flagged_cues": 1,
+    "high_priority_flags": 0,
+    "other_review_flags": 1,
+    "counts": {
+      "technical_term_surface_unconfirmed": 1
+    },
+    "items": [
+      {
+        "cue": 11,
+        "at_seconds": 64.739,
+        "caption": "一沓没用完就预领下一沓，像 Leaf 号段的双缓冲。",
+        "synthesis_text": "一沓没用完就预领下一沓，像 Leaf 号段的双缓冲。",
+        "paragraph_asr": "一沓没用完就预领下一沓像live号段的双缓冲",
+        "final_aac_cue_asr": "一逃没完就预领下一达像 lif 号段的双缓冲",
+        "para_token_index_range": [
+          41,
+          61
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              12,
+              16
+            ],
+            "source_character_range": [
+              14,
+              18
+            ],
+            "source_fragment": "Leaf",
+            "left_right_matched_units": [
+              [
+                9,
+                10,
+                11
+              ],
+              [
+                16,
+                17,
+                18
+              ]
+            ],
+            "large_unit_positions": [
+              12,
+              13,
+              14,
+              15
+            ],
+            "small_unit_positions": [
+              11,
+              null,
+              12,
+              13
+            ],
+            "term": "Leaf",
+            "matched_synthesis_surface": "leaf",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      }
+    ]
+  }
 }

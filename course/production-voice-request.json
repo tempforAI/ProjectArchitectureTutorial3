@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "baseline": "4d6997d9b8914699026dc7ece1696d1923ba6acc",
+  "voice_lock_sha256": "b385e847afa94d1c5cbf3ebc0fb744579f0f5030ac0c844362b2fea098837672",
+  "approved_for_full_production": true,
+  "verified_pilots": [
+    {
+      "run": 53201101418,
+      "source": "367e948855f63a97e45a54f67e6571e12ff7a44f",
+      "artifact": 18426513149,
+      "sha256": "44da5d242b5d17cbe5260667c906b6e43f7de4658f12865df45dd622147edd8b"
+    },
+    {
+      "run": 53203091941,
+      "source": "3cf5a1666b69183b34a09468f85d904d706213ad",
+      "artifact": 18427716021,
+      "sha256": "82b3e3113f81d0fd3310380f6172b2034ef406c7a1d587cd150d674c52f24b90",
+      "selected_erp_wav_sha256": "4adb084d02f0e317984048ad7620104fb215ae3bf91323a32de8f732e39530da"
+    },
+    {
+      "run": 53204353981,
+      "source": "67534563c23f4e7142399e5d2ef668470c29f0ce",
+      "artifact": 18427951402,
+      "sha256": "f0b434396cb1cdd8e3cc05330950af3b864d366c2ed3b8ed99527403f6c011c8",
+      "selected_redis_spoken_name": "R E D I S",
+      "selected_seed": 20270102
+    }
+  ],
+  "preserve_course_and_animation": true,
+  "whole_course_human_listened": false
+}

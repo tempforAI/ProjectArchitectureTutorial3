@@ -1,0 +1,424 @@
+{
+  "schema": "calibration-archive-not-new-release/1",
+  "source": "4d6997d9b8914699026dc7ece1696d1923ba6acc",
+  "whole_inventory": {
+    "courses": 42,
+    "cues": 2686,
+    "risk_contexts": 121
+  },
+  "all_frozen_technical_surfaces": 55,
+  "sampled_lessons": 7,
+  "sections": 32,
+  "selected_cues": 145,
+  "risk_contexts_in_selected_part": 32,
+  "risk_kinds": [
+    "一行",
+    "归还",
+    "执行",
+    "时长",
+    "查得出",
+    "行为",
+    "行数",
+    "调度",
+    "调慢",
+    "调用",
+    "调试",
+    "重新",
+    "重试",
+    "重量"
+  ],
+  "high_flags": 0,
+  "review_flags": 7,
+  "source_sha_and_range": {
+    "ch02-08-cqrs-event-sourcing": {
+      "cues": 30,
+      "targeted_readings": 6,
+      "high": 0,
+      "review": 0,
+      "mp4_sha256": "d1fd3ddda04b35326bc857e598bff149619d53d60c9a746d571d09f75b1fb792"
+    },
+    "ch03-04-when-to-use-patterns": {
+      "cues": 28,
+      "targeted_readings": 7,
+      "high": 0,
+      "review": 0,
+      "mp4_sha256": "91ae858107d98e693fbb50c78fc1d23e060f109127fc107ddb12d1ddfb0fb9dc"
+    },
+    "ch04-09-docker-kubernetes": {
+      "cues": 28,
+      "targeted_readings": 6,
+      "high": 0,
+      "review": 5,
+      "mp4_sha256": "f137af16c6bce7d6fd583a2056f75ec26bed4e602111811576261ccfacd9611b"
+    },
+    "ch05-04-distributed-transactions": {
+      "cues": 7,
+      "targeted_readings": 3,
+      "high": 0,
+      "review": 1,
+      "mp4_sha256": "094185c99678a37d6a66ee293c0b196c2cbd097550bf1de8a9b24e8cf7ce37cb"
+    },
+    "ch06-03-add-kafka": {
+      "cues": 23,
+      "targeted_readings": 5,
+      "high": 0,
+      "review": 0,
+      "mp4_sha256": "a8a6cbd27c390e9569aea15b27d70775b0e58560b0957632286c5adb003a30a7"
+    },
+    "ch04-01-redis": {
+      "cues": 18,
+      "targeted_readings": 3,
+      "high": 0,
+      "review": 1,
+      "mp4_sha256": "47268113a55db36a711d499afecfe138e27b9c60ff5bacc8851391b7cdb430d6"
+    },
+    "ch02-05-soa-esb": {
+      "cues": 11,
+      "targeted_readings": 2,
+      "high": 0,
+      "review": 0,
+      "mp4_sha256": "2eb04ba10aefd55c3ecad55a1d4845518c32f86577952cdc0ac6ea55961c728d"
+    }
+  },
+  "review_items": [
+    {
+      "lesson": "ch04-09-docker-kubernetes",
+      "source_cue": 12,
+      "caption": "第一阶段用Maven编译，第二阶段只拷贝编译好的产物，JDK和Maven留在第一阶段丢掉，镜像小了很多。",
+      "large": "第一阶段用maphone编译第二阶段只拷贝编译好的产物jdk和ma文流在第一阶段丢掉镜像小了很多",
+      "small": "第一阶段用 may 粉编译第二阶段指拷贝编译好的产物 j d k 和 ma 粉流在第一阶段丢掉镜像小了很多",
+      "flags": [
+        {
+          "kind": "technical_term_surface_unconfirmed",
+          "priority": "review",
+          "source_unit_range": [
+            5,
+            10
+          ],
+          "source_character_range": [
+            5,
+            10
+          ],
+          "source_fragment": "Maven",
+          "left_right_matched_units": [
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              10,
+              11,
+              12
+            ]
+          ],
+          "large_unit_positions": [
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "small_unit_positions": [
+            5,
+            6,
+            null,
+            7,
+            8
+          ],
+          "term": "Maven",
+          "matched_synthesis_surface": "maven",
+          "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+        },
+        {
+          "kind": "technical_term_surface_unconfirmed",
+          "priority": "review",
+          "source_unit_range": [
+            29,
+            34
+          ],
+          "source_character_range": [
+            33,
+            38
+          ],
+          "source_fragment": "Maven",
+          "left_right_matched_units": [
+            [
+              26,
+              27,
+              28
+            ],
+            [
+              34,
+              35,
+              36
+            ]
+          ],
+          "large_unit_positions": [
+            31,
+            32,
+            null,
+            null,
+            33
+          ],
+          "small_unit_positions": [
+            28,
+            29,
+            null,
+            null,
+            30
+          ],
+          "term": "Maven",
+          "matched_synthesis_surface": "maven",
+          "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+        }
+      ]
+    },
+    {
+      "lesson": "ch04-09-docker-kubernetes",
+      "source_cue": 23,
+      "caption": "Kubernetes是声明式的。",
+      "large": "cubernte是声明式的",
+      "small": "pubonneti 是声明式的",
+      "flags": [
+        {
+          "kind": "technical_term_surface_unconfirmed",
+          "priority": "review",
+          "source_unit_range": [
+            0,
+            10
+          ],
+          "source_character_range": [
+            0,
+            10
+          ],
+          "source_fragment": "Kubernetes",
+          "left_right_matched_units": [
+            [],
+            [
+              10,
+              11,
+              12
+            ]
+          ],
+          "large_unit_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            null,
+            6,
+            7,
+            null
+          ],
+          "small_unit_positions": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            null,
+            8
+          ],
+          "term": "Kubernetes",
+          "matched_synthesis_surface": "kubernetes",
+          "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+        }
+      ]
+    },
+    {
+      "lesson": "ch04-09-docker-kubernetes",
+      "source_cue": 26,
+      "caption": "一个调度单位叫 Pod，里面可以运行紧密相关的容器。",
+      "large": "一个调度单位叫poar对面可以运行紧密相关的容",
+      "small": "一个调度单位较 part 里面可以运行紧密相关的容器",
+      "flags": [
+        {
+          "kind": "technical_term_surface_unconfirmed",
+          "priority": "review",
+          "source_unit_range": [
+            7,
+            10
+          ],
+          "source_character_range": [
+            8,
+            11
+          ],
+          "source_fragment": "Pod",
+          "left_right_matched_units": [
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              11,
+              12
+            ]
+          ],
+          "large_unit_positions": [
+            7,
+            8,
+            10
+          ],
+          "small_unit_positions": [
+            7,
+            9,
+            10
+          ],
+          "term": "Pod",
+          "matched_synthesis_surface": "pod",
+          "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+        }
+      ]
+    },
+    {
+      "lesson": "ch04-09-docker-kubernetes",
+      "source_cue": 27,
+      "caption": "一个 Pod 被替换，新的地址不必和原来相同。",
+      "large": "器一个part被替换新的地址不必和原来相",
+      "small": "一个 paa 被替换新的地址不必和原来相同",
+      "flags": [
+        {
+          "kind": "technical_term_surface_unconfirmed",
+          "priority": "review",
+          "source_unit_range": [
+            2,
+            5
+          ],
+          "source_character_range": [
+            3,
+            6
+          ],
+          "source_fragment": "Pod",
+          "left_right_matched_units": [
+            [
+              0,
+              1
+            ],
+            [
+              5,
+              6,
+              7
+            ]
+          ],
+          "large_unit_positions": [
+            3,
+            5,
+            6
+          ],
+          "small_unit_positions": [
+            2,
+            3,
+            4
+          ],
+          "term": "Pod",
+          "matched_synthesis_surface": "pod",
+          "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+        }
+      ]
+    },
+    {
+      "lesson": "ch05-04-distributed-transactions",
+      "source_cue": 61,
+      "caption": "Seata 等框架能协助不同模式，不会替运营定义已送达草莓的退款口径。",
+      "large": "c塔等框架能协助不同模式不会替运营定已送达草莓的退款口径",
+      "small": "sega 等框架能协助不同模式不会替运营定一以送达草莓的退款口径",
+      "flags": [
+        {
+          "kind": "technical_term_surface_unconfirmed",
+          "priority": "review",
+          "source_unit_range": [
+            0,
+            5
+          ],
+          "source_character_range": [
+            0,
+            5
+          ],
+          "source_fragment": "Seata",
+          "left_right_matched_units": [
+            [],
+            [
+              5,
+              6,
+              7
+            ]
+          ],
+          "large_unit_positions": [
+            null,
+            null,
+            null,
+            0,
+            1
+          ],
+          "small_unit_positions": [
+            0,
+            1,
+            null,
+            2,
+            3
+          ],
+          "term": "Seata",
+          "matched_synthesis_surface": "seata",
+          "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+        }
+      ]
+    },
+    {
+      "lesson": "ch04-01-redis",
+      "source_cue": 107,
+      "caption": "长期留存一串事件、很多团队从昨天重新消费，问的是消息日志，不是拿柜号取物，通常先比较 Kafka。",
+      "large": "长期留存一串事件很多团队从昨天重新消费问的是消息日志不是拿柜号取物通常先比较coffeg",
+      "small": "长期留存一串事件很多团队从昨天重新消费问的是消息日志不是拿柜号取物通常先比较 kafga",
+      "flags": [
+        {
+          "kind": "technical_term_surface_unconfirmed",
+          "priority": "review",
+          "source_unit_range": [
+            38,
+            43
+          ],
+          "source_character_range": [
+            43,
+            48
+          ],
+          "source_fragment": "Kafka",
+          "left_right_matched_units": [
+            [
+              35,
+              36,
+              37
+            ],
+            []
+          ],
+          "large_unit_positions": [
+            39,
+            40,
+            41,
+            42,
+            43
+          ],
+          "small_unit_positions": [
+            38,
+            39,
+            40,
+            41,
+            42
+          ],
+          "term": "Kafka",
+          "matched_synthesis_surface": "kafka",
+          "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+        }
+      ]
+    }
+  ],
+  "method": "All 42 signed original cue inventories and the 121 annotated written contexts. For the seven stratified source lessons, verify archived MP4 and archive small-ASR checksum; independently recognize selected paragraph waveform decoded from same original MP4 using fixed Paraformer large. Results test screening behavior only, not a naturalness/future-release claim. Repeated term occurrences count separately.",
+  "full_report_sha256": "59dfa4008be9da196da9f39f8374d0dda9779fa2176ffc26013aa262e1d0880e",
+  "human_listened": false
+}

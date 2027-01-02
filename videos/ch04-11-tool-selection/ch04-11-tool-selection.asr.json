@@ -4,10 +4,10 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 92,
+  "edits": 48,
   "chars": 1273,
-  "raw_character_error_rate": 0.0723,
-  "high_review_count": 2,
+  "raw_character_error_rate": 0.0377,
+  "high_review_count": 3,
   "cues": [
     {
       "cue": 1,
@@ -28,9 +28,9 @@
     {
       "cue": 3,
       "caption": "另一家每天几十万次看同几款菜，慢查询和缺货投诉都有记录，给它加共享缓存或异步通知就可能划算。",
-      "recognized": "另一家每天几十万次看同级款菜慢查询和缺货投诉都有记录给他家共享缓存或已不通知就可能划算",
+      "recognized": "另一家每天几十万次看同几款菜慢查询和缺货投诉都有记录给他家共享缓存或一不通知就可能划算而是",
       "chars": 43,
-      "edits": 5,
+      "edits": 6,
       "review": false
     },
     {
@@ -44,25 +44,25 @@
     {
       "cue": 5,
       "caption": "升级、监控、备份、事故和人员交接，都会从做业务的人手里拿时间。",
-      "recognized": "升级监控备份事故和人元宵节都会从做业务的人手里拿时间",
+      "recognized": "升级监控备份事故和人员交接都会从做业务的人手里拿时间",
       "chars": 26,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 6,
       "caption": "第一个问题，能不能说一件具体的痛，例如晚七点订单最慢一成超过三秒，而不是抽象的“要高并发”？",
-      "recognized": "第一个问题能不能说一件具体的痛例如晚七点订单最慢已程超过三秒而不是抽象的药高并发",
+      "recognized": "第一个问题能不能说一件具体的痛例如晚七点订单最慢一程超过三秒而不是抽象的要高并发",
       "chars": 40,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 7,
       "caption": "第二，现有数据库的索引、批量读取、本机小缓存是否够用？",
-      "recognized": "第二现有数据库的索引批量读取本积小缓存是否够用",
+      "recognized": "第二现有数据库的索引批量读取本机小缓存是否够用",
       "chars": 23,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -84,25 +84,25 @@
     {
       "cue": 10,
       "caption": "少一些通常省心，但不是机械限制只能有两种。",
-      "recognized": "少一些通常盛心但不是机械限制只能有两种",
+      "recognized": "少一些通常省心但不是机械限制只能有两种",
       "chars": 19,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 11,
       "caption": "第五，两种都能做时，谁家团队更熟？",
-      "recognized": "第五两种都能做实谁家团队更熟",
+      "recognized": "第五两种都能做时谁家团队更熟",
       "chars": 14,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 12,
       "caption": "第六，哪天要换，能否从自己的数据恢复，改一个接口，还是要翻遍整个程序？",
-      "recognized": "第六哪天要换能否从自己的数据恢复该一个接口还是要翻便整个程序",
+      "recognized": "第六哪天要换能否从自己的数据恢复改一个接口还是要翻便整个程序",
       "chars": 30,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -116,15 +116,15 @@
     {
       "cue": 14,
       "caption": "接口慢不等于该上 Redis。",
-      "recognized": "接口漫步等于该上 redis",
+      "recognized": "血口慢不等于盖上 rabs",
       "chars": 13,
-      "edits": 2,
-      "review": false
+      "edits": 5,
+      "review": true
     },
     {
       "cue": 15,
       "caption": "先看慢查询、排队、索引和重复读。",
-      "recognized": "先看慢查询排队索引何重复读",
+      "recognized": "先看慢查询排队索引合重复读",
       "chars": 13,
       "edits": 1,
       "review": false
@@ -132,57 +132,57 @@
     {
       "cue": 16,
       "caption": "相同结果被很多人反复读，且允许稍旧，副本才有价值。",
-      "recognized": "相同结果被很多人反复读且允许烧就部奔才有价值",
+      "recognized": "相同结果被很多人反复读且允许烧就副本才有价值",
       "chars": 22,
-      "edits": 4,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 17,
       "caption": "积分、短信、统计排起很长的队，可以尝试把非关键动作挪到后台。",
-      "recognized": "积分短信统计排起很长的队可以尝试把非关键动作挪到后台",
+      "recognized": "积分短信统计排期很长的队可以尝试把非关键动作挪到后台",
       "chars": 26,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 18,
       "caption": "少量任务用现有数据库待办表；",
-      "recognized": "少量任务用线有数据库带办表",
+      "recognized": "台少量任务优先有数据库大半本",
       "chars": 13,
-      "edits": 2,
-      "review": false
+      "edits": 6,
+      "review": true
     },
     {
       "cue": 19,
       "caption": "需要回放和多组独立消费才比较 Kafka。",
-      "recognized": "需要回放和多组独立消费才比较 kf 个",
+      "recognized": "表需要回放和多组独立消费才比较卡夫克",
       "chars": 19,
-      "edits": 3,
-      "review": false
+      "edits": 6,
+      "review": true
     },
     {
       "cue": 20,
       "caption": "地址经常变化，先看现有容器平台的服务名。",
-      "recognized": "地制经常变化先看现有容器平台的服务名",
+      "recognized": "地址经常变化先看现有容器平台的服务名",
       "chars": 18,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 21,
       "caption": "前台规则到处重复，比较接口网关。",
-      "recognized": "前台规则到处重复 b 较接口网关",
+      "recognized": "前台规则到处重复比较接口网关",
       "chars": 14,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 22,
       "caption": "用户搜不到想买的菜，先评估数据库的全文搜索，再评估专门的引擎。",
-      "recognized": "用户搜不到想买的菜先评估数据库的全文搜索再评估专门的引情",
+      "recognized": "用户搜不到想买的菜先评估数据库的全文搜索再评估专门的引擎",
       "chars": 28,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -196,33 +196,33 @@
     {
       "cue": 24,
       "caption": "原版用十七条规则做了一个小助手，Java 和 Python 读同一份规则表。",
-      "recognized": "原版用时七条规则做了一个小助手 java 和拍三读同一份规则表",
+      "recognized": "原版用十七条规则做了一个小助手 java 和 python 读同一份规则表",
       "chars": 33,
-      "edits": 7,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 25,
       "caption": "不是让程序替团队拍板，而是检查有没有漏问条件。",
-      "recognized": "不是让程序 t 团队拍板而是检查有没有漏问条件",
+      "recognized": "不是让程序替团队拍板而是检查有没有漏问条件",
       "chars": 21,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 26,
       "caption": "输入系统已有几个服务，读压力大、订单会超时、配置改动必须发版等现象。",
-      "recognized": "输入系统已有几个服务读压力大订单会超时配置改动必须发版等现象",
+      "recognized": "输入系统也有几个服务读压力大订单会超时配置改动必需发版等现象",
       "chars": 30,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 27,
       "caption": "程序只考虑确实出现的症状，再看现阶段是否值当。",
-      "recognized": "程序值考虑确实出现的症状在看线阶段是否值当",
+      "recognized": "程序只考虑确实出现的症状再看现阶段是否值当",
       "chars": 21,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
@@ -236,7 +236,7 @@
     {
       "cue": 29,
       "caption": "前两条都指向 Redis，所以六条建议也不是买六种工具。",
-      "recognized": "前两条都指向 redis 所以六条建议也不是买六种工具",
+      "recognized": "前两条都指向 r e d i s 所以六条建议也不是买六种工具",
       "chars": 25,
       "edits": 0,
       "review": false
@@ -244,39 +244,39 @@
     {
       "cue": 30,
       "caption": "相反，“跨服务慢在哪”是真问题，如果只有两个服务，统一请求号也许已经能查出。",
-      "recognized": "相反跨服务慢载哪是真问题如果只有两个服务统一请求号也许已经能查出",
+      "recognized": "相反跨服务慢在哪是真问题如果只有两个服务统一请求号也许已经能查出",
       "chars": 32,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 31,
       "caption": "两种语言输出相同只说明规则实现一致，不说明规则适用于你。",
-      "recognized": "两种语言输出相同只说明规则实现一致不说明规则适用于你",
+      "recognized": "两种语言输出相同只说明规则时间一致不说明规则适用于你是",
       "chars": 26,
-      "edits": 0,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 32,
       "caption": "选一个条目，把团队人手减半，看建议是否应跟着变。",
-      "recognized": "选一个条目把团队人手减半看见 e 是否应跟着变",
+      "recognized": "选一个条目把团队人手减半看建议是否应跟着变",
       "chars": 21,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 33,
       "caption": "试点先上一份程序、一套关系库，保住订单不重不漏。",
-      "recognized": "试典先生一份程序一套关系库到注定单不重不漏",
+      "recognized": "试点先上一份程序一套关系库保住订单不重不漏",
       "chars": 21,
-      "edits": 5,
-      "review": true
+      "edits": 0,
+      "review": false
     },
     {
       "cue": 34,
       "caption": "并不妨碍先做监控、备份、约束和模块分界。",
-      "recognized": "并不妨 i 先做监控备份约束和模块分解",
+      "recognized": "并不妨碍心做监控备份约束和模块分解",
       "chars": 17,
       "edits": 2,
       "review": false
@@ -300,26 +300,26 @@
     {
       "cue": 37,
       "caption": "不是日历翻到第二年就得照做。",
-      "recognized": "不是日历翻到第二年就得照做",
+      "recognized": "不是日历翻到第二年却得照错",
       "chars": 13,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 38,
       "caption": "服务数量增加、调用链已经能用证据证明难排查，才考虑更完整的追踪；",
-      "recognized": "服务数量增加要用练已经能用证据证明难排查才考虑更完整的追踪",
+      "recognized": "服务数量增加调用链已经能用证据证明难排查才考虑更完整的追踪",
       "chars": 29,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 39,
       "caption": "部署和弹性收益盖过维护时，才轮到容器调度。",
-      "recognized": "步数和弹性收益概括为护时才轮到容器调度",
+      "recognized": "部署和弹性收益概股维护时才轮到容器调度",
       "chars": 19,
-      "edits": 5,
-      "review": true
+      "edits": 2,
+      "review": false
     },
     {
       "cue": 40,
@@ -332,89 +332,89 @@
     {
       "cue": 41,
       "caption": "变更前后用相同请求和窗口看证据。",
-      "recognized": "变更前后用相同请求额窗口看证据",
+      "recognized": "变更前后用相同请求和窗口看证据",
       "chars": 15,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 42,
       "caption": "问缓存停十分钟会怎样。",
-      "recognized": "问缓存停时分钟会怎样",
+      "recognized": "问缓存停十分钟会怎样",
       "chars": 10,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 43,
       "caption": "热销榜可以标注更新时间，晚些再刷新；",
-      "recognized": "热销榜可以标注更新时间万些再刷新",
+      "recognized": "热销榜可以标注更新时间晚些再刷新",
       "chars": 16,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 44,
       "caption": "不是所有请求都要立刻挤回数据库。",
-      "recognized": "不是所有请求都要立刻几回数据库",
+      "recognized": "不是所有请求都要立刻挤回数据库",
       "chars": 15,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 45,
       "caption": "再问如果订单确认从成功变成不确定，会不会有人付两次。",
-      "recognized": "再问如果订单确认同成功便成不确定会不会有人付量次",
+      "recognized": "再问如果订单确认从成功变成不确定会不会有人付两次",
       "chars": 24,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 46,
       "caption": "把保护核心交易的办法列进预算，别只算平时省下的机器费。",
-      "recognized": "把保护核心交易的办法列近预算别只算平时省下的机器费",
+      "recognized": "把保护核心交易的办法列进预算别只算平时省下的机器费",
       "chars": 25,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 47,
       "caption": "托管消息服务每月要交钱，自己搭好像不要钱。",
-      "recognized": "托管消息服务每月要交钱自己 dah 好像不要钱",
+      "recognized": "托管消息服务每月要交钱自己搭好像不要钱",
       "chars": 19,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 48,
       "caption": "负责人请两组各报一张账：高峰留多少余量，故障谁来接，修复花几小时。",
-      "recognized": "负责人请两组各报一张掌高风流多少余量故障谁来接修复花及效石",
+      "recognized": "负责人请两组各报一张账高峰流多少余量故障谁来接修复花几小时",
       "chars": 29,
-      "edits": 6,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 49,
       "caption": "若没人会从备份恢复，把恢复演练与培训工期也算进去。",
-      "recognized": "若没人会从备份恢复把恢复演练与培训工气也算进去",
+      "recognized": "若没人会从备份恢复把恢复演练与培训工期也算进去",
       "chars": 23,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 50,
       "caption": "反过来，团队已维护同类系统，旧方案的额外成本就会低得多。",
-      "recognized": "反过来团队以为互同类系统就方案的额外成本就会低得多",
+      "recognized": "反过来团队以维护同类系统旧方案的额外成本就会低得多",
       "chars": 25,
-      "edits": 4,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 51,
       "caption": "拿同一轮高峰和同一恢复目标比，才知道省下机器费，是否只是换成某位同事的周末。",
-      "recognized": "拿桶一轮高峰和同一恢复目标比才知道省下机器费是否只是换成某位同事的周末",
+      "recognized": "拿同一轮高峰和同意恢复目标比才知道剩下机器费是否只是换成某位同事的周末",
       "chars": 35,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
@@ -436,9 +436,9 @@
     {
       "cue": 54,
       "caption": "要求它明确哪个条件一变，原先较便宜的方案就不再合适。",
-      "recognized": "要求他明确乃各条件一遍原先较便宜的方案就不再合适",
+      "recognized": "要求他明确哪个条件一变原先较便宜的方案就不再合适",
       "chars": 24,
-      "edits": 4,
+      "edits": 1,
       "review": false
     },
     {
@@ -452,18 +452,145 @@
     {
       "cue": 56,
       "caption": "写下先做什么，也写下刻意不做什么。",
-      "recognized": "写下先做什么也写下课以不做什么",
+      "recognized": "写下先做什么也写下刻意不做什么",
       "chars": 15,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 57,
       "caption": "能说出为什么今天不买，比背出十个工具名字更像一个架构决定。",
-      "recognized": "能说出为什么今天不买必备出十个工具名字更像一个架构决定",
+      "recognized": "能说出为什么今天不买比被出十个工具名字更像一个架构决定",
       "chars": 27,
-      "edits": 2,
+      "edits": 1,
       "review": false
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch04-11-tool-selection",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 57,
+    "flagged_cues": 2,
+    "high_priority_flags": 0,
+    "other_review_flags": 2,
+    "counts": {
+      "technical_term_surface_unconfirmed": 2
+    },
+    "items": [
+      {
+        "cue": 14,
+        "at_seconds": 88.942,
+        "caption": "接口慢不等于该上 Redis。",
+        "synthesis_text": "接口慢不等于该上 R E D I S。",
+        "paragraph_asr": "接口慢不等于该上rebis",
+        "final_aac_cue_asr": "血口慢不等于盖上 rabs",
+        "para_token_index_range": [
+          0,
+          13
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              8,
+              13
+            ],
+            "source_character_range": [
+              9,
+              18
+            ],
+            "source_fragment": "R E D I S",
+            "left_right_matched_units": [
+              [
+                5,
+                6,
+                7
+              ],
+              []
+            ],
+            "large_unit_positions": [
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "small_unit_positions": [
+              8,
+              null,
+              9,
+              10,
+              11
+            ],
+            "term": "Redis",
+            "matched_synthesis_surface": "redis",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      },
+      {
+        "cue": 19,
+        "at_seconds": 115.362,
+        "caption": "需要回放和多组独立消费才比较 Kafka。",
+        "synthesis_text": "需要回放和多组独立消费才比较 Kafka。",
+        "paragraph_asr": "需要回放和多组独立消费才比较co卡",
+        "final_aac_cue_asr": "表需要回放和多组独立消费才比较卡夫克",
+        "para_token_index_range": [
+          87,
+          103
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              14,
+              19
+            ],
+            "source_character_range": [
+              15,
+              20
+            ],
+            "source_fragment": "Kafka",
+            "left_right_matched_units": [
+              [
+                11,
+                12,
+                13
+              ],
+              []
+            ],
+            "large_unit_positions": [
+              null,
+              null,
+              14,
+              15,
+              16
+            ],
+            "small_unit_positions": [
+              null,
+              null,
+              15,
+              16,
+              17
+            ],
+            "term": "Kafka",
+            "matched_synthesis_surface": "kafka",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      }
+    ]
+  }
 }

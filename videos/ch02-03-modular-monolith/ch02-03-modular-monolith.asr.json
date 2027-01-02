@@ -4,9 +4,9 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 85,
+  "edits": 48,
   "chars": 1378,
-  "raw_character_error_rate": 0.0617,
+  "raw_character_error_rate": 0.0348,
   "high_review_count": 0,
   "cues": [
     {
@@ -20,17 +20,17 @@
     {
       "cue": 2,
       "caption": "可一查才发现，好多地方自己拿库存表扣数字，谁也说不清当初为什么。",
-      "recognized": "可医查才发现好多地方自己拿库臀表扣数字谁也说不清当初为什么",
+      "recognized": "可一查才发现好多地方自己拿库存表扣数字谁也说不清当初为什么",
       "chars": 29,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 3,
       "caption": "哪怕文件按入口、业务、数据分成三层，只要订单仍能直接改别人的表，也拦不住这种纠缠。",
-      "recognized": "那 pa 文件按入口业务数据分成三层只要订单仍能直接改别人的表也拦不住这种纠缠",
+      "recognized": "哪怕文件按入口业务数据分成三层只要订单仍能直接改别人的表也拦不住这种纠缠",
       "chars": 36,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
@@ -44,9 +44,9 @@
     {
       "cue": 5,
       "caption": "把商品目录、库存、订单、通知按业务分出窗口，四个窗口合起来仍只发一个版本。",
-      "recognized": "把商品目录库存订单通知按页五分出窗口四个窗口合起来仍只发一个版本",
+      "recognized": "把商品目录库存订单通知按业务分出窗口四个窗口合起来仍只发一个版本",
       "chars": 32,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -68,25 +68,25 @@
     {
       "cue": 8,
       "caption": "它关心的是这两袋有没有留住，不需要知道仓管怎样摆货。",
-      "recognized": "他关心的是这两袋有没有留住不需要知道仓馆怎样百货",
+      "recognized": "他关心的是这两代有没有留住不需要知道仓馆怎样百货",
       "chars": 24,
-      "edits": 3,
+      "edits": 4,
       "review": false
     },
     {
       "cue": 9,
       "caption": "“替这笔订单预留两袋”是公开接口。",
-      "recognized": "t 这笔订单预流两袋式公开接口",
+      "recognized": "t 这笔订单预留两代是公开接口",
       "chars": 14,
-      "edits": 3,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 10,
       "caption": "仓管可以用一张表，也可以分成可用、已留两栏，订单都不用跟着重写。",
-      "recognized": "餐馆可以用一张表也可以分成可用一流两栏订单都不用跟着重写",
+      "recognized": "餐馆可以用一张表也可以分成可用已流两栏订单都不用跟着重写",
       "chars": 28,
-      "edits": 4,
+      "edits": 3,
       "review": false
     },
     {
@@ -100,7 +100,7 @@
     {
       "cue": 12,
       "caption": "留货失败要返回缺货，不能默默扣成负数，再让客服猜发生了什么。",
-      "recognized": "留或失败要返回缺火不能默默扣成负数再让客服猜发生了什么",
+      "recognized": "留货失败要返回缺货不能默默扣成负属再让客服菜发生了什么",
       "chars": 27,
       "edits": 2,
       "review": false
@@ -108,25 +108,25 @@
     {
       "cue": 13,
       "caption": "给模块划一块表不是必须分成多个数据库。",
-      "recognized": "a 模块化一块表不是必须分成多个数据库",
+      "recognized": "给模块划一块表不是必须分成多个数据库",
       "chars": 18,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 14,
       "caption": "把表放在同一库中，但谁能改由谁定义，仍可以在同一个本地事务里做成这笔单。",
-      "recognized": "把表放在同一库中但谁能改由谁定义仍可以在同一个本地事务里做成这笔单",
+      "recognized": "把表放在同一库中但谁能改由谁定义仍可以在同一个本地事物里做成这笔单",
       "chars": 33,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 15,
       "caption": "原例里团队想挪走库存，竟有二十三处查询直接把别的表跟库存表拼在一起。",
-      "recognized": "袁丽丽团队想挪走库存竟有二十三处查询直接把别的表根库存表拼在未且",
+      "recognized": "袁丽丽团队想挪走库存仅有二十三处查询直接把别的表跟库存表拼在一起",
       "chars": 32,
-      "edits": 6,
+      "edits": 4,
       "review": false
     },
     {
@@ -140,9 +140,9 @@
     {
       "cue": 17,
       "caption": "库存同事想把可售和预留分两栏，问了一圈，竟没人敢答应整店一起改。",
-      "recognized": "库存同事将把可售和玉留分两栏问了一圈竟没人敢答应整店一起改",
+      "recognized": "库存同事想把可售和预留分两栏问了一圈竟没人敢答应整店一起改",
       "chars": 29,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -156,9 +156,9 @@
     {
       "cue": 19,
       "caption": "比如，库存方每天给分析师一份出入库明细，写清统计截止时间。",
-      "recognized": "比如库存方每天给分析知一份出入库明细写清桶季节值时间",
+      "recognized": "比如库存方每天给分析师一份出入库明细写清统计截止时间",
       "chars": 26,
-      "edits": 5,
+      "edits": 0,
       "review": false
     },
     {
@@ -180,25 +180,25 @@
     {
       "cue": 22,
       "caption": "订单直接调用库存公开入口，没拿到确认，就不能告诉顾客买到了。",
-      "recognized": "订单直接调用户存公开入口没拿到确认就不能告诉顾客买到了",
+      "recognized": "订单直接调用库存公开入口没拿到确认就不能告诉顾客买到了",
       "chars": 27,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 23,
       "caption": "短信是另一件事。",
-      "recognized": "管姓是另一件事",
+      "recognized": "短信是另一件事",
       "chars": 7,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 24,
       "caption": "顾客下单成功以后通知团长，晚几秒没有关系。",
-      "recognized": "顾客下单成功以后通知团长玩几秒没有关系",
+      "recognized": "顾客下单成功以后通知团长晚集妙没有关系",
       "chars": 19,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
@@ -212,17 +212,17 @@
     {
       "cue": 26,
       "caption": "这条已经发生的事实叫事件。",
-      "recognized": "这条已经发生的事实教事件",
+      "recognized": "这条已经发生的事实叫事件",
       "chars": 12,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 27,
       "caption": "今天通知模块来听，明天加积分也可以来听，订单本身不用多写一段呼叫。",
-      "recognized": "今天通知模块来听明添加积分也可以来听订单本身不用多写一段呼叫",
+      "recognized": "今天通知模块来听明天加积分也可以来听订单本身不用多写一段呼叫",
       "chars": 30,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -236,9 +236,9 @@
     {
       "cue": 29,
       "caption": "若订单写好了程序马上断电，只喊过一声却没留下记录，通知仍可能永远收不到。",
-      "recognized": "若订单写好了程序马上断电只喊过医生却没留下记录通知人可能永远收不到",
+      "recognized": "若订单写好了程序马上断电只喊过一声却没留下记录通知仍可能永远收不到",
       "chars": 33,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
@@ -252,9 +252,9 @@
     {
       "cue": 31,
       "caption": "用同一个数据库事务提交这三样。",
-      "recognized": "用同一个数据库事物移交这三样",
+      "recognized": "用同一个数据库事务提交这三样",
       "chars": 14,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -268,25 +268,25 @@
     {
       "cue": 33,
       "caption": "后台读登记，调用短信服务。",
-      "recognized": "后台独登记调用短信服务",
+      "recognized": "后台读登记调用短信服务",
       "chars": 11,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 34,
       "caption": "服务商确认接单，才把这项发送任务勾为已提交。",
-      "recognized": "服务商却认接单才把这项发送任务都位已提交",
+      "recognized": "服务商确认接单才把这项发送任务勾为已提交",
       "chars": 20,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 35,
       "caption": "顾客手机是不是收到，要另看送达回执。",
-      "recognized": "顾客手机是不是收到要令看送达回执",
+      "recognized": "顾客手机是不是收到要另看送达回执",
       "chars": 16,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -300,17 +300,17 @@
     {
       "cue": 37,
       "caption": "如果短信其实送到了，确认却丢了，再发就可能重复。",
-      "recognized": "如果短信其实送到了确认确丢了再发就可能重复",
+      "recognized": "如果短信骑士送到了确认却丢了再发就可能重复",
       "chars": 21,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 38,
       "caption": "给每个通知一个固定编号，让接收方认出旧活，别把可靠补送说成永不重复。",
-      "recognized": "给每个通知一个固定编号让接收方认出救活别把可靠谱送说成永不重复",
+      "recognized": "给每个通知一个固定编号让接收方认出救活别把可靠补送说成永不重复",
       "chars": 31,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -332,9 +332,9 @@
     {
       "cue": 41,
       "caption": "再把第二件商品设成缺货。",
-      "recognized": "再把第二件商品射成缺货",
+      "recognized": "再把第二件商品设成缺货",
       "chars": 11,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -348,25 +348,25 @@
     {
       "cue": 43,
       "caption": "查订单和发信待办，两边都不该有这次成交。",
-      "recognized": "查订单和发信代办量边都不该有这次成交",
+      "recognized": "查订单和发信代办两边都不该有这次成交",
       "chars": 18,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 44,
       "caption": "最后只让短信平台不可用。",
-      "recognized": "最后置让短信平台不可用",
+      "recognized": "最后只让短信平台不可用",
       "chars": 11,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 45,
       "caption": "顾客应能看到订单成功；",
-      "recognized": "顾客应能看到订单成功",
+      "recognized": "顾客应能看到订单成功后的",
       "chars": 10,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
@@ -380,23 +380,23 @@
     {
       "cue": 47,
       "caption": "通讯恢复以后再查，待办才被勾掉。",
-      "recognized": "通讯恢复以后再查待办才被勾掉",
+      "recognized": "通讯恢复以后再查代办才被勾掉",
       "chars": 14,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 48,
       "caption": "这三次实验比看目录名更能说明边界起作用了。",
-      "recognized": "这三次实验比看目录明更能说明边界起作用了",
+      "recognized": "这三次实验比看目录明更能说明边界起作用吗",
       "chars": 20,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 49,
       "caption": "失败落在哪里，谁要跟着失败，已经能单独说清。",
-      "recognized": "失败落在哪里谁要跟着失败一经能单独说清",
+      "recognized": "失败落在哪里谁要跟着失败已经能单独说情",
       "chars": 19,
       "edits": 1,
       "review": false
@@ -404,33 +404,33 @@
     {
       "cue": 50,
       "caption": "库存同事把算法换掉，其他组不再跟着改代码，是模块边界的收益。",
-      "recognized": "库存同事把算法换掉其他组不再跟着改代码是模块边界的收益",
+      "recognized": "库存同事把算法换掉其他组不再跟着改代码是模块边界的收",
       "chars": 27,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 51,
       "caption": "可要让新算法真正上线，仍得把整个程序发布一遍。",
-      "recognized": "可要让新算法真正上线仍得把整个程序发布一遍",
+      "recognized": "可要让新算法真正上线仍得把整个程序发布一遍快键",
       "chars": 21,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 52,
       "caption": "库存查得太猛，也还会用掉订单要用的那份资源。",
-      "recognized": "库存查的太猛也还会用调订单要用的那份资源",
+      "recognized": "库存查的太猛也还会用掉订单要用的那份资源",
       "chars": 20,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 53,
       "caption": "如果两边已经各守自己的表，照样在晚高峰互相拖慢，问题就不只是代码乱。",
-      "recognized": "如果两边已经各手自己的表照样在晚高峰互相拖满问题就不只是代码乱",
+      "recognized": "圆如果两边已经各手自己的表照样在晚高峰互相拖慢问题就不只是带蛮乱",
       "chars": 31,
-      "edits": 2,
+      "edits": 4,
       "review": false
     },
     {
@@ -444,9 +444,9 @@
     {
       "cue": 55,
       "caption": "先把开口和账本分清，没必要为解决这个问题，多养一套独立服务。",
-      "recognized": "先把开口和账本份请没必要为解决这个问题多样依套独立服务",
+      "recognized": "先把开口和账本分清没必要为解决这个问题多养一套独立服务",
       "chars": 27,
-      "edits": 4,
+      "edits": 0,
       "review": false
     },
     {
@@ -468,7 +468,7 @@
     {
       "cue": 58,
       "caption": "要是赶进度时可以直接引用库存内部类，规矩很快又会变成装饰。",
-      "recognized": "要是赶进度时可以直接引用库呃内部类规矩很快又会变成装饰",
+      "recognized": "要是赶进度时可以直接引用库存内部嘞规矩很快又会变成装饰",
       "chars": 27,
       "edits": 1,
       "review": false
@@ -476,9 +476,9 @@
     {
       "cue": 59,
       "caption": "原例让模块检查故意抓一次越界，这项改动就不能合入。",
-      "recognized": "原理让模块检查故以抓依次越界这项改动就不能合入",
+      "recognized": "原力让模块检查故意抓一次越界这项改动就不能合入",
       "chars": 23,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
@@ -492,9 +492,9 @@
     {
       "cue": 61,
       "caption": "订单需要库存，但库存不应该反过来等订单完成，形成谁都离不开谁的圈。",
-      "recognized": "订单需要库存但库存不应该反过来等订单完成形成谁都离不开谁的圈",
+      "recognized": "订单需要库存但库存不应该反过来等订单完成行程谁都离不开谁的圈",
       "chars": 30,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
@@ -508,25 +508,25 @@
     {
       "cue": 63,
       "caption": "收益是能先在一个程序里试错，保留本地事务，不必每个窗口都配一班值班人。",
-      "recognized": "周易是能先在一个程序里试错导流本地事务不必每个窗口都配一般值班人",
+      "recognized": "收益是能先在一个程序里试错保留本地事务不必每个窗口都配一般值班人",
       "chars": 32,
-      "edits": 5,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 64,
       "caption": "代价是不能随手跨表，通知会滞后，而且所有模块仍一起发布。",
-      "recognized": "代价是不能随手跨表通知会滞后而且所有模块仍一起发布",
+      "recognized": "代价是不能随手跨表通知会滞后而且所有模块仍一起发布哎",
       "chars": 25,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 65,
       "caption": "一两个人维护几个简单页面，分层也许足够。",
-      "recognized": "以两个人为互几个简单页面分层也许足够",
+      "recognized": "一两个人维护几个简单页面分层也许足够",
       "chars": 18,
-      "edits": 3,
+      "edits": 0,
       "review": false
     },
     {
@@ -545,5 +545,25 @@
       "edits": 0,
       "review": false
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch02-03-modular-monolith",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 67,
+    "flagged_cues": 0,
+    "high_priority_flags": 0,
+    "other_review_flags": 0,
+    "counts": {},
+    "items": []
+  }
 }

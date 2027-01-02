@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "edition": "no-code-v3-natural-voice",
+  "baseline": "4d6997d9b8914699026dc7ece1696d1923ba6acc",
+  "total": 42,
+  "batch_size": 2,
+  "fps": 24,
+  "continuous_narration": true,
+  "provider": {
+    "id": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+    "speaker": "serena",
+    "license": "Apache-2.0 (original model); MIT (inference code)",
+    "engine_repository": "ServeurpersoCom/qwentts.cpp",
+    "engine_revision": "f7e9ad57e01b2fb6a3f55785d683e09a19cc0153",
+    "ggml_revision": "9b044a1dabb929ba14444fab3fdff5ddebe067ee",
+    "conversion_repository": "Serveurperso/Qwen3-TTS-GGUF",
+    "conversion_revision": "b7ee2e8c7459c3bea99da23e3d178125a7d1713c",
+    "talker": {
+      "file": "qwen-talker-1.7b-customvoice-Q4_K_M.gguf",
+      "bytes": 1182631296,
+      "sha256": "cc328834a631bc08bf9f43e62fa23f8a1383d9b429864ce6690cfb172077fc4a"
+    },
+    "codec": {
+      "file": "qwen-tokenizer-12hz-Q8_0.gguf",
+      "bytes": 291150624,
+      "sha256": "1883beeed99348fc35e23dd225e9082f93f6f8c109330a33d935baa8acdbfd94"
+    },
+    "seed": 20270101,
+    "max_new_tokens": 1100,
+    "sample_rate": 24000,
+    "reference_audio": false,
+    "style": "用自然标准普通话。你在和坐在对面的同事解释一个真实业务例子，说得清楚、亲切。按意思连贯地讲，轻重有别，问句自然，不要朗诵或字字用力。"
+  },
+  "aligner": {
+    "id": "csukuangfj/sherpa-onnx-paraformer-zh-2023-09-14",
+    "revision": "def027084691107096b5ebba69785756d63de6c5",
+    "files": [
+      {
+        "file": "model.int8.onnx",
+        "bytes": 243371218,
+        "sha256": "f36a0433bcf096bd6d6f11b80a3ac8bed110bdca632fe0d731df8d1a84475945"
+      },
+      {
+        "file": "tokens.txt",
+        "bytes": 75756,
+        "sha256": "59aba8873a2ed1e122c25fee421e25f283b63290efbde85c1f01a853d83cb6e6"
+      }
+    ]
+  },
+  "pause_policy": {
+    "id": "excess-near-silence-only-v1",
+    "frame_ms": 10,
+    "rms_dbfs_max": -48,
+    "peak_dbfs_max": -38,
+    "internal_trigger_ms": 850,
+    "edge_trigger_ms": 550,
+    "internal_keep_floor_ms": 550,
+    "internal_keep_ceiling_ms": 800,
+    "edge_keep_floor_ms": 180,
+    "edge_keep_ceiling_ms": 450
+  },
+  "pronunciation_policy": {
+    "id": "verified-v3-spoken-name-v1",
+    "remove_typographic_quotes": true,
+    "SOAP": "S O A P",
+    "Redis": "R E D I S",
+    "redis_primary_seed": 20270102,
+    "caption_text_unchanged": true
+  },
+  "cadence_policy": {
+    "id": "actual-cadence-select-v1",
+    "primary_seed": 20270101,
+    "alternate_seed": 20270102,
+    "redis_primary_seed": 20270102,
+    "preferred_min_units_per_second": 3.1,
+    "preferred_max_units_per_second": 5.5,
+    "review_min_units_per_second": 2.65,
+    "review_max_units_per_second": 6.5,
+    "minimum_units_for_retry": 35,
+    "lexical_coverage_floor": 0.78,
+    "max_coverage_loss": 0.035,
+    "retry_min_units_per_second": 2.8,
+    "retry_max_units_per_second": 6.1
+  },
+  "terminal_guard": {
+    "once_per_lesson": true,
+    "added_zero_samples": 4800,
+    "between_cue_added_samples": 0
+  }
+}

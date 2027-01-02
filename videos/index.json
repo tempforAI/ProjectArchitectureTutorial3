@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "duration_seconds_total": 14397.500001,
+  "duration_seconds_total": 16190.875003000001,
   "original_seconds_total": 10903.516669,
-  "edition": "no-code-v3",
+  "edition": "no-code-v3-natural-voice",
   "lessons": 42,
-  "render_source": "307e9c9a22f72df175d9f85fe57bfda695842a81",
+  "render_source": "0eec2861a1a224bc0ac3f45d8ad13cf35b7d03a5",
   "original_repository": "tempforAI/ProjectArchitectureTutorial",
   "original_commit": "1f9e492ddf603499b701d7b5c8834b1b366a485a",
   "all_measured_checks_passed": true,
@@ -15,2228 +15,2995 @@
     "This production pipeline synthesizes only speech and introduces no music."
   ],
   "model": {
-    "id": "kokoro-int8-multi-lang-v1_1",
-    "sha256": "6ea79a9e7384721688b715d0fd4075a057559ca98e82b17760ead993918c777c",
-    "speaker": 14
+    "id": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+    "speaker": "serena",
+    "license": "Apache-2.0 (original model); MIT (inference code)",
+    "engine_repository": "ServeurpersoCom/qwentts.cpp",
+    "engine_revision": "f7e9ad57e01b2fb6a3f55785d683e09a19cc0153",
+    "ggml_revision": "9b044a1dabb929ba14444fab3fdff5ddebe067ee",
+    "conversion_repository": "Serveurperso/Qwen3-TTS-GGUF",
+    "conversion_revision": "b7ee2e8c7459c3bea99da23e3d178125a7d1713c",
+    "talker": {
+      "file": "qwen-talker-1.7b-customvoice-Q4_K_M.gguf",
+      "bytes": 1182631296,
+      "sha256": "cc328834a631bc08bf9f43e62fa23f8a1383d9b429864ce6690cfb172077fc4a"
+    },
+    "codec": {
+      "file": "qwen-tokenizer-12hz-Q8_0.gguf",
+      "bytes": 291150624,
+      "sha256": "1883beeed99348fc35e23dd225e9082f93f6f8c109330a33d935baa8acdbfd94"
+    },
+    "seed": 20270101,
+    "max_new_tokens": 1100,
+    "sample_rate": 24000,
+    "reference_audio": false,
+    "style": "用自然标准普通话。你在和坐在对面的同事解释一个真实业务例子，说得清楚、亲切。按意思连贯地讲，轻重有别，问句自然，不要朗诵或字字用力。"
   },
+  "voice_lock_sha256": "b385e847afa94d1c5cbf3ebc0fb744579f0f5030ac0c844362b2fea098837672",
+  "prior_release": "4d6997d9b8914699026dc7ece1696d1923ba6acc",
+  "assembly_sources": [
+    {
+      "batch": "00",
+      "run": 53217177584,
+      "source": "f8141e6fb2c6a14fcc331502d64f6ae0ab7538f5",
+      "artifact_id": 18433240836,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 21963759,
+      "artifact_digest": "sha256:ec983183cf17597f20b23796ee4c49f93bf98954294f38937510fdfec95002f9",
+      "prior_media": {
+        "ch01-methodology": {
+          "run": 53210849055,
+          "source": "f02236eafb0d7a0ef9ab1fae53d57c55e29c9708",
+          "artifact_id": 18431687075,
+          "artifact_digest": "sha256:5b99b6c88ca4c7f5a19e988af81c2c4dd2325f68105af1a40e630bf4d98843ef",
+          "files": {
+            "ch01-methodology.mp4": {
+              "bytes": 12395832,
+              "sha256": "22373abe67a03b1b11340628d013586ead8bec2c4e1edc7417281406a1987803"
+            },
+            "ch01-methodology.srt": {
+              "bytes": 10598,
+              "sha256": "5f74433688558e050fcb6c4a534717c20a7ecb3f71a0a8e0fd2a650c3ef8499d"
+            },
+            "ch01-methodology.timing.json": {
+              "bytes": 42478,
+              "sha256": "27ea9bf3a70934c36eb6966d826cd7f2d0ed10ba5ab27ddc75c90dfec32547e8"
+            },
+            "ch01-methodology.qa.json": {
+              "bytes": 35776,
+              "sha256": "83d486e79f7f45a6c739d00e95d1b71dc524c9f842988c0830a0e75e0aadc8d2"
+            },
+            "ch01-methodology.contact.png": {
+              "bytes": 385770,
+              "sha256": "d6ce981f9ff6adb8b0d133bc6994d5386f9a7b6ea477f024fd973d2caefeb5d5"
+            },
+            "ch01-methodology-poster.png": {
+              "bytes": 82548,
+              "sha256": "39b94a7eeb9d7a748e7a2aafffe7987ad9492a313ee5fe6881bc8abe4ab0c343"
+            },
+            "ch01-methodology.asr.json": {
+              "bytes": 28591,
+              "sha256": "29affe7321d3441a94c84b9c6e6efcd48e57087ba6d0d417f2e7f60d4648c39b"
+            },
+            "ch01-methodology.speech.json": {
+              "bytes": 379987,
+              "sha256": "c389a789ad636c4536141a40bb7a600db06964967273e60e8f2e8effb7e1cfb1"
+            }
+          }
+        }
+      }
+    },
+    {
+      "batch": "01",
+      "run": 53213476482,
+      "source": "42b90684f4051bd8aca1c7ae4fc86a4bbe4ffc1f",
+      "artifact_id": 18431582744,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 18193096,
+      "artifact_digest": "sha256:f4b35fbc6ac2bc696d55a2eff6dcf39869f60b2a429bfc270d4c2849fb468675",
+      "prior_media": {
+        "ch02-03-modular-monolith": {
+          "run": 53208491442,
+          "source": "ddf48520f59d25043b8336213b24bc51151af727",
+          "artifact_id": 18429679922,
+          "artifact_digest": "sha256:17b3bd68eeda7ca11a77012fd067d9715ce6d37b5186c410be2f91519a10033c",
+          "files": {
+            "ch02-03-modular-monolith.mp4": {
+              "bytes": 8740605,
+              "sha256": "b64ef6268be6011d6fd06fb9a13802b808031a22c446d354fe8d19f811e26bbe"
+            },
+            "ch02-03-modular-monolith.srt": {
+              "bytes": 6943,
+              "sha256": "883dbeee23a134fe4891d5bdeeed7fa8c575f891c73047c9d19f620c0b734b5a"
+            },
+            "ch02-03-modular-monolith.timing.json": {
+              "bytes": 27711,
+              "sha256": "2d5d0a6c5e8fb827519e81597e98a4eea69033ef90126a934047704cb5b9b99e"
+            },
+            "ch02-03-modular-monolith.qa.json": {
+              "bytes": 25626,
+              "sha256": "5f5b23081e92546c49e4f9be5e1554181a0ac23a8db8fadf33d39a169195b9f4"
+            },
+            "ch02-03-modular-monolith.contact.png": {
+              "bytes": 429010,
+              "sha256": "1b9dbc8b23f6c62daa3a00b9664e9af56e2e1768660a7db45cc905fc123cd6a4"
+            },
+            "ch02-03-modular-monolith-poster.png": {
+              "bytes": 82349,
+              "sha256": "cdf009f79789597c4ad6d06866a076d1463b459ca1bf4128f9dd8db95994d464"
+            },
+            "ch02-03-modular-monolith.asr.json": {
+              "bytes": 19032,
+              "sha256": "7dbc776939eab5b5e6ae1a6274c14638bfd4348f3d90ca91cf3fe59fd6b4e4b8"
+            },
+            "ch02-03-modular-monolith.speech.json": {
+              "bytes": 214500,
+              "sha256": "96d4c8f9bddda29ac3e346cc9c364acd2225bbc54c2042f2ad09605908047414"
+            }
+          }
+        }
+      }
+    },
+    {
+      "batch": "02",
+      "run": 53210660403,
+      "source": "6e4881c17d68eba92f0e1f490cbf22d995904548",
+      "artifact_id": 18431478288,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 19239495,
+      "artifact_digest": "sha256:1ebe6c9f68ef6f008d1d0c5bec9fd3e77ce6ea5293fc59a19cf92699d8e667b3"
+    },
+    {
+      "batch": "03",
+      "run": 53214402692,
+      "source": "32a62253d29bff4e8de8a5d4742ab528d801efe2",
+      "artifact_id": 18430933710,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 18501783,
+      "artifact_digest": "sha256:c92b78934e3e47b29f04ab34cdeddedbefc6f88f5e123b4e78272457521f2930"
+    },
+    {
+      "batch": "04",
+      "run": 53210862593,
+      "source": "42e4d76d22ef9f69c4194b4bc71fbde0437bf774",
+      "artifact_id": 18431204463,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 18295243,
+      "artifact_digest": "sha256:53a7bb7c6e58edb98f865e9264466f91f2cf5a73693b82ca9203d04cbe3fa13d"
+    },
+    {
+      "batch": "05",
+      "run": 53210822272,
+      "source": "e8fee9b2cfce930605180b925cb56b3837817b2a",
+      "artifact_id": 18431458641,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 18569354,
+      "artifact_digest": "sha256:1d0d6169adcc12e7fc1bb7822a0b5dfab64268bf40eea7a197cc048c331a9765"
+    },
+    {
+      "batch": "06",
+      "run": 53210880803,
+      "source": "492d21a5ec804bef4bc7cceefc6ba7bf11dc0704",
+      "artifact_id": 18430442842,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 17815745,
+      "artifact_digest": "sha256:629c1c24fce9d8ede4a650d0abecf5d6461e11ce5a1832bfced5bdd13a8b53dd"
+    },
+    {
+      "batch": "07",
+      "run": 53210982481,
+      "source": "04f3382bcb537b8bb10bebf77a4eb8145c39b1fd",
+      "artifact_id": 18431808923,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 17733170,
+      "artifact_digest": "sha256:d396347977a65e04adf2084b99aed956634abfc221832a5869d1f02d070b442d"
+    },
+    {
+      "batch": "08",
+      "run": 53207812731,
+      "source": "8b0f153650e97d0322526358fe15db2227b1b5b5",
+      "artifact_id": 18429762947,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 17726030,
+      "artifact_digest": "sha256:51c60b291cb3b6fb3bcb179717cc665d8d7163a207f4b5930263aa8d46ab1d70"
+    },
+    {
+      "batch": "09",
+      "run": 53215768859,
+      "source": "1ec26bf710a72dcd54fd91a4b2916f01c8da8cc4",
+      "artifact_id": 18432171383,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 20608714,
+      "artifact_digest": "sha256:73a48c830961fb5fb8b4ae66dc5003ef1acf45145f95c6c8da7f7f9bb5c74c11",
+      "prior_media": {
+        "ch03-07-decision-tree": {
+          "run": 53208617685,
+          "source": "3c4ada6e4e814ab5382896d62d49f550b5b0fd1f",
+          "artifact_id": 18431632203,
+          "artifact_digest": "sha256:fbca87a0f9ded88f0cd55b540608b9c3dfef4a5b2405e9ea5be87597d4198fa1",
+          "files": {
+            "ch03-07-decision-tree.mp4": {
+              "bytes": 6959033,
+              "sha256": "06746f99752785177eb9d00f7dcb23284afe34260a0aa7bd529b999bc5670d40"
+            },
+            "ch03-07-decision-tree.srt": {
+              "bytes": 5520,
+              "sha256": "b372ae10f55432ee24939123b2fe9c001c506f9c9f5041eb00a529352cb3524a"
+            },
+            "ch03-07-decision-tree.timing.json": {
+              "bytes": 21499,
+              "sha256": "534ea0cddcd553dd8a34e2d86ef02d6d7c3a5cf334d3a88a79826f71bd68fac3"
+            },
+            "ch03-07-decision-tree.qa.json": {
+              "bytes": 20944,
+              "sha256": "80996f19e70c9548eacf832a30e064816999e90ec923285545d4037ac98e82e8"
+            },
+            "ch03-07-decision-tree.contact.png": {
+              "bytes": 363016,
+              "sha256": "d11acac12528f8b097ed2a435fb691e053312d434474b6bf805733d60a4b6606"
+            },
+            "ch03-07-decision-tree-poster.png": {
+              "bytes": 93467,
+              "sha256": "62e2b478600974aa7db0089b12ab212fdaac6cc4581950859ab67a91a15ec41a"
+            },
+            "ch03-07-decision-tree.asr.json": {
+              "bytes": 15162,
+              "sha256": "bade252c1fa9e0367d57287f820589ac9b09fca6ca3a58f8d39ffad8442d80a0"
+            },
+            "ch03-07-decision-tree.speech.json": {
+              "bytes": 174901,
+              "sha256": "2dc01087b664ccb3bb188c0ee15e9322cb88edc6576d4d88574afd48253d9afc"
+            }
+          }
+        }
+      }
+    },
+    {
+      "batch": "10",
+      "run": 53205759817,
+      "source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+      "artifact_id": 18429522485,
+      "artifact_name": "natural-voice-v3-render-10",
+      "artifact_bytes": 15767572,
+      "artifact_digest": "sha256:9fd86cf0624408c8eb2e81afc6f3e62ce3be82c72c63a94171f0b6f04da65b7c"
+    },
+    {
+      "batch": "11",
+      "run": 53212184692,
+      "source": "4f6414f7e2b708988b6b96e160a1fbf59c0af04e",
+      "artifact_id": 18430093871,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 13924389,
+      "artifact_digest": "sha256:9913d30389008a2fca5e18768cc859f44d98f02d9e60a8a836ae2ab2852b9c44",
+      "prior_media": {
+        "ch04-05-elasticsearch": {
+          "run": 53208624582,
+          "source": "acb8ebc7c2a280b166eb9c1cd5c49c002c71a582",
+          "artifact_id": 18428679887,
+          "artifact_digest": "sha256:ba71620220c74d1d8b541337115030513eea0ddc4a2257ffd0e17633313fcd7b",
+          "files": {
+            "ch04-05-elasticsearch.mp4": {
+              "bytes": 6003012,
+              "sha256": "2c394a3ab2e246b3ecaa6907b3c6e550d6b9d6d5a804522335f09fe05e2526ac"
+            },
+            "ch04-05-elasticsearch.srt": {
+              "bytes": 5188,
+              "sha256": "62241091e8aafedccad7e934a0cb31be34a491a1b3bdbc3a6553d75d8af20c28"
+            },
+            "ch04-05-elasticsearch.timing.json": {
+              "bytes": 20661,
+              "sha256": "9cdfd4f2d0fd544d82dcba9b5775c998640e1b73e69b2cf26354e9ea19b6729f"
+            },
+            "ch04-05-elasticsearch.qa.json": {
+              "bytes": 20209,
+              "sha256": "46272c6c49d234cd134dda7cbfe504766f50737dae90b187c272ded4ff7c735f"
+            },
+            "ch04-05-elasticsearch.contact.png": {
+              "bytes": 307912,
+              "sha256": "c608eee6c091390da62cc9e60eb3982367d1e65bf99dfaffde974032f0e6d77d"
+            },
+            "ch04-05-elasticsearch-poster.png": {
+              "bytes": 107279,
+              "sha256": "71245552811b17cc07cd552653d375560137abbab2b761599bf871c74a271b70"
+            },
+            "ch04-05-elasticsearch.asr.json": {
+              "bytes": 14483,
+              "sha256": "09f82c9f202567ffcc89eb8af77c369e86129999b10f3fd751bad9b29d603d95"
+            },
+            "ch04-05-elasticsearch.speech.json": {
+              "bytes": 155514,
+              "sha256": "19f22c4ca2722e0970c59206a7eb139c8bd296be507727aa24a4e1c8fae4f730"
+            }
+          }
+        }
+      }
+    },
+    {
+      "batch": "12",
+      "run": 53211521399,
+      "source": "62ab526c39f4fc31ba2ead6201d226612756a90b",
+      "artifact_id": 18429863467,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 16852336,
+      "artifact_digest": "sha256:e6a39b3c347f065cdde516fe1dc204f3ae1d7d4961c0486e8cdcae6929bd8570"
+    },
+    {
+      "batch": "13",
+      "run": 53210964213,
+      "source": "449b9633eac6f36e5289d8acbaa61da7d57b3052",
+      "artifact_id": 18431790675,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 17744246,
+      "artifact_digest": "sha256:91b83897aa3e3a3d523024565048443eaa222c2472d27d131f406b3532c0a035"
+    },
+    {
+      "batch": "14",
+      "run": 53208485654,
+      "source": "17e9f423e61ea66da2056385e2752f7be4790ab7",
+      "artifact_id": 18430306658,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 17613229,
+      "artifact_digest": "sha256:87b919a701019a362c2b05cc79fd6c56528cd83fa63bf447a4951e6a04f66243"
+    },
+    {
+      "batch": "15",
+      "run": 53210969921,
+      "source": "6ffcafd7b9c14d5fa3cc812514a935cf1465db7f",
+      "artifact_id": 18431013929,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 15706605,
+      "artifact_digest": "sha256:44ff48154efa14789c390233f8c023eea0e220daea8bdf36fa561e341b6079b9"
+    },
+    {
+      "batch": "16",
+      "run": 53211051662,
+      "source": "be524d01e6b6666b5cf66de2fe5fc045f35f5108",
+      "artifact_id": 18429693981,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 18338501,
+      "artifact_digest": "sha256:6e296a430b37f5d24179f8a59e6a270e5fff7e8e5734a334d89c8d49b1f1a657",
+      "prior_media": {
+        "ch05-03-idempotency": {
+          "run": 53208676854,
+          "source": "484025839a9cb11f6676f47a46b2e9d8fe6dc569",
+          "artifact_id": 18429294781,
+          "artifact_digest": "sha256:58d5fae481fe25d19932ea42f0b0a9ae068fa3d171ebcb2e77827f03f97b7a69",
+          "files": {
+            "ch05-03-idempotency.mp4": {
+              "bytes": 8736041,
+              "sha256": "fb289482ff62f3feb046bd0d1cbef3067f9c84a8369a7fe1c4cc255ae13a3456"
+            },
+            "ch05-03-idempotency.srt": {
+              "bytes": 7193,
+              "sha256": "e4edb857c6ea8bd05d4e80c4eecd7c828c06174da363d1432bbe4232796be285"
+            },
+            "ch05-03-idempotency.timing.json": {
+              "bytes": 28096,
+              "sha256": "1dfc2a6ccc57b07ca965586f9960bb04e0cb85162a8563042e6812687c99631f"
+            },
+            "ch05-03-idempotency.qa.json": {
+              "bytes": 25593,
+              "sha256": "1b584268968c8e68f8acde9565a3c536fb40bcaa7085b27fde97cec70dd90afd"
+            },
+            "ch05-03-idempotency.contact.png": {
+              "bytes": 396294,
+              "sha256": "3cf6aacee725975cf8d7f93dc1923d0e3a7e567d038570659e64eadf18a7fa69"
+            },
+            "ch05-03-idempotency-poster.png": {
+              "bytes": 75981,
+              "sha256": "12deda036fb52c52d0c2fa2d7dc21c928d183c4673da483094524b8abfb5ec53"
+            },
+            "ch05-03-idempotency.asr.json": {
+              "bytes": 19546,
+              "sha256": "ac688e88596ce1d81e3d9a5950900e84a770a59b75d09b3bfda2ed23ccc61b20"
+            },
+            "ch05-03-idempotency.speech.json": {
+              "bytes": 222548,
+              "sha256": "0b292933fe635694d77e81147816179c8d5a82cd53056355e2d25010e8b3d8f1"
+            }
+          }
+        }
+      }
+    },
+    {
+      "batch": "17",
+      "run": 53210923676,
+      "source": "3dc51567533f86f2d5591aef6b2e18f43daba442",
+      "artifact_id": 18430048239,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 17921557,
+      "artifact_digest": "sha256:39c6e6ce1f191afb3040c894ad4f8c1acdc2c5f5c6691eacff3390e8b0541b06"
+    },
+    {
+      "batch": "18",
+      "run": 53205759817,
+      "source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+      "artifact_id": 18429859041,
+      "artifact_name": "natural-voice-v3-render-18",
+      "artifact_bytes": 16163106,
+      "artifact_digest": "sha256:2ccd3d6814b426c690f95f0b4e086618d58c01c633738c554a102d4f63bc41b1"
+    },
+    {
+      "batch": "19",
+      "run": 53208816814,
+      "source": "8eaf0a171c3932b66e22dbfcb37fd1f35a6eb536",
+      "artifact_id": 18430563070,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 17099027,
+      "artifact_digest": "sha256:81ce86987cfd551d207096df39188f13a154251eede374a8022474e9b78edeef"
+    },
+    {
+      "batch": "20",
+      "run": 53211031148,
+      "source": "5cd2be2e39123ca9b53b408c9f9c43de67765b3d",
+      "artifact_id": 18430492418,
+      "artifact_name": "natural-voice-v3-repaired-batch",
+      "artifact_bytes": 15813511,
+      "artifact_digest": "sha256:3faed8489055741dbd328bc1f6a7cb40bb8a3828241243a2ec42f5eefd6ab3fe"
+    }
+  ],
   "items": [
     {
-      "asr_review_count": 0,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 2,
+      "continuous_paragraphs": 22,
+      "cues": 106,
+      "extreme_pace_review_groups": [],
       "id": "ch01-methodology",
       "title": "两个月开卖，哪些决定值得现在争？",
       "question": "四个后端开发要做社区团购。该先拆成五套服务，还是先卖出第一袋菜？",
-      "seconds": 525.0,
+      "seconds": 605.291667,
       "original_seconds": 402.25,
       "video": "videos/ch01-methodology/ch01-methodology.mp4",
       "subtitles": "videos/ch01-methodology/ch01-methodology.srt",
       "notes": "chapters/ch01-methodology.md",
+      "media_provenance": {
+        "media_source": "f02236eafb0d7a0ef9ab1fae53d57c55e29c9708",
+        "artifact_production_source": "f8141e6fb2c6a14fcc331502d64f6ae0ab7538f5",
+        "run": 53217177584,
+        "artifact_id": 18433240836,
+        "artifact_digest": "sha256:ec983183cf17597f20b23796ee4c49f93bf98954294f38937510fdfec95002f9",
+        "exact_prior_complete_course_reused": true,
+        "previous_accepted_media": {
+          "materialized_automatic_variants": [
+            {
+              "cues": [
+                29,
+                30,
+                31,
+                32
+              ],
+              "settings_sha256": "6f2cb7428bea266d86c807133d35f0fad13a99c4b6068b76a660cc022d8a3377",
+              "seed": 20270102,
+              "superseded_original_raw_sha256": "10a9fe1e424fddd579b4396012a8d1058100c4fd379b35a0786ceda837522af9",
+              "actual_selected_raw_sha256": "1d0f53705d650b050195acb9abb73813e7c70da2266c787993467592c6e4f1d7",
+              "actual_edited_group_sha256": "03267e4a441eb8eb0c87ca217f3ef8bb04cc55fbeb6b12c36cedf14270e0b7a3",
+              "actual_strict_trial_sha256": "08ce99b585708f81fad0fec72225a5d4f1c8ba0ec1cfbe5e3255a1aec2cf6970",
+              "actual_matching_clock_members": [
+                "6c4009861d5558faf5151ee0d01cd41b8c4ad364a81f6a0eef962fce61a64125.alignment.json"
+              ]
+            }
+          ],
+          "source_of_accepted_artifact": "f02236eafb0d7a0ef9ab1fae53d57c55e29c9708",
+          "from_run": 53210849055,
+          "from_artifact": 18431687075,
+          "original_or_repair": "previous-scoped-repair",
+          "materialized_variants": [
+            {
+              "cues": [
+                50,
+                51,
+                52,
+                53,
+                54,
+                55,
+                56
+              ],
+              "settings_sha256": "dede6f96f30199059129995588172c3422f40e7d2dbe6367036f00e3ad74a72e",
+              "seed": 20270102,
+              "superseded_original_raw_sha256": "b81c965975fe62f4ffc9d5a0d2cdb0e7e493b5fa91e7b2f8c6754ec272917287",
+              "actual_selected_raw_sha256": "1403891f817e43b4cb7772b226746f430cf444aa724c5b4ea31c66ea996e1b34",
+              "actual_edited_group_sha256": "4fcc71cea7cc8382bcf8980f7841215877e382308155b50549ad61179bf395d3"
+            }
+          ],
+          "fresh_render": false
+        }
+      },
       "files": {
         "ch01-methodology.mp4": {
-          "sha256": "38694db9ec88b7b1d836dff18f1e42735552a5a709fa33c2673d0256dc1eff3f",
-          "bytes": 10655260
+          "sha256": "22373abe67a03b1b11340628d013586ead8bec2c4e1edc7417281406a1987803",
+          "bytes": 12395832
         },
         "ch01-methodology.srt": {
-          "sha256": "eefe395c9148ed3f53132de41931d47a573a60b0dc72f71cd0efeae98d637515",
+          "sha256": "5f74433688558e050fcb6c4a534717c20a7ecb3f71a0a8e0fd2a650c3ef8499d",
           "bytes": 10598
         },
         "ch01-methodology.timing.json": {
-          "sha256": "38a4b1ee8545b586e27805928fcae3f4042d938a3cf894265b03b0868aad1499",
-          "bytes": 37385
+          "sha256": "27ea9bf3a70934c36eb6966d826cd7f2d0ed10ba5ab27ddc75c90dfec32547e8",
+          "bytes": 42478
         },
         "ch01-methodology.qa.json": {
-          "sha256": "639d5649dd1ff6e8c8e693d3f7473ae6d7a33912118647ef2d94e8599f7b4736",
-          "bytes": 35470
+          "sha256": "83d486e79f7f45a6c739d00e95d1b71dc524c9f842988c0830a0e75e0aadc8d2",
+          "bytes": 35776
         },
         "ch01-methodology.contact.png": {
-          "sha256": "c8c885a35cad851e10cde066e079453552c5bc9893b4f74607d27765564551df",
-          "bytes": 421401
+          "sha256": "d6ce981f9ff6adb8b0d133bc6994d5386f9a7b6ea477f024fd973d2caefeb5d5",
+          "bytes": 385770
         },
         "ch01-methodology-poster.png": {
           "sha256": "39b94a7eeb9d7a748e7a2aafffe7987ad9492a313ee5fe6881bc8abe4ab0c343",
           "bytes": 82548
         },
         "ch01-methodology.asr.json": {
-          "sha256": "e3c5537eea5ea7afb2c2b717de9bded55112d35f03d1a589220a82ae35fecef5",
-          "bytes": 27636
+          "sha256": "29affe7321d3441a94c84b9c6e6efcd48e57087ba6d0d417f2e7f60d4648c39b",
+          "bytes": 28591
         },
-        "ch01-methodology.phones.json": {
-          "sha256": "9b16a406f58f377f2d007b728b2623943112c0f9bc25e5b847bcc2e735ab945a",
-          "bytes": 46842
+        "ch01-methodology.speech.json": {
+          "sha256": "c389a789ad636c4536141a40bb7a600db06964967273e60e8f2e8effb7e1cfb1",
+          "bytes": 379987
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 3,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 2,
+      "continuous_paragraphs": 16,
+      "cues": 63,
+      "extreme_pace_review_groups": [],
       "id": "ch02-01-monolith",
       "title": "只换库存，为什么还得把整家店一起更新？",
       "question": "三个副本都能卖菜，这是三个服务，还是同一份程序？",
-      "seconds": 329.125,
+      "seconds": 373.583333,
       "original_seconds": 243.291667,
       "video": "videos/ch02-01-monolith/ch02-01-monolith.mp4",
       "subtitles": "videos/ch02-01-monolith/ch02-01-monolith.srt",
       "notes": "chapters/ch02-01-monolith.md",
+      "media_provenance": {
+        "media_source": "f8141e6fb2c6a14fcc331502d64f6ae0ab7538f5",
+        "artifact_production_source": "f8141e6fb2c6a14fcc331502d64f6ae0ab7538f5",
+        "run": 53217177584,
+        "artifact_id": 18433240836,
+        "artifact_digest": "sha256:ec983183cf17597f20b23796ee4c49f93bf98954294f38937510fdfec95002f9",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch02-01-monolith.mp4": {
-          "sha256": "3d484f2b62b75e96172b220c35e0efc36f82daa2317345d4e59c6ddb26c0ae82",
-          "bytes": 6780569
+          "sha256": "c4d78dc41e513294e4af3615e1dd17badb3cbfaaa0474c56860201a3a5bbf6fd",
+          "bytes": 7765263
         },
         "ch02-01-monolith.srt": {
-          "sha256": "87b06ca5135242d953ba1014a311483a2e58a2b3d7928ea5cdb872cd674f15a9",
+          "sha256": "388c98c4741f2a917ecd8bf6b3163a4a8964894556906bb92ce69508b68b834f",
           "bytes": 6488
         },
         "ch02-01-monolith.timing.json": {
-          "sha256": "63ede53815ca6cb3e2a870e2e3361a9144d8854d78cdee7c7c71fd4ad51eed99",
-          "bytes": 22594
+          "sha256": "a3e40c4770a8c2695e33e263adc3f0ef491d03dce84837ccbe2ebaa9e53162f6",
+          "bytes": 25935
         },
         "ch02-01-monolith.qa.json": {
-          "sha256": "30f3fcc9a13402e11e580d7c450e0849fd4cb8310c82cbb6f238ef055bd24e61",
-          "bytes": 24018
+          "sha256": "810ab68002124debbd2e635c58b4af8d6086bbcc3caa6e57e0772d89192b3e20",
+          "bytes": 24546
         },
         "ch02-01-monolith.contact.png": {
-          "sha256": "e9aef9c747ecf9c26f25a4974483168d5cdb94d4a6ef3802a2a5e6ae54578505",
-          "bytes": 400148
+          "sha256": "9681d57f4a29f2fbc5978804e82ba39a75024cd1ac4235d1c1f3d1b687685666",
+          "bytes": 386060
         },
         "ch02-01-monolith-poster.png": {
           "sha256": "cfc545cca95a12acee99fc4ba9a475c93eb7037ba16ba0e7b05ff6dac4ec63dd",
           "bytes": 84594
         },
         "ch02-01-monolith.asr.json": {
-          "sha256": "a11d38798a26c7fd054a327fb604d158770ce463e4217f01230374613bec3797",
-          "bytes": 16923
+          "sha256": "212ab78c772f36410a40704f904a89039a0eb03494f6b22ff45690ebb0e7573d",
+          "bytes": 19265
         },
-        "ch02-01-monolith.phones.json": {
-          "sha256": "5ea25d272f8ad7ac0de2ceaae6aced7afe764a788e7c5a1cfaa2f460bff4f513",
-          "bytes": 28939
+        "ch02-01-monolith.speech.json": {
+          "sha256": "10fafde82692e446cac28105a76b1185e84f5c6c32d6ab2b4c427908ccf350e3",
+          "bytes": 281658
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 3,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 1,
+      "continuous_paragraphs": 13,
+      "cues": 65,
+      "extreme_pace_review_groups": [],
       "id": "ch02-02-layered",
       "title": "同一张优惠券，为什么手机能用、团购代下单却不能？",
       "question": "把手机入口换成定时补单，满减规则是否还要写第二份？",
-      "seconds": 328.75,
+      "seconds": 365.5,
       "original_seconds": 261.2,
       "video": "videos/ch02-02-layered/ch02-02-layered.mp4",
       "subtitles": "videos/ch02-02-layered/ch02-02-layered.srt",
       "notes": "chapters/ch02-02-layered.md",
+      "media_provenance": {
+        "media_source": "42b90684f4051bd8aca1c7ae4fc86a4bbe4ffc1f",
+        "artifact_production_source": "42b90684f4051bd8aca1c7ae4fc86a4bbe4ffc1f",
+        "run": 53213476482,
+        "artifact_id": 18431582744,
+        "artifact_digest": "sha256:f4b35fbc6ac2bc696d55a2eff6dcf39869f60b2a429bfc270d4c2849fb468675",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch02-02-layered.mp4": {
-          "sha256": "476a3d816fd33ca58fbcc79c255a5d0e0211a5f78b3b2ab85ea285f3ed818c68",
-          "bytes": 6897855
+          "sha256": "09f1809ca2fab369b71590f28da5c7303aeaf3b6ab6af4238d4a4f0d7e7e1cd5",
+          "bytes": 7787312
         },
         "ch02-02-layered.srt": {
-          "sha256": "231361880dba7740652bf68bab766d680d3688ea24b645fb060d95aaaee95edf",
+          "sha256": "339adce8c1b4c8048b2a29f04c35d90ce37a12d70d84f982be190b1ea9b5d739",
           "bytes": 6490
         },
         "ch02-02-layered.timing.json": {
-          "sha256": "46aad2247f2c4a654a832a77d66df8b630bdfa43892b0613cae6bf4cc59a48fb",
-          "bytes": 22912
+          "sha256": "b6453d9ff8104f63e06c5ee38752c63a5b12a34f3f53fea6e56a4e5f057648c7",
+          "bytes": 26321
         },
         "ch02-02-layered.qa.json": {
-          "sha256": "a8b2341025d2437b27ea17f7daaf4fe26e168f2d14cc6f423d90127fa189bb2d",
-          "bytes": 24554
+          "sha256": "46c35ea523cfecae9062afbe561271985a47c539e20e51ebaef897a0154c16cd",
+          "bytes": 25047
         },
         "ch02-02-layered.contact.png": {
-          "sha256": "946f9554c02f982ae40c630175dd72878db4548d339fcb7c92190ada36c64519",
-          "bytes": 394076
+          "sha256": "e404962625932e9dbef726ac0f18285faf146f140de229854b056a6008bc23a1",
+          "bytes": 395900
         },
         "ch02-02-layered-poster.png": {
           "sha256": "54d4edf4fee12a8997e74413c7210c5e820fe1805d60248304d4807d990f73c2",
           "bytes": 90526
         },
         "ch02-02-layered.asr.json": {
-          "sha256": "137bb43b74ac33a46053e709cead6888f60a9dc5295e61259dbaa53693442149",
-          "bytes": 17074
+          "sha256": "bffec89d1f9cb9f2c5e98546fe21412825208df6e517b563d3635c615318e91e",
+          "bytes": 19309
         },
-        "ch02-02-layered.phones.json": {
-          "sha256": "9eedbf871380c50b4abad3e17d9e5cbb1924bd8af456adb8ad1f8a19d24dd954",
-          "bytes": 30573
+        "ch02-02-layered.speech.json": {
+          "sha256": "cf27483f109b84db4866340b52409b8775a114ee4131ebb048e3f5e13bbc2155",
+          "bytes": 289336
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
+      "same_exact_adjacent_repetitions": 0,
       "asr_review_count": 0,
+      "continuous_paragraphs": 15,
+      "cues": 67,
+      "extreme_pace_review_groups": [],
       "id": "ch02-03-modular-monolith",
       "title": "订单要留两袋米，为什么不能直接改库存表？",
       "question": "同一家店只有一个程序，怎样先试出将来有用的业务边界？",
-      "seconds": 354.916667,
+      "seconds": 411.625,
       "original_seconds": 257.25,
       "video": "videos/ch02-03-modular-monolith/ch02-03-modular-monolith.mp4",
       "subtitles": "videos/ch02-03-modular-monolith/ch02-03-modular-monolith.srt",
       "notes": "chapters/ch02-03-modular-monolith.md",
+      "media_provenance": {
+        "media_source": "ddf48520f59d25043b8336213b24bc51151af727",
+        "artifact_production_source": "42b90684f4051bd8aca1c7ae4fc86a4bbe4ffc1f",
+        "run": 53213476482,
+        "artifact_id": 18431582744,
+        "artifact_digest": "sha256:f4b35fbc6ac2bc696d55a2eff6dcf39869f60b2a429bfc270d4c2849fb468675",
+        "exact_prior_complete_course_reused": true,
+        "previous_accepted_media": {
+          "source_of_accepted_artifact": "ddf48520f59d25043b8336213b24bc51151af727",
+          "from_run": 53208491442,
+          "from_artifact": 18429679922,
+          "original_or_repair": "previous-scoped-repair",
+          "materialized_variants": [],
+          "fresh_render": false
+        }
+      },
       "files": {
         "ch02-03-modular-monolith.mp4": {
-          "sha256": "71f9c45967202372c4418c4df328201f02e2e170fdca84259e4396ed8b9be939",
-          "bytes": 7460066
+          "sha256": "b64ef6268be6011d6fd06fb9a13802b808031a22c446d354fe8d19f811e26bbe",
+          "bytes": 8740605
         },
         "ch02-03-modular-monolith.srt": {
-          "sha256": "579cca800d6f035a149210360cbf8d3de47ac91efc91fdd2de2111af6e44a19f",
+          "sha256": "883dbeee23a134fe4891d5bdeeed7fa8c575f891c73047c9d19f620c0b734b5a",
           "bytes": 6943
         },
         "ch02-03-modular-monolith.timing.json": {
-          "sha256": "a8a506c3b7dfb3562e0c8d867247e1c6e6b617a54a2d760f3e5f4acac8764c88",
-          "bytes": 24214
+          "sha256": "2d5d0a6c5e8fb827519e81597e98a4eea69033ef90126a934047704cb5b9b99e",
+          "bytes": 27711
         },
         "ch02-03-modular-monolith.qa.json": {
-          "sha256": "2a1eeaa2f2a5bde3c6a8e2b4f1624cbc83f73b095eb188959147b31908d0f41b",
-          "bytes": 25141
+          "sha256": "5f5b23081e92546c49e4f9be5e1554181a0ac23a8db8fadf33d39a169195b9f4",
+          "bytes": 25626
         },
         "ch02-03-modular-monolith.contact.png": {
-          "sha256": "bed5cd3a681bdfc0ec998927d1a7fdc2a1f614ad9c9f9b6194105488c7e9d06a",
-          "bytes": 408122
+          "sha256": "1b9dbc8b23f6c62daa3a00b9664e9af56e2e1768660a7db45cc905fc123cd6a4",
+          "bytes": 429010
         },
         "ch02-03-modular-monolith-poster.png": {
           "sha256": "cdf009f79789597c4ad6d06866a076d1463b459ca1bf4128f9dd8db95994d464",
           "bytes": 82349
         },
         "ch02-03-modular-monolith.asr.json": {
-          "sha256": "01957595bf15c36104ca0b1e0260d27423e32920fe974c9e804dc38ee0684ca0",
-          "bytes": 18078
+          "sha256": "7dbc776939eab5b5e6ae1a6274c14638bfd4348f3d90ca91cf3fe59fd6b4e4b8",
+          "bytes": 19032
         },
-        "ch02-03-modular-monolith.phones.json": {
-          "sha256": "18375844ecafeb25aa8ae0f0a1c8f4aa44d012668f1d397124c378844f87025a",
-          "bytes": 31464
+        "ch02-03-modular-monolith.speech.json": {
+          "sha256": "96d4c8f9bddda29ac3e346cc9c364acd2225bbc54c2042f2ad09605908047414",
+          "bytes": 214500
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 3,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 0,
+      "continuous_paragraphs": 16,
+      "cues": 65,
+      "extreme_pace_review_groups": [],
       "id": "ch02-04-hexagonal-clean",
       "title": "换一台打印机，为什么要重写退货规则？",
       "question": "门店换设备、线上增加入口，哪些规则不应该跟着改？",
-      "seconds": 338.791667,
+      "seconds": 388.291667,
       "original_seconds": 264.125,
       "video": "videos/ch02-04-hexagonal-clean/ch02-04-hexagonal-clean.mp4",
       "subtitles": "videos/ch02-04-hexagonal-clean/ch02-04-hexagonal-clean.srt",
       "notes": "chapters/ch02-04-hexagonal-clean.md",
+      "media_provenance": {
+        "media_source": "6e4881c17d68eba92f0e1f490cbf22d995904548",
+        "artifact_production_source": "6e4881c17d68eba92f0e1f490cbf22d995904548",
+        "run": 53210660403,
+        "artifact_id": 18431478288,
+        "artifact_digest": "sha256:1ebe6c9f68ef6f008d1d0c5bec9fd3e77ce6ea5293fc59a19cf92699d8e667b3",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch02-04-hexagonal-clean.mp4": {
-          "sha256": "1adf25dddc729d797238a674f64f3ae8add21e9c29e03938b41b3a4d5566632c",
-          "bytes": 7057449
+          "sha256": "725db270b7b89cc85512142cb6c27a5c79cf96d4b7976add496cb4e76bf4d2d3",
+          "bytes": 8220747
         },
         "ch02-04-hexagonal-clean.srt": {
-          "sha256": "923ad6bbfa5f2f177c961ca350262353e6b71223b4b55f59b9b26aae8ddeeb25",
+          "sha256": "22f22f024d94fd3ce6320aa829691d4ce961b9f9607edc0657a2d8eee15aafae",
           "bytes": 6765
         },
         "ch02-04-hexagonal-clean.timing.json": {
-          "sha256": "48da532ab0e01aad2718808f5edf09dc8a734a2ed61c96781ece7a3298d9ba7a",
-          "bytes": 23445
+          "sha256": "58500cef3329412bc28f4f4a11616b3957e086443cd8329c655a3b38cc9618c9",
+          "bytes": 26863
         },
         "ch02-04-hexagonal-clean.qa.json": {
-          "sha256": "9d211176513840393c9e943c1c807877a6a242f1fbc4c69cd61fde50e1112e91",
-          "bytes": 24597
+          "sha256": "4ae82e7e91847276028940567902e1a43c5059f406b4e7c2c68756253f5403be",
+          "bytes": 25103
         },
         "ch02-04-hexagonal-clean.contact.png": {
-          "sha256": "e669b331eaa854059f847d315590618d1862e6c580f8018e272115a20b79a9c7",
-          "bytes": 408282
+          "sha256": "807240823d9ecec0d6236ce09c7d4c85a361af491c4973604a361957d8e7f583",
+          "bytes": 400529
         },
         "ch02-04-hexagonal-clean-poster.png": {
           "sha256": "6b9c921da3daf5e8f16872d5cb9e677b17744590ccf7eba2195b3d67a2ec8306",
           "bytes": 75353
         },
         "ch02-04-hexagonal-clean.asr.json": {
-          "sha256": "7120eb912797c4123bf0a0140225a193bb9c060b3f0756bef9de66c61a5ff0ab",
-          "bytes": 17573
+          "sha256": "d04db2e05715f558190d96e1448f15c42048453d2550249cb25464cf864a8f8a",
+          "bytes": 18542
         },
-        "ch02-04-hexagonal-clean.phones.json": {
-          "sha256": "d6c88ea024f3e176f30a7d01fe4ef45fcd5db0d2f2284ceed3c7ebf1d7e058e5",
-          "bytes": 31576
+        "ch02-04-hexagonal-clean.speech.json": {
+          "sha256": "b5e49d9d77c3b8b8816b2418c8cd0cef578f064e2307f7857439999309a8479c",
+          "bytes": 284115
         }
-      },
-      "media_provenance": {
-        "kind": "regenerated",
-        "render_source": "307e9c9a22f72df175d9f85fe57bfda695842a81",
-        "run_id": 53180008234,
-        "affected_cue": 58,
-        "before_polyphone_token": [
-          "得出",
-          "ㄉ ㄜ 2 ㄔ ㄨ 1"
-        ],
-        "after_polyphone_token": [
-          "得",
-          "ㄉ ㄜ 5"
-        ]
       }
     },
     {
-      "asr_review_count": 2,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 4,
+      "continuous_paragraphs": 20,
+      "cues": 78,
+      "extreme_pace_review_groups": [],
       "id": "ch02-05-soa-esb",
       "title": "新订单怎么让老仓库留两袋米？",
       "question": "新品小程序说一种格式，不能停机更换的老库存系统只认另一种，谁来翻译？",
-      "seconds": 401.375,
+      "seconds": 433.125,
       "original_seconds": 265.5,
       "video": "videos/ch02-05-soa-esb/ch02-05-soa-esb.mp4",
       "subtitles": "videos/ch02-05-soa-esb/ch02-05-soa-esb.srt",
       "notes": "chapters/ch02-05-soa-esb.md",
+      "media_provenance": {
+        "media_source": "6e4881c17d68eba92f0e1f490cbf22d995904548",
+        "artifact_production_source": "6e4881c17d68eba92f0e1f490cbf22d995904548",
+        "run": 53210660403,
+        "artifact_id": 18431478288,
+        "artifact_digest": "sha256:1ebe6c9f68ef6f008d1d0c5bec9fd3e77ce6ea5293fc59a19cf92699d8e667b3",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch02-05-soa-esb.mp4": {
-          "sha256": "2eb04ba10aefd55c3ecad55a1d4845518c32f86577952cdc0ac6ea55961c728d",
-          "bytes": 8425239
+          "sha256": "e3dbd32da2523d802ba74d6b872e0dbcadc16f1abc7cd17ac23624928bc3ce3d",
+          "bytes": 9263250
         },
         "ch02-05-soa-esb.srt": {
-          "sha256": "de92b5c2112ca8897fa2ce20cd741091673b585b2c6a51f4d124391d4380a82d",
+          "sha256": "7feb6e0baf2fb5e2bcf764f639441530ae0a516cefe292bc50632e106e67f7ac",
           "bytes": 8005
         },
         "ch02-05-soa-esb.timing.json": {
-          "sha256": "6ed73611145d24dc9db2d3ecd965fb5a2194bd741e26728bcad53bfc13a9ecf8",
-          "bytes": 27937
+          "sha256": "a9e8bfbf05da394843db5dbdf406a2735d8e129caff736d8efe366c559371f00",
+          "bytes": 31886
         },
         "ch02-05-soa-esb.qa.json": {
-          "sha256": "dc21a7c78ce0d1b67c15e3eca40615ef35fa04d0445d9bcfa873a0af4480a98c",
-          "bytes": 28216
+          "sha256": "f09a7d7ab41d07d17e30fce32fb84980fed73e8c79f94588984532ac1c9bd05d",
+          "bytes": 28999
         },
         "ch02-05-soa-esb.contact.png": {
-          "sha256": "625f05accb9823847418f7a8457f442644696a8c73538e6e0b09db7c9fef1df1",
-          "bytes": 447654
+          "sha256": "183901dcf7641773959f8e0d65758200007edb532d237c08b2e5169fd18c3ec4",
+          "bytes": 445108
         },
         "ch02-05-soa-esb-poster.png": {
           "sha256": "8eb23bc0488967e8ab7f577fb75438922024eb5fee4e81ad33b305015e4a850b",
           "bytes": 90840
         },
         "ch02-05-soa-esb.asr.json": {
-          "sha256": "de5d0709c91e38cb6de44045f78ec287d0ae6f5d7e5f6744d41f7cdbb803d919",
-          "bytes": 20857
+          "sha256": "47346a252c8495142c0f15ddce02686b6ccb58d66b67b14144eeb1707ad1696b",
+          "bytes": 21817
         },
-        "ch02-05-soa-esb.phones.json": {
-          "sha256": "7dacf5db791633d9528db99cd8f065a756ed1676f83b292c393083d3ae3c4908",
-          "bytes": 34453
+        "ch02-05-soa-esb.speech.json": {
+          "sha256": "fcd4bfcbcb051033e31ab84b97eb4dcaf6c19ef52950ded670d1e9845c951e28",
+          "bytes": 284928
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 4,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 1,
+      "continuous_paragraphs": 16,
+      "cues": 66,
+      "extreme_pace_review_groups": [],
       "id": "ch02-06-microservices",
       "title": "库存没回信，能不能告诉顾客“肯定没扣”？",
       "question": "把库存从订单程序中拆出去，到底多了哪一种以前少见的结果？",
-      "seconds": 350.083333,
+      "seconds": 395.166667,
       "original_seconds": 264,
       "video": "videos/ch02-06-microservices/ch02-06-microservices.mp4",
       "subtitles": "videos/ch02-06-microservices/ch02-06-microservices.srt",
       "notes": "chapters/ch02-06-microservices.md",
+      "media_provenance": {
+        "media_source": "32a62253d29bff4e8de8a5d4742ab528d801efe2",
+        "artifact_production_source": "32a62253d29bff4e8de8a5d4742ab528d801efe2",
+        "run": 53214402692,
+        "artifact_id": 18430933710,
+        "artifact_digest": "sha256:c92b78934e3e47b29f04ab34cdeddedbefc6f88f5e123b4e78272457521f2930",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch02-06-microservices.mp4": {
-          "sha256": "ec45e048bf72f3dad5acb6058c93b51e1e8525b109a25e3d540c80f4702165cc",
-          "bytes": 7318749
+          "sha256": "499775ce2ad711198eb0d3fcd2b92fbe672a68f3f24dbbad3fd6485e8e427aaf",
+          "bytes": 8353018
         },
         "ch02-06-microservices.srt": {
-          "sha256": "2681e706757dcd66bf94a9142a5d933dfc1e1abf6584a4709d8da58dd9502daa",
+          "sha256": "f61e6219f792035af5df9d756a6ff29d850d1627a42b18806723d167f6ffa9db",
           "bytes": 6869
         },
         "ch02-06-microservices.timing.json": {
-          "sha256": "baf1bf528216867e0b5afdb1c030947f9c5b71ca40671dd9d4d36db2ea1254b1",
-          "bytes": 23817
+          "sha256": "06bc66b1b1bb74f184fd420f229375fb4080630b3cd5e67e44f5b34b2625a0cc",
+          "bytes": 27276
         },
         "ch02-06-microservices.qa.json": {
-          "sha256": "0f726dea4bab8c678774e2e7d012e7138467b3c5c24260fb120701f438ece64b",
-          "bytes": 24842
+          "sha256": "ec2a6e7b8ba3f36de061c453c064f7e01b59e43cf836153c4a7537b52b3a0026",
+          "bytes": 25368
         },
         "ch02-06-microservices.contact.png": {
-          "sha256": "46371981a0d23c6b78d5c879ad68da0962ba9f0718bcb8cad77ff57f7bd8b2dd",
-          "bytes": 404421
+          "sha256": "13b1a65c88ab69c5d3855e820f428d240b469c3e0a7b914001e3e3bded924628",
+          "bytes": 404356
         },
         "ch02-06-microservices-poster.png": {
           "sha256": "23d933b6a27ee979e4437e843c7835aae86011b59f9fabe29fbc081503acaaab",
           "bytes": 87788
         },
         "ch02-06-microservices.asr.json": {
-          "sha256": "9795bf8a75c4f8c41e51dafa55f820b00944e9534fe5f42c3e21310ce4952a16",
-          "bytes": 17872
+          "sha256": "cf6449fc0282d3fbc003e9569163fc1506cda77824d684a39fafa339efab913d",
+          "bytes": 18847
         },
-        "ch02-06-microservices.phones.json": {
-          "sha256": "3129dc67d3d8bd762ed0d9bf5d27198abd4148dd47257119fd03d2923676b016",
-          "bytes": 31873
+        "ch02-06-microservices.speech.json": {
+          "sha256": "27901ff18678c8f15413b55255f47e510010a00b761c26c1abfdaa3f85f49aeb",
+          "bytes": 301161
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 3,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 1,
+      "continuous_paragraphs": 15,
+      "cues": 66,
+      "extreme_pace_review_groups": [],
       "id": "ch02-07-event-driven",
       "title": "顾客已经下单，为什么还得等积分部回电话？",
       "question": "下单后短信、积分和仓库都要知道，哪些必须马上回答，哪些可以稍后跟上？",
-      "seconds": 350.916667,
+      "seconds": 396.333333,
       "original_seconds": 265.4,
       "video": "videos/ch02-07-event-driven/ch02-07-event-driven.mp4",
       "subtitles": "videos/ch02-07-event-driven/ch02-07-event-driven.srt",
       "notes": "chapters/ch02-07-event-driven.md",
+      "media_provenance": {
+        "media_source": "32a62253d29bff4e8de8a5d4742ab528d801efe2",
+        "artifact_production_source": "32a62253d29bff4e8de8a5d4742ab528d801efe2",
+        "run": 53214402692,
+        "artifact_id": 18430933710,
+        "artifact_digest": "sha256:c92b78934e3e47b29f04ab34cdeddedbefc6f88f5e123b4e78272457521f2930",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch02-07-event-driven.mp4": {
-          "sha256": "ada0149305ebc7f9b38ce4cc36de003970aa9599ba989663e30b279238ceacae",
-          "bytes": 7352081
+          "sha256": "17d4c59a97b1e042ef86d274c236fa0fb3ec678a7d57f159da63761851f55f53",
+          "bytes": 8410493
         },
         "ch02-07-event-driven.srt": {
-          "sha256": "b24e054ea0099c7f0559302e1182e2956595ca33ffb32d542bf7c21997f53db5",
+          "sha256": "84736ada718023c4ec852709adbb9a7ed1f2933e81716511f355bc9487457945",
           "bytes": 6902
         },
         "ch02-07-event-driven.timing.json": {
-          "sha256": "f2adc8be17d52cc9a75598aa9c1447065168bff924f8f1d75202cdf457e8ad7e",
-          "bytes": 23904
+          "sha256": "b70586f8cbdfbe2387d7187600c51475d99df92ad072797670de71dde3f0a632",
+          "bytes": 27360
         },
         "ch02-07-event-driven.qa.json": {
-          "sha256": "e58d5d0386982a1ad89d2367c903c1bde266eb02a9328a653ca167ebbe099303",
-          "bytes": 24852
+          "sha256": "24ac737faeb7f4bb5f043851aed86b718d8ad6eda746f4a6c4270470b04db4e2",
+          "bytes": 25362
         },
         "ch02-07-event-driven.contact.png": {
-          "sha256": "35d3d34853ab86473bd30002a4f1699d8966375d4fb4fa74d8259680c5fce6f2",
-          "bytes": 412325
+          "sha256": "7d8dfd6697293122eec4684791e0e2941809be829e003f6e3d12a2b5635b1d3e",
+          "bytes": 426141
         },
         "ch02-07-event-driven-poster.png": {
           "sha256": "bceadde759e7f03ee99b84f6b7fc1444aa236d41aa2cbd4d4e241f35c0c54ded",
           "bytes": 77980
         },
         "ch02-07-event-driven.asr.json": {
-          "sha256": "fae5082e111d275d6853d4ff5c9bfb5849848aeef06e9946f438045795247e5c",
-          "bytes": 17896
+          "sha256": "d46547fc62b1d7b4d8733a87401efc21bbd1c3200724752cf7d64b1dc2c0664a",
+          "bytes": 18841
         },
-        "ch02-07-event-driven.phones.json": {
-          "sha256": "d2c5afa07d53cab97dd2620ec11a80d6148ec714b898ce8cfa1cc87ed0b819d5",
-          "bytes": 33354
+        "ch02-07-event-driven.speech.json": {
+          "sha256": "85327d2885d3abd373785501e27bc6d3b6f9ee1a409abd385636dc4310313777",
+          "bytes": 277247
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 4,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 0,
+      "continuous_paragraphs": 16,
+      "cues": 73,
+      "extreme_pace_review_groups": [],
       "id": "ch02-08-cqrs-event-sourcing",
       "title": "客服看到“已取消”，怎么知道顾客是否先付了钱？",
       "question": "一个字段只留下最后结果。要查清经过、又要快速显示列表，该保留什么？",
-      "seconds": 386.541667,
+      "seconds": 438.333333,
       "original_seconds": 284.5,
       "video": "videos/ch02-08-cqrs-event-sourcing/ch02-08-cqrs-event-sourcing.mp4",
       "subtitles": "videos/ch02-08-cqrs-event-sourcing/ch02-08-cqrs-event-sourcing.srt",
       "notes": "chapters/ch02-08-cqrs-event-sourcing.md",
+      "media_provenance": {
+        "media_source": "42e4d76d22ef9f69c4194b4bc71fbde0437bf774",
+        "artifact_production_source": "42e4d76d22ef9f69c4194b4bc71fbde0437bf774",
+        "run": 53210862593,
+        "artifact_id": 18431204463,
+        "artifact_digest": "sha256:53a7bb7c6e58edb98f865e9264466f91f2cf5a73693b82ca9203d04cbe3fa13d",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch02-08-cqrs-event-sourcing.mp4": {
-          "sha256": "d1fd3ddda04b35326bc857e598bff149619d53d60c9a746d571d09f75b1fb792",
-          "bytes": 8197442
+          "sha256": "966aeae753e615f3ed96763ef8bf92ce26b1d860780d22c8f723da9c33c1639e",
+          "bytes": 9348027
         },
         "ch02-08-cqrs-event-sourcing.srt": {
-          "sha256": "2347c7011512f764bbd5cea64592141d3e288f041acafbb1bc820717dc5fa003",
+          "sha256": "582a0b603cfa4f406e90aa9a48b3c8ab98ad6129b1e39bddf4eb3ba2bc6a07b7",
           "bytes": 7587
         },
         "ch02-08-cqrs-event-sourcing.timing.json": {
-          "sha256": "944294e6d2bb2879dc27768810f2bf9320a33ad1ab21b5dda84ad60ab7ae7f0c",
-          "bytes": 26329
+          "sha256": "0b6a349952aa61e7ab5044cab091d56b0e13a9b1815c68523677bbde12cf657a",
+          "bytes": 30077
         },
         "ch02-08-cqrs-event-sourcing.qa.json": {
-          "sha256": "ce417bc7dbf7326e2db80c53ab6a0f3aee0570a180335ef8d92d81ae42f2ef63",
-          "bytes": 26732
+          "sha256": "96da28377f4701d134d3eff691ece40121836366174c7d828dcccb79ab2df383",
+          "bytes": 27218
         },
         "ch02-08-cqrs-event-sourcing.contact.png": {
-          "sha256": "7d4529db816fe9f8a5c84d460c543971da26697a45a8a6ea17c4e7a3a0a839a1",
-          "bytes": 425615
+          "sha256": "0bc3579e43469ca6a915c36d0ccb42c5437f0ed0b88bc6cf5c09ecec7ab9c8ac",
+          "bytes": 426045
         },
         "ch02-08-cqrs-event-sourcing-poster.png": {
           "sha256": "bf0cf5aeee22c71e1aa1323a2a6f972c52c70b9da4590950a128eaf76d425b66",
           "bytes": 90825
         },
         "ch02-08-cqrs-event-sourcing.asr.json": {
-          "sha256": "4a0d9434142c4b0035a4b42758c794cfd2794c0c715dd538972969ee088c22a3",
-          "bytes": 19727
+          "sha256": "6d52a8dc642a3283d1a38676e03ce358bd4ce0fa63c7bf5965c6202d53a27f43",
+          "bytes": 20694
         },
-        "ch02-08-cqrs-event-sourcing.phones.json": {
-          "sha256": "4de67ff63c56e7121a4e4f1743be1145a300ebf2e771c34a6298670e34c6c565",
-          "bytes": 34716
+        "ch02-08-cqrs-event-sourcing.speech.json": {
+          "sha256": "908fea753a94e901cc223becfcbcac7fc2d86b830c1c669f199b16f23de4a005",
+          "bytes": 298283
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
+      "same_exact_adjacent_repetitions": 0,
       "asr_review_count": 1,
+      "continuous_paragraphs": 14,
+      "cues": 57,
+      "extreme_pace_review_groups": [],
       "id": "ch02-09-serverless",
       "title": "每天只跑半分钟的日报，值得养一台全天开机的服务器吗？",
       "question": "把程序交给平台按次运行，省了哪些事，又不能指望它替你记住什么？",
-      "seconds": 315.833333,
+      "seconds": 348.541667,
       "original_seconds": 237.166667,
       "video": "videos/ch02-09-serverless/ch02-09-serverless.mp4",
       "subtitles": "videos/ch02-09-serverless/ch02-09-serverless.srt",
       "notes": "chapters/ch02-09-serverless.md",
+      "media_provenance": {
+        "media_source": "42e4d76d22ef9f69c4194b4bc71fbde0437bf774",
+        "artifact_production_source": "42e4d76d22ef9f69c4194b4bc71fbde0437bf774",
+        "run": 53210862593,
+        "artifact_id": 18431204463,
+        "artifact_digest": "sha256:53a7bb7c6e58edb98f865e9264466f91f2cf5a73693b82ca9203d04cbe3fa13d",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch02-09-serverless.mp4": {
-          "sha256": "dfee68f8fe5e114f7781114d7a161d16447c09447d2c393b304862568c57dc7b",
-          "bytes": 6567837
+          "sha256": "f4b2fb08a32aa543c9cd12e6ecaea9399e56c6588dfeadfda769929ae4d7a82c",
+          "bytes": 7311149
         },
         "ch02-09-serverless.srt": {
-          "sha256": "69e102acfe132f69ea304512cd22c4e7d36e5d0d2c2a5ab4ebec5e283a52079f",
+          "sha256": "a8e03fb5b111f681706e0766c834e83df9dcc1e5847525892e3ea535e68c6cac",
           "bytes": 6107
         },
         "ch02-09-serverless.timing.json": {
-          "sha256": "7054890ebb02e22505a4aa4cb1fb5826e8c1c09478f51b687db39110e38fb619",
-          "bytes": 20941
+          "sha256": "7ea3961b3b42c31a2669069b128bdcde533ea6903aff5e2ab0c497c9954ecb26",
+          "bytes": 24038
         },
         "ch02-09-serverless.qa.json": {
-          "sha256": "1d31891db66e1c00920d6ae2d5ec9154dc9d24f09b606e1c30e5953a9b5319d3",
-          "bytes": 22221
+          "sha256": "07db431218d67a1cd227263822b2c1362e2f1fe5f44331c2f62d7b84111b078f",
+          "bytes": 22742
         },
         "ch02-09-serverless.contact.png": {
-          "sha256": "85f31ba4dab26baf28789ec1377c1093caaec5efe7e7f943dce3bf9d6182d9f4",
-          "bytes": 369322
+          "sha256": "609c6e94744b5343a96392a3f92707e9a5db67140aceca8177e22323814f1e0e",
+          "bytes": 381883
         },
         "ch02-09-serverless-poster.png": {
           "sha256": "b9f1700df40e820d676d785f61ab0cab23d452bc242a2aad39a8bba90ddf0018",
           "bytes": 68127
         },
         "ch02-09-serverless.asr.json": {
-          "sha256": "474537d37fc433f3b12b8d37735ff54931e95094027db82d8cc250871b7688b1",
-          "bytes": 15835
+          "sha256": "cfedce17a89d4c9239a16877c91722793a0126f01d9e6748c328cf4efa5d3f68",
+          "bytes": 16786
         },
-        "ch02-09-serverless.phones.json": {
-          "sha256": "478ef817c49ca8ae98a84f9246ed6e66d3a86f3be7bf87336ca461ea87792455",
-          "bytes": 29230
+        "ch02-09-serverless.speech.json": {
+          "sha256": "fd81620e7265c8a66e9a0af140b375ef877461a8bb82a609cf4a31fda7f05ca0",
+          "bytes": 208713
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 5,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 1,
+      "continuous_paragraphs": 17,
+      "cues": 70,
+      "extreme_pace_review_groups": [],
       "id": "ch02-10-evolution",
       "title": "外卖挤住堂食，是搬走一个窗口，还是推倒整家店？",
       "question": "团队都觉得现在太乱了。什么证据能证明拆开会比先整理更划算？",
-      "seconds": 387.666667,
+      "seconds": 429.875,
       "original_seconds": 299.208333,
       "video": "videos/ch02-10-evolution/ch02-10-evolution.mp4",
       "subtitles": "videos/ch02-10-evolution/ch02-10-evolution.srt",
       "notes": "chapters/ch02-10-evolution.md",
+      "media_provenance": {
+        "media_source": "e8fee9b2cfce930605180b925cb56b3837817b2a",
+        "artifact_production_source": "e8fee9b2cfce930605180b925cb56b3837817b2a",
+        "run": 53210822272,
+        "artifact_id": 18431458641,
+        "artifact_digest": "sha256:1d0d6169adcc12e7fc1bb7822a0b5dfab64268bf40eea7a197cc048c331a9765",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch02-10-evolution.mp4": {
-          "sha256": "8ffe78ddeba2734fda40d56da7f037b2f45fb0210fea895e4b1a642e41379acd",
-          "bytes": 8112694
+          "sha256": "550a65652f0a7687f8d7f00dd7e6b2c3ba6cfba3460919a25050709724be8791",
+          "bytes": 9080193
         },
         "ch02-10-evolution.srt": {
-          "sha256": "0cd6daa27da53d3b687e00b5a5167bdaf61cd494250a19ccbe95d8da626e8c27",
+          "sha256": "a0dbc654ad90180e3a002d86dff7d8bfb8022c09e9ccd7be429031937d11edeb",
           "bytes": 7540
         },
         "ch02-10-evolution.timing.json": {
-          "sha256": "7a55c66303c5ec3d47ef881911ae2e4cc3cd03546ee37b74b2d8fa2b2d9cac81",
-          "bytes": 25717
+          "sha256": "b0f0456ca506a6d4fa42b1a2831e8b02afcb53f258f4bafef7dde192790a9c8d",
+          "bytes": 29349
         },
         "ch02-10-evolution.qa.json": {
-          "sha256": "314f882abb7d6c1cb39b3debd3b1a96be86e8233c6a9a63f12448ae425c87c4e",
-          "bytes": 25901
+          "sha256": "e0c80eae097ae67f0103f3156d0ac0cef6be7fd014f5702fc3313fea9334e206",
+          "bytes": 26375
         },
         "ch02-10-evolution.contact.png": {
-          "sha256": "249305675e73e3b580cae8e14024a0016cd7df5be5f41dda90573824501c472e",
-          "bytes": 391203
+          "sha256": "f5360375fc72542c855832073150a600a702ec1f33e26628a83fc4ce44a32778",
+          "bytes": 387046
         },
         "ch02-10-evolution-poster.png": {
           "sha256": "30b646a308ff496558060488e1f7f4e101a00965d8d3c5c0ff621654eda57498",
           "bytes": 82292
         },
         "ch02-10-evolution.asr.json": {
-          "sha256": "e97531eb32ed3c57d1d56e47d97d68caefe7c8a7f85b28a71e74067bab66034c",
-          "bytes": 19384
+          "sha256": "123cc8ec917917b9f1906eb0b890feb1a86ddcb9d9007effe9ceac0124eb3f78",
+          "bytes": 20356
         },
-        "ch02-10-evolution.phones.json": {
-          "sha256": "8e0e4e3fe62bb1a6ece0c4214d5c198a15645ca7a406a283a437f3fcde773666",
-          "bytes": 33974
+        "ch02-10-evolution.speech.json": {
+          "sha256": "6548cc2246a1f852c91888c6312c88c7f8a028f7c1597ef12065ace686e07fe2",
+          "bytes": 303442
         }
-      },
-      "media_provenance": {
-        "kind": "regenerated",
-        "render_source": "307e9c9a22f72df175d9f85fe57bfda695842a81",
-        "run_id": 53180008234,
-        "affected_cue": 16,
-        "before_polyphone_token": [
-          "得出",
-          "ㄉ ㄜ 2 ㄔ ㄨ 1"
-        ],
-        "after_polyphone_token": [
-          "得",
-          "ㄉ ㄜ 5"
-        ]
       }
     },
     {
-      "asr_review_count": 4,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 0,
+      "continuous_paragraphs": 14,
+      "cues": 55,
+      "extreme_pace_review_groups": [],
       "id": "ch02-11-decision-tree",
       "title": "选架构时，为什么不该把九张工具卡排成一场淘汰赛？",
       "question": "单体、消息、六边形、读写模型能否出现在同一套团购系统里？",
-      "seconds": 317.458333,
+      "seconds": 367.75,
       "original_seconds": 245.208333,
       "video": "videos/ch02-11-decision-tree/ch02-11-decision-tree.mp4",
       "subtitles": "videos/ch02-11-decision-tree/ch02-11-decision-tree.srt",
       "notes": "chapters/ch02-11-decision-tree.md",
+      "media_provenance": {
+        "media_source": "e8fee9b2cfce930605180b925cb56b3837817b2a",
+        "artifact_production_source": "e8fee9b2cfce930605180b925cb56b3837817b2a",
+        "run": 53210822272,
+        "artifact_id": 18431458641,
+        "artifact_digest": "sha256:1d0d6169adcc12e7fc1bb7822a0b5dfab64268bf40eea7a197cc048c331a9765",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch02-11-decision-tree.mp4": {
-          "sha256": "782910bc4be09be288fbd3993e067eece5a214b49b8fe9b4f1eb379e44795247",
-          "bytes": 6737243
+          "sha256": "db88997182251500932ad687f1dc18e67e7d4fb951aedf78831591c42cd25bb4",
+          "bytes": 7877246
         },
         "ch02-11-decision-tree.srt": {
-          "sha256": "b9d2018c67b8285cda90d36cc4df98f319351e512a9a2d55e1457012c0fdd692",
+          "sha256": "27e57a7fa2ae14230cc81903d4f5f380781c57de53e3575f8e7e669f4835084a",
           "bytes": 6089
         },
         "ch02-11-decision-tree.timing.json": {
-          "sha256": "63ada83b38ccac5b023929a8c0d3e2bb6dc6ee3b81f4d11a5b556d27a2fdca62",
-          "bytes": 20567
+          "sha256": "88313b9e54bf5f1c1475f68dc8f418b7c8693d4a2d697fbdb477a12d0ef38945",
+          "bytes": 23585
         },
         "ch02-11-decision-tree.qa.json": {
-          "sha256": "0aabefa6101eb93f9e3c804f8a52fe45f79de9713c6b0241bddb6d489c422bc0",
-          "bytes": 21693
+          "sha256": "c6ab8165f14f3de613cfadf831d1b290a377a7bcf32f75b901c4fea173cf677b",
+          "bytes": 22245
         },
         "ch02-11-decision-tree.contact.png": {
-          "sha256": "6da1e284a699424a31e811b45a0f435f4f3cae1835908139ba3e2d33ebf4eb85",
-          "bytes": 389654
+          "sha256": "b77ed0343cc7952dfa633af1281c3d6a9d37ba823821f99bf81196d3c5bbabe1",
+          "bytes": 389351
         },
         "ch02-11-decision-tree-poster.png": {
           "sha256": "ce39b66be242e89896f5148b942987348d9ea4afca81cbe678a4aac80a267052",
           "bytes": 82325
         },
         "ch02-11-decision-tree.asr.json": {
-          "sha256": "e922a83618b2a21e76acd715bf523ea9431704a4025712f08e96e7ddfaeba314",
-          "bytes": 15659
+          "sha256": "7f52a28efeae40650fe6a481c63bb981e43938df4352454d42e04f40e4fcb1f1",
+          "bytes": 18264
         },
-        "ch02-11-decision-tree.phones.json": {
-          "sha256": "b8a10d12a2d955226072bec53e143026b0b99df60c3157a2e103eab1ab046de8",
-          "bytes": 26662
+        "ch02-11-decision-tree.speech.json": {
+          "sha256": "bac96a88877f265e9e9c2c9febc4c20cc2c032e2d8a8d3f6c0bec51ecc7d4f63",
+          "bytes": 207015
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 5,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 0,
+      "continuous_paragraphs": 16,
+      "cues": 62,
+      "extreme_pace_review_groups": [],
       "id": "ch03-01-cohesion-coupling",
       "title": "只想试九折，为什么仓库少了一袋米？",
       "question": "怎样判断代码分工是否合理，即使你完全不看代码？",
-      "seconds": 346.916667,
+      "seconds": 401.333333,
       "original_seconds": 249.666667,
       "video": "videos/ch03-01-cohesion-coupling/ch03-01-cohesion-coupling.mp4",
       "subtitles": "videos/ch03-01-cohesion-coupling/ch03-01-cohesion-coupling.srt",
       "notes": "chapters/ch03-01-cohesion-coupling.md",
+      "media_provenance": {
+        "media_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+        "artifact_production_source": "492d21a5ec804bef4bc7cceefc6ba7bf11dc0704",
+        "run": 53210880803,
+        "artifact_id": 18430442842,
+        "artifact_digest": "sha256:629c1c24fce9d8ede4a650d0abecf5d6461e11ce5a1832bfced5bdd13a8b53dd",
+        "exact_prior_complete_course_reused": true,
+        "previous_accepted_media": {
+          "source_of_accepted_artifact": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+          "from_run": 53205759817,
+          "from_artifact": 18427829801,
+          "original_or_repair": "original-production",
+          "materialized_variants": [],
+          "fresh_render": false
+        }
+      },
       "files": {
         "ch03-01-cohesion-coupling.mp4": {
-          "sha256": "574c8d6450c979890a925360e4a555dcd0fd713e70cbb864d29d7880b987c03f",
-          "bytes": 7322573
+          "sha256": "c62731880f137149e477d986b8fc413976bbb1835c7b9d1cf099ac37b371746b",
+          "bytes": 8529646
         },
         "ch03-01-cohesion-coupling.srt": {
-          "sha256": "407cb39e73abdf7fb1cbfb656a044479e0a511309058a3c408c618cb41eeae1d",
+          "sha256": "ae256ec44c3461c91b4691e28f8ad2c68703b5b0e36c19627f267db80101ea09",
           "bytes": 6759
         },
         "ch03-01-cohesion-coupling.timing.json": {
-          "sha256": "60646931a8a2c3bcc12e2ec204a380d833ed80eea694ba3f772c333ca37fc5ff",
-          "bytes": 22937
+          "sha256": "a510f0b76ca2c7334009091c3b7a38c6ea57e08769acfaae69dc14635d267a39",
+          "bytes": 26245
         },
         "ch03-01-cohesion-coupling.qa.json": {
-          "sha256": "f462acc38a0523761b09d9976c1b3efe2ada28b403069bf8cf85a2269397f3eb",
-          "bytes": 24030
+          "sha256": "2b9111db8c1a5b0346f674831bfe4a9fb36f747832d50f9bb31a3de170605cdf",
+          "bytes": 24567
         },
         "ch03-01-cohesion-coupling.contact.png": {
-          "sha256": "1df5e352e11ad8e91cff6c7c98fc50c720a2580e8bd2ad1d4597d68a4bafc262",
-          "bytes": 428596
+          "sha256": "ab5ac6f929ffe6b3e8779f7772a637987d838170e7401c12e6d2f49d3d055621",
+          "bytes": 439152
         },
         "ch03-01-cohesion-coupling-poster.png": {
           "sha256": "596f99c49935bdd6b5afe516f64130219dc99c995ff9e64884a5bbf43a49d233",
           "bytes": 83430
         },
         "ch03-01-cohesion-coupling.asr.json": {
-          "sha256": "e24f313b8e85ee7d72ee0b226ce166cfc651cbab820f485f9ae7bb20429ae802",
-          "bytes": 17401
+          "sha256": "b3ea6c580997c8259e532e82b0b4bfcd2f883c062c05ff2030862550028451a7",
+          "bytes": 18327
         },
-        "ch03-01-cohesion-coupling.phones.json": {
-          "sha256": "80d8811194ebd21df66af5f006b44790095d485ecd40e8907c990905c33d0bae",
-          "bytes": 30982
+        "ch03-01-cohesion-coupling.speech.json": {
+          "sha256": "7aa101faebe6cc744227c69cb23f9c9ad2a6de57d81b7fcf45c5d25118f48936",
+          "bytes": 213296
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 1,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 0,
+      "continuous_paragraphs": 16,
+      "cues": 67,
+      "extreme_pace_review_groups": [],
       "id": "ch03-02-solid",
       "title": "同一张发票为什么会被三个部门改坏？",
       "question": "听完五条设计原则，能不能拿它们检查一次普通需求，而不必背五个字母？",
-      "seconds": 335.5,
+      "seconds": 359.291667,
       "original_seconds": 237.75,
       "video": "videos/ch03-02-solid/ch03-02-solid.mp4",
       "subtitles": "videos/ch03-02-solid/ch03-02-solid.srt",
       "notes": "chapters/ch03-02-solid.md",
+      "media_provenance": {
+        "media_source": "492d21a5ec804bef4bc7cceefc6ba7bf11dc0704",
+        "artifact_production_source": "492d21a5ec804bef4bc7cceefc6ba7bf11dc0704",
+        "run": 53210880803,
+        "artifact_id": 18430442842,
+        "artifact_digest": "sha256:629c1c24fce9d8ede4a650d0abecf5d6461e11ce5a1832bfced5bdd13a8b53dd",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch03-02-solid.mp4": {
-          "sha256": "fa603853b9398943bcd21e741044abd238c40d3c53eb43d5bf70913db9a3c898",
-          "bytes": 6992885
+          "sha256": "03a17bda567d574739929fc5fe14f0e756a8e9f7df8c547f153b5bedb8944981",
+          "bytes": 7645860
         },
         "ch03-02-solid.srt": {
-          "sha256": "6e30fea04f792d934ecfa911be6ef4397d659f087f57edfc38d9b8d4fa596d72",
+          "sha256": "160406b0223208e83b92ba2237aef92f05a26b8d23c47a0206a94a17681b6b0b",
           "bytes": 6700
         },
         "ch03-02-solid.timing.json": {
-          "sha256": "a98a28617e333568e766a2efe1355ad9cb88c5d5f978c3dfe5bcb1af718c9b5a",
-          "bytes": 23626
+          "sha256": "2ae49f618bd9e4876c8c62b2fdd5ba89cc798a888137aff5196d3bc889b33437",
+          "bytes": 27118
         },
         "ch03-02-solid.qa.json": {
-          "sha256": "13de0e5c54363923cef6c34a927e6dfbe59cc150e58c41f8d9b4eba2758f71e7",
-          "bytes": 25060
+          "sha256": "e8a42df08c13046b36bae3423c24218a480c0b7551456dfe411ab08eb6ecae99",
+          "bytes": 25558
         },
         "ch03-02-solid.contact.png": {
-          "sha256": "76f280bf48bad0b4e67e739e87241693e66b631ace99157caa363b20b1741ed0",
-          "bytes": 407907
+          "sha256": "392a6d7ca99738b1107f3097538715cb4d8d2def84209bda528b42b361230b69",
+          "bytes": 380972
         },
         "ch03-02-solid-poster.png": {
           "sha256": "c169f1671a84b37e0d2c0522c432371228009886a421793c1f37cad5398555b3",
           "bytes": 89685
         },
         "ch03-02-solid.asr.json": {
-          "sha256": "7b8c469b59723cb279079d0b224a135a50ac75eaecf19ad43670225bd26fa4ae",
-          "bytes": 17611
+          "sha256": "b985b43e03837a7304b6f5206c5ab24df6bb6950ab6bc0231c65f470e9e57a1d",
+          "bytes": 20060
         },
-        "ch03-02-solid.phones.json": {
-          "sha256": "4f2257524ddb4357f1f81d61f98c89f863fce32792d555791123218ad1143e4f",
-          "bytes": 29776
+        "ch03-02-solid.speech.json": {
+          "sha256": "7d4aedcfc336ab030c75d0285259e080afd245a6284e39c28e878e78bd26bbc9",
+          "bytes": 271329
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 7,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 1,
+      "continuous_paragraphs": 18,
+      "cues": 72,
+      "extreme_pace_review_groups": [],
       "id": "ch03-03-design-patterns",
       "title": "一笔订单八种难题，是不是得背八个模式？",
       "question": "支付选一种、优惠叠几层、校验有一项不合格就停。它们看起来都像分支，为什么不能写成同一套流程？",
-      "seconds": 397.041667,
+      "seconds": 448.291667,
       "original_seconds": 302.166667,
       "video": "videos/ch03-03-design-patterns/ch03-03-design-patterns.mp4",
       "subtitles": "videos/ch03-03-design-patterns/ch03-03-design-patterns.srt",
       "notes": "chapters/ch03-03-design-patterns.md",
+      "media_provenance": {
+        "media_source": "04f3382bcb537b8bb10bebf77a4eb8145c39b1fd",
+        "artifact_production_source": "04f3382bcb537b8bb10bebf77a4eb8145c39b1fd",
+        "run": 53210982481,
+        "artifact_id": 18431808923,
+        "artifact_digest": "sha256:d396347977a65e04adf2084b99aed956634abfc221832a5869d1f02d070b442d",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch03-03-design-patterns.mp4": {
-          "sha256": "fbbdaffce5f7fcacfba0ab965e94d2afe4a418dee8aa364744cd760462c7bf6a",
-          "bytes": 8231068
+          "sha256": "9f6dd867b64be56ef10f554765ce86c87cbb1ec0faa62e1c494c00a65bedb28c",
+          "bytes": 9482422
         },
         "ch03-03-design-patterns.srt": {
-          "sha256": "1afdb0d94cb09116f98b1dd5884b17e32fe4378c254ef746d99ba7e1a558c04a",
+          "sha256": "be7ccc15fe88dd64aeef7ad7bf815cc4150d16cc1a646b86f5a53abcc3e889fa",
           "bytes": 7808
         },
         "ch03-03-design-patterns.timing.json": {
-          "sha256": "0675f8dcf2621c89068236b4c479d239eb01b3ee4c17e3a4ddbaea28639b5505",
-          "bytes": 26575
+          "sha256": "6953a462bddccd972b27bfa2517df72e865405dd32d96e17452b40d28e73c437",
+          "bytes": 30293
         },
         "ch03-03-design-patterns.qa.json": {
-          "sha256": "ffd8a1629cfc54cadcad232ed948d8b0cf17ae08064e80cc04abfdfafd372f47",
-          "bytes": 26682
+          "sha256": "b77d1cb2146ffd1663a30ceaba2fe0ca2c97037e4ec5d5046c10a8d783225de7",
+          "bytes": 27175
         },
         "ch03-03-design-patterns.contact.png": {
-          "sha256": "c13c46fff467b74c13dc6c2cf6efa7bb680af38fb44d47221754e100804c8ac2",
-          "bytes": 455190
+          "sha256": "e4b9988269337775d4a02402e2d67997e51a27fdfc921e1edfab462d755f6226",
+          "bytes": 424213
         },
         "ch03-03-design-patterns-poster.png": {
           "sha256": "2d99f6684df13bdca79f192379998fb609c3127149b7736ea77007cac1fbbfbd",
           "bytes": 88726
         },
         "ch03-03-design-patterns.asr.json": {
-          "sha256": "20f5deacb5197ead33637479e19bb70fb0b0d6218f1cfe179375fd7d8286d1cc",
-          "bytes": 20030
+          "sha256": "58e90ef1c82ca71cc21d241abd1e482661ecbf38bf52fac8060785140330897b",
+          "bytes": 20972
         },
-        "ch03-03-design-patterns.phones.json": {
-          "sha256": "2c8c6da5a481cc9e67d94d640740b3d4f78d40c24c83d7482d850a266ecd65ca",
-          "bytes": 33903
+        "ch03-03-design-patterns.speech.json": {
+          "sha256": "2b3bddbffc8241221722c7abc2f82b704a6a6e2dd231c7e14e682d72411aaca5",
+          "bytes": 315080
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
+      "same_exact_adjacent_repetitions": 0,
       "asr_review_count": 1,
+      "continuous_paragraphs": 14,
+      "cues": 51,
+      "extreme_pace_review_groups": [],
       "id": "ch03-04-when-to-use-patterns",
       "title": "只有两种运费，值得一上来就上规则引擎吗？",
       "question": "今天是可读的小判断，明年会不会变成谁都不敢碰的运费表？",
-      "seconds": 287.291667,
+      "seconds": 312.416667,
       "original_seconds": 200.541667,
       "video": "videos/ch03-04-when-to-use-patterns/ch03-04-when-to-use-patterns.mp4",
       "subtitles": "videos/ch03-04-when-to-use-patterns/ch03-04-when-to-use-patterns.srt",
       "notes": "chapters/ch03-04-when-to-use-patterns.md",
+      "media_provenance": {
+        "media_source": "04f3382bcb537b8bb10bebf77a4eb8145c39b1fd",
+        "artifact_production_source": "04f3382bcb537b8bb10bebf77a4eb8145c39b1fd",
+        "run": 53210982481,
+        "artifact_id": 18431808923,
+        "artifact_digest": "sha256:d396347977a65e04adf2084b99aed956634abfc221832a5869d1f02d070b442d",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch03-04-when-to-use-patterns.mp4": {
-          "sha256": "91ae858107d98e693fbb50c78fc1d23e060f109127fc107ddb12d1ddfb0fb9dc",
-          "bytes": 5977355
+          "sha256": "49ed7608b5ab9f149c0a73a5e41e21159a541d949e6fbba1d8096b7764cdfaf2",
+          "bytes": 6576958
         },
         "ch03-04-when-to-use-patterns.srt": {
-          "sha256": "2edb6d504952bddd00d31f0bbc12ec4d2b2ac56e2fff40e1d4d10cd61ca19b84",
+          "sha256": "7d2913b5cde9c1a7a336179066aa5a7951a07875f476980f58eb043afe8382ca",
           "bytes": 5549
         },
         "ch03-04-when-to-use-patterns.timing.json": {
-          "sha256": "a83e55dc5bebe73987898b9629affc080ac1b4017494ab761524c2cb4dfa063a",
-          "bytes": 18937
+          "sha256": "9ef39b2c20820632022c11948fb73cc72fcba38a5d136192bdf6057c0fde4271",
+          "bytes": 21797
         },
         "ch03-04-when-to-use-patterns.qa.json": {
-          "sha256": "1d97c773345a063da5ca8380d69252782b0074e76b526fa4068206b44aa6e2df",
-          "bytes": 20642
+          "sha256": "28af7ad27a0d7aac9e0254eda2ac97078fc07ec0ab6337ced166d63dbe5daac2",
+          "bytes": 21239
         },
         "ch03-04-when-to-use-patterns.contact.png": {
-          "sha256": "b16422b8c15ee2c4cf8564533a3b3ad452b512edef6755133dbce981b7bcf9b1",
-          "bytes": 385281
+          "sha256": "2d66f8e3e249c15123440d91f480c918c0a5747f77f95ecc59628d8abf3a7897",
+          "bytes": 400144
         },
         "ch03-04-when-to-use-patterns-poster.png": {
           "sha256": "370efbd8e5b43a5f926074c47cc8b1d54d0e951be500a3ecdaf2dc4fef4c5f9b",
           "bytes": 93290
         },
         "ch03-04-when-to-use-patterns.asr.json": {
-          "sha256": "d5c15f8641e0f5e896b12156dca7ce7073d0fee19c10960b3105577c224471ac",
-          "bytes": 14359
+          "sha256": "da1f2f297cbd7588f4eceb49a92d8151d8ea2883ed64c0be25d9ca3682feebd5",
+          "bytes": 16759
         },
-        "ch03-04-when-to-use-patterns.phones.json": {
-          "sha256": "0c1de16bae0fd61a165e82d902f48f232ad17971eb05da3dddab782d967844ce",
-          "bytes": 25050
+        "ch03-04-when-to-use-patterns.speech.json": {
+          "sha256": "43f3380be9e7b6f84eb3352b3fe214cd50379a15db52a819ad8ded00f8ab5dca",
+          "bytes": 193551
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 3,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 0,
+      "continuous_paragraphs": 15,
+      "cues": 63,
+      "extreme_pace_review_groups": [],
       "id": "ch03-05-ddd-tactical",
       "title": "赠品已经装进袋了，为什么财务的总额没变？",
       "question": "多个入口都能改订单，怎样让一条重要规矩不靠每位同事记得？",
-      "seconds": 357.0,
+      "seconds": 395.958333,
       "original_seconds": 224.166667,
       "video": "videos/ch03-05-ddd-tactical/ch03-05-ddd-tactical.mp4",
       "subtitles": "videos/ch03-05-ddd-tactical/ch03-05-ddd-tactical.srt",
       "notes": "chapters/ch03-05-ddd-tactical.md",
+      "media_provenance": {
+        "media_source": "8b0f153650e97d0322526358fe15db2227b1b5b5",
+        "artifact_production_source": "8b0f153650e97d0322526358fe15db2227b1b5b5",
+        "run": 53207812731,
+        "artifact_id": 18429762947,
+        "artifact_digest": "sha256:51c60b291cb3b6fb3bcb179717cc665d8d7163a207f4b5930263aa8d46ab1d70",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch03-05-ddd-tactical.mp4": {
-          "sha256": "879b39ff1fc34e2b203b5e0bfca4e7de44acbd002798792d19039df04945e830",
-          "bytes": 7430973
+          "sha256": "2423e819ea2f9ed0536879e36163eda096e02d622bfbb898a264c224938db18e",
+          "bytes": 8364948
         },
         "ch03-05-ddd-tactical.srt": {
-          "sha256": "27dbd4ba8fd62508fce412b0821324535c6685a9cd7457e7e526bcedb263bd45",
+          "sha256": "de2e974d6be0c7e9753017b40e3705f9e5022d37c7b60abf88fcffbb15c692f3",
           "bytes": 6914
         },
         "ch03-05-ddd-tactical.timing.json": {
-          "sha256": "9ef8ded41a7947f0f248212d5c97ac0bc5b564369ccba3ba51915b07595a4e1f",
-          "bytes": 23450
+          "sha256": "cc953295140fce8f28c854903f2d42d084cd41ba8f06f6311446268a41bec6fd",
+          "bytes": 26791
         },
         "ch03-05-ddd-tactical.qa.json": {
-          "sha256": "254978a7b4b015905ad6e2323ebd12ba1d010b3ed382705a0c4d22b16bfdff51",
-          "bytes": 23807
+          "sha256": "40dbf46a0ed382a438e3ce2d2291a544fc41c5c149743cc4516a53bd43564db6",
+          "bytes": 24360
         },
         "ch03-05-ddd-tactical.contact.png": {
-          "sha256": "d8c10a61aaf8d48749e597b2c301f3558ec3ffbd0b034b1429743cb6f6d57bca",
-          "bytes": 343645
+          "sha256": "f180c5440bf6c3468672b43a0dedb77534160aeaf3a7cd9ea9353a7270f39007",
+          "bytes": 400194
         },
         "ch03-05-ddd-tactical-poster.png": {
           "sha256": "eac9cf9413b89281d0bef4a625edda748fab98852ce10bda70ecd8bfe5d29be8",
           "bytes": 86978
         },
         "ch03-05-ddd-tactical.asr.json": {
-          "sha256": "6ca413306d342ab8d47c2666b057f48082ad5ed08f7253ea4685a546e918f6d5",
-          "bytes": 17766
+          "sha256": "d1fe7d9c4682ed8f089d1f09388fa1d687d5bb4630d06347ba57e1c15bd816db",
+          "bytes": 18723
         },
-        "ch03-05-ddd-tactical.phones.json": {
-          "sha256": "a7569e3fbd631691666b02609db61e3fd8417770b495b67c06167dfb779cf96c",
-          "bytes": 31142
+        "ch03-05-ddd-tactical.speech.json": {
+          "sha256": "f734edc3713496eb127ed64dde6a1263433b6274bc07d73db387b3eb5244ecaf",
+          "bytes": 285278
         }
-      },
-      "media_provenance": {
-        "kind": "regenerated",
-        "render_source": "307e9c9a22f72df175d9f85fe57bfda695842a81",
-        "run_id": 53180008234,
-        "affected_cue": 60,
-        "before_polyphone_token": [
-          "得出",
-          "ㄉ ㄜ 2 ㄔ ㄨ 1"
-        ],
-        "after_polyphone_token": [
-          "得",
-          "ㄉ ㄜ 5"
-        ]
       }
     },
     {
-      "asr_review_count": 2,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 1,
+      "continuous_paragraphs": 15,
+      "cues": 55,
+      "extreme_pace_review_groups": [],
       "id": "ch03-06-module-layers",
       "title": "两行各六十支笔都合法，为什么整单不能过？",
       "question": "表单已经检查完数字，业务还要检查什么？哪一层才管一整笔订单要不要撤销？",
-      "seconds": 327.5,
+      "seconds": 367.916667,
       "original_seconds": 253.875,
       "video": "videos/ch03-06-module-layers/ch03-06-module-layers.mp4",
       "subtitles": "videos/ch03-06-module-layers/ch03-06-module-layers.srt",
       "notes": "chapters/ch03-06-module-layers.md",
+      "media_provenance": {
+        "media_source": "8b0f153650e97d0322526358fe15db2227b1b5b5",
+        "artifact_production_source": "8b0f153650e97d0322526358fe15db2227b1b5b5",
+        "run": 53207812731,
+        "artifact_id": 18429762947,
+        "artifact_digest": "sha256:51c60b291cb3b6fb3bcb179717cc665d8d7163a207f4b5930263aa8d46ab1d70",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch03-06-module-layers.mp4": {
-          "sha256": "2a8f4bd21b23c8dae3245544f72b578867ee91efa21cf52d309b96d95b0f0b68",
-          "bytes": 6860434
+          "sha256": "69a70529450edfdd58c8597b73fb53ae1abc06a91a0da3e46ad41285ead5bac0",
+          "bytes": 7771773
         },
         "ch03-06-module-layers.srt": {
-          "sha256": "9832274b2694a322beddfc8f54e7cd77d74dd77cc007a50c345857f76b0df6df",
+          "sha256": "41cb2cff160536207f8449fb62f71de0a5e68f59531ce842323df3f547c4b9e8",
           "bytes": 6243
         },
         "ch03-06-module-layers.timing.json": {
-          "sha256": "d96be49927fb1c1b4002ef7caf296ef97e92eee25b33454d7d26734013629c15",
-          "bytes": 20911
+          "sha256": "f99735aa5dd07f1f3ad42d1264e41a0f5a2df6f88a377ad0ef8b638c09ea2418",
+          "bytes": 23930
         },
         "ch03-06-module-layers.qa.json": {
-          "sha256": "cda7f40ef978c54b795103fe8fa78cd1a4db74a99282fee60ef11551c3446ace",
-          "bytes": 21672
+          "sha256": "8e4f008edc4ef85b4cdfb8011471cd2edda03676551eb1a2bd934e0eb928dc32",
+          "bytes": 22263
         },
         "ch03-06-module-layers.contact.png": {
-          "sha256": "08df47e8e10e441113f1222da67f1c2f2110ed79ff652d7928c8ba1fbfcd3478",
-          "bytes": 407943
+          "sha256": "9da783e55f9fa6945a7135ced6dd1449f89a921daabc7afd2ed0832835376b6a",
+          "bytes": 374535
         },
         "ch03-06-module-layers-poster.png": {
           "sha256": "87ac0ddfab2ff13a1cb886d93933c5af43f48cfbca3d37105e3ec3302f410cd1",
           "bytes": 90969
         },
         "ch03-06-module-layers.asr.json": {
-          "sha256": "e251c4609e42d057ec391f18638970fd459312314627473c0f3ceccd30ebf3a0",
-          "bytes": 15960
+          "sha256": "0ac7d7b646370dc7802a03decc61447c29a60ee89d114f302977f1296472271e",
+          "bytes": 16910
         },
-        "ch03-06-module-layers.phones.json": {
-          "sha256": "a20b54c0c2c60b06a0445ee4e73610b0da902e868b135a5ac7e9e8edb15a6e90",
-          "bytes": 27171
+        "ch03-06-module-layers.speech.json": {
+          "sha256": "f81a0a3f0e70804e8cd48f5867149b5cb0c051056e442541fdbf5f7fb459d101",
+          "bytes": 198447
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 3,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 0,
+      "continuous_paragraphs": 14,
+      "cues": 50,
+      "extreme_pace_review_groups": [],
       "id": "ch03-07-decision-tree",
       "title": "拿到一段难改的代码，第一句话该问什么？",
       "question": "系统已经很乱，先引入设计模式、先重写，还是先找到一件真的难改的事？",
-      "seconds": 289.291667,
+      "seconds": 326.791667,
       "original_seconds": 222,
       "video": "videos/ch03-07-decision-tree/ch03-07-decision-tree.mp4",
       "subtitles": "videos/ch03-07-decision-tree/ch03-07-decision-tree.srt",
       "notes": "chapters/ch03-07-decision-tree.md",
+      "media_provenance": {
+        "media_source": "3c4ada6e4e814ab5382896d62d49f550b5b0fd1f",
+        "artifact_production_source": "1ec26bf710a72dcd54fd91a4b2916f01c8da8cc4",
+        "run": 53215768859,
+        "artifact_id": 18432171383,
+        "artifact_digest": "sha256:73a48c830961fb5fb8b4ae66dc5003ef1acf45145f95c6c8da7f7f9bb5c74c11",
+        "exact_prior_complete_course_reused": true,
+        "previous_accepted_media": {
+          "source_of_accepted_artifact": "3c4ada6e4e814ab5382896d62d49f550b5b0fd1f",
+          "from_run": 53208617685,
+          "from_artifact": 18431632203,
+          "original_or_repair": "previous-scoped-repair",
+          "materialized_variants": [
+            {
+              "cues": [
+                25,
+                26,
+                27
+              ],
+              "settings_sha256": "223b7f81fca909112434fc9fe970cf500b2bf62cccccd45e8689ecadada6d796",
+              "seed": 20270103,
+              "superseded_original_raw_sha256": "8405c13b74107ee1cf7f4dd5ab248dd9f2476571b1d863a3eada886b393f5b8a",
+              "actual_selected_raw_sha256": "b24b6cffa781b53a4d249e3516c50ea11be80323bac513e25f4542b008378cd6",
+              "actual_edited_group_sha256": "b24b6cffa781b53a4d249e3516c50ea11be80323bac513e25f4542b008378cd6"
+            }
+          ],
+          "fresh_render": false
+        }
+      },
       "files": {
         "ch03-07-decision-tree.mp4": {
-          "sha256": "ccd5ea9073e889397eaeaca1029d6992f296d75def004f46dbb5768c70b78faf",
-          "bytes": 6069118
+          "sha256": "06746f99752785177eb9d00f7dcb23284afe34260a0aa7bd529b999bc5670d40",
+          "bytes": 6959033
         },
         "ch03-07-decision-tree.srt": {
-          "sha256": "44868df2a6b0393693d64b80f4f5feb1989750f9e3df9a30bc5f457cec716f09",
+          "sha256": "b372ae10f55432ee24939123b2fe9c001c506f9c9f5041eb00a529352cb3524a",
           "bytes": 5520
         },
         "ch03-07-decision-tree.timing.json": {
-          "sha256": "12dcc8e8ca844f6ad5493c4d2f7ebba1a644a8de89c64e2772efa0e153c93d19",
-          "bytes": 18673
+          "sha256": "534ea0cddcd553dd8a34e2d86ef02d6d7c3a5cf334d3a88a79826f71bd68fac3",
+          "bytes": 21499
         },
         "ch03-07-decision-tree.qa.json": {
-          "sha256": "d5439967ad2e4402b2ba9a444225058634e8109aa8e470be2ce2a95ddfe19e04",
-          "bytes": 20364
+          "sha256": "80996f19e70c9548eacf832a30e064816999e90ec923285545d4037ac98e82e8",
+          "bytes": 20944
         },
         "ch03-07-decision-tree.contact.png": {
-          "sha256": "95f80503beed0b414b543f8bee4b51e68c9e0733c24aa72314a6879d1a5ac3f9",
-          "bytes": 396223
+          "sha256": "d11acac12528f8b097ed2a435fb691e053312d434474b6bf805733d60a4b6606",
+          "bytes": 363016
         },
         "ch03-07-decision-tree-poster.png": {
           "sha256": "62e2b478600974aa7db0089b12ab212fdaac6cc4581950859ab67a91a15ec41a",
           "bytes": 93467
         },
         "ch03-07-decision-tree.asr.json": {
-          "sha256": "d38f4be39fbea7e167f0de44388666084b4443d8ff952f6a453962b7c4e83099",
-          "bytes": 14221
+          "sha256": "bade252c1fa9e0367d57287f820589ac9b09fca6ca3a58f8d39ffad8442d80a0",
+          "bytes": 15162
         },
-        "ch03-07-decision-tree.phones.json": {
-          "sha256": "9e88ada435257a4e17aa417761ec8b79ca1e984d29d89e0304252dd6e4811902",
-          "bytes": 25535
+        "ch03-07-decision-tree.speech.json": {
+          "sha256": "2dc01087b664ccb3bb188c0ee15e9322cb88edc6576d4d88574afd48253d9afc",
+          "bytes": 174901
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 3,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 4,
+      "continuous_paragraphs": 22,
+      "cues": 116,
+      "extreme_pace_review_groups": [],
       "id": "ch04-01-redis",
       "title": "同一份菜谱，为什么不必查一千遍",
       "question": "晚上六点，几千人盯着同一箱草莓，明明才改过价，为什么有人看到旧价？",
-      "seconds": 529.208333,
+      "seconds": 588.208333,
       "original_seconds": 384.791667,
       "video": "videos/ch04-01-redis/ch04-01-redis.mp4",
       "subtitles": "videos/ch04-01-redis/ch04-01-redis.srt",
       "notes": "chapters/ch04-01-redis.md",
+      "media_provenance": {
+        "media_source": "1ec26bf710a72dcd54fd91a4b2916f01c8da8cc4",
+        "artifact_production_source": "1ec26bf710a72dcd54fd91a4b2916f01c8da8cc4",
+        "run": 53215768859,
+        "artifact_id": 18432171383,
+        "artifact_digest": "sha256:73a48c830961fb5fb8b4ae66dc5003ef1acf45145f95c6c8da7f7f9bb5c74c11",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch04-01-redis.mp4": {
-          "sha256": "47268113a55db36a711d499afecfe138e27b9c60ff5bacc8851391b7cdb430d6",
-          "bytes": 10536140
+          "sha256": "51583dc65cc7539ffb99bf5adec93ed98ef50e770a95897cebf4bc5d9675cf8c",
+          "bytes": 11915101
         },
         "ch04-01-redis.srt": {
-          "sha256": "884a0aecb0e257165159c33a7e75f09b1f0a5cc4b565931a40e78695b188a923",
+          "sha256": "d3e37029da902ea143bc140ae13827b7910612857f4e85a63ebdb0ffc91fa372",
           "bytes": 10807
         },
         "ch04-01-redis.timing.json": {
-          "sha256": "b54e95397a9370c87f53f3ad5fd504b7217c7328261969d9463d70fc494ff316",
-          "bytes": 39281
+          "sha256": "168c8a99da509b43631f40f3c05b864610c50565dcc9eb6d67d69d9b20ecfd91",
+          "bytes": 44782
         },
         "ch04-01-redis.qa.json": {
-          "sha256": "7925485a39590b7a5f75a44055683d583c654808aeb18827b135263d731c3ae9",
-          "bytes": 38323
+          "sha256": "d926d0756b4d5136cd00bbb61866b01ff3ed8999b2f81b1f7c661e5ba15c5984",
+          "bytes": 38615
         },
         "ch04-01-redis.contact.png": {
-          "sha256": "d272b1d5c1e826aa81b90386b14169c9d88c5098c9c35b3dbb514a4acde86b91",
-          "bytes": 404812
+          "sha256": "3da46b0fd0ceca541b9d440bdf0cd0fc9c965c24d42accccb61dd4ec854a797c",
+          "bytes": 385415
         },
         "ch04-01-redis-poster.png": {
           "sha256": "5a9995168e2f389102fbe7591be5763d9237ab1a4cc40acc305915e9d7ff867a",
           "bytes": 88637
         },
         "ch04-01-redis.asr.json": {
-          "sha256": "50070a94d4055c3e483609aaeb68741bbefc9d0b4f1df807fa137d02f7d28e91",
-          "bytes": 28656
+          "sha256": "372c2d828962cdf3d13e416b61f916a1282f6ff25001628706cd44928841d801",
+          "bytes": 34393
         },
-        "ch04-01-redis.phones.json": {
-          "sha256": "d80f7f7d6b992ffa4fd81ee08b85169f82479c2bf11fcfc3b775d303d7a94472",
-          "bytes": 49710
+        "ch04-01-redis.speech.json": {
+          "sha256": "e19dba1d4e4cb54aa4f7e01af2ff3e6521469bce9dfc7de4663aa6625beb8437",
+          "bytes": 429958
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 4,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 0,
+      "continuous_paragraphs": 14,
+      "cues": 71,
+      "extreme_pace_review_groups": [],
       "id": "ch04-02-kafka",
       "title": "下单成功了，为什么短信可以晚到",
       "question": "每个新订单都要通知仓库、积分和统计，谁真的要让顾客站在收银台等？",
-      "seconds": 339.916667,
+      "seconds": 391.375,
       "original_seconds": 240.625,
       "video": "videos/ch04-02-kafka/ch04-02-kafka.mp4",
       "subtitles": "videos/ch04-02-kafka/ch04-02-kafka.srt",
       "notes": "chapters/ch04-02-kafka.md",
+      "media_provenance": {
+        "media_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+        "artifact_production_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+        "run": 53205759817,
+        "artifact_id": 18429522485,
+        "artifact_digest": "sha256:9fd86cf0624408c8eb2e81afc6f3e62ce3be82c72c63a94171f0b6f04da65b7c",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch04-02-kafka.mp4": {
-          "sha256": "2f9eea8764a4d1740e12bd102dfd497e4aacb00e0c0a82ca69aed3098562e15d",
-          "bytes": 6871858
+          "sha256": "d0cc58016af2e8b112f2968881390593f94054e7b0a8f1938e9cb248b058f24e",
+          "bytes": 8004713
         },
         "ch04-02-kafka.srt": {
-          "sha256": "12f17a29d80f32b00e84a5074a57e7cb2c84ed9f803e7cd2869070f5deee6c0f",
+          "sha256": "f4a86b4d20a3f99d663454288a8688e09e44fca27c3ba52a44e9b2387aa7b7ca",
           "bytes": 6911
         },
         "ch04-02-kafka.timing.json": {
-          "sha256": "435769744fddb6a8d28ddf5a2a5a0d692e09735e137819fc227c490be1ef3412",
-          "bytes": 24672
+          "sha256": "59cc859458d5d550d544e60c45e7e60eeaa761ffcaa4962fe687e9b14e81aafb",
+          "bytes": 28322
         },
         "ch04-02-kafka.qa.json": {
-          "sha256": "8bdf5e8024a8ce0cdde232f419daf98dc4bd96922c999df3e8f5d244a8fdabb5",
-          "bytes": 25671
+          "sha256": "c98dd876d262dbd8c5b61e3a2a5c6aecf0b8e6c02a034d7a1b1d61a7284553e2",
+          "bytes": 26158
         },
         "ch04-02-kafka.contact.png": {
-          "sha256": "7d24f0b5a3c53a4e3a1412b9ea69a40f6c896152de59e522e110b44c77ff9257",
-          "bytes": 319403
+          "sha256": "7d9b7208e9a85242a8b69d432d5373fd90dd88fcd67d8ec885b462f6e21d496a",
+          "bytes": 321728
         },
         "ch04-02-kafka-poster.png": {
           "sha256": "efe8c80d25e25d0ca7ae2a66b5eb7d0f38628854e63d1e6e772065493717d3be",
           "bytes": 75045
         },
         "ch04-02-kafka.asr.json": {
-          "sha256": "4e59c284debf0c76665af43dafe090fd3c3fadefc9ee2c75940ae0ba0651645e",
-          "bytes": 18275
+          "sha256": "eaf41d698120ad3abafca463cf97ce6ae6fd80fa2305181b7c1124a01b3662a5",
+          "bytes": 20929
         },
-        "ch04-02-kafka.phones.json": {
-          "sha256": "fa42038bec424b28299ef27cc05296507c9c558e6804d4d3a7f7a2f12c714c7f",
-          "bytes": 31342
+        "ch04-02-kafka.speech.json": {
+          "sha256": "2971a3688836d54e8a945166148930890cb6548d750c7cc9e1485a7f8cfb1c42",
+          "bytes": 208603
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 2,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 1,
+      "continuous_paragraphs": 12,
+      "cues": 58,
+      "extreme_pace_review_groups": [],
       "id": "ch04-03-rabbitmq-rocketmq",
       "title": "这条付款消息，该送给谁",
       "question": "一笔付款只给同城仓发货，却要让财务留下每一笔凭据，邮差该照哪条规则走？",
-      "seconds": 290.333333,
+      "seconds": 309.5,
       "original_seconds": 229.166667,
       "video": "videos/ch04-03-rabbitmq-rocketmq/ch04-03-rabbitmq-rocketmq.mp4",
       "subtitles": "videos/ch04-03-rabbitmq-rocketmq/ch04-03-rabbitmq-rocketmq.srt",
       "notes": "chapters/ch04-03-rabbitmq-rocketmq.md",
+      "media_provenance": {
+        "media_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+        "artifact_production_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+        "run": 53205759817,
+        "artifact_id": 18429522485,
+        "artifact_digest": "sha256:9fd86cf0624408c8eb2e81afc6f3e62ce3be82c72c63a94171f0b6f04da65b7c",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch04-03-rabbitmq-rocketmq.mp4": {
-          "sha256": "f1121dfb116d256fe444e8d5116e8cc89a8ade569b03675f600bbe63b8ff1a19",
-          "bytes": 5906188
+          "sha256": "e2a9ea0167cd11308d9c78be65ef3a1a931ce62368ee691442d9998eb20ed530",
+          "bytes": 6395964
         },
         "ch04-03-rabbitmq-rocketmq.srt": {
-          "sha256": "0769acbf63a0a4b350b5bef984d913f466392f3d8ae8b5c97cec3b628a3d966b",
+          "sha256": "a63c3f96b14702d4b86d159be8e73e50e2c2bcca3aaefc870189933e437d885b",
           "bytes": 5835
         },
         "ch04-03-rabbitmq-rocketmq.timing.json": {
-          "sha256": "47c6a47eb2f8a6e477a9e811e512f8296f4efc737c03e4d8d5ff77c6a87230e2",
-          "bytes": 20559
+          "sha256": "b33e650fbee129acc83a35f239cc2d5704ed71ec14ac51747782afd640dbc262",
+          "bytes": 23681
         },
         "ch04-03-rabbitmq-rocketmq.qa.json": {
-          "sha256": "be1d1931cc4e72ad92170f6674f53d5229dc9e26af9bf8f853d8dce8e12d3916",
-          "bytes": 22264
+          "sha256": "6cb6e101d77ddd7d21ed90253f5b080b41093eae58aa961ba7a48ae5a2835c14",
+          "bytes": 22798
         },
         "ch04-03-rabbitmq-rocketmq.contact.png": {
-          "sha256": "661929886cc3e7d2336a859f737987d53ee0194b4144a0b773b54a3115e91fcf",
-          "bytes": 322774
+          "sha256": "238558d38ad03fc59b37386d66b36d7ea396a4cdad0bb21699e39a1b6e8898f0",
+          "bytes": 343704
         },
         "ch04-03-rabbitmq-rocketmq-poster.png": {
           "sha256": "5534fd0cc963a42029b1de0459e68e9c9ebc5f5e9546bfbe2f1d1dd487840024",
           "bytes": 81925
         },
         "ch04-03-rabbitmq-rocketmq.asr.json": {
-          "sha256": "5409993dfc3257d7d7480de3887d7573d85cef2f9cb4d665fae41b967df9b822",
-          "bytes": 15371
+          "sha256": "4b1aa2f5264cfa816540288a2167578efb618a9113de534f5969c6043f19def3",
+          "bytes": 19868
         },
-        "ch04-03-rabbitmq-rocketmq.phones.json": {
-          "sha256": "69d44285b5a81483728be7b9c00fb35453865b218a21b3c800b7c3b997aa03e8",
-          "bytes": 26684
+        "ch04-03-rabbitmq-rocketmq.speech.json": {
+          "sha256": "99fac43bdbb592eaa8692042d7c7b12fe43e3e860af56a58e3181cacaf0a0568",
+          "bytes": 174908
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
+      "same_exact_adjacent_repetitions": 0,
       "asr_review_count": 6,
+      "continuous_paragraphs": 12,
+      "cues": 58,
+      "extreme_pace_review_groups": [],
       "id": "ch04-04-mysql-postgresql",
       "title": "两百人抢一百份菜，账本怎么不记错",
       "question": "看起来是同一个“减一”，为什么有的写法能卖出两百份？",
-      "seconds": 280.875,
+      "seconds": 321.25,
       "original_seconds": 214.25,
       "video": "videos/ch04-04-mysql-postgresql/ch04-04-mysql-postgresql.mp4",
       "subtitles": "videos/ch04-04-mysql-postgresql/ch04-04-mysql-postgresql.srt",
       "notes": "chapters/ch04-04-mysql-postgresql.md",
+      "media_provenance": {
+        "media_source": "4f6414f7e2b708988b6b96e160a1fbf59c0af04e",
+        "artifact_production_source": "4f6414f7e2b708988b6b96e160a1fbf59c0af04e",
+        "run": 53212184692,
+        "artifact_id": 18430093871,
+        "artifact_digest": "sha256:9913d30389008a2fca5e18768cc859f44d98f02d9e60a8a836ae2ab2852b9c44",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch04-04-mysql-postgresql.mp4": {
-          "sha256": "fe26312c911a62711e6f8b2d57f58c233188cc7225a3fc4e0509b0583c800d25",
-          "bytes": 5609156
+          "sha256": "eb5bfef5fc33237400338e1bc6013c1524a85100be46b771d85362fb8e333d7d",
+          "bytes": 6548229
         },
         "ch04-04-mysql-postgresql.srt": {
-          "sha256": "5ea7b369aba26240a047dee37142ae9552e323769102978adb74fda7883bd8c5",
+          "sha256": "148b211df3cbd29fb1868abd4799f60f73d588bd0a872e0541032ded3d083ccb",
           "bytes": 5664
         },
         "ch04-04-mysql-postgresql.timing.json": {
-          "sha256": "09a8cda575ae22eb7f0b3760e9751a2ddc073086bd3db1193ad4bb8394ce4377",
-          "bytes": 20177
+          "sha256": "558db632b28a8ff1323f6f42a87454c83920d413369f50a5814c2165eb6f40eb",
+          "bytes": 23301
         },
         "ch04-04-mysql-postgresql.qa.json": {
-          "sha256": "5f2ea0cd337a321d00b8d7989a826decb3955b6fae57e1730f1a4c9e46514daf",
-          "bytes": 22259
+          "sha256": "b6d89e2087df132033b29cacfb3405bef9f646d5e4ef2e98de5d7ae84703071c",
+          "bytes": 22789
         },
         "ch04-04-mysql-postgresql.contact.png": {
-          "sha256": "88e908dd84964c6d855cd15bc96f8f98cd369da548d5183ad5c5a2c41d4d6d23",
-          "bytes": 311949
+          "sha256": "c4caef5a3765fead657cc4cba0dbc7ef901aaa18939dbcd500762c10bffb73da",
+          "bytes": 332104
         },
         "ch04-04-mysql-postgresql-poster.png": {
           "sha256": "fd875527234221bcd54427e0c1d4bb1bda7f5b3b1d47bfb5145814c29756d2bf",
           "bytes": 83976
         },
         "ch04-04-mysql-postgresql.asr.json": {
-          "sha256": "37c156979df5d95d756c098af48a668ff205cecdeb9b83e7c022fc9ba0e7dab9",
-          "bytes": 15060
+          "sha256": "f7ad5ce23c5d835de247504a43c93e1838992436eb2a605b08b2071bc7d6de0b",
+          "bytes": 28880
         },
-        "ch04-04-mysql-postgresql.phones.json": {
-          "sha256": "96097ed79372e77132c257336713bea9ff38de9b6e1f001c9bcce605efffef65",
-          "bytes": 27827
+        "ch04-04-mysql-postgresql.speech.json": {
+          "sha256": "809d85de43817239c2f5d0d49946bd1cadc4be75a9241c6e4dd2dee9be96f034",
+          "bytes": 237852
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 2,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 1,
+      "continuous_paragraphs": 11,
+      "cues": 49,
+      "extreme_pace_review_groups": [],
       "id": "ch04-05-elasticsearch",
       "title": "搜“降噪耳机”，为什么好耳机反而消失了",
       "question": "店里有“蓝牙耳机，主动降噪”，搜降噪耳机却没结果，该换数据库吗？",
-      "seconds": 264.458333,
+      "seconds": 287.791667,
       "original_seconds": 197.166667,
       "video": "videos/ch04-05-elasticsearch/ch04-05-elasticsearch.mp4",
       "subtitles": "videos/ch04-05-elasticsearch/ch04-05-elasticsearch.srt",
       "notes": "chapters/ch04-05-elasticsearch.md",
+      "media_provenance": {
+        "media_source": "acb8ebc7c2a280b166eb9c1cd5c49c002c71a582",
+        "artifact_production_source": "4f6414f7e2b708988b6b96e160a1fbf59c0af04e",
+        "run": 53212184692,
+        "artifact_id": 18430093871,
+        "artifact_digest": "sha256:9913d30389008a2fca5e18768cc859f44d98f02d9e60a8a836ae2ab2852b9c44",
+        "exact_prior_complete_course_reused": true,
+        "previous_accepted_media": {
+          "source_of_accepted_artifact": "acb8ebc7c2a280b166eb9c1cd5c49c002c71a582",
+          "from_run": 53208624582,
+          "from_artifact": 18428679887,
+          "original_or_repair": "previous-scoped-repair",
+          "materialized_variants": [],
+          "fresh_render": false
+        }
+      },
       "files": {
         "ch04-05-elasticsearch.mp4": {
-          "sha256": "57a7ed04f82d89c709091edcb2e6cfe9db3c27cf5a5203eff97ee859af62472d",
-          "bytes": 5439634
+          "sha256": "2c394a3ab2e246b3ecaa6907b3c6e550d6b9d6d5a804522335f09fe05e2526ac",
+          "bytes": 6003012
         },
         "ch04-05-elasticsearch.srt": {
-          "sha256": "99a825d7deef1880b1187ffd0da1bd107ad3cc598276e29a259925cbc3333c13",
+          "sha256": "62241091e8aafedccad7e934a0cb31be34a491a1b3bdbc3a6553d75d8af20c28",
           "bytes": 5188
         },
         "ch04-05-elasticsearch.timing.json": {
-          "sha256": "eca07c915ac2921fd3b918536c5f9facbe91b3aeb2dea23dc1698b2b4dbfb79a",
-          "bytes": 17885
+          "sha256": "9cdfd4f2d0fd544d82dcba9b5775c998640e1b73e69b2cf26354e9ea19b6729f",
+          "bytes": 20661
         },
         "ch04-05-elasticsearch.qa.json": {
-          "sha256": "9d339cee9e7f375bb344dc66279e85fc3cc2e7686070e59bc162bfb2f091a421",
-          "bytes": 19651
+          "sha256": "46272c6c49d234cd134dda7cbfe504766f50737dae90b187c272ded4ff7c735f",
+          "bytes": 20209
         },
         "ch04-05-elasticsearch.contact.png": {
-          "sha256": "dc962896c72ee85968375397141eb858d2cfaf3c994d73c5d839788d19bcd7a8",
-          "bytes": 317043
+          "sha256": "c608eee6c091390da62cc9e60eb3982367d1e65bf99dfaffde974032f0e6d77d",
+          "bytes": 307912
         },
         "ch04-05-elasticsearch-poster.png": {
           "sha256": "71245552811b17cc07cd552653d375560137abbab2b761599bf871c74a271b70",
           "bytes": 107279
         },
         "ch04-05-elasticsearch.asr.json": {
-          "sha256": "5143a8159a2d036bb5d062b6e6df1a5cd0ac29f13fb1d876127baaf299632f20",
-          "bytes": 13516
+          "sha256": "09f82c9f202567ffcc89eb8af77c369e86129999b10f3fd751bad9b29d603d95",
+          "bytes": 14483
         },
-        "ch04-05-elasticsearch.phones.json": {
-          "sha256": "6da8ee328335c554815b7ad2e658022f79a55c9a5e04a53a85ac31750812b42b",
-          "bytes": 22218
+        "ch04-05-elasticsearch.speech.json": {
+          "sha256": "19f22c4ca2722e0970c59206a7eb139c8bd296be507727aa24a4e1c8fae4f730",
+          "bytes": 155514
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
+      "same_exact_adjacent_repetitions": 0,
       "asr_review_count": 2,
+      "continuous_paragraphs": 12,
+      "cues": 50,
+      "extreme_pace_review_groups": [],
       "id": "ch04-06-mongodb",
       "title": "一盒草莓和一袋咖啡，需要同一张表吗",
       "question": "每上一个新品类都要加几十个空栏，换文档数据库便能解决所有问题吗？",
-      "seconds": 278.75,
+      "seconds": 320.916667,
       "original_seconds": 205.875,
       "video": "videos/ch04-06-mongodb/ch04-06-mongodb.mp4",
       "subtitles": "videos/ch04-06-mongodb/ch04-06-mongodb.srt",
       "notes": "chapters/ch04-06-mongodb.md",
+      "media_provenance": {
+        "media_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+        "artifact_production_source": "62ab526c39f4fc31ba2ead6201d226612756a90b",
+        "run": 53211521399,
+        "artifact_id": 18429863467,
+        "artifact_digest": "sha256:e6a39b3c347f065cdde516fe1dc204f3ae1d7d4961c0486e8cdcae6929bd8570",
+        "exact_prior_complete_course_reused": true,
+        "previous_accepted_media": {
+          "source_of_accepted_artifact": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+          "from_run": 53205759817,
+          "from_artifact": 18430156364,
+          "original_or_repair": "original-production",
+          "materialized_variants": [],
+          "fresh_render": false
+        }
+      },
       "files": {
         "ch04-06-mongodb.mp4": {
-          "sha256": "439566874d51e4c2190f3599a1a50f7d7e5afbc7d252f348b9a9ec34d3fd24c6",
-          "bytes": 5681460
+          "sha256": "ff56837d53bfda838919060e019fe9bdb5de6cef4ded25731762d884c0a6898b",
+          "bytes": 6607822
         },
         "ch04-06-mongodb.srt": {
-          "sha256": "aba2939dbc773df1874b3481c3f9eed91617c3fb04072359dfee0cb930b2edfc",
+          "sha256": "4045e15743246009fae3afce36ee9a0e54e666fdc00b0d3459cea8f8dcedfb0a",
           "bytes": 5384
         },
         "ch04-06-mongodb.timing.json": {
-          "sha256": "1600658a09f06ca33cfb161b6b17ccb38ef790c6b49393e1a3fd462ea04ddfb6",
-          "bytes": 18424
+          "sha256": "0df102602e40b9078180924efeddeb3d06311566660aad80934e62fda7bd9612",
+          "bytes": 21230
         },
         "ch04-06-mongodb.qa.json": {
-          "sha256": "475ef8b719d33989cf2c0084502c085c5ea1fafb3561df2d28c083d4baa7e5f6",
-          "bytes": 20101
+          "sha256": "c0223e3c10959a85127ca47d28e5601ce02d554e51d0a8d917dc0c8e0db2cf4d",
+          "bytes": 20684
         },
         "ch04-06-mongodb.contact.png": {
-          "sha256": "000cd19be4ff4b59621cd2389690ca67862697fb2b86325715fa3952cb67ecbc",
-          "bytes": 317899
+          "sha256": "d6db7af5422b6452cd3364b753b59e87cffeed708ae8f71b55766c862960fef9",
+          "bytes": 288876
         },
         "ch04-06-mongodb-poster.png": {
           "sha256": "70e7843a3ef3e829f5207a94a9edcb1bf71126117e827cfbd503f9ab206dcdf0",
           "bytes": 102543
         },
         "ch04-06-mongodb.asr.json": {
-          "sha256": "48fec84b3d7145ffaa66e0829bf1234b623b08234beb967b48d5cc43c8e1fb3a",
-          "bytes": 13971
+          "sha256": "e62a7f6ceac256ab513a6cf7d984ab83cc186140bd32b0d57bdcf2d6ee221856",
+          "bytes": 19678
         },
-        "ch04-06-mongodb.phones.json": {
-          "sha256": "5035d573c6c1ade71c6e72fea01bae5b83f337fa28c69d5d99cb5852e89ff065",
-          "bytes": 23381
+        "ch04-06-mongodb.speech.json": {
+          "sha256": "b5955c4b3982a67333ae2dae53e4e04703082a9369674a841c6616b1152fad63",
+          "bytes": 167749
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 5,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 0,
+      "continuous_paragraphs": 17,
+      "cues": 68,
+      "extreme_pace_review_groups": [],
       "id": "ch04-07-nginx-gateway",
       "title": "顾客只点一次，订单经过几道门",
       "question": "商品页、下单和查物流分开部署后，顾客手机要存三份地址吗？",
-      "seconds": 375.541667,
+      "seconds": 425.0,
       "original_seconds": 305.333333,
       "video": "videos/ch04-07-nginx-gateway/ch04-07-nginx-gateway.mp4",
       "subtitles": "videos/ch04-07-nginx-gateway/ch04-07-nginx-gateway.srt",
       "notes": "chapters/ch04-07-nginx-gateway.md",
+      "media_provenance": {
+        "media_source": "62ab526c39f4fc31ba2ead6201d226612756a90b",
+        "artifact_production_source": "62ab526c39f4fc31ba2ead6201d226612756a90b",
+        "run": 53211521399,
+        "artifact_id": 18429863467,
+        "artifact_digest": "sha256:e6a39b3c347f065cdde516fe1dc204f3ae1d7d4961c0486e8cdcae6929bd8570",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch04-07-nginx-gateway.mp4": {
-          "sha256": "1ce63dfae62cc2c461fab8079778006cd410179aa7bfcc1cf7910e9b7ca06c35",
-          "bytes": 7672267
+          "sha256": "46538a6b59caf3efd09f5e085f8d2c0a9437be697e438cbc33a592b4b5448369",
+          "bytes": 8761783
         },
         "ch04-07-nginx-gateway.srt": {
-          "sha256": "0799cb6aebbea28024a569f49a9c1b1fae534dde5148cae6360a8ff1821a92f8",
+          "sha256": "c4642132d50c3f84319972eab7271d9d28f6c1d48fade2aec15bba61ce7721d8",
           "bytes": 7267
         },
         "ch04-07-nginx-gateway.timing.json": {
-          "sha256": "906130b361b566309e4e7368636703163683130cb92d5b0281802abe0313101e",
-          "bytes": 24936
+          "sha256": "152f1b78ffb84770e3622263a6a9b698caded3227bdf4aa5f6bab46592303be0",
+          "bytes": 28468
         },
         "ch04-07-nginx-gateway.qa.json": {
-          "sha256": "72efd489287f7339065e9526298bdcd34417977cb98cbc7e27c04078bd01d2e7",
-          "bytes": 25390
+          "sha256": "c8227b0cdc1cdbd4dea2145e8a1cb21503c9990aa58cf8b00bd3ddb187c79826",
+          "bytes": 25861
         },
         "ch04-07-nginx-gateway.contact.png": {
-          "sha256": "2b9ab73083c2c5eb526aaaa8a4e0fa18d1b72b51afa8ceb8315a4b3da6d27e54",
-          "bytes": 379080
+          "sha256": "a62eb87db05509f1f95efdc801fe6a971729d70d382d685f0d224e2977fa8442",
+          "bytes": 380584
         },
         "ch04-07-nginx-gateway-poster.png": {
           "sha256": "f74eea9643dffff7c7a8b2ef91b449af030bb2e71c3a4f1a6e1df48f6f8c08ea",
           "bytes": 83651
         },
         "ch04-07-nginx-gateway.asr.json": {
-          "sha256": "ac6b98e83d2a75c8626af3e3a8b7c93bc57460d3490f779b449067b62cf735e4",
-          "bytes": 18768
+          "sha256": "326929fd0a38d4b81b1583f6629ba36bf47adfb538e9262e02ef78081199bbba",
+          "bytes": 24939
         },
-        "ch04-07-nginx-gateway.phones.json": {
-          "sha256": "4e6e144d1d9b93f4d7a350f4404264832bcf798715a735433b55f37ccb05c2e2",
-          "bytes": 32510
+        "ch04-07-nginx-gateway.speech.json": {
+          "sha256": "a008d180eb8788c90b52dd0d547324b5ab6fe51187e4bfa79cc633bb211ed440",
+          "bytes": 298864
         }
-      },
-      "media_provenance": {
-        "kind": "regenerated",
-        "render_source": "307e9c9a22f72df175d9f85fe57bfda695842a81",
-        "run_id": 53180008234,
-        "affected_cue": 68,
-        "before_polyphone_token": [
-          "得出",
-          "ㄉ ㄜ 2 ㄔ ㄨ 1"
-        ],
-        "after_polyphone_token": [
-          "得",
-          "ㄉ ㄜ 5"
-        ]
       }
     },
     {
-      "asr_review_count": 3,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 2,
+      "continuous_paragraphs": 15,
+      "cues": 61,
+      "extreme_pace_review_groups": [],
       "id": "ch04-08-nacos-consul",
       "title": "库房搬了，谁通知接单台",
       "question": "库存服务的机器地址每次扩容都换，订单台怎样知道找谁？",
-      "seconds": 324.25,
+      "seconds": 387.541667,
       "original_seconds": 253.208333,
       "video": "videos/ch04-08-nacos-consul/ch04-08-nacos-consul.mp4",
       "subtitles": "videos/ch04-08-nacos-consul/ch04-08-nacos-consul.srt",
       "notes": "chapters/ch04-08-nacos-consul.md",
+      "media_provenance": {
+        "media_source": "449b9633eac6f36e5289d8acbaa61da7d57b3052",
+        "artifact_production_source": "449b9633eac6f36e5289d8acbaa61da7d57b3052",
+        "run": 53210964213,
+        "artifact_id": 18431790675,
+        "artifact_digest": "sha256:91b83897aa3e3a3d523024565048443eaa222c2472d27d131f406b3532c0a035",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch04-08-nacos-consul.mp4": {
-          "sha256": "ec4635884384cde95446ea4105c2d127cb5409f84878c8733c014ef8dc3b1867",
-          "bytes": 6688982
+          "sha256": "43252d64346da3a7a7c123d879689a5ab4049493d62f41a8c83fbe8644dc839a",
+          "bytes": 8036553
         },
         "ch04-08-nacos-consul.srt": {
-          "sha256": "0a5627c53ba01a3926f88ba26ed8179c07b55aff31c1f471a587918c33152f59",
+          "sha256": "7c75af3bed105fb9e436de8f85bd7e2a38ea5d239a46b21611febc5b3cd35648",
           "bytes": 6405
         },
         "ch04-08-nacos-consul.timing.json": {
-          "sha256": "8ff79b7f38b1ac23a8d3efa7af6258d59a2bcea478dc72d04176e7cc44c9f8b1",
-          "bytes": 22195
+          "sha256": "a06c4ed1e702900cdda45c37c907cc2153e3dcab77d1cbffec913cb112f90a17",
+          "bytes": 25446
         },
         "ch04-08-nacos-consul.qa.json": {
-          "sha256": "36af4946ce703a30bd01f4f7ead41719f08e72f306eddf950520931ef96bc43a",
-          "bytes": 23285
+          "sha256": "786820ff6afecd13c6a4fd13e8175549bdaf37b4fe8293c64da45e502a8f0af8",
+          "bytes": 23798
         },
         "ch04-08-nacos-consul.contact.png": {
-          "sha256": "e6343e89bfe8976fc9df21591d4ee68089daa68e461d68cb22388e29daf21d43",
-          "bytes": 352593
+          "sha256": "2bfb0cb0a5690298570ce8fc71ef9fbfeb058acc888027fdf37c1456888505e1",
+          "bytes": 352673
         },
         "ch04-08-nacos-consul-poster.png": {
           "sha256": "e75b31cd4d9ea62a05e351d5a399ddcfe987bd4817ce4bb0cc0d9b4bb459d0f8",
           "bytes": 100337
         },
         "ch04-08-nacos-consul.asr.json": {
-          "sha256": "9daf4008a31721a56347f457d3ef781d178209f5f55119169c84e9f519d6e23e",
-          "bytes": 16688
+          "sha256": "f96365e3da90e267af58448e50de48c147cf4d205b277decd3dc4ac78229d9ce",
+          "bytes": 23099
         },
-        "ch04-08-nacos-consul.phones.json": {
-          "sha256": "7f968214ae30e23f0a2f5f5fbe7426f60be8e8a1cfaca82e8ac977be2fa10889",
-          "bytes": 28654
+        "ch04-08-nacos-consul.speech.json": {
+          "sha256": "47bba4c443605b83cf1ed3b45bb6989d5057665a946cb4c782bfbed7a9ac57aa",
+          "bytes": 270181
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 4,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 2,
+      "continuous_paragraphs": 14,
+      "cues": 62,
+      "extreme_pace_review_groups": [],
       "id": "ch04-09-docker-kubernetes",
       "title": "同一份程序，怎样从一家店搬到五十家",
       "question": "新版本在开发机上能启动，为什么一到门店就不能接单？",
-      "seconds": 360.208333,
+      "seconds": 392.416667,
       "original_seconds": 279.416667,
       "video": "videos/ch04-09-docker-kubernetes/ch04-09-docker-kubernetes.mp4",
       "subtitles": "videos/ch04-09-docker-kubernetes/ch04-09-docker-kubernetes.srt",
       "notes": "chapters/ch04-09-docker-kubernetes.md",
+      "media_provenance": {
+        "media_source": "449b9633eac6f36e5289d8acbaa61da7d57b3052",
+        "artifact_production_source": "449b9633eac6f36e5289d8acbaa61da7d57b3052",
+        "run": 53210964213,
+        "artifact_id": 18431790675,
+        "artifact_digest": "sha256:91b83897aa3e3a3d523024565048443eaa222c2472d27d131f406b3532c0a035",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch04-09-docker-kubernetes.mp4": {
-          "sha256": "f137af16c6bce7d6fd583a2056f75ec26bed4e602111811576261ccfacd9611b",
-          "bytes": 7359147
+          "sha256": "d92c3b7efbd4b0926e92fb32c6bce02dffc3f8ef434c287921048bf314332874",
+          "bytes": 8110271
         },
         "ch04-09-docker-kubernetes.srt": {
-          "sha256": "69e45175dfc2409e407df4aa8cd81a390fd4ec5d5f61e2ed9655744cf004927d",
+          "sha256": "7e604014aaa76b0961ce08e7a806be4e58cbcf2659f11440639b9d7c8d13523b",
           "bytes": 6833
         },
         "ch04-09-docker-kubernetes.timing.json": {
-          "sha256": "52f7e5bb0626f46d76da429ce6fdd36bad91931cae0dbcf80e1de914a95437fa",
-          "bytes": 23159
+          "sha256": "566adfd5ac6305981b38eae419ce6d491d35bfd7f1a1358c72efaf31511e4cdc",
+          "bytes": 26448
         },
         "ch04-09-docker-kubernetes.qa.json": {
-          "sha256": "48e3263f4d20e2bd06285165370f55d1a9943a6549be27121cb01be04203415d",
-          "bytes": 23792
+          "sha256": "1052c532a1057c8da58e9f2344ad9f4686475bf0697da8af997fcd636ae0bd44",
+          "bytes": 24327
         },
         "ch04-09-docker-kubernetes.contact.png": {
-          "sha256": "928ddc2665bd0fbe69c29a3c4d161a5fcdcb535b13837b94919e45a7c80ee016",
-          "bytes": 392155
+          "sha256": "d0852c300da30ca89f70d89d475d5edcdf9c1be78201fa5d7b153d4c25f11d62",
+          "bytes": 403405
         },
         "ch04-09-docker-kubernetes-poster.png": {
           "sha256": "d9feeb6dbfbd5e7630570992a85ca74da34717718aaa4098c7db5955e9227a56",
           "bytes": 69359
         },
         "ch04-09-docker-kubernetes.asr.json": {
-          "sha256": "993206e1222e2b4c5bca0a345d44144833700e58f0b01df8378224fd2606a7df",
-          "bytes": 17603
+          "sha256": "2ceb5b5e505503d233a3ca2c6ab2c08b924bccda7485c8fe56d92b67a8f0455f",
+          "bytes": 24766
         },
-        "ch04-09-docker-kubernetes.phones.json": {
-          "sha256": "6e5e52e06466f035ff6fcbd73d87be66ce014fd913199fd422db7105fe446b8c",
-          "bytes": 31013
+        "ch04-09-docker-kubernetes.speech.json": {
+          "sha256": "b6d46aa890fa42fc278c3eed5561208a0c733b565d90280c15d4b3997b77df5b",
+          "bytes": 233402
         }
-      },
-      "media_provenance": {
-        "kind": "regenerated",
-        "render_source": "307e9c9a22f72df175d9f85fe57bfda695842a81",
-        "run_id": 53180008234,
-        "affected_cue": 18,
-        "before_polyphone_token": [
-          "得出",
-          "ㄉ ㄜ 2 ㄔ ㄨ 1"
-        ],
-        "after_polyphone_token": [
-          "得",
-          "ㄉ ㄜ 5"
-        ]
       }
     },
     {
-      "asr_review_count": 4,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 3,
+      "continuous_paragraphs": 16,
+      "cues": 66,
+      "extreme_pace_review_groups": [],
       "id": "ch04-10-observability",
       "title": "下单慢了十秒，到底是哪一站慢",
       "question": "客服、仓库、支付各说自己没坏，怎样找到那一张卡住的订单？",
-      "seconds": 359.916667,
+      "seconds": 415.625,
       "original_seconds": 287.291667,
       "video": "videos/ch04-10-observability/ch04-10-observability.mp4",
       "subtitles": "videos/ch04-10-observability/ch04-10-observability.srt",
       "notes": "chapters/ch04-10-observability.md",
+      "media_provenance": {
+        "media_source": "17e9f423e61ea66da2056385e2752f7be4790ab7",
+        "artifact_production_source": "17e9f423e61ea66da2056385e2752f7be4790ab7",
+        "run": 53208485654,
+        "artifact_id": 18430306658,
+        "artifact_digest": "sha256:87b919a701019a362c2b05cc79fd6c56528cd83fa63bf447a4951e6a04f66243",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch04-10-observability.mp4": {
-          "sha256": "746ca8884bf275f7c2541e6597cfd56d7ef2c4ac0a29b524e9ae52eacb4576eb",
-          "bytes": 7299423
+          "sha256": "74d528e7b08f677e3e916039002df71f23a0f64cc09ebc17c13b1826bd967589",
+          "bytes": 8531826
         },
         "ch04-10-observability.srt": {
-          "sha256": "975deb2c825fc8cad8cc7ebfeb143ab8cf29df75778f5095a2e2f9951dffbc10",
+          "sha256": "3e494d76f24e365b18662580850f2651f90f6f033dece29ef8c30523fbd5526f",
           "bytes": 7033
         },
         "ch04-10-observability.timing.json": {
-          "sha256": "1c3eda7fe983278989e798abdcef5b08e51bfd40175ff478f0e681af62212180",
-          "bytes": 24191
+          "sha256": "0db9b740683e6f6586f868aec2b476d37e9abe4eee1c9d7941fdab4085114299",
+          "bytes": 27646
         },
         "ch04-10-observability.qa.json": {
-          "sha256": "d89c5c0ddd0e36b8ad2a684b4a34040114070cf04311a838e8c29abe62b380b9",
-          "bytes": 24846
+          "sha256": "b202e343de1ee7cadeb636bb8c083d963b6d226b574f8cca57d988263330a46f",
+          "bytes": 25346
         },
         "ch04-10-observability.contact.png": {
-          "sha256": "a7ba467880aee0f847062a4df08a5a36db0004a6cdb1dff103b1e2ea8ae27444",
-          "bytes": 392813
+          "sha256": "8ee3d0fc5a5cd74aa07d02639b8575a4c4a7730fd1bfa725628bcc32c6e52683",
+          "bytes": 370027
         },
         "ch04-10-observability-poster.png": {
           "sha256": "ede3c58027d4e6e3d4d57d795b983bc80dd102310cf140ba076689036619143c",
           "bytes": 78178
         },
         "ch04-10-observability.asr.json": {
-          "sha256": "15a159a66c9ad7769c157dcea2255136f6ab9bd030145f8e2bf812e300f82f3d",
-          "bytes": 18242
+          "sha256": "e29546e365ad8bf2d15c715584bc4489ab5d50fc3813301f17914c50e96723ca",
+          "bytes": 29908
         },
-        "ch04-10-observability.phones.json": {
-          "sha256": "6360fdbacb4b460160e73bbfbd91060c7b0dca0963fec1646f2147c5d144c006",
-          "bytes": 31486
+        "ch04-10-observability.speech.json": {
+          "sha256": "b8d2589d9a32bb964ff7a60543335040811690be23bba5969b9be47d80c4236a",
+          "bytes": 222278
         }
-      },
-      "media_provenance": {
-        "kind": "regenerated",
-        "render_source": "307e9c9a22f72df175d9f85fe57bfda695842a81",
-        "run_id": 53180008234,
-        "affected_cue": 47,
-        "before_polyphone_token": [
-          "得出",
-          "ㄉ ㄜ 2 ㄔ ㄨ 1"
-        ],
-        "after_polyphone_token": [
-          "得",
-          "ㄉ ㄜ 5"
-        ]
       }
     },
     {
-      "asr_review_count": 2,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 3,
+      "continuous_paragraphs": 13,
+      "cues": 57,
+      "extreme_pace_review_groups": [],
       "id": "ch04-11-tool-selection",
       "title": "别先开购物清单，先写故障清单",
       "question": "小团队拿到一堆漂亮的工具名，今天到底加哪个，哪个先不买？",
-      "seconds": 324.25,
+      "seconds": 362.708333,
       "original_seconds": 251.541667,
       "video": "videos/ch04-11-tool-selection/ch04-11-tool-selection.mp4",
       "subtitles": "videos/ch04-11-tool-selection/ch04-11-tool-selection.srt",
       "notes": "chapters/ch04-11-tool-selection.md",
+      "media_provenance": {
+        "media_source": "17e9f423e61ea66da2056385e2752f7be4790ab7",
+        "artifact_production_source": "17e9f423e61ea66da2056385e2752f7be4790ab7",
+        "run": 53208485654,
+        "artifact_id": 18430306658,
+        "artifact_digest": "sha256:87b919a701019a362c2b05cc79fd6c56528cd83fa63bf447a4951e6a04f66243",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch04-11-tool-selection.mp4": {
-          "sha256": "7b5beaeafa83f10b42fe81a808bee232b71d6b12e2deb4896a61a523b6cde795",
-          "bytes": 6666333
+          "sha256": "e76d05b8f5d3ca49c4a71ad945fbbf827f5f9be4759c0e51440eada93c5abef4",
+          "bytes": 7496576
         },
         "ch04-11-tool-selection.srt": {
-          "sha256": "a054f2f2efb8430d0270dd652d3c30d89e9787909781221db38302d23336763e",
+          "sha256": "a1beba1263e5a0a4bf931b732eae3c15fd05c5f24b78640f8acb873f382a05d4",
           "bytes": 6213
         },
         "ch04-11-tool-selection.timing.json": {
-          "sha256": "e5b27b5c6c717dcafb4aba4d1efa6f64754662ad8400b19f37974f197bcdbf3d",
-          "bytes": 21122
+          "sha256": "6fee49322a4a15e3565195670bd9b6920bd81683a8ba78cd083b52a7ba8feb63",
+          "bytes": 24224
         },
         "ch04-11-tool-selection.qa.json": {
-          "sha256": "8a50bfe711470d356a9668470b011178dddf615071f48fdce5691253415c39de",
-          "bytes": 22454
+          "sha256": "586b6b78331d13e944124d1e5326e623871b97f92668b7b52a8db7ba48203e9e",
+          "bytes": 22992
         },
         "ch04-11-tool-selection.contact.png": {
-          "sha256": "5c37f08adda1deb37d385a1f9f2e5095c26ae7bfa7358ed3fa90739597ea5080",
-          "bytes": 396543
+          "sha256": "20e6ac31f609ca39cdb71b1c133a242a5f8353179e52d6c147ddc38dae32f69a",
+          "bytes": 396505
         },
         "ch04-11-tool-selection-poster.png": {
           "sha256": "b6ca4cb5b0f52e191279853e91a3b8663d04bae605d1b27f38cba36e5583ccf6",
           "bytes": 86208
         },
         "ch04-11-tool-selection.asr.json": {
-          "sha256": "d79297a3188ea65aea5fb6abf404a60a4e9f7e13d14b5009b1e962836bc7396b",
-          "bytes": 16004
+          "sha256": "a0c292c51cd79b35de7b2f72cb970d93699f3485ff56f0842338303d724aac72",
+          "bytes": 19864
         },
-        "ch04-11-tool-selection.phones.json": {
-          "sha256": "1f0e750b962c4df5d95233b92f702eae8d79e151071cfd063a0e8132881037cb",
-          "bytes": 27954
+        "ch04-11-tool-selection.speech.json": {
+          "sha256": "d2fac046f53f1de6eae6c546edf74d3163e2f3d2fae9a1c009771a7c6a8a7bbc",
+          "bytes": 261550
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 3,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 0,
+      "continuous_paragraphs": 12,
+      "cues": 53,
+      "extreme_pace_review_groups": [],
       "id": "ch05-01-cap-base",
       "title": "两家仓库卖最后一盒，电话断了怎么办",
       "question": "城东和城西同时接单又不能通话，两边都答应一定有货，谁来承担结果？",
-      "seconds": 292.458333,
+      "seconds": 329.208333,
       "original_seconds": 244.25,
       "video": "videos/ch05-01-cap-base/ch05-01-cap-base.mp4",
       "subtitles": "videos/ch05-01-cap-base/ch05-01-cap-base.srt",
       "notes": "chapters/ch05-01-cap-base.md",
+      "media_provenance": {
+        "media_source": "6ffcafd7b9c14d5fa3cc812514a935cf1465db7f",
+        "artifact_production_source": "6ffcafd7b9c14d5fa3cc812514a935cf1465db7f",
+        "run": 53210969921,
+        "artifact_id": 18431013929,
+        "artifact_digest": "sha256:44ff48154efa14789c390233f8c023eea0e220daea8bdf36fa561e341b6079b9",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch05-01-cap-base.mp4": {
-          "sha256": "1dcffa82fc2495a92b7520950c11f60fe71200753d230b34074a233178958336",
-          "bytes": 5969199
+          "sha256": "5efabd482640faa69e5441b2e09897ee24fc73efc162caf1ddbcfabe158a3e1a",
+          "bytes": 6762347
         },
         "ch05-01-cap-base.srt": {
-          "sha256": "a505563d09903b1c3a7df9b23a71d3cdc89747e39dcc3d095d16dd98ee8bbf24",
+          "sha256": "ab5f54d185571f046231ae871e4924c5b97504217f98834ab469103b362f7906",
           "bytes": 5737
         },
         "ch05-01-cap-base.timing.json": {
-          "sha256": "190c36fbb3c395ad3fb1ea83bcf193b12b575857b412e1f5e05f54b2d82f60a0",
-          "bytes": 19525
+          "sha256": "e066d2069d2550d554901e8b7263d8eb7b3b90f3d65b2e91483df827b3d74753",
+          "bytes": 22458
         },
         "ch05-01-cap-base.qa.json": {
-          "sha256": "5eab0dd72674f3e0a72b0bef399b9f5dc5bca7122cad2f3313dd57b2e354f459",
-          "bytes": 20904
+          "sha256": "8e57a56a8772bacd2158ae9d7268a60f5ff1d4e47348381017669d877b121b76",
+          "bytes": 21461
         },
         "ch05-01-cap-base.contact.png": {
-          "sha256": "a7625cc6c1b60b04b3b11b9059c788f2ea52ac81fefd3b78d0bec28b511d7542",
-          "bytes": 307946
+          "sha256": "f0bcb7ef78e981cfdcd3e4bf0b87142025d1e42adcb62613db53b71474ca352e",
+          "bytes": 332317
         },
         "ch05-01-cap-base-poster.png": {
           "sha256": "d2e220f246628371fefc6c86e8861a1ebad42fa126a7d57e7717bdbdb4454a2e",
           "bytes": 90309
         },
         "ch05-01-cap-base.asr.json": {
-          "sha256": "c8d8b4353c990237970fea27e41fb80e05319010f4999c8743e0da3cf32d25c6",
-          "bytes": 14847
+          "sha256": "d7e2751e59a0c82ae0c1f16e33b55112f519a6dba8ab89a1e6ff70acb2e739b7",
+          "bytes": 15777
         },
-        "ch05-01-cap-base.phones.json": {
-          "sha256": "30aafcf84f447c0dd3c50f3d3e6262ac59c32c5a542b575f39a44fdabcc654ab",
-          "bytes": 25248
+        "ch05-01-cap-base.speech.json": {
+          "sha256": "7c1fa1d5a5b9306822c24d4a5141d93f510456a879875c54db50b58ed41b1aa8",
+          "bytes": 220548
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 5,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 2,
+      "continuous_paragraphs": 14,
+      "cues": 62,
+      "extreme_pace_review_groups": [],
       "id": "ch05-02-cache-consistency",
       "title": "正式账涨价了，门口为什么还挂旧牌",
       "question": "同一份商品有两处显示。营业员先擦牌，还是先改账，真的有区别吗？",
-      "seconds": 319.916667,
+      "seconds": 368.791667,
       "original_seconds": 246.75,
       "video": "videos/ch05-02-cache-consistency/ch05-02-cache-consistency.mp4",
       "subtitles": "videos/ch05-02-cache-consistency/ch05-02-cache-consistency.srt",
       "notes": "chapters/ch05-02-cache-consistency.md",
+      "media_provenance": {
+        "media_source": "6ffcafd7b9c14d5fa3cc812514a935cf1465db7f",
+        "artifact_production_source": "6ffcafd7b9c14d5fa3cc812514a935cf1465db7f",
+        "run": 53210969921,
+        "artifact_id": 18431013929,
+        "artifact_digest": "sha256:44ff48154efa14789c390233f8c023eea0e220daea8bdf36fa561e341b6079b9",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch05-02-cache-consistency.mp4": {
-          "sha256": "d67f54041f780291ba0255738190a7359613beb85d5db70de74b4d84a17f357b",
-          "bytes": 6445185
+          "sha256": "9baa74c728ce707ececb8e28f792f09f8a3a77c3a1f52d7181533f907444ee46",
+          "bytes": 7545266
         },
         "ch05-02-cache-consistency.srt": {
-          "sha256": "e47e1a39466a0f79a2a53ab8b303fefaecb5a83393b4fd737c6aa7675cd9e3e5",
+          "sha256": "5bf8ff25cb81134a1f935aea262bb5c5280377aa60a8e118f2dfd6348e43e4c0",
           "bytes": 6269
         },
         "ch05-02-cache-consistency.timing.json": {
-          "sha256": "4043ba01511d5771df1a2282e118dacd6a608c4c73226a64adefc4bcdd50458c",
-          "bytes": 22037
+          "sha256": "ba8c7459f591f8b754becefeff4c8024ee778e89e487f1fe9b09884258e05b6f",
+          "bytes": 25328
         },
         "ch05-02-cache-consistency.qa.json": {
-          "sha256": "c896a2d1b621fcbe87d596a487fe2720b7844ba033d40ba728a325f880458c6e",
-          "bytes": 23552
+          "sha256": "03962a880d89aecd8455e5cbdb90226d56976d825064583bdd296389d1006825",
+          "bytes": 24093
         },
         "ch05-02-cache-consistency.contact.png": {
-          "sha256": "dd2bd8bb61534c38048750a714b85f44eabdaddbfb3c48294f8c1ed214c5a2f9",
-          "bytes": 341196
+          "sha256": "078ae248ffa4eb2d1dce6ce55dfbec7cdeb974086b557a907d2ea6083436a1fc",
+          "bytes": 317972
         },
         "ch05-02-cache-consistency-poster.png": {
           "sha256": "a79cb27c74382074816dea05bb84f035b5aa0b65ee1e62893e848290f802c2ac",
           "bytes": 79352
         },
         "ch05-02-cache-consistency.asr.json": {
-          "sha256": "1c27ab855f9d5a6a0c799a0381c6ed5c40ed8551544ca2b231db0166db534d06",
-          "bytes": 16475
+          "sha256": "1ffe28b2282a51de5abf409f54888b2a517184c7b0ea20527069cfcd34849530",
+          "bytes": 19220
         },
-        "ch05-02-cache-consistency.phones.json": {
-          "sha256": "7fb8d00133c446b6e9380d45ae64c715b242d404d8599e821549e0861138b46b",
-          "bytes": 28905
+        "ch05-02-cache-consistency.speech.json": {
+          "sha256": "dbebe634b1cb0f56c4cb753cede5d703c1bda978018f55f0d9d0836d125ef91d",
+          "bytes": 211377
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 3,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 1,
+      "continuous_paragraphs": 16,
+      "cues": 67,
+      "extreme_pace_review_groups": [],
       "id": "ch05-03-idempotency",
       "title": "顾客点了两次，怎么只办一单",
       "question": "网关等了两秒就超时，订单台却在第三秒写成了订单，这次购买算失败了吗？",
-      "seconds": 373.583333,
+      "seconds": 426.375,
       "original_seconds": 294.875,
       "video": "videos/ch05-03-idempotency/ch05-03-idempotency.mp4",
       "subtitles": "videos/ch05-03-idempotency/ch05-03-idempotency.srt",
       "notes": "chapters/ch05-03-idempotency.md",
+      "media_provenance": {
+        "media_source": "484025839a9cb11f6676f47a46b2e9d8fe6dc569",
+        "artifact_production_source": "be524d01e6b6666b5cf66de2fe5fc045f35f5108",
+        "run": 53211051662,
+        "artifact_id": 18429693981,
+        "artifact_digest": "sha256:6e296a430b37f5d24179f8a59e6a270e5fff7e8e5734a334d89c8d49b1f1a657",
+        "exact_prior_complete_course_reused": true,
+        "previous_accepted_media": {
+          "source_of_accepted_artifact": "484025839a9cb11f6676f47a46b2e9d8fe6dc569",
+          "from_run": 53208676854,
+          "from_artifact": 18429294781,
+          "original_or_repair": "previous-scoped-repair",
+          "materialized_variants": [
+            {
+              "cues": [
+                53,
+                54,
+                55,
+                56
+              ],
+              "settings_sha256": "b24d911e0bed5f3b74b39b52d49fdaabc38c0e892d875cad1fff0d0b7c4876ff",
+              "seed": 20270102,
+              "superseded_original_raw_sha256": "628ffb063f1f7948a7d74845d5184193ce635b9d3c462d7b57d5a9a06946d38c",
+              "actual_selected_raw_sha256": "a9c43927e235d912cebabe44f091b17b224a891afee7fd02c459c9c38a0d643f",
+              "actual_edited_group_sha256": "07a45b331b284ed903b6262010a1f214250e8050fd293efe0b1f58d4862e512f"
+            }
+          ],
+          "fresh_render": false
+        }
+      },
       "files": {
         "ch05-03-idempotency.mp4": {
-          "sha256": "a91a5aa514f6467aa98b11ddbc8bccc2a10beb00f29827ace7834117ed8e87a3",
-          "bytes": 7546485
+          "sha256": "fb289482ff62f3feb046bd0d1cbef3067f9c84a8369a7fe1c4cc255ae13a3456",
+          "bytes": 8736041
         },
         "ch05-03-idempotency.srt": {
-          "sha256": "5beed720ea8955b86eedc4c4ee9deb736bd3bd35af173394c29743b6af287ef8",
+          "sha256": "e4edb857c6ea8bd05d4e80c4eecd7c828c06174da363d1432bbe4232796be285",
           "bytes": 7193
         },
         "ch05-03-idempotency.timing.json": {
-          "sha256": "c3f55a1020d5611e729ce3fd365b9a58cd6df709f7e1ffe9fd5a141ddbd45c02",
-          "bytes": 24590
+          "sha256": "1dfc2a6ccc57b07ca965586f9960bb04e0cb85162a8563042e6812687c99631f",
+          "bytes": 28096
         },
         "ch05-03-idempotency.qa.json": {
-          "sha256": "3a9d2d21c9bb3a3a4497808ef89fb38945cac746e60ace82a21a54a74b36f4a4",
-          "bytes": 25078
+          "sha256": "1b584268968c8e68f8acde9565a3c536fb40bcaa7085b27fde97cec70dd90afd",
+          "bytes": 25593
         },
         "ch05-03-idempotency.contact.png": {
-          "sha256": "0151340d0117f506b96b513221edd88c979ebdecbf9ce97c1a3bacfbae33c9d5",
-          "bytes": 396899
+          "sha256": "3cf6aacee725975cf8d7f93dc1923d0e3a7e567d038570659e64eadf18a7fa69",
+          "bytes": 396294
         },
         "ch05-03-idempotency-poster.png": {
           "sha256": "12deda036fb52c52d0c2fa2d7dc21c928d183c4673da483094524b8abfb5ec53",
           "bytes": 75981
         },
         "ch05-03-idempotency.asr.json": {
-          "sha256": "020bfda1af5adced8dedb3a40578e7ccb6d4cc35e559526246667b8351fb6d9f",
-          "bytes": 18591
+          "sha256": "ac688e88596ce1d81e3d9a5950900e84a770a59b75d09b3bfda2ed23ccc61b20",
+          "bytes": 19546
         },
-        "ch05-03-idempotency.phones.json": {
-          "sha256": "15281bb0219c19052801758a724785a6ef62037e880000e55799168d55bdde5b",
-          "bytes": 33944
+        "ch05-03-idempotency.speech.json": {
+          "sha256": "0b292933fe635694d77e81147816179c8d5a82cd53056355e2d25010e8b3d8f1",
+          "bytes": 222548
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 2,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 1,
+      "continuous_paragraphs": 15,
+      "cues": 64,
+      "extreme_pace_review_groups": [],
       "id": "ch05-04-distributed-transactions",
       "title": "钱扣了、货留了，订单怎么还能失败",
       "question": "以前在一套账里能整笔撤销，拆成三套账后，为什么退款不是简单把代码倒着执行？",
-      "seconds": 348.333333,
+      "seconds": 389.541667,
       "original_seconds": 285.083333,
       "video": "videos/ch05-04-distributed-transactions/ch05-04-distributed-transactions.mp4",
       "subtitles": "videos/ch05-04-distributed-transactions/ch05-04-distributed-transactions.srt",
       "notes": "chapters/ch05-04-distributed-transactions.md",
+      "media_provenance": {
+        "media_source": "be524d01e6b6666b5cf66de2fe5fc045f35f5108",
+        "artifact_production_source": "be524d01e6b6666b5cf66de2fe5fc045f35f5108",
+        "run": 53211051662,
+        "artifact_id": 18429693981,
+        "artifact_digest": "sha256:6e296a430b37f5d24179f8a59e6a270e5fff7e8e5734a334d89c8d49b1f1a657",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch05-04-distributed-transactions.mp4": {
-          "sha256": "094185c99678a37d6a66ee293c0b196c2cbd097550bf1de8a9b24e8cf7ce37cb",
-          "bytes": 7106237
+          "sha256": "dc2dc73cc9f785791d654e34dac862b0402f794dc2940ea7f2266239044d34a6",
+          "bytes": 8080469
         },
         "ch05-04-distributed-transactions.srt": {
-          "sha256": "3ef0d9ef62c9db27d8aa66667951c836d9c0e2e989cee26b3425cdeb87076deb",
+          "sha256": "2fa946afd44be78a27ada5f5ff126654471e3f3f635468b7c2088cb0c8a78280",
           "bytes": 6787
         },
         "ch05-04-distributed-transactions.timing.json": {
-          "sha256": "9c2daf46c4c84010e6fe06b087a9af4d4add51fbf6ed0eda85d3408fcad62e9d",
-          "bytes": 23364
+          "sha256": "405b2c222f405909a23f5fe5283019f256e161f9c5e20ee5253724d4c955d46b",
+          "bytes": 26736
         },
         "ch05-04-distributed-transactions.qa.json": {
-          "sha256": "50190ae35ca57a98629d7247e0f48867a55f0a0503ba4c30d1e196ae741dfa89",
-          "bytes": 24138
+          "sha256": "7e3078c33817cf4bfe3f82f5fc91ff4fc35571b602a625ef70e45e2301dfc4f5",
+          "bytes": 24643
         },
         "ch05-04-distributed-transactions.contact.png": {
-          "sha256": "ec4172f5622333b686aed5133efebf7e643bc7546deadb59589fb10cb6f7367f",
-          "bytes": 354833
+          "sha256": "4eae2d59845c951835424209d88fe81d05935aa9c6a9e8a816196457c2767245",
+          "bytes": 347092
         },
         "ch05-04-distributed-transactions-poster.png": {
           "sha256": "463dead0d259661e3cce0919f9459058fce2e435f6e1be8dcfe8ea4a943c8f31",
           "bytes": 71147
         },
         "ch05-04-distributed-transactions.asr.json": {
-          "sha256": "5d17004fc6852828f4d016c3e114a3b35899b7eb4d3897a3ff1875e824e04752",
-          "bytes": 17613
+          "sha256": "0a231d004fffea3f8df60190d0c1a49b8aadec7cfa4067f967e0544d70a08b4d",
+          "bytes": 21852
         },
-        "ch05-04-distributed-transactions.phones.json": {
-          "sha256": "aebb4091eb8e4223b30fc5460a4bf4ceb4bb44139c7451e7124bb845d4eb1a41",
-          "bytes": 31767
+        "ch05-04-distributed-transactions.speech.json": {
+          "sha256": "24286760c62005866d19b6b580662292ad53af50482958f049c164498b63c69b",
+          "bytes": 240292
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 4,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 0,
+      "continuous_paragraphs": 16,
+      "cues": 65,
+      "extreme_pace_review_groups": [],
       "id": "ch05-05-rate-limit-circuit-breaker",
       "title": "猜你喜欢卡住，为什么全店下不了单",
       "question": "推荐只是小功能，怎么会占光下单的窗口？限流、熔断和降级分别在保护谁？",
-      "seconds": 373.333333,
+      "seconds": 403.666667,
       "original_seconds": 289.3,
       "video": "videos/ch05-05-rate-limit-circuit-breaker/ch05-05-rate-limit-circuit-breaker.mp4",
       "subtitles": "videos/ch05-05-rate-limit-circuit-breaker/ch05-05-rate-limit-circuit-breaker.srt",
       "notes": "chapters/ch05-05-rate-limit-circuit-breaker.md",
+      "media_provenance": {
+        "media_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+        "artifact_production_source": "3dc51567533f86f2d5591aef6b2e18f43daba442",
+        "run": 53210923676,
+        "artifact_id": 18430048239,
+        "artifact_digest": "sha256:39c6e6ce1f191afb3040c894ad4f8c1acdc2c5f5c6691eacff3390e8b0541b06",
+        "exact_prior_complete_course_reused": true,
+        "previous_accepted_media": {
+          "source_of_accepted_artifact": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+          "from_run": 53205759817,
+          "from_artifact": 18429503170,
+          "original_or_repair": "original-production",
+          "materialized_variants": [],
+          "fresh_render": false
+        }
+      },
       "files": {
         "ch05-05-rate-limit-circuit-breaker.mp4": {
-          "sha256": "e74a002aae3cfd5ce6eee467bf9112fc2e4cd1cd502b6d2523a125da64c09e5e",
-          "bytes": 7607482
+          "sha256": "6ada81e412baa63df853b480cb9a4be20f014924084641769d79ee28b3be07fc",
+          "bytes": 8375570
         },
         "ch05-05-rate-limit-circuit-breaker.srt": {
-          "sha256": "4418f6388d1fe75da5166f04fe17dfc99587e227a5e88639248c1a3e733a9c2b",
+          "sha256": "d3cdbb4f88a008515e6c075fb09bca6f95c35f358cca79d34d9477911b6f9026",
           "bytes": 7104
         },
         "ch05-05-rate-limit-circuit-breaker.timing.json": {
-          "sha256": "b2fa57acc7f8e9cbdc0c8a74ace4d9430c4a437edc855c524653f8b253bd286c",
-          "bytes": 24162
+          "sha256": "3d5468af17764e77aeb53e90f9357605bc782e98aab65cf35ecc3d760a189eef",
+          "bytes": 27580
         },
         "ch05-05-rate-limit-circuit-breaker.qa.json": {
-          "sha256": "a0c526440e42d80601e39c7511b0bbd4c59af3ed002e6e2456532e73e75316e4",
-          "bytes": 24622
+          "sha256": "695889ac231af5eda0e79b4c4e53fa4d3aea027ecad3e10377ade741387f119f",
+          "bytes": 25141
         },
         "ch05-05-rate-limit-circuit-breaker.contact.png": {
-          "sha256": "488cee77da2ef2752e849ac75f059eaac27bbd030ba983d2e70d053f51542b21",
-          "bytes": 405136
+          "sha256": "a8b66981882b312aa6ddb472ee2e9d37becbe9e57f6bef607365cd67897b0106",
+          "bytes": 410781
         },
         "ch05-05-rate-limit-circuit-breaker-poster.png": {
           "sha256": "e81c1ecd845847e755f92fe47956227cca93ea740a4cee29b36f0c90c8260c2a",
           "bytes": 75911
         },
         "ch05-05-rate-limit-circuit-breaker.asr.json": {
-          "sha256": "7c3c7bd23c4722496a07eadb3e0b095a4759fda95e3841b050eea546351bc17e",
-          "bytes": 18283
+          "sha256": "c6e3b9daf4304872557554bd8083a3c759eca328eb9b065917d214ee3259b6fc",
+          "bytes": 19246
         },
-        "ch05-05-rate-limit-circuit-breaker.phones.json": {
-          "sha256": "e7e829fcd2fce542ed3c3b01600d57e09b611898f38290d41cbfdea24483eb5b",
-          "bytes": 32779
+        "ch05-05-rate-limit-circuit-breaker.speech.json": {
+          "sha256": "ca8614f28859cbdfaa8bf3ec990fdb912aca6269bb577aa8ae4f24e4e87a92c2",
+          "bytes": 217259
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 5,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 4,
+      "continuous_paragraphs": 15,
+      "cues": 58,
+      "extreme_pace_review_groups": [],
       "id": "ch05-06-distributed-id-lock",
       "title": "订单号不撞车，拿到钥匙就一定安全吗",
       "question": "一千零一号订单同时出现在两个仓，发号和防止两个人改同一笔账，是不是同一种锁？",
-      "seconds": 322.5,
+      "seconds": 391.291667,
       "original_seconds": 271.666667,
       "video": "videos/ch05-06-distributed-id-lock/ch05-06-distributed-id-lock.mp4",
       "subtitles": "videos/ch05-06-distributed-id-lock/ch05-06-distributed-id-lock.srt",
       "notes": "chapters/ch05-06-distributed-id-lock.md",
+      "media_provenance": {
+        "media_source": "3dc51567533f86f2d5591aef6b2e18f43daba442",
+        "artifact_production_source": "3dc51567533f86f2d5591aef6b2e18f43daba442",
+        "run": 53210923676,
+        "artifact_id": 18430048239,
+        "artifact_digest": "sha256:39c6e6ce1f191afb3040c894ad4f8c1acdc2c5f5c6691eacff3390e8b0541b06",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch05-06-distributed-id-lock.mp4": {
-          "sha256": "605a55bac266b848114ab4e0b5af67a08f72b1d26f138333397c656d10f96d7e",
-          "bytes": 6567405
+          "sha256": "6ec396f0ba7b590d2235117d08c862272f9f14e9e7c1aef8dca22caddf00a813",
+          "bytes": 7985164
         },
         "ch05-06-distributed-id-lock.srt": {
-          "sha256": "6340198ebb0aa28641a4c8996981aa6acc54963b0e0056bc62cb981ca8058e75",
+          "sha256": "071d22f4c79cc4b03935369b9c983141a6820da3eef615b877884c09ac93ee62",
           "bytes": 6289
         },
         "ch05-06-distributed-id-lock.timing.json": {
-          "sha256": "7a31f30a0fd35582a447f96f424a7a9122a1f74270152b0b6c0888dd9c5e891e",
-          "bytes": 21421
+          "sha256": "4aceb6a9859493b10dcac69e188af8f8dd0454355288583f451ce51e7c5dd5a2",
+          "bytes": 24562
         },
         "ch05-06-distributed-id-lock.qa.json": {
-          "sha256": "f78bdc78f3fd0f015815d11f4d092fbabc11ff9ed4c49041c061a2947e2e2c1c",
-          "bytes": 22493
+          "sha256": "c674d654cb2fe2e2f0128f3e27c5f28254204ed1f555af9499b74c2890dcaef8",
+          "bytes": 23073
         },
         "ch05-06-distributed-id-lock.contact.png": {
-          "sha256": "8e4ed1550ecb799edc6b1f252005958c1e3a38a2cf71e36a08d04dec12399c19",
-          "bytes": 356745
+          "sha256": "9f2f21f9fff90614796a2cf257bbc0a5a1e4c3937fcf107da69e3d031cc0f205",
+          "bytes": 358883
         },
         "ch05-06-distributed-id-lock-poster.png": {
           "sha256": "63f90969e49af85eea76c1bb0cc3192437abca7b228b90525aeb053b6647e915",
           "bytes": 73320
         },
         "ch05-06-distributed-id-lock.asr.json": {
-          "sha256": "3c1cde8a5b48b5aeb6daafd9ae6b6af5e7ee793cf789649fced5153b20f535ea",
-          "bytes": 16264
+          "sha256": "b79044a116431d79e5c860684fd5b314ec213c5173baef81b484688b47fa610b",
+          "bytes": 18807
         },
-        "ch05-06-distributed-id-lock.phones.json": {
-          "sha256": "46042a08bc8680dff5db36d1d615c5a562de450be5a9b6017a79ccae35018b5c",
-          "bytes": 29274
+        "ch05-06-distributed-id-lock.speech.json": {
+          "sha256": "a57fae667b55edccf62b5a6279f360ed9fcc1f4ebc8ffc0bbae43fcae8f7ed21",
+          "bytes": 264860
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
+      "same_exact_adjacent_repetitions": 0,
       "asr_review_count": 1,
+      "continuous_paragraphs": 15,
+      "cues": 62,
+      "extreme_pace_review_groups": [],
       "id": "ch06-01-day-one-monolith",
       "title": "第一天，三个后端该搭多大的厨房",
       "question": "生鲜小店只有两个月上线，第一版要不要拆服务？",
-      "seconds": 328.583333,
+      "seconds": 359.5,
       "original_seconds": 253.375,
       "video": "videos/ch06-01-day-one-monolith/ch06-01-day-one-monolith.mp4",
       "subtitles": "videos/ch06-01-day-one-monolith/ch06-01-day-one-monolith.srt",
       "notes": "chapters/ch06-01-day-one-monolith.md",
+      "media_provenance": {
+        "media_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+        "artifact_production_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+        "run": 53205759817,
+        "artifact_id": 18429859041,
+        "artifact_digest": "sha256:2ccd3d6814b426c690f95f0b4e086618d58c01c633738c554a102d4f63bc41b1",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch06-01-day-one-monolith.mp4": {
-          "sha256": "807f68c71a9185eb97187ada854e20943fc2197c3233bfa10b3596c8090e4fde",
-          "bytes": 6847502
+          "sha256": "fd1fef7e51bdbfc23c7effb8091c401926584e0ec7955cd78b83d0396ed78b9c",
+          "bytes": 7574300
         },
         "ch06-01-day-one-monolith.srt": {
-          "sha256": "ef042ac0b76d7ec2c3e0aaafb5d66b6339cfa5296d5b3fdd45045730748feea0",
+          "sha256": "d2b0fa73067ddf1c84319f38f3c5f0fcd4384d7c45a964137e056b573b4c00c4",
           "bytes": 6405
         },
         "ch06-01-day-one-monolith.timing.json": {
-          "sha256": "05a8af1a7db4c90fa278f7ed0865e8ecb07c0a60ce37d3694a89243e1ce4a622",
-          "bytes": 22319
+          "sha256": "44f711b583796d0700ce295c60ca27191b7e804b7c0d23198b5e5faa73bf4923",
+          "bytes": 25620
         },
         "ch06-01-day-one-monolith.qa.json": {
-          "sha256": "c70245f538be1118be7f297d7a5352157c990ae85d0383a9fd1fe033f52f140c",
-          "bytes": 23785
+          "sha256": "39e86e9b248a23988b7b825d061907fecf293d42bfc7652bcb4ce7e6144b5cd8",
+          "bytes": 24295
         },
         "ch06-01-day-one-monolith.contact.png": {
-          "sha256": "a67c433bae395a745e23d1d83644ea0fbb5207f3bbb3785e009a497f197a7740",
-          "bytes": 404138
+          "sha256": "dd547b0249fb166e400086d252557de59b0899c9afb6dd5abee08a09cba84845",
+          "bytes": 406846
         },
         "ch06-01-day-one-monolith-poster.png": {
           "sha256": "bf4e98df7553b31f252dcb0f9a07ddbbfaeac98f5a95dcfcd6a541cf2b4384c5",
           "bytes": 80060
         },
         "ch06-01-day-one-monolith.asr.json": {
-          "sha256": "129ae04dff6ab48615c6aa71bd1bf759e6d220d1415620de17f49c027c7a1f0d",
-          "bytes": 16741
+          "sha256": "bb0996632eb5a8f9507843f1a63ddeba68eabe0107da28229c68fe147f743981",
+          "bytes": 17689
         },
-        "ch06-01-day-one-monolith.phones.json": {
-          "sha256": "28779cf2f22df22e73634c74f043f1e157e24fde5c06b7942f9a39d714097a27",
-          "bytes": 30724
+        "ch06-01-day-one-monolith.speech.json": {
+          "sha256": "f3049297d7a91053255487d79bf44b5b2498d7f55ab3dd6eb7d968fdc2a90d77",
+          "bytes": 199519
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 3,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 2,
+      "continuous_paragraphs": 14,
+      "cues": 56,
+      "extreme_pace_review_groups": [],
       "id": "ch06-02-add-redis",
       "title": "数据库忙到八成半，先别加应用机器",
       "question": "什么时候一份共享缓存比升配或多开几个服务更值得？",
-      "seconds": 311.5,
+      "seconds": 342.208333,
       "original_seconds": 250.958333,
       "video": "videos/ch06-02-add-redis/ch06-02-add-redis.mp4",
       "subtitles": "videos/ch06-02-add-redis/ch06-02-add-redis.srt",
       "notes": "chapters/ch06-02-add-redis.md",
+      "media_provenance": {
+        "media_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+        "artifact_production_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+        "run": 53205759817,
+        "artifact_id": 18429859041,
+        "artifact_digest": "sha256:2ccd3d6814b426c690f95f0b4e086618d58c01c633738c554a102d4f63bc41b1",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch06-02-add-redis.mp4": {
-          "sha256": "31ec3770f1803fbcdf0a179f3d3471b702cc04bbbc1d42c1925036248436a2d1",
-          "bytes": 6428609
+          "sha256": "347c7d23161de0474700e0fb87ec0b1bd6a47be4204f362cf44ef8f0b8e4bb63",
+          "bytes": 7136769
         },
         "ch06-02-add-redis.srt": {
-          "sha256": "90301f2fcc84d433a97181764e402fd950cf5f0ad03ea49e384ea24f7e11d38c",
+          "sha256": "74939112bd4f7f33ff16a4f00e397abd11521d68fa3f7e9ef27a1f12bef81c3f",
           "bytes": 6000
         },
         "ch06-02-add-redis.timing.json": {
-          "sha256": "57107e3e58986320ba7e785982849dca308b13b9074068d4158c8fcb845712f9",
-          "bytes": 20605
+          "sha256": "4c207f1b870815af3b795982d4e34a67f23ba6662fe10600021eda9c9cbbe705",
+          "bytes": 23664
         },
         "ch06-02-add-redis.qa.json": {
-          "sha256": "7457e2be394d5058e7125c0dfeba7e1991c991ec83804e1318c2512e30121094",
-          "bytes": 21934
+          "sha256": "9c89e55b741b574b610697c2dd574da71e862294e66abfb45646b4a544388c65",
+          "bytes": 22500
         },
         "ch06-02-add-redis.contact.png": {
-          "sha256": "faaaa6cfca5bbfa4d4ad2f5c08ec5f5988b1fd218dab5a61cec500498944682f",
-          "bytes": 324106
+          "sha256": "f32b753ac5087b5f1b736868824655f0f9ff8e10f536eff5b68a36532c3f6e11",
+          "bytes": 333348
         },
         "ch06-02-add-redis-poster.png": {
           "sha256": "d853af260f38c8d6ffcab78cb05c8c9cd9c4b6bc0c57ce8cd46ef7eb6abee4e1",
           "bytes": 92925
         },
         "ch06-02-add-redis.asr.json": {
-          "sha256": "3128196a7adf0a811dab904d321c6a8bbd8dc4b30a844dfea4ac17b794effe1e",
-          "bytes": 15588
+          "sha256": "b24a17e7347d42948c919c2939021c88405788b82f85a53603e218fb96a21c67",
+          "bytes": 16534
         },
-        "ch06-02-add-redis.phones.json": {
-          "sha256": "0098ae4f4881e0cf4e0b3ec987601193de451a61dc9d57366e3d3538f6217441",
-          "bytes": 28506
+        "ch06-02-add-redis.speech.json": {
+          "sha256": "4f5c007d88379d29ede4e339411cfd6292d6205fe892fd8f06ae9aa20c0f8391",
+          "bytes": 190023
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 4,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 2,
+      "continuous_paragraphs": 14,
+      "cues": 63,
+      "extreme_pace_review_groups": [],
       "id": "ch06-03-add-kafka",
       "title": "钱到了，为什么非得等配送接电话",
       "question": "怎么让付款及时确认，又不把后面的活弄丢？",
-      "seconds": 326.541667,
+      "seconds": 360.5,
       "original_seconds": 254.458333,
       "video": "videos/ch06-03-add-kafka/ch06-03-add-kafka.mp4",
       "subtitles": "videos/ch06-03-add-kafka/ch06-03-add-kafka.srt",
       "notes": "chapters/ch06-03-add-kafka.md",
+      "media_provenance": {
+        "media_source": "8eaf0a171c3932b66e22dbfcb37fd1f35a6eb536",
+        "artifact_production_source": "8eaf0a171c3932b66e22dbfcb37fd1f35a6eb536",
+        "run": 53208816814,
+        "artifact_id": 18430563070,
+        "artifact_digest": "sha256:81ce86987cfd551d207096df39188f13a154251eede374a8022474e9b78edeef",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch06-03-add-kafka.mp4": {
-          "sha256": "a8a6cbd27c390e9569aea15b27d70775b0e58560b0957632286c5adb003a30a7",
-          "bytes": 6764006
+          "sha256": "055f616d7f35fd8d51d2450e69bb0aec48cf1337d6894bbaa89b736a77674bb1",
+          "bytes": 7538562
         },
         "ch06-03-add-kafka.srt": {
-          "sha256": "708e9a59c7fdf1707f58e434c3919cf8397c54f31c254f666fd2148b2f820e74",
+          "sha256": "4817b26467f22e44c9c9c3cfa63729ae4d0591db72f81ed33a59c8a67ce7b974",
           "bytes": 6464
         },
         "ch06-03-add-kafka.timing.json": {
-          "sha256": "e26d8b47ceab245fa966e805ff065a6b7ea849e5b71e6a254a8cc6ed3e4207d4",
-          "bytes": 22577
+          "sha256": "c85ef3560b4b949dc42ab5b9102129e12344e4ac5878e80125a84c65a82bd19b",
+          "bytes": 25912
         },
         "ch06-03-add-kafka.qa.json": {
-          "sha256": "9c158ec776445fecf85ad93450bf4ddb006e4255cf2d646d2c77b61e5558288b",
-          "bytes": 23801
+          "sha256": "77eba7238d4eb23c0aa8c52f421180bfd39922f8a2202a96a9ed2c6a2b05e395",
+          "bytes": 24332
         },
         "ch06-03-add-kafka.contact.png": {
-          "sha256": "1865a940f21a3165f5116a7699e3709aa9b4b0370dac58657487608215ef22b7",
-          "bytes": 366320
+          "sha256": "cbb5442f8289b705c4ab44871e806287f4cbabbca6838abdc97bec5b8f973132",
+          "bytes": 395242
         },
         "ch06-03-add-kafka-poster.png": {
           "sha256": "826803ad246cb04e6972492c3c75d82a9afd837bf1522645ff6701b5ff6490f5",
           "bytes": 85682
         },
         "ch06-03-add-kafka.asr.json": {
-          "sha256": "e7a7abb26d3869e47858b2d100422500eddae65ac7d8f83b76e7e7af7f613cc2",
-          "bytes": 16901
+          "sha256": "12e169e2626778d8a1f715e093600ab08e912898e69bc86e8f347cddfb7fbb6f",
+          "bytes": 17856
         },
-        "ch06-03-add-kafka.phones.json": {
-          "sha256": "0c7e00869556fb59ef99d09f27c477edbe1dc3d7f0e0da0604c68eae481e4722",
-          "bytes": 30232
+        "ch06-03-add-kafka.speech.json": {
+          "sha256": "e9312a10090cb0631a4208da9b20d4e4379f51b02a502bf0110cfa84ddf682fe",
+          "bytes": 197688
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 2,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 0,
+      "continuous_paragraphs": 14,
+      "cues": 60,
+      "extreme_pace_review_groups": [],
       "id": "ch06-04-microservices",
       "title": "四十个人挤一个发布窗口，要先拆哪一块",
       "question": "为什么服务拆分这次值得做，之前却不值得？",
-      "seconds": 332.166667,
+      "seconds": 378.041667,
       "original_seconds": 255.666667,
       "video": "videos/ch06-04-microservices/ch06-04-microservices.mp4",
       "subtitles": "videos/ch06-04-microservices/ch06-04-microservices.srt",
       "notes": "chapters/ch06-04-microservices.md",
+      "media_provenance": {
+        "media_source": "8eaf0a171c3932b66e22dbfcb37fd1f35a6eb536",
+        "artifact_production_source": "8eaf0a171c3932b66e22dbfcb37fd1f35a6eb536",
+        "run": 53208816814,
+        "artifact_id": 18430563070,
+        "artifact_digest": "sha256:81ce86987cfd551d207096df39188f13a154251eede374a8022474e9b78edeef",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch06-04-microservices.mp4": {
-          "sha256": "34ac7f44953c2b18b118971d0efc19c45c3ca0a55660d7532d98770c0d374cd2",
-          "bytes": 6973837
+          "sha256": "4349284a24246f8fd1521b1722550a810f8ee1f93ba5569410fadf4fd27a8f6f",
+          "bytes": 8044635
         },
         "ch06-04-microservices.srt": {
-          "sha256": "6a604404039a7ea885281b53fcbb1d432ee61d5f4555143aa4e4927afde1d503",
+          "sha256": "60001881fcf76f83beb702009486e20e31944ea2454e5ef291902b42079ac097",
           "bytes": 6386
         },
         "ch06-04-microservices.timing.json": {
-          "sha256": "764352cf6c69b707e937089938e85546458ee72c556e6a025806a25d87e5e9fe",
-          "bytes": 22032
+          "sha256": "1b7f0e4676a6016227e2c451e46fa843202c902a493ed532e3f67cb0c7c03bd3",
+          "bytes": 25253
         },
         "ch06-04-microservices.qa.json": {
-          "sha256": "cbf432f87f8b99884f4492f691750a782dcc4fbd28da29756058c1da6b8647f5",
-          "bytes": 23023
+          "sha256": "9ff0ce26ae7fb52c10b584a8be5fab31b4fde7ebc281f42a583d9161f66f9b5f",
+          "bytes": 23573
         },
         "ch06-04-microservices.contact.png": {
-          "sha256": "f84d28f01672dc25c186b1e89ec6d138b8db1511d757c65f3948aa4017f7a5b1",
-          "bytes": 384312
+          "sha256": "e3c64f77856d3954318b586b79f4b14dcae974da8a008c0763666b825aa95aec",
+          "bytes": 389855
         },
         "ch06-04-microservices-poster.png": {
           "sha256": "897a72a8fc31410e9891bccb4b27cf776dd0443b74bf1855cb83703c2957be3d",
           "bytes": 96348
         },
         "ch06-04-microservices.asr.json": {
-          "sha256": "7d83608f2f83d91b27621b8c4acf7e52fa4c0493de9dd23d87516c0c16496e92",
-          "bytes": 16579
+          "sha256": "58b78000ac31389692c3986878399cf95f3816ddfcce691167f462b17bfbd581",
+          "bytes": 17517
         },
-        "ch06-04-microservices.phones.json": {
-          "sha256": "c65890683d0aede4eb8cace6ad5192f51d940cf73e6c99afedd0881eb7953db9",
-          "bytes": 28216
+        "ch06-04-microservices.speech.json": {
+          "sha256": "60f5c370ed43d9d3b6107559ce95782800eefd3a1dc72190f36ea1e6cd2bd869",
+          "bytes": 197079
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 2,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 0,
+      "continuous_paragraphs": 14,
+      "cues": 60,
+      "extreme_pace_review_groups": [],
       "id": "ch06-05-big-sale",
       "title": "一千人抢五十份，怎样不拖垮整家店",
       "question": "库存变慢为什么连商品页都打不开，又怎样保住还办得成的订单？",
-      "seconds": 329.166667,
+      "seconds": 355.916667,
       "original_seconds": 234.6,
       "video": "videos/ch06-05-big-sale/ch06-05-big-sale.mp4",
       "subtitles": "videos/ch06-05-big-sale/ch06-05-big-sale.srt",
       "notes": "chapters/ch06-05-big-sale.md",
+      "media_provenance": {
+        "media_source": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+        "artifact_production_source": "5cd2be2e39123ca9b53b408c9f9c43de67765b3d",
+        "run": 53211031148,
+        "artifact_id": 18430492418,
+        "artifact_digest": "sha256:3faed8489055741dbd328bc1f6a7cb40bb8a3828241243a2ec42f5eefd6ab3fe",
+        "exact_prior_complete_course_reused": true,
+        "previous_accepted_media": {
+          "source_of_accepted_artifact": "3fef252ce4fb7691ea9c7cbb3424dadac1562ad0",
+          "from_run": 53205759817,
+          "from_artifact": 18429244372,
+          "original_or_repair": "original-production",
+          "materialized_variants": [],
+          "fresh_render": false
+        }
+      },
       "files": {
         "ch06-05-big-sale.mp4": {
-          "sha256": "01b09c05b0748efb374334a0b4531e0bb9375ceb71d9df0df46f738471d5a3ee",
-          "bytes": 6883059
+          "sha256": "12d996a295a34f9248de99796b783c01c972aa4aae7b13bfc0d65bdeb275e176",
+          "bytes": 7599199
         },
         "ch06-05-big-sale.srt": {
-          "sha256": "3b43842d956c9744782b88b83194a05844bdf96104e686db22b0ad687e49859b",
+          "sha256": "f67579a513a819afd954ef8ec03bb871f481173350335f5c6628e8d5ac16f4fb",
           "bytes": 6404
         },
         "ch06-05-big-sale.timing.json": {
-          "sha256": "fa042001019cd89f5356bfc87cd87099d0563f983fda69620830a4dc908640c1",
-          "bytes": 22009
+          "sha256": "5c7fd28ddf6711c0dafafd39cb42f8f1c18d621995d56badde3662f1239c69c9",
+          "bytes": 25227
         },
         "ch06-05-big-sale.qa.json": {
-          "sha256": "f7d3a6524e18518d893528515c68e9374722ee5adaf0ec2cce370519d3d0cb6e",
-          "bytes": 22994
+          "sha256": "f5dd63601115b1f92a8e05b2f68018a5bef84c093777e361aefdc5b0f34282dc",
+          "bytes": 23534
         },
         "ch06-05-big-sale.contact.png": {
-          "sha256": "8b1866b7582ebeda99f5466000ad610aa6ec514bb9e9e6f1b4691ca222eb6e95",
-          "bytes": 357659
+          "sha256": "c7806e396d0362ada05fde890dd7e69b33678cb83ac4223a4abb5be1cc6fae0a",
+          "bytes": 374655
         },
         "ch06-05-big-sale-poster.png": {
           "sha256": "3a3abf7ca92219595f2a0065a995a2efd3e3558e33f903f0f0d2592b226b3f02",
           "bytes": 89963
         },
         "ch06-05-big-sale.asr.json": {
-          "sha256": "f095ca4914ae78af08664b37eedcf7ec8403dbaa8260d67b3318b9f207aa9140",
-          "bytes": 16642
+          "sha256": "8a562db0122c8a1aad7150ef16c007b53cf72490a26f335733a79299090867e9",
+          "bytes": 17578
         },
-        "ch06-05-big-sale.phones.json": {
-          "sha256": "e05448af025b946dd1b49e17c829528ab9a8b90723bd0ce9f6576ff6a9bd962a",
-          "bytes": 28703
+        "ch06-05-big-sale.speech.json": {
+          "sha256": "4eb3233c03e512976a60b83c820bba94dea4cb6694205b0494f297478eaa7ff8",
+          "bytes": 196873
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     },
     {
-      "asr_review_count": 1,
+      "same_exact_adjacent_repetitions": 0,
+      "asr_review_count": 2,
+      "continuous_paragraphs": 13,
+      "cues": 49,
+      "extreme_pace_review_groups": [],
       "id": "ch06-06-retrospective",
       "title": "回头看七年：哪件事该今天做",
       "question": "没有架构路线图时，如何用自己的证据判断要不要换一种做法？",
-      "seconds": 284.708333,
+      "seconds": 318.083333,
       "original_seconds": 194.6,
       "video": "videos/ch06-06-retrospective/ch06-06-retrospective.mp4",
       "subtitles": "videos/ch06-06-retrospective/ch06-06-retrospective.srt",
       "notes": "chapters/ch06-06-retrospective.md",
+      "media_provenance": {
+        "media_source": "5cd2be2e39123ca9b53b408c9f9c43de67765b3d",
+        "artifact_production_source": "5cd2be2e39123ca9b53b408c9f9c43de67765b3d",
+        "run": 53211031148,
+        "artifact_id": 18430492418,
+        "artifact_digest": "sha256:3faed8489055741dbd328bc1f6a7cb40bb8a3828241243a2ec42f5eefd6ab3fe",
+        "exact_prior_complete_course_reused": false,
+        "previous_accepted_media": null
+      },
       "files": {
         "ch06-06-retrospective.mp4": {
-          "sha256": "eb3f3ffe286707e7d908bf66415df946a9c9f01ac91ebf61f5d21342ae413914",
-          "bytes": 5988836
+          "sha256": "c01c2eb8dc1ff2b2ce5568fb8777ecbcf4a0d0c2b87eb1f88cdeb64b38fe10b5",
+          "bytes": 6724241
         },
         "ch06-06-retrospective.srt": {
-          "sha256": "f8cc6c25877d3c005972fba0164987ca63cd42bd1bf8fac807b22f881b49d2b7",
+          "sha256": "08b49a1888e91c9bc5c829d78145efa198345f7d01d339d063c6a8915eaa3941",
           "bytes": 5422
         },
         "ch06-06-retrospective.timing.json": {
-          "sha256": "c93010145ad29cd556439362b87b2751129fd873145178baec36a0d0045b8a34",
-          "bytes": 18348
+          "sha256": "8f7beeb3a0bd51d5f9544a89901e6f104234f16cf1cce8b108eb5908601d68f8",
+          "bytes": 21130
         },
         "ch06-06-retrospective.qa.json": {
-          "sha256": "0a69864818ea1bac69a2c22d1610472c9f7100367474ab3ba1734c780cd3bc67",
-          "bytes": 19881
+          "sha256": "20bf2f2f6e0f931ba43f6daeb626cb50877ef8272795e6080ba2493f18501516",
+          "bytes": 20467
         },
         "ch06-06-retrospective.contact.png": {
-          "sha256": "e8910b980c05109d3becbd876dec09793c4aca93c67b29d65f883d365b30183f",
-          "bytes": 366170
+          "sha256": "c6df9b1277f5e8e47bac3bb9b422779dfad4151122fe40875b6f95954c9b4ff3",
+          "bytes": 357384
         },
         "ch06-06-retrospective-poster.png": {
           "sha256": "c4922de061d9d91ef15cceef4c8f3c63bcc407d6233103f869d39e1f3f43f8c6",
           "bytes": 105463
         },
         "ch06-06-retrospective.asr.json": {
-          "sha256": "1435ca6f476f219ed2646ff8f12d72c1f5b292c87f0e2d5f604392ca76f7551f",
-          "bytes": 14004
+          "sha256": "de7da9b257f48ff1de824e3a4d73cbf6ad26861d6546153a6478cb6cc6919da8",
+          "bytes": 14951
         },
-        "ch06-06-retrospective.phones.json": {
-          "sha256": "c6e9bf349eddb36bd0f74f5fbe073347f716621f276558d318a4a5ba5f3bdf25",
-          "bytes": 23503
+        "ch06-06-retrospective.speech.json": {
+          "sha256": "c4987edfe3fa245ac517e0fab1831683f3b15a25db97924ee8a031c6d65c166a",
+          "bytes": 224020
         }
-      },
-      "media_provenance": {
-        "kind": "reused-byte-identical",
-        "render_source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-        "run_id": 53135056607,
-        "artifact_id": 18400829923
       }
     }
-  ],
-  "media_provenance": {
-    "description": "The source identifies this assembly. Each item names its actual media-render source and run.",
-    "baseline": {
-      "run_id": 53135056607,
-      "attempt": 1,
-      "source": "0b696ce1bb0e42f0cd68f3f1de380527db82bea1",
-      "artifact_id": 18400829923,
-      "name": "no-code-v3-complete",
-      "bytes": 321565092,
-      "digest": "sha256:5e4298e6df4c90b0117b03584e8118df9ae867748631e5ad49d3fed8e37e4051"
-    },
-    "repair": {
-      "run_id": 53180008234,
-      "source": "307e9c9a22f72df175d9f85fe57bfda695842a81",
-      "affected_cues": {
-        "ch02-04-hexagonal-clean": 58,
-        "ch02-10-evolution": 16,
-        "ch03-05-ddd-tactical": 60,
-        "ch04-07-nginx-gateway": 68,
-        "ch04-09-docker-kubernetes": 18,
-        "ch04-10-observability": 47
-      },
-      "newly_rendered_lessons": 6
-    },
-    "reused_lessons": 36,
-    "reused_files_verified_byte_identical": 288,
-    "human_listened": false
-  }
+  ]
 }

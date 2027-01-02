@@ -4,23 +4,23 @@
   "screening_only": true,
   "human_listened": false,
   "note": "同音词、数字书写及英文简称可能导致误报；命中不证明声调或人类听感。",
-  "edits": 93,
+  "edits": 65,
   "chars": 1333,
-  "raw_character_error_rate": 0.0698,
-  "high_review_count": 4,
+  "raw_character_error_rate": 0.0488,
+  "high_review_count": 0,
   "cues": [
     {
       "cue": 1,
       "caption": "邻居买两斤菜，页面转圈等了半天，客服说短信公司今天慢。",
-      "recognized": "邻居买两斤菜店面转圈等了半天客服说短信公司今天卖",
+      "recognized": "领取买两斤菜页面转圈等了半天客服说短信公司今天卖",
       "chars": 24,
-      "edits": 2,
+      "edits": 3,
       "review": false
     },
     {
       "cue": 2,
       "caption": "可他买的是菜，又不是短信。",
-      "recognized": "可他买的是彩又不是短信",
+      "recognized": "可他买的是材又不是短信",
       "chars": 11,
       "edits": 1,
       "review": false
@@ -28,7 +28,7 @@
     {
       "cue": 3,
       "caption": "看一次下单用了哪几段时间。",
-      "recognized": "看依次下单用了哪几段时间",
+      "recognized": "开一次下单用了哪几段时间",
       "chars": 12,
       "edits": 1,
       "review": false
@@ -36,9 +36,9 @@
     {
       "cue": 4,
       "caption": "写订单、扣库存是当场要知道的，给邻居记积分则晚一点也行。",
-      "recognized": "写订单 q 库门是当场要知道的给邻居积积分则晚一点也行",
+      "recognized": "写订单扣库存是当场要知道的给邻居记积分再晚一点也行",
       "chars": 25,
-      "edits": 3,
+      "edits": 1,
       "review": false
     },
     {
@@ -52,7 +52,7 @@
     {
       "cue": 6,
       "caption": "原例的时间账是五百八十毫秒。",
-      "recognized": "原力的时间仗是五百八十毫秒",
+      "recognized": "原理的时间帐是五百八十毫秒",
       "chars": 13,
       "edits": 2,
       "review": false
@@ -60,23 +60,23 @@
     {
       "cue": 7,
       "caption": "把能晚办的通知移出去，顾客约五十毫秒就能拿到下单回执；",
-      "recognized": "把能晚办的通知移出去顾客约五十毫秒就能拿到下单回执",
+      "recognized": "把能晚办的通知移出去顾客约五十毫秒就能拿到下单回执上是",
       "chars": 25,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 8,
       "caption": "省的是排在柜台前等的时间，不是短信已经送到。",
-      "recognized": "省的市牌在柜台前等的时间不是短信已经送到",
+      "recognized": "省的是排在柜台前等的时间不是短信已经送到",
       "chars": 20,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 9,
       "caption": "这是一次演示，不是短信必花这么久。",
-      "recognized": "这是依次延示不是短信必花这么久",
+      "recognized": "这是一次演示不是短信壁花这么求",
       "chars": 15,
       "edits": 2,
       "review": false
@@ -84,17 +84,17 @@
     {
       "cue": 10,
       "caption": "更糟的是，钱和订单都记好了，最后通知失败，页面却说下单失败。",
-      "recognized": "更糟的是钱和订单都记好了最后通知失败页面却说下单失败",
+      "recognized": "更糟的是钱和订单都记好了最后通知失败页面却是说下单失败公",
       "chars": 26,
-      "edits": 0,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 11,
       "caption": "顾客可能再来一次。",
-      "recognized": "顾客可能再来依次",
+      "recognized": "顾客可能再来一次",
       "chars": 8,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -108,9 +108,9 @@
     {
       "cue": 13,
       "caption": "对这家店，是订单已可靠记下，而且库存按约定预留。",
-      "recognized": "对这家店是订单已可靠即下而且库存按约定预留",
+      "recognized": "对这家店是订单已可靠寄暇而且库存按约定预留",
       "chars": 21,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
@@ -124,34 +124,34 @@
     {
       "cue": 15,
       "caption": "可以把每次成立的订单记成一句话：这张单子，刚才创建成功了。",
-      "recognized": "可以把每次成立的并单记成一句话这张单子刚才创建成功了",
+      "recognized": "可以把每次成立的订单记成一句话这张单子刚才创建成功了",
       "chars": 26,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 16,
       "caption": "这样的事实叫事件。",
-      "recognized": "这样的事实教事件",
+      "recognized": "这样的事实叫事件",
       "chars": 8,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 17,
       "caption": "把它写进 Kafka。",
-      "recognized": "把它写进 cov 格",
+      "recognized": "把它写进 kafka",
       "chars": 9,
-      "edits": 5,
-      "review": true
+      "edits": 0,
+      "review": false
     },
     {
       "cue": 18,
       "caption": "它像一册只能往后续页的流水账，不是往群里喊一声就算通知过。",
-      "recognized": "他像医侧只能往后续页的流水账不是往群里俺医生就算通知过",
+      "recognized": "他向一侧只能往后续夜的流水证不是往群里喊一声就算通知过",
       "chars": 27,
-      "edits": 6,
-      "review": true
+      "edits": 5,
+      "review": false
     },
     {
       "cue": 19,
@@ -164,7 +164,7 @@
     {
       "cue": 20,
       "caption": "读过不会撕走那一页。",
-      "recognized": "不过不会思走那一页",
+      "recognized": "读过不会思走那一眼",
       "chars": 9,
       "edits": 2,
       "review": false
@@ -172,25 +172,25 @@
     {
       "cue": 21,
       "caption": "新来的分析师想统计昨天的订单，可以从昨天再读一遍，前提是那部分账还没到保留期限。",
-      "recognized": "新来的分析只想统计昨天的订单可以从昨天再读一遍前提是那部分账还没到保留期限",
+      "recognized": "新来的分析师想统计昨天的订单可以从昨天再读一遍前提是那部分账还没到保留期限",
       "chars": 37,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 22,
       "caption": "高峰来了，先把事排下，稍后慢慢办，是削峰；",
-      "recognized": "高峰来了先把事排下稍后慢慢办是雪峰",
+      "recognized": "高峰来了先把事排下稍后慢慢办事消峰",
       "chars": 17,
-      "edits": 1,
+      "edits": 2,
       "review": false
     },
     {
       "cue": 23,
       "caption": "不绑死每个收件人，是解耦。",
-      "recognized": "不绑死每个收件人是解耦",
+      "recognized": "不绑死每个收件人是解偶",
       "chars": 11,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
@@ -212,33 +212,33 @@
     {
       "cue": 26,
       "caption": "同一笔数据库事务里再记一张待投递单，由后台补送。",
-      "recognized": "同一笔数据库是物理再寄一张袋投递单由后台补送",
+      "recognized": "同一笔数据库事务里再寄一张带头订单由后台补送",
       "chars": 22,
-      "edits": 5,
-      "review": true
+      "edits": 4,
+      "review": false
     },
     {
       "cue": 27,
       "caption": "商品上架和订单付款可以各写一本。",
-      "recognized": "商品上架和订单复盘可以各写一本",
+      "recognized": "商品上架和订单付款可以各写一本",
       "chars": 15,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 28,
       "caption": "这一类记录的名字叫主题。",
-      "recognized": "这一类记录的名字叫主题",
+      "recognized": "这类记录的名字叫主题",
       "chars": 11,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 29,
       "caption": "一本塞不下，就把主题分成几卷，每卷叫分区。",
-      "recognized": "一本塞不下就把主题分成几卷每卷教分区",
+      "recognized": "一本塞不下就把主题分成几卷每卷叫分区",
       "chars": 18,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -276,7 +276,7 @@
     {
       "cue": 34,
       "caption": "在分区策略和数目不变时，同一订单的记录会进同一卷。",
-      "recognized": "在分区策略和数目不变时同一订单的记录汇进同一卷",
+      "recognized": "在分区策略和数目不变时同意订单的记录会进同一卷",
       "chars": 23,
       "edits": 1,
       "review": false
@@ -284,9 +284,9 @@
     {
       "cue": 35,
       "caption": "这样能维持这一卷的追加次序，不能替生产者倒转本来就发反的顺序。",
-      "recognized": "这样能维持这一卷的追加次序不能替生产者道转本来就发反的顺序",
+      "recognized": "这样能维持这一卷的追加次序不能替生产者倒转本来就发反的顺序",
       "chars": 29,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -300,9 +300,9 @@
     {
       "cue": 37,
       "caption": "财务要的是同一单先收款再退款，不必强求所有城市每一张单有唯一的同时顺序。",
-      "recognized": "财务要的是洪一丹先收款再退款不必抢求所有城市第一张单有唯一的同时顺序",
+      "recognized": "财务要的是同意单先收款再退款不必强求所有城市每一张单有唯一的同时顺序",
       "chars": 34,
-      "edits": 4,
+      "edits": 1,
       "review": false
     },
     {
@@ -316,9 +316,9 @@
     {
       "cue": 39,
       "caption": "给它们各一本书签，这就叫两个消费组。",
-      "recognized": "给他们各一本书钱这就叫两个消费组",
+      "recognized": "给他们各一本书签这就叫两个消费组",
       "chars": 16,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -340,9 +340,9 @@
     {
       "cue": 42,
       "caption": "组里同一卷在一个时刻只交给其中一人，避免同时抢读。",
-      "recognized": "独里同衣卷在一个时刻只交给其中一人避面同时呛毒",
+      "recognized": "组里同一圈在一个时刻只交给其中一人避免同时抢读",
       "chars": 23,
-      "edits": 5,
+      "edits": 1,
       "review": false
     },
     {
@@ -356,9 +356,9 @@
     {
       "cue": 44,
       "caption": "新增报表是新增一种用途，开新组；",
-      "recognized": "新增报表是新增一种用途开心组",
+      "recognized": "新增报表是新增一种用途开新组",
       "chars": 14,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
@@ -372,7 +372,7 @@
     {
       "cue": 46,
       "caption": "盯仪表盘也一样。",
-      "recognized": "并仪表盘也一样",
+      "recognized": "钉仪表盘也一样",
       "chars": 7,
       "edits": 1,
       "review": false
@@ -380,9 +380,9 @@
     {
       "cue": 47,
       "caption": "要看最慢那一组比账尾差几页，以及最老一件等了多久。",
-      "recognized": "要看最慢那一组比张委差几页以及最老一建等了多久",
+      "recognized": "要看最慢那一组比张伟差几页以及最老一件等了多久",
       "chars": 23,
-      "edits": 3,
+      "edits": 2,
       "review": false
     },
     {
@@ -396,17 +396,17 @@
     {
       "cue": 49,
       "caption": "先把书签往后挪，机器停了，回来会跳过这笔积分。",
-      "recognized": "先把书先往后挪机器停了回来会跳过这笔积分",
+      "recognized": "先把书签往后挪机器停了回来会跳过这笔积分",
       "chars": 20,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 50,
       "caption": "反过来，先把十个积分记好，再挪书签。",
-      "recognized": "反过来先把十个积分记好在挪书前",
+      "recognized": "反过来先把十个积分记好再挪书签",
       "chars": 15,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
@@ -420,9 +420,9 @@
     {
       "cue": 52,
       "caption": "第二个选择通常更容易补救，叫至少投递一次。",
-      "recognized": "第二个选择通常更容易补救较至少投第一次",
+      "recognized": "第二个选择通常更容易补救胶至少投递一次",
       "chars": 19,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -436,17 +436,17 @@
     {
       "cue": 54,
       "caption": "积分服务拿事件号查重。",
-      "recognized": "积分服务拿式见号查宠",
+      "recognized": "积分服务拿试间号查重",
       "chars": 10,
-      "edits": 3,
-      "review": true
+      "edits": 2,
+      "review": false
     },
     {
       "cue": 55,
       "caption": "不只在内存里问有没有，还要用唯一记录挡住两个同时来的副本。",
-      "recognized": "不止在内存里问有没有还要用为一记录挡住两个同时来的副本",
+      "recognized": "不止在内存里问有没有还要用唯一记录挡住两个同时来的副本",
       "chars": 27,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -460,23 +460,23 @@
     {
       "cue": 57,
       "caption": "否则停在两步之间，还是可能多加或少加。",
-      "recognized": "否则亭在两步之间还是可能多加或少家",
+      "recognized": "否则停在两步之间还是可能多加或少加",
       "chars": 17,
-      "edits": 2,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 58,
       "caption": "处理成功再推进阅读位置。",
-      "recognized": "处理成功在推进阅读位置",
+      "recognized": "处理成功再推进阅读位置",
       "chars": 11,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 59,
       "caption": "下次翻到同一个事件，只核对原结果，不再加十分。",
-      "recognized": "下次翻到同一个事件只核队员结果不再加十分",
+      "recognized": "下次翻到同一个事件只核对原结果不在加时分",
       "chars": 20,
       "edits": 2,
       "review": false
@@ -484,9 +484,9 @@
     {
       "cue": 60,
       "caption": "收件方只是暂时忙，可以隔一会儿再试，设次数和总等待上限。",
-      "recognized": "收件方只是暂时忙可以隔一会儿再试这次数和总等待上线",
+      "recognized": "收件方只是暂时忙可以隔一会儿再试涉次数和总等待上限",
       "chars": 25,
-      "edits": 2,
+      "edits": 1,
       "review": false
     },
     {
@@ -500,7 +500,7 @@
     {
       "cue": 62,
       "caption": "这样一条坏记录，带着原事件号和原因放进单独的待处理区，确认放妥再往后翻，别悄悄跳过。",
-      "recognized": "这样一条坏记录带着原事件号和远应放进单独的待处理区确认放妥再往后翻别悄悄跳过",
+      "recognized": "这样一条坏记录带着原始件号和原因放进单独的大处理区确认放妥再往后翻别悄悄跳过",
       "chars": 38,
       "edits": 2,
       "review": false
@@ -508,74 +508,153 @@
     {
       "cue": 63,
       "caption": "如果业务严格要求同一单有序，这张单的后续事件也要等修好，不能为清队列随便跨过去。",
-      "recognized": "如果业务严格要求红一单有序这张单的后续事件也要等修好不能为清队列随便跨过去",
+      "recognized": "如果业务严格要求同一单有序这张单的后续事件也要等修好不能为清队列随便跨过去",
       "chars": 37,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 64,
       "caption": "要留一段能回放的日志、多个分析任务各自追账，Kafka很合适。",
-      "recognized": "要留一段能回放的日志多个分析任务各自追涨 kafga 很合适",
+      "recognized": "要留一段能回放的日志多个分析任务各自追账凯夫克很合适",
       "chars": 28,
-      "edits": 2,
+      "edits": 5,
       "review": false
     },
     {
       "cue": 65,
       "caption": "客户端负责读写，流计算工具负责算结果。",
-      "recognized": "客户端负责读写流计算工具负责算结果",
+      "recognized": "客户端负责读写流计算工具负责算结果切",
       "chars": 17,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 66,
       "caption": "要复杂分拣、延时或业务事务消息，下一课比较另两种系统。",
-      "recognized": "又复杂分拣延时货业五十五消息下一课比较另两种系统",
+      "recognized": "又复杂分拣岩石或义务事务消息下一课比较另两种系统",
       "chars": 24,
-      "edits": 5,
+      "edits": 4,
       "review": false
     },
     {
       "cue": 67,
       "caption": "量很小时，数据库任务表就能让通知晚点发。",
-      "recognized": "量很小时数据库任务表就能让通知晚点发",
+      "recognized": "量很小时数据库任务表就能让通知晚点",
       "chars": 18,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 68,
       "caption": "练一道题：周二的报表算错，昨天的记录还在。",
-      "recognized": "第一道题周二的报表算错昨天的记录还在",
+      "recognized": "练一道题周二的报表算错昨天的记录还在",
       "chars": 18,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 69,
       "caption": "是重发所有短信，还是只把报表组的书签移回去？",
-      "recognized": "是重发所有短信还是指把报表组的书签移回去",
+      "recognized": "是重发所有短信还是只把报表组的书签移回去",
       "chars": 20,
-      "edits": 1,
+      "edits": 0,
       "review": false
     },
     {
       "cue": 70,
       "caption": "只重算报表，且确认结果能替换旧数。",
-      "recognized": "只重算报表且确认结果能替换旧数",
+      "recognized": "只重算报表且确认结果能替换救数",
       "chars": 15,
-      "edits": 0,
+      "edits": 1,
       "review": false
     },
     {
       "cue": 71,
       "caption": "再检查积压会不会超过保留时间，这才叫真能回放。",
-      "recognized": "在检查积压会不会超过保留时间这才较真能回放",
+      "recognized": "再检查肌腰会不会超过保留时间这才叫真能回放",
       "chars": 21,
       "edits": 2,
       "review": false
     }
-  ]
+  ],
+  "dual_content_screen": {
+    "schema": "dual-asr-content-screen/1",
+    "id": "ch04-02-kafka",
+    "screening_only": true,
+    "human_listened": false,
+    "method": "Independent recognition of paragraph PCM (Paraformer Large) and final AAC per cue (Paraformer Small). Same model family. Homophones and numeric forms normalized for screening; not pronunciation proofs.",
+    "limitation": "Concordant recognizer errors remain possible. No flags is not human approval. Confirm high items against the audio or a separate controlled synthesis; never replace observed words with the reference.",
+    "thresholds": {
+      "consecutive_missing_han": 4,
+      "shared_repetition_min_han": 4,
+      "max_insertion_boundary_separation": 1,
+      "recognizer_edge_tolerance_ms": 65
+    },
+    "cues_examined": 71,
+    "flagged_cues": 1,
+    "high_priority_flags": 0,
+    "other_review_flags": 1,
+    "counts": {
+      "technical_term_surface_unconfirmed": 1
+    },
+    "items": [
+      {
+        "cue": 64,
+        "at_seconds": 341.647,
+        "caption": "要留一段能回放的日志、多个分析任务各自追账，Kafka很合适。",
+        "synthesis_text": "要留一段能回放的日志、多个分析任务各自追账，Kafka很合适。",
+        "paragraph_asr": "要留一段能回放的日志多个分析任务各自追账ca夫克很合适",
+        "final_aac_cue_asr": "要留一段能回放的日志多个分析任务各自追账凯夫克很合适",
+        "para_token_index_range": [
+          37,
+          63
+        ],
+        "flags": [
+          {
+            "kind": "technical_term_surface_unconfirmed",
+            "priority": "review",
+            "source_unit_range": [
+              20,
+              25
+            ],
+            "source_character_range": [
+              22,
+              27
+            ],
+            "source_fragment": "Kafka",
+            "left_right_matched_units": [
+              [
+                17,
+                18,
+                19
+              ],
+              [
+                25,
+                26,
+                27
+              ]
+            ],
+            "large_unit_positions": [
+              20,
+              21,
+              null,
+              22,
+              23
+            ],
+            "small_unit_positions": [
+              null,
+              null,
+              20,
+              21,
+              22
+            ],
+            "term": "Kafka",
+            "matched_synthesis_surface": "kafka",
+            "warning": "Approximate transliterations and separate letter names may be transcribed differently."
+          }
+        ]
+      }
+    ]
+  }
 }
